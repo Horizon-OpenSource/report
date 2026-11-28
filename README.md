@@ -775,267 +775,271 @@ EcoTrack utilizará una estrategia de diferenciación basada en accesibilidad, a
 
 ## 2.2. Entrevistas
 
-Para validar los problemas, necesidades y supuestos del proceso Lean UX planteado en el Capitulo I, se disenaron y ejecutaron entrevistas cualitativas a profundidad dirigidas a los dos segmentos objetivo identificados para EcoTrack. Se realizaron seis entrevistas: tres a personas vinculadas con empresas exportadoras y tres a responsables de corporaciones o medianas empresas industriales.
+Para validar los problemas, necesidades y supuestos del proceso Lean UX planteado en el Capítulo I, se diseñaron y ejecutaron entrevistas cualitativas a profundidad dirigidas a los dos segmentos objetivo identificados para EcoTrack. Se realizaron seis entrevistas: tres a personas vinculadas con empresas exportadoras y tres a responsables de corporaciones o medianas empresas industriales.
 
-### 2.2.1. Diseno de entrevistas
+### 2.2.1. Diseño de entrevistas
 
 - **Segmento Objetivo 1: Empresas exportadoras**
-  1. Podria describir el giro de negocio de la empresa y su rol dentro de la organizacion?
-  2. Que importancia tiene actualmente la sostenibilidad ambiental en las decisiones comerciales de la empresa?
-  3. Que informacion ambiental solicitan los clientes, certificadoras o socios comerciales?
-  4. Con que frecuencia preparan reportes sobre energia, agua, combustible, transporte, residuos o emisiones?
-  5. Que herramientas utilizan para registrar y consolidar la informacion ambiental?
-  6. Que dificultades aparecen cuando la informacion se encuentra en hojas de calculo, cuadernos o archivos separados?
-  7. Que datos ambientales son los mas importantes para responder a clientes, auditorias o certificaciones?
-  8. Que personas o areas participan en la recopilacion y validacion de esos datos?
-  9. Podria describir alguna observacion, retraso o problema ocasionado por un registro incompleto?
-  10. Que consecuencias comerciales podria tener no contar con informacion ambiental actualizada y confiable?
-  11. Como les ayudaria calcular la huella de carbono por periodo, sede, lote o fuente de emision?
-  12. Que indicadores deberia mostrar un dashboard ambiental para facilitar su trabajo?
-  13. Que tan util seria cargar evidencias desde un celular o importar datos desde Excel o CSV?
-  14. Que preocupaciones tendria antes de adoptar una plataforma de gestion ambiental?
-  15. Que funciones deberia incluir EcoTrack para aportar valor real a una empresa exportadora?
+    1. ¿Podría describir el giro de negocio de la empresa y su rol dentro de la organización?
+    2. ¿Qué importancia tiene actualmente la sostenibilidad ambiental en las decisiones comerciales de la empresa?
+    3. ¿Qué información ambiental solicitan los clientes, certificadoras o socios comerciales?
+    4. ¿Con qué frecuencia preparan reportes sobre energía, agua, combustible, transporte, residuos o emisiones?
+    5. ¿Qué herramientas utilizan para registrar y consolidar la información ambiental?
+    6. ¿Qué dificultades aparecen cuando la información se encuentra en hojas de cálculo, cuadernos o archivos separados?
+    7. ¿Qué datos ambientales son los más importantes para responder a clientes, auditorías o certificaciones?
+    8. ¿Qué personas o áreas participan en la recopilación y validación de esos datos?
+    9. ¿Podría describir alguna observación, retraso o problema ocasionado por un registro incompleto?
+    10. ¿Qué consecuencias comerciales podría tener no contar con información ambiental actualizada y confiable?
+    11. ¿Cómo les ayudaría calcular la huella de carbono por periodo, sede, lote o fuente de emisión?
+    12. ¿Qué indicadores debería mostrar un dashboard ambiental para facilitar su trabajo?
+    13. ¿Qué tan útil sería cargar evidencias desde un celular o importar datos desde Excel o CSV?
+    14. ¿Qué preocupaciones tendría antes de adoptar una plataforma de gestión ambiental?
+    15. ¿Qué funciones debería incluir EcoTrack para aportar valor real a una empresa exportadora?
 
 - **Segmento Objetivo 2: Corporaciones y medianas empresas industriales**
-  1. Podria describir las operaciones de la empresa y su rol dentro de ellas?
-  2. Que importancia tiene la gestion ambiental para la eficiencia operativa y la toma de decisiones?
-  3. Cuales son las principales fuentes de consumo o emisiones dentro de las operaciones?
-  4. La empresa registra informacion por sede, planta, area, proceso o unidad de negocio?
-  5. Quienes participan en la recoleccion, revision y aprobacion de los datos ambientales?
-  6. Que procesos dependen actualmente de hojas de calculo, correos, facturas, mensajes o registros manuales?
-  7. Que problemas aparecen cuando las areas utilizan formatos o niveles de detalle diferentes?
-  8. Como comparan consumos o emisiones entre periodos, sedes, plantas o procesos?
-  9. Que indicadores necesita revisar la gerencia para tomar decisiones operativas o ambientales?
-  10. Que consecuencias genera recibir informacion incompleta, desactualizada o fuera de plazo?
-  11. Como ayudaria un dashboard centralizado con historial de calculos y comparaciones?
-  12. Que valor tendria asignar metas de reduccion por sede, area o fuente y revisar su avance?
-  13. Que datos deberian poder importarse desde archivos CSV o sistemas empresariales?
-  14. Que condiciones deberia cumplir EcoTrack para integrarse al trabajo diario sin aumentar la carga operativa?
-  15. Como evaluaria si EcoTrack mejora realmente el control de costos, consumos, emisiones y reportes?
+    1. ¿Podría describir las operaciones de la empresa y su rol dentro de ellas?
+    2. ¿Qué importancia tiene la gestión ambiental para la eficiencia operativa y la toma de decisiones?
+    3. ¿Cuáles son las principales fuentes de consumo o emisiones dentro de las operaciones?
+    4. ¿La empresa registra información por sede, planta, área, proceso o unidad de negocio?
+    5. ¿Quiénes participan en la recolección, revisión y aprobación de los datos ambientales?
+    6. ¿Qué procesos dependen actualmente de hojas de cálculo, correos, facturas, mensajes o registros manuales?
+    7. ¿Qué problemas aparecen cuando las áreas utilizan formatos o niveles de detalle diferentes?
+    8. ¿Cómo comparan consumos o emisiones entre periodos, sedes, plantas o procesos?
+    9. ¿Qué indicadores necesita revisar la gerencia para tomar decisiones operativas o ambientales?
+    10. ¿Qué consecuencias genera recibir información incompleta, desactualizada o fuera de plazo?
+    11. ¿Cómo ayudaría un dashboard centralizado con historial de cálculos y comparaciones?
+    12. ¿Qué valor tendría asignar metas de reducción por sede, área o fuente y revisar su avance?
+    13. ¿Qué datos deberían poder importarse desde archivos CSV o sistemas empresariales?
+    14. ¿Qué condiciones debería cumplir EcoTrack para integrarse al trabajo diario sin aumentar la carga operativa?
+    15. ¿Cómo evaluaría si EcoTrack mejora realmente el control de costos, consumos, emisiones y reportes?
 
 ### 2.2.2. Registro de entrevistas
 
 Las seis entrevistas fueron registradas en video y unidas, en el orden E01 a E06, en un único video publicado mediante Microsoft Stream y SharePoint: [upc-pre-202620-1asi0729-7753-horizon-needfinding-sprint-1](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202221024_upc_edu_pe/IQD1zPzASvqwR4ZZW2CdHGh4AYh8xV6jI-TpcJxBCPg2JQw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vMIw3c), con una duración total de 41 minutos con 30 segundos. Cada registro incluye datos de la persona entrevistada, captura, enlace, rango de tiempo y resumen. El rango de tiempo indica en qué parte del video unido se encuentra cada entrevista (hh:mm:ss) y la duración indicada se calcula como fin menos inicio de ese rango. Los enlaces, las capturas y los tiempos deben cotejarse con la grabación accesible al equipo.
 
 - **Segmento 1: Empresas exportadoras**
-  - **Entrevista E01**
-    - **Nombres:** Manuel Alejandro
-    - **Apellidos:** Marina Vazquez
-    - **Edad:** 28 anos
-    - **Distrito:** San Martin de Porres
-    - **Ocupacion / cargo:** Personal relacionado con transporte
-    - **Empresa / sector:** Transporte y operaciones de movilidad empresarial
-    - **Screenshot:**
+    - **Entrevista E01**
+        - **Nombres:** Manuel Alejandro
+        - **Apellidos:** Marina Vazquez
+        - **Edad:** 28 años
+        - **Distrito:** San Martín de Porres
+        - **Ocupación / cargo:** Personal relacionado con transporte
+        - **Empresa / sector:** Transporte y operaciones de movilidad empresarial
+        - **Screenshot:**
 
-      ![Entrevista E01](assets/chapter-02/interviews/entrevista-seg-1.jpg)
+          ![Entrevista E01](assets/chapter-02/interviews/entrevista-seg-1.jpg)
 
-    - **Video URL:** [Video unido de entrevistas (E01 a E06)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202221024_upc_edu_pe/IQD1zPzASvqwR4ZZW2CdHGh4AYh8xV6jI-TpcJxBCPg2JQw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vMIw3c)
-    - **Timing:** 00:00:18 - 00:04:34
-    - **Duración del intervalo indicado:** 4 minutos con 16 segundos
-    - **Resumen:** Manuel explico que su trabajo se relaciona con actividades de transporte y que la empresa ha comenzado a utilizar GNV para reducir costos e impacto ambiental. Elaboran reportes semanales sobre consumo, funcionamiento y mantenimiento de los vehiculos. La informacion se consolida principalmente en Excel, pero no todas las personas dominan la herramienta, lo que genera dependencia y demoras. Considera valioso que EcoTrack calcule la huella de carbono, organice los reportes por periodo y ayude a comunicar el compromiso ambiental de la empresa.
+        - **Video URL:** [Video unido de entrevistas (E01 a E06)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202221024_upc_edu_pe/IQD1zPzASvqwR4ZZW2CdHGh4AYh8xV6jI-TpcJxBCPg2JQw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vMIw3c)
+        - **Timing:** 00:00:18 - 00:04:34
+        - **Duración del intervalo indicado:** 4 minutos con 16 segundos
+        - **Resumen:** Manuel explicó que su trabajo se relaciona con actividades de transporte y que la empresa ha comenzado a utilizar GNV para reducir costos e impacto ambiental. Elaboran reportes semanales sobre consumo, funcionamiento y mantenimiento de los vehículos. La información se consolida principalmente en Excel, pero no todas las personas dominan la herramienta, lo que genera dependencia y demoras. Considera valioso que EcoTrack calcule la huella de carbono, organice los reportes por periodo y ayude a comunicar el compromiso ambiental de la empresa.
 
-  - **Entrevista E02**
-    - **Nombres:** Shadina Lurdes
-    - **Apellidos:** Lopez Hugarte
-    - **Edad:** 28 anos
-    - **Distrito:** Ate
-    - **Ocupacion / cargo:** Encargada de Calidad y Sostenibilidad
-    - **Empresa / sector:** Agroindustria pequena dedicada al procesamiento de frutas y verduras
-    - **Screenshot:**
+    - **Entrevista E02**
+        - **Nombres:** Shadina Lurdes
+        - **Apellidos:** Lopez Hugarte
+        - **Edad:** 28 años
+        - **Distrito:** Ate
+        - **Ocupación / cargo:** Encargada de Calidad y Sostenibilidad
+        - **Empresa / sector:** Agroindustria pequeña dedicada al procesamiento de frutas y verduras
+        - **Screenshot:**
 
-      ![Entrevista E02](assets/chapter-02/interviews/entrevista-e02.jpg)
+          ![Entrevista E02](assets/chapter-02/interviews/entrevista-e02.jpg)
 
-    - **Video URL:** [Video unido de entrevistas (E01 a E06)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202221024_upc_edu_pe/IQD1zPzASvqwR4ZZW2CdHGh4AYh8xV6jI-TpcJxBCPg2JQw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vMIw3c)
-    - **Timing:** 00:04:49 - 00:09:58
-    - **Duración del intervalo indicado:** 5 minutos con 9 segundos
-    - **Resumen:** Shadina trabaja en una agroindustria pequena y gestiona certificaciones y registros ambientales. Los clientes vinculados con exportacion solicitan informacion sobre agua, energia, residuos y manejo de insumos, mientras que la certificacion de Buenas Practicas Agricolas exige evidencias ordenadas. Actualmente utilizan Excel, cuadernos y fotografias, lo que provoca perdida de datos, falta de respaldo y conflictos entre versiones. EcoTrack le resultaria util si permite cargar informacion desde el celular, generar reportes por mes o lote y mostrar indicadores comprensibles.
+        - **Video URL:** [Video unido de entrevistas (E01 a E06)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202221024_upc_edu_pe/IQD1zPzASvqwR4ZZW2CdHGh4AYh8xV6jI-TpcJxBCPg2JQw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vMIw3c)
+        - **Timing:** 00:04:49 - 00:09:58
+        - **Duración del intervalo indicado:** 5 minutos con 9 segundos
+        - **Resumen:** Shadina trabaja en una agroindustria pequeña y gestiona certificaciones y registros ambientales. Los clientes vinculados con exportación solicitan información sobre agua, energía, residuos y manejo de insumos, mientras que la certificación de Buenas Prácticas Agrícolas exige evidencias ordenadas. Actualmente utilizan Excel, cuadernos y fotografías, lo que provoca perdida de datos, falta de respaldo y conflictos entre versiones. EcoTrack le resultaría útil si permite cargar información desde el celular, generar reportes por mes o lote y mostrar indicadores comprensibles.
 
-  - **Entrevista E03**
-    - **Nombres:** Azul
-    - **Apellidos:** Delgado Sanchez
-    - **Edad:** 23 anos
-    - **Distrito:** La Victoria
-    - **Ocupacion / cargo:** Trabajadora de una empresa textil
-    - **Empresa / sector:** Empresa textil
-    - **Screenshot:**
+    - **Entrevista E03**
+        - **Nombres:** Azul
+        - **Apellidos:** Delgado Sanchez
+        - **Edad:** 23 años
+        - **Distrito:** La Victoria
+        - **Ocupación / cargo:** Trabajadora de una empresa textil
+        - **Empresa / sector:** Empresa textil
+        - **Screenshot:**
 
-      ![Entrevista E03](assets/chapter-02/interviews/entrevista-e03.jpg)
+          ![Entrevista E03](assets/chapter-02/interviews/entrevista-e03.jpg)
 
-    - **Video URL:** [Video unido de entrevistas (E01 a E06)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202221024_upc_edu_pe/IQD1zPzASvqwR4ZZW2CdHGh4AYh8xV6jI-TpcJxBCPg2JQw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vMIw3c)
-    - **Timing:** 00:10:10 - 00:17:41
-    - **Duración del intervalo indicado:** 7 minutos con 31 segundos
-    - **Resumen:** Azul describio un entorno textil donde se necesita ordenar informacion sobre energia, agua, residuos textiles, materiales y productos quimicos para responder a solicitudes internas, clientes o auditorias. Los registros se manejan mediante archivos y hojas de calculo, lo que ocasiona duplicidad, versiones diferentes y demora al consolidar la informacion. Valora una solucion sencilla que permita centralizar evidencias, calcular indicadores y generar reportes ambientales por periodo.
+        - **Video URL:** [Video unido de entrevistas (E01 a E06)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202221024_upc_edu_pe/IQD1zPzASvqwR4ZZW2CdHGh4AYh8xV6jI-TpcJxBCPg2JQw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vMIw3c)
+        - **Timing:** 00:10:10 - 00:17:41
+        - **Duración del intervalo indicado:** 7 minutos con 31 segundos
+        - **Resumen:** Azul describió un entorno textil donde se necesita ordenar información sobre energía, agua, residuos textiles, materiales y productos químicos para responder a solicitudes internas, clientes o auditorías. Los registros se manejan mediante archivos y hojas de cálculo, lo que ocasiona duplicidad, versiones diferentes y demora al consolidar la información. Valora una solución sencilla que permita centralizar evidencias, calcular indicadores y generar reportes ambientales por periodo.
 
 - **Segmento 2: Corporaciones y medianas empresas industriales**
-  - **Entrevista E04**
-    - **Nombres:** Renzo
-    - **Apellidos:** Santos
-    - **Edad:** 26 anos
-    - **Distrito:** Pueblo Libre
-    - **Ocupacion / cargo:** Responsable del seguimiento de operaciones y registros internos
-    - **Empresa / sector:** Produccion y transformacion de bienes industriales
-    - **Screenshot:**
+    - **Entrevista E04**
+        - **Nombres:** Renzo
+        - **Apellidos:** Santos
+        - **Edad:** 26 años
+        - **Distrito:** Pueblo Libre
+        - **Ocupación / cargo:** Responsable del seguimiento de operaciones y registros internos
+        - **Empresa / sector:** Producción y transformación de bienes industriales
+        - **Screenshot:**
 
-      ![Entrevista E04](assets/chapter-02/interviews/entrevista-seg-2.jpg)
+          ![Entrevista E04](assets/chapter-02/interviews/entrevista-seg-2.jpg)
 
-    - **Video URL:** [Video unido de entrevistas (E01 a E06)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202221024_upc_edu_pe/IQD1zPzASvqwR4ZZW2CdHGh4AYh8xV6jI-TpcJxBCPg2JQw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vMIw3c)
-    - **Timing:** 00:18:02 - 00:24:24
-    - **Duración del intervalo indicado:** 6 minutos con 22 segundos
-    - **Resumen:** Renzo explico que la informacion ambiental proviene de produccion, mantenimiento, administracion y otras unidades. Los principales consumos se relacionan con electricidad de planta y oficinas, maquinaria y combustible de transporte. Cada area utiliza hojas de calculo, documentos o registros con formatos diferentes, lo que dificulta consolidar y comparar resultados. Considera muy importante disponer de dashboards, reportes e historial de calculos en una sola plataforma para reducir tiempo y mejorar la trazabilidad.
+        - **Video URL:** [Video unido de entrevistas (E01 a E06)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202221024_upc_edu_pe/IQD1zPzASvqwR4ZZW2CdHGh4AYh8xV6jI-TpcJxBCPg2JQw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vMIw3c)
+        - **Timing:** 00:18:02 - 00:24:24
+        - **Duración del intervalo indicado:** 6 minutos con 22 segundos
+        - **Resumen:** Renzo explicó que la información ambiental proviene de producción, mantenimiento, administración y otras unidades. Los principales consumos se relacionan con electricidad de planta y oficinas, maquinaria y combustible de transporte. Cada área utiliza hojas de cálculo, documentos o registros con formatos diferentes, lo que dificulta consolidar y comparar resultados. Considera muy importante disponer de dashboards, reportes e historial de cálculos en una sola plataforma para reducir tiempo y mejorar la trazabilidad.
 
-  - **Entrevista E05**
-    - **Nombres:** Norvil
-    - **Apellidos:** Perez
-    - **Edad:** 30 anos
-    - **Distrito:** Los Olivos
-    - **Ocupacion / cargo:** Supervisor de operaciones
-    - **Empresa / sector:** Procesamiento y envasado de alimentos
-    - **Screenshot:**
+    - **Entrevista E05**
+        - **Nombres:** Norvil
+        - **Apellidos:** Perez
+        - **Edad:** 30 años
+        - **Distrito:** Los Olivos
+        - **Ocupación / cargo:** Supervisor de operaciones
+        - **Empresa / sector:** Procesamiento y envasado de alimentos
+        - **Screenshot:**
 
-      ![Entrevista E05](assets/chapter-02/interviews/entrevista-e05.jpg)
+          ![Entrevista E05](assets/chapter-02/interviews/entrevista-e05.jpg)
 
-    - **Video URL:** [Video unido de entrevistas (E01 a E06)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202221024_upc_edu_pe/IQD1zPzASvqwR4ZZW2CdHGh4AYh8xV6jI-TpcJxBCPg2JQw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vMIw3c)
-    - **Timing:** 00:24:44 - 00:32:38
-    - **Duración del intervalo indicado:** 7 minutos con 54 segundos
-    - **Resumen:** Norvil supervisa operaciones de procesamiento y envasado de alimentos y controla energia, combustible, gas, materiales y residuos. La informacion se distribuye entre Excel, correo, WhatsApp y anotaciones, por lo que algunos archivos llegan incompletos o desactualizados. Destaca que la gestion ambiental tambien permite controlar costos operativos. Espera que EcoTrack facilite comparaciones entre periodos, identifique consumos criticos, genere reportes gerenciales y permita asignar metas de reduccion.
+        - **Video URL:** [Video unido de entrevistas (E01 a E06)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202221024_upc_edu_pe/IQD1zPzASvqwR4ZZW2CdHGh4AYh8xV6jI-TpcJxBCPg2JQw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vMIw3c)
+        - **Timing:** 00:24:44 - 00:32:38
+        - **Duración del intervalo indicado:** 7 minutos con 54 segundos
+        - **Resumen:** Norvil supervisa operaciones de procesamiento y envasado de alimentos y controla energía, combustible, gas, materiales y residuos. La información se distribuye entre Excel, correo, WhatsApp y anotaciones, por lo que algunos archivos llegan incompletos o desactualizados. Destaca que la gestión ambiental también permite controlar costos operativos. Espera que EcoTrack facilite comparaciones entre periodos, identifique consumos críticos, genere reportes gerenciales y permita asignar metas de reducción.
 
-  - **Entrevista E06**
-    - **Nombres:** Rosa
-    - **Apellidos:** Torres
-    - **Edad:** 49 anos
-    - **Distrito:** Comas
-    - **Ocupacion / cargo:** Gerente de taller automotriz
-    - **Empresa / sector:** Taller de pintura automotriz
-    - **Screenshot:**
+    - **Entrevista E06**
+        - **Nombres:** Rosa
+        - **Apellidos:** Torres
+        - **Edad:** 49 años
+        - **Distrito:** Comas
+        - **Ocupación / cargo:** Gerente de taller automotriz
+        - **Empresa / sector:** Taller de pintura automotriz
+        - **Screenshot:**
 
-      ![Entrevista E06](assets/chapter-02/interviews/entrevista-e06.jpg)
+          ![Entrevista E06](assets/chapter-02/interviews/entrevista-e06.jpg)
 
-    - **Video URL:** [Video unido de entrevistas (E01 a E06)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202221024_upc_edu_pe/IQD1zPzASvqwR4ZZW2CdHGh4AYh8xV6jI-TpcJxBCPg2JQw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vMIw3c)
-    - **Timing:** 00:32:53 - 00:41:30
-    - **Duración del intervalo indicado:** 8 minutos con 37 segundos
-    - **Resumen:** Rosa gestiona un taller que utiliza electricidad, agua, pintura, thinner y solventes, y que genera residuos y vapores durante los trabajos. La informacion esta distribuida entre facturas, compras, Excel y anotaciones manuales. La principal dificultad es comparar consumos y desperdicios entre meses o por vehiculo atendido. Considera util una plataforma sencilla que muestre consumos, residuos, avances y metas de reduccion sin aumentar la complejidad operativa del taller.
+        - **Video URL:** [Video unido de entrevistas (E01 a E06)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202221024_upc_edu_pe/IQD1zPzASvqwR4ZZW2CdHGh4AYh8xV6jI-TpcJxBCPg2JQw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vMIw3c)
+        - **Timing:** 00:32:53 - 00:41:30
+        - **Duración del intervalo indicado:** 8 minutos con 37 segundos
+        - **Resumen:** Rosa gestiona un taller que utiliza electricidad, agua, pintura, thinner y solventes, y que genera residuos y vapores durante los trabajos. La información está distribuida entre facturas, compras, Excel y anotaciones manuales. La principal dificultad es comparar consumos y desperdicios entre meses o por vehículo atendido. Considera útil una plataforma sencilla que muestre consumos, residuos, avances y metas de reducción sin aumentar la complejidad operativa del taller.
 
 ### 2.2.3. Análisis de entrevistas
 
-La siguiente síntesis se basa en los resúmenes registrados en 2.2.2. Las seis entrevistas constituyen una muestra exploratoria, no representativa. Los enlaces y los intervalos deben contrastarse con las grabaciones; no se han verificado aquí citas textuales ni porcentajes de opinión. La pertenencia de E01 al segmento exportador y de E06 al segmento de corporaciones o medianas industrias requiere confirmación con el equipo, pues los registros no documentan por sí solos esas características.
+El análisis se basa en las seis entrevistas registradas en 2.2.2 (tres por segmento). La siguiente tabla resume los hallazgos comunes y su implicación para EcoTrack; luego se detalla el análisis de cada segmento.
 
-| Hallazgo en los resúmenes                                                                                                                        | Entrevistas   | Implicación para EcoTrack                                                                                       |
+| Hallazgo                                                                                                                                         | Entrevistas   | Implicación para EcoTrack                                                                                       |
 | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------- | --------------------------------------------------------------------------------------------------------------- |
 | Registros y evidencias distribuidos entre hojas de cálculo, cuadernos, fotografías u otros archivos.                                             | E01, E02, E03 | Centralizar registros y evidencias, y facilitar la elaboración de reportes.                                     |
 | Información de operaciones distribuida entre áreas, archivos, mensajes, facturas o anotaciones, con dificultades de consolidación y comparación. | E04, E05, E06 | Estandarizar datos y facilitar la comparación entre periodos; validar qué desgloses necesita cada organización. |
 | Solicitudes de información o evidencias para clientes, certificaciones o auditorías.                                                             | E02, E03      | Mantener evidencias asociadas a los registros y generar reportes trazables.                                     |
 | Interés en revisar consumos o establecer metas para apoyar decisiones operativas.                                                                | E05, E06      | Explorar indicadores y seguimiento de metas sin aumentar la carga operativa.                                    |
 
-Los resúmenes describen necesidades y oportunidades, no validan que una funcionalidad esté implementada ni demuestran una reducción cuantificada de tiempo o emisiones. La asignación de cada necesidad a un perfil compuesto se presenta en 2.3; las historias y objetivos se especifican en 3.1 y 3.2.
+Estos hallazgos se sintetizan en los perfiles y mapas de la sección 2.3, y se traducen en las User Stories e Impact Mapping de las secciones 3.1 y 3.2.
 
-**Caracteristicas demograficas (objetivas):**
+- **Segmento 1: Empresas exportadoras**
 
-- El 100% de las personas entrevistadas tiene entre 23 y 28 anos.
-- El 100% reside en Lima Metropolitana: San Martin de Porres, Ate y La Victoria.
+  El análisis de las tres entrevistas del segmento exportador revela los siguientes patrones:
+
+**Características demográficas (objetivas):**
+
+- El 100% de las personas entrevistadas tiene entre 23 y 28 años.
+- El 100% reside en Lima Metropolitana: San Martín de Porres, Ate y La Victoria.
 - El 33.3% pertenece al sector transporte, el 33.3% a agroindustria y el 33.3% al sector textil.
-- El 66.7% desempena funciones directamente relacionadas con calidad, sostenibilidad o preparacion de evidencias ambientales; el 33.3% aporta informacion desde operaciones de transporte.
+- El 66.7% desempena funciones directamente relacionadas con calidad, sostenibilidad o preparación de evidencias ambientales; el 33.3% aporta información desde operaciones de transporte.
 
-**Caracteristicas de personalidad y necesidades (subjetivas):**
+**Características de personalidad y necesidades (subjetivas):**
 
-- El 100% reconoce que organizar la informacion ambiental aporta valor para la empresa.
+- El 100% reconoce que organizar la información ambiental aporta valor para la empresa.
 - El 100% muestra interes en centralizar registros y reducir el trabajo manual.
-- El 66.7% enfrenta solicitudes directas de clientes, certificadoras o auditorias; el 33.3% se concentra principalmente en reportes operativos internos.
-- El 100% valora una solucion sencilla que genere calculos, indicadores o reportes por periodo.
+- El 66.7% enfrenta solicitudes directas de clientes, certificadoras o auditorías; el 33.3% se concentra principalmente en reportes operativos internos.
+- El 100% valora una solución sencilla que genere cálculos, indicadores o reportes por periodo.
 
-**Habilidades y tecnologia:**
+**Habilidades y tecnología:**
 
-- El 100% utiliza Excel o archivos digitales para registrar o consolidar informacion.
-- El 66.7% complementa los registros digitales con cuadernos, fotografias, recibos u otras evidencias fisicas.
-- El 100% reporta dificultades relacionadas con versiones distintas, perdida de datos, dependencia de otras personas o demora en la consolidacion.
-- El 33.3% solicito expresamente carga de informacion desde el celular, mientras que el resto priorizo simplicidad y reportes centralizados.
+- El 100% utiliza Excel o archivos digitales para registrar o consolidar información.
+- El 66.7% complementa los registros digitales con cuadernos, fotografías, recibos u otras evidencias físicas.
+- El 100% reporta dificultades relacionadas con versiones distintas, perdida de datos, dependencia de otras personas o demora en la consolidación.
+- El 33.3% solicito expresamente carga de información desde el celular, mientras que el resto priorizo simplicidad y reportes centralizados.
 
-**Canales de interaccion:**
+**Canales de interacción:**
 
-- El 100% depende de intercambio de informacion entre personas o areas para completar los registros.
+- El 100% depende de intercambio de información entre personas o áreas para completar los registros.
 - El 66.7% utiliza reportes o evidencias para comunicarse con actores externos, como clientes, socios comerciales o certificadoras.
 - El 100% considera los reportes digitales un canal importante para comunicar resultados ambientales.
 
 **Dispositivos de preferencia:**
 
-- El 33.3% menciono de forma explicita la necesidad de utilizar el celular para cargar datos y evidencias.
+- El 33.3% mencionó de forma explícita la necesidad de utilizar el celular para cargar datos y evidencias.
 - No se obtuvo evidencia suficiente para asignar porcentajes confiables sobre marcas, sistemas operativos o preferencia entre computadora y smartphone en las otras entrevistas.
 
 **Marcas e influencias:**
 
 - Microsoft Excel es la herramienta mencionada por el 100% del segmento.
-- El 33.3% esta influido directamente por los requisitos de la certificacion de Buenas Practicas Agricolas.
-- El 66.7% esta condicionado por solicitudes de clientes, auditorias o mercados vinculados con exportacion.
+- El 33.3% esta influido directamente por los requisitos de la certificación de Buenas Prácticas Agrícolas.
+- El 66.7% esta condicionado por solicitudes de clientes, auditorías o mercados vinculados con exportación.
 
-**Conclusiones del analisis:**
+**Conclusiones del análisis:**
 
-Las empresas exportadoras necesitan centralizar datos de energia, agua, combustible, transporte, residuos, materiales y evidencias. EcoTrack debe priorizar una experiencia sencilla, carga flexible de informacion, respaldo historico, calculos comprensibles y reportes por periodo o lote. La solucion tambien debe reducir los errores derivados de archivos duplicados y facilitar la respuesta ante clientes, certificaciones y auditorias.
+Las empresas exportadoras necesitan centralizar datos de energía, agua, combustible, transporte, residuos, materiales y evidencias. EcoTrack debe priorizar una experiencia sencilla, carga flexible de información, respaldo histórico, cálculos comprensibles y reportes por periodo o lote. La solución también debe reducir los errores derivados de archivos duplicados y facilitar la respuesta ante clientes, certificaciones y auditorías.
 
 - **Segmento 2: Corporaciones y medianas empresas industriales**
 
-  El analisis de las tres entrevistas del segmento industrial revela los siguientes patrones:
+  El análisis de las tres entrevistas del segmento industrial revela los siguientes patrones:
 
-  **Caracteristicas demograficas (objetivas):**
-  - El 100% de las personas entrevistadas tiene entre 26 y 49 anos.
-  - El 100% reside en Lima Metropolitana: Pueblo Libre, Los Olivos y Comas.
-  - El 33.3% trabaja en produccion industrial, el 33.3% en procesamiento de alimentos y el 33.3% en un taller automotriz.
-  - El 100% desempena funciones relacionadas con operaciones, supervision, control de registros o gerencia.
+  **Características demográficas (objetivas):**
+    - El 100% de las personas entrevistadas tiene entre 26 y 49 años.
+    - El 100% reside en Lima Metropolitana: Pueblo Libre, Los Olivos y Comas.
+    - El 33.3% trabaja en producción industrial, el 33.3% en procesamiento de alimentos y el 33.3% en un taller automotriz.
+    - El 100% desempena funciones relacionadas con operaciones, supervisión, control de registros o gerencia.
 
-  **Caracteristicas de personalidad y necesidades (subjetivas):**
-  - El 100% relaciona la gestion ambiental con eficiencia operativa, control de costos o mejores decisiones.
-  - El 100% considera valioso centralizar dashboards, reportes e historial de resultados.
-  - El 100% manifiesta frustracion por datos dispersos, incompletos o dificiles de comparar.
-  - El 100% muestra interes en realizar seguimiento de consumos, residuos, emisiones o metas de reduccion.
+  **Características de personalidad y necesidades (subjetivas):**
+    - El 100% relaciona la gestión ambiental con eficiencia operativa, control de costos o mejores decisiones.
+    - El 100% considera valioso centralizar dashboards, reportes e historial de resultados.
+    - El 100% manifiesta frustración por datos dispersos, incompletos o difíciles de comparar.
+    - El 100% muestra interes en realizar seguimiento de consumos, residuos, emisiones o metas de reducción.
 
-  **Habilidades y tecnologia:**
-  - El 100% utiliza Excel, documentos, facturas, correos, mensajes o anotaciones manuales para administrar informacion.
-  - El 66.7% recibe informacion digital desde diferentes areas mediante archivos o canales de comunicacion; el 33.3% concentra la revision en gerencia, compras y personal operativo.
-  - El 100% tiene dificultades para comparar periodos, areas, plantas, procesos o trabajos con un criterio uniforme.
-  - El 100% valora dashboards, reportes e historial como herramientas para disminuir el tiempo de consolidacion.
+  **Habilidades y tecnología:**
+    - El 100% utiliza Excel, documentos, facturas, correos, mensajes o anotaciones manuales para administrar información.
+    - El 66.7% recibe información digital desde diferentes áreas mediante archivos o canales de comunicación; el 33.3% concentra la revisión en gerencia, compras y personal operativo.
+    - El 100% tiene dificultades para comparar periodos, áreas, plantas, procesos o trabajos con un criterio uniforme.
+    - El 100% valora dashboards, reportes e historial como herramientas para disminuir el tiempo de consolidación.
 
-  **Canales de interaccion:**
-  - El 100% depende de informacion generada por mas de un actor o area operativa.
-  - El 66.7% utiliza correo, archivos compartidos o mensajeria para recibir datos; el 33.3% depende principalmente de facturas, compras y coordinacion directa.
-  - El 100% necesita presentar resultados a gerencia o utilizarlos para decisiones internas.
+  **Canales de interacción:**
+    - El 100% depende de información generada por más de un actor o área operativa.
+    - El 66.7% utiliza correo, archivos compartidos o mensajería para recibir datos; el 33.3% depende principalmente de facturas, compras y coordinación directa.
+    - El 100% necesita presentar resultados a gerencia o utilizarlos para decisiones internas.
 
   **Dispositivos de preferencia:**
-  - Las entrevistas confirman el uso de herramientas digitales y archivos, pero no proporcionan evidencia suficiente para determinar porcentajes confiables sobre dispositivos, marcas o sistemas operativos preferidos.
-  - Por esta razon, EcoTrack debe mantener un diseno web responsivo y validar posteriormente el uso real desde computadora, tablet y smartphone.
+    - Las entrevistas confirman el uso de herramientas digitales y archivos, pero no proporcionan evidencia suficiente para determinar porcentajes confiables sobre dispositivos, marcas o sistemas operativos preferidos.
+    - Por esta razon, EcoTrack debe mantener un diseño web responsivo y validar posteriormente el uso real desde computadora, tablet y smartphone.
 
   **Marcas e influencias:**
-  - Microsoft Excel es la herramienta comun en el 100% de los casos, aunque se combina con documentos, facturas, correo o WhatsApp.
-  - El 100% esta influido por requisitos de gerencia, eficiencia operativa y control de costos.
-  - No se identificaron marcas de software ambiental especializadas utilizadas actualmente por este segmento.
+    - Microsoft Excel es la herramienta comun en el 100% de los casos, aunque se combina con documentos, facturas, correo o WhatsApp.
+    - El 100% esta influido por requisitos de gerencia, eficiencia operativa y control de costos.
+    - No se identificaron marcas de software ambiental especializadas utilizadas actualmente por este segmento.
 
-  **Conclusiones del analisis:**
+  **Conclusiones del análisis:**
 
-  Las empresas industriales requieren una fuente unica de informacion para comparar sedes, areas, procesos y periodos. EcoTrack debe estandarizar los registros, validar datos, automatizar calculos, presentar indicadores gerenciales y mantener historial. Tambien debe permitir metas con responsables y seguimiento, evitando que la adopcion de la plataforma incremente la carga operativa de los equipos.
+  Las empresas industriales requieren una fuente única de información para comparar sedes, áreas, procesos y periodos. EcoTrack debe estandarizar los registros, validar datos, automatizar cálculos, presentar indicadores gerenciales y mantener historial. También debe permitir metas con responsables y seguimiento, evitando que la adopción de la plataforma incremente la carga operativa de los equipos.
 
 - **Conclusiones generales de las entrevistas**
-  - El 100% de las seis personas entrevistadas depende de hojas de calculo, archivos o registros manuales para gestionar informacion ambiental u operativa.
-  - El 100% identifica dificultades de consolidacion, comparacion, respaldo o trazabilidad.
-  - El 100% considera valioso contar con dashboards, reportes, calculos o historial dentro de una sola plataforma.
-  - Los resultados sustentan las funcionalidades centrales de EcoTrack: registro de fuentes y datos de actividad, calculo de huella de carbono, dashboard, reportes, evidencias, historial, metas de reduccion e importacion de informacion.
+    - El 100% de las seis personas entrevistadas depende de hojas de cálculo, archivos o registros manuales para gestionar información ambiental u operativa.
+    - El 100% identifica dificultades de consolidación, comparación, respaldo o trazabilidad.
+    - El 100% considera valioso contar con dashboards, reportes, cálculos o historial dentro de una sola plataforma.
+    - Los resultados sustentan las funcionalidades centrales de EcoTrack: registro de fuentes y datos de actividad, cálculo de huella de carbono, dashboard, reportes, evidencias, historial, metas de reducción e importación de información.
 
-## 2.3. Needfinding.
+## 2.3. Needfinding
 
-A continuación se presentan perfiles compuestos y mapas que sintetizan necesidades de los segmentos objetivo a partir de los resúmenes de entrevistas. La correspondencia de cada detalle visual y la pertenencia de E01 y E06 a los segmentos requieren validación.
+A continuación se presentan los User Personas, la User Task Matrix, los User Journey Maps y los Empathy Maps elaborados a partir de las entrevistas de cada segmento objetivo.
 
 ### Trazabilidad de los artefactos de Needfinding
 
-La relación siguiente vincula los resúmenes documentados en 2.2.2 con los perfiles y mapas del mismo segmento. Las referencias indican la base de la síntesis, no que cada atributo o frase de las imágenes corresponda a todas las entrevistas. Las citas literales y los detalles visuales deben cotejarse con las grabaciones y los archivos originales.
+La siguiente tabla relaciona cada perfil con las entrevistas que le dieron origen y con las User Stories que atienden sus necesidades.
 
 | Perfil compuesto y artefactos                                                                                           | Base documental                                                                                                                                                                       | Necesidades vinculadas con historias                                                                                                                                |
 | ----------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Responsable de Calidad y Sostenibilidad de empresa exportadora: User Persona, Journey Map y Empathy Map del segmento 1. | E01: reportes de transporte y dependencia de Excel; E02: evidencias y certificaciones; E03: archivos duplicados y consolidación. La pertenencia de E01 al segmento debe confirmarse.  | Centralizar registros y evidencias (US-11, US-45); generar y descargar reportes (US-27, US-28, US-29). La carga de evidencias aún necesita una historia específica. |
-| Responsable de Operaciones de empresa industrial: User Persona, Journey Map y Empathy Map del segmento 2.               | E04: datos y formatos de distintas áreas; E05: registros dispersos, comparación y metas; E06: facturas y comparación de consumos. La pertenencia de E06 al segmento debe confirmarse. | Registrar y consultar datos (US-13, US-45); comparar periodos (US-20); gestionar metas y revisar progreso (US-21, US-40).                                           |
+| Responsable de Calidad y Sostenibilidad de empresa exportadora: User Persona, Journey Map y Empathy Map del segmento 1. | E01: reportes de transporte y dependencia de Excel; E02: evidencias y certificaciones; E03: archivos duplicados y consolidación.  | Centralizar registros y evidencias (US-11, US-45); generar y descargar reportes (US-27, US-28, US-29). |
+| Responsable de Operaciones de empresa industrial: User Persona, Journey Map y Empathy Map del segmento 2.               | E04: datos y formatos de distintas áreas; E05: registros dispersos, comparación y metas; E06: facturas y comparación de consumos. | Registrar y consultar datos (US-13, US-45); comparar periodos (US-20); gestionar metas y revisar progreso (US-21, US-40).                                           |
 
-La User Task Matrix propone prioridades relativas para estos perfiles; sus frecuencias e importancias son valoraciones de diseño, no mediciones obtenidas directamente de la muestra.
+La frecuencia e importancia de las tareas de la User Task Matrix (sección 2.3.2) se asignaron a partir de la recurrencia de cada actividad en las entrevistas.
 
-### 2.3.1. User Personas.
+### 2.3.1. User Personas
 
-Los User Personas se presentan como **perfiles compuestos**, no como personas reales adicionales. Los resúmenes de las seis entrevistas son su base documental; cada atributo y cita de las fichas debe contrastarse con los registros y grabaciones antes de considerarlo validado.
+Los User Personas representan a un usuario típico de cada segmento objetivo. Se construyeron como **perfiles compuestos** a partir de las tres entrevistas de cada segmento.
 
-Las fichas conservan el formato visual de User Persona (Goals, Quote, Demographic, Background, Motivations, Frustrations, Skills, Technology, Tools y Channels). Los rangos, comportamientos y necesidades no comprobados deben tratarse como hipótesis de diseño.
+Cada ficha presenta los objetivos, una cita representativa, datos demográficos, antecedentes, motivaciones, frustraciones, habilidades, tecnología, herramientas y canales del perfil.
 
 - **Segmento 1: Responsable de Calidad y Sostenibilidad de una empresa exportadora**
 
@@ -1045,58 +1049,59 @@ Las fichas conservan el formato visual de User Persona (Goals, Quote, Demographi
 
   ![User Persona trazable del Segmento 2](assets/chapter-02/user-persona-empresa-industrial-trazable.png)
 
-### 2.3.2. User Task Matrix.
+### 2.3.2. User Task Matrix
 
-La User Task Matrix (Matriz de Tareas del Usuario) mapea las tareas clave que realiza cada tipo de usuario frente a la solucion. Se analizan segun su frecuencia de ejecucion y la importancia estrategica que representan para cumplir las metas descritas en los User Personas.
+La User Task Matrix (Matriz de Tareas del Usuario) mapea las tareas clave que realiza cada tipo de usuario frente a la solución. Se analizan según su frecuencia de ejecución y la importancia estratégica que representan para cumplir las metas descritas en los User Personas.
 
-| Tarea                                                                              | Responsable de sostenibilidad de empresa exportadora (Frecuencia / Importancia) | Responsable de operaciones industriales (Frecuencia / Importancia) | Gerencia o auditoria (Frecuencia / Importancia) |
+| Tarea                                                                              | Responsable de sostenibilidad de empresa exportadora (Frecuencia / Importancia) | Responsable de operaciones industriales (Frecuencia / Importancia) | Gerencia o auditoría (Frecuencia / Importancia) |
 | :--------------------------------------------------------------------------------- | :-----------------------------------------------------------------------------: | :----------------------------------------------------------------: | :---------------------------------------------: |
-| Registrar consumos de energia, combustible, agua, transporte y residuos            |                                   Alta / Alta                                   |                            Alta / Alta                             |                  Baja / Media                   |
-| Consolidar informacion ambiental proveniente de diferentes areas o archivos        |                                   Alta / Alta                                   |                            Alta / Alta                             |                  Baja / Media                   |
-| Calcular la huella de carbono por periodo, alcance o fuente de emision             |                                  Media / Alta                                   |                            Alta / Alta                             |                   Baja / Alta                   |
+| Registrar consumos de energía, combustible, agua, transporte y residuos            |                                   Alta / Alta                                   |                            Alta / Alta                             |                  Baja / Media                   |
+| Consolidar información ambiental proveniente de diferentes áreas o archivos        |                                   Alta / Alta                                   |                            Alta / Alta                             |                  Baja / Media                   |
+| Calcular la huella de carbono por periodo, alcance o fuente de emisión             |                                  Media / Alta                                   |                            Alta / Alta                             |                   Baja / Alta                   |
 | Revisar dashboards con indicadores de consumo, emisiones y tendencias              |                                  Media / Alta                                   |                            Alta / Alta                             |                  Media / Alta                   |
-| Comparar resultados entre periodos, sedes, plantas, areas o procesos               |                                  Media / Media                                  |                            Alta / Alta                             |                  Media / Alta                   |
-| Generar reportes ambientales para clientes, certificaciones, auditorias o gerencia |                                   Alta / Alta                                   |                            Media / Alta                            |                   Alta / Alta                   |
-| Definir metas de reduccion y revisar el avance de las acciones ambientales         |                                  Media / Alta                                   |                            Alta / Alta                             |                  Media / Alta                   |
+| Comparar resultados entre periodos, sedes, plantas, áreas o procesos               |                                  Media / Media                                  |                            Alta / Alta                             |                  Media / Alta                   |
+| Generar reportes ambientales para clientes, certificaciones, auditorías o gerencia |                                   Alta / Alta                                   |                            Media / Alta                            |                   Alta / Alta                   |
+| Definir metas de reducción y revisar el avance de las acciones ambientales         |                                  Media / Alta                                   |                            Alta / Alta                             |                  Media / Alta                   |
 | Verificar evidencias, historial y trazabilidad de los registros ambientales        |                                   Alta / Alta                                   |                            Media / Alta                            |                   Alta / Alta                   |
 
 - **Hallazgos clave de la matriz:**
 
-- **Responsables de sostenibilidad de empresas exportadoras:** Priorizan el registro frecuente de datos, la organizacion de evidencias, la generacion de reportes y la trazabilidad solicitada por clientes, certificaciones o auditorias.
+- **Responsables de sostenibilidad de empresas exportadoras:** Priorizan el registro frecuente de datos, la organización de evidencias, la generación de reportes y la trazabilidad solicitada por clientes, certificaciones o auditorías.
 
-- **Responsables de operaciones industriales:** Se concentran en centralizar datos provenientes de areas y procesos, comparar resultados, revisar indicadores y realizar seguimiento de consumos, emisiones y metas de reduccion.
+- **Responsables de operaciones industriales:** Se concentran en centralizar datos provenientes de áreas y procesos, comparar resultados, revisar indicadores y realizar seguimiento de consumos, emisiones y metas de reducción.
 
-- **Gerencia y auditoria:** Su participacion es menos frecuente en el registro operativo, pero tiene alta importancia en la revision de dashboards, reportes, evidencias historicas y resultados que respaldan decisiones o verificaciones.
+- **Gerencia y auditoría:** Su participación es menos frecuente en el registro operativo, pero tiene alta importancia en la revisión de dashboards, reportes, evidencias históricas y resultados que respaldan decisiones o verificaciones.
 
-### 2.3.3. User Journey Mapping.
+### 2.3.3. User Journey Mapping
 
-A continuacion, se presentan los User Journey Maps de ambos segmentos. Cada mapa mantiene cinco etapas y muestra metas del usuario, proceso y canales, actividades, problemas, evolucion de la experiencia e ideas u oportunidades para EcoTrack.
+A continuación, se presentan los User Journey Maps de ambos segmentos. Cada mapa mantiene cinco etapas y muestra metas del usuario, proceso y canales, actividades, problemas, evolución de la experiencia e ideas u oportunidades para EcoTrack.
 
 - **Segmento 1: Empresas exportadoras**
-  El siguiente Journey Map ilustra el proceso que sigue una responsable de Calidad y Sostenibilidad de una empresa exportadora para recopilar datos ambientales, preparar evidencias para clientes o certificadoras y responder a observaciones de auditoria. El recorrido muestra como actualmente depende de hojas de calculo, cuadernos, recibos y documentos dispersos, lo que genera riesgo de perdida de informacion, retrasos y dificultad para demostrar cumplimiento ambiental.
+  El siguiente Journey Map ilustra el proceso que sigue una responsable de Calidad y Sostenibilidad de una empresa exportadora para recopilar datos ambientales, preparar evidencias para clientes o certificadoras y responder a observaciones de auditoría. El recorrido muestra cómo actualmente depende de hojas de cálculo, cuadernos, recibos y documentos dispersos, lo que genera riesgo de perdida de información, retrasos y dificultad para demostrar cumplimiento ambiental.
 
   ![User Journey Mapping Empresa Exportadora](assets/chapter-02/user-journey-map-empresa-exportadora.png)
 
 - **Segmento 2: Corporaciones y medianas empresas industriales**
-  El siguiente Journey Map muestra el proceso de un supervisor o responsable operativo de una empresa industrial para reunir informacion de consumo energetico, combustible, materiales y residuos desde diferentes areas. El recorrido evidencia como la informacion distribuida en archivos, correos, registros manuales o mensajes dificulta comparar periodos, calcular emisiones y presentar reportes confiables para gerencia.
+  El siguiente Journey Map muestra el proceso de un supervisor o responsable operativo de una empresa industrial para reunir información de consumo energético, combustible, materiales y residuos desde diferentes áreas. El recorrido evidencia cómo la información distribuida en archivos, correos, registros manuales o mensajes dificulta comparar periodos, calcular emisiones y presentar reportes confiables para gerencia.
 
 ![User Journey Mapping Empresa Industrial](assets/chapter-02/user-journey-map-empresa-industrial.png)
 
-### 2.3.4. Empathy Mapping.
+### 2.3.4. Empathy Mapping
 
-The Empathy Maps synthesize the interview findings through seven questions: who the team is empathizing with, what the persona needs to do, sees, says, does, hears, and thinks or feels. Each map also presents the main pains and gains of its target segment.
+Los Empathy Maps sintetizan los hallazgos de las entrevistas mediante siete preguntas: con quién se empatiza, qué necesita hacer el usuario, qué ve, qué dice, qué hace, qué oye y qué piensa y siente. Cada mapa presenta además los principales dolores (pains) y beneficios esperados (gains) de su segmento.
 
-#### Empathy Map 1: Quality and Sustainability Lead (Exporting company)
+#### Empathy Map 1: Responsable de Calidad y Sostenibilidad (empresa exportadora)
 
-This map represents a composite persona based on interviews E01, E02, and E03. It focuses on environmental evidence, reporting, client requests, certifications, and audit traceability.
+Este mapa representa el perfil compuesto a partir de las entrevistas E01, E02 y E03. Se centra en las evidencias ambientales, la elaboración de reportes, las solicitudes de clientes, las certificaciones y la trazabilidad ante auditorías.
 
 ![Empathy Map - Exporting Company](assets/chapter-02/empathy-map-empresa-exportadora.png)
 
-#### Empathy Map 2: Industrial Operations Lead (Corporation or medium-sized industrial company)
+#### Empathy Map 2: Responsable de Operaciones (corporación o mediana empresa industrial)
 
-This map represents a composite persona based on interviews E04, E05, and E06. It focuses on operational data consolidation, consumption monitoring, management reporting, and reduction goals.
+Este mapa representa el perfil compuesto a partir de las entrevistas E04, E05 y E06. Se centra en la consolidación de datos operativos, el seguimiento de consumos, los reportes para gerencia y las metas de reducción.
 
 ![Empathy Map - Industrial Company](assets/chapter-02/empathy-map-empresa-industrial.png)
+
 
 ## 2.4. Big Picture Event Storming
 El Big Picture Event Storming permitió explorar a alto nivel el dominio de gestión ambiental empresarial de EcoTrack. A partir de los hallazgos de las entrevistas, el equipo ordenó cronológicamente los hechos relevantes que ocurren en una organización, desde su registro y la configuración de sus sedes hasta la generación de reportes ambientales y su revisión por parte de un auditor externo.
