@@ -1099,29 +1099,59 @@ This map represents a composite persona based on interviews E04, E05, and E06. I
 ![Empathy Map - Industrial Company](assets/chapter-02/empathy-map-empresa-industrial.png)
 
 ## 2.4. Big Picture Event Storming
+El Big Picture Event Storming permitió explorar a alto nivel el dominio de gestión ambiental empresarial de EcoTrack. A partir de los hallazgos de las entrevistas, el equipo ordenó cronológicamente los hechos relevantes que ocurren en una organización, desde su registro y la configuración de sus sedes hasta la generación de reportes ambientales y su revisión por parte de un auditor externo.
 
-El equipo llevo a cabo una sesion colaborativa de **Big Picture Event Storming** utilizando la herramienta Miro, con el objetivo de explorar a alto nivel el dominio de gestion ambiental empresarial de EcoTrack. A diferencia de un flujo tecnico o de una secuencia limitada al registro de usuarios, el Big Picture Event Storming se enfoca en capturar el flujo de negocio completo que ocurre en una organizacion: desde la configuracion de la empresa y sus sedes hasta el registro de datos de actividad, el calculo de la huella de carbono, la definicion de metas de reduccion y la generacion de reportes ambientales.
+Siguiendo el alcance de este nivel de Event Storming, el diagrama contiene únicamente tres tipos de elementos:
 
-Durante la sesion se identificaron los eventos significativos que ocurren en el ciclo de gestion de emisiones y la interaccion entre los actores del ecosistema. El proceso permitio visualizar el flujo completo del negocio, exponiendo las relaciones entre eventos clave, actores involucrados, sistemas externos y politicas que rigen el comportamiento de EcoTrack.
+- **Domain Events (naranja):** hechos de negocio relevantes, expresados en tiempo pasado.
+- **Actors (amarillo):** personas que provocan o participan en cada evento.
+- **External Systems (rosado):** sistemas fuera de EcoTrack que intervienen en el flujo.
 
-A continuacion, se presentan los principales elementos identificados en el Big Picture Event Storming.
+Los comandos, las políticas, los agregados y los read models no se incluyen aquí. Se modelan en el Design-Level Event Storming de la sección 4.6.1.
 
-### Flujo de negocio y relaciones causa–efecto
+**Figure: EcoTrack — Big Picture Event Storming**
 
-La siguiente lectura textual conecta actores, comandos, eventos y resultados. Los eventos están en pasado; los comandos expresan una intención y pueden rechazarse. Las relaciones son una propuesta de análisis del dominio y no afirman que todas las automatizaciones o integraciones estén implementadas.
+![EcoTrack Big Picture Event Storming](assets/chapter-02/big-picture-event-storming.png)
 
-| Etapa        | Actor y comando                                                                                                   | Evento si se cumplen las condiciones                                                                              | Consecuencia o siguiente decisión                                                                                                                                |
-| ------------ | ----------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Organización | Administrador: registrar organización y sede; invitar usuario.                                                    | Organization Registered; Facility Registered; User Invited.                                                       | La organización puede asociar usuarios y fuentes a sus sedes; la invitación no implica aceptación o acceso efectivo.                                             |
-| Datos        | Analista o supervisor: registrar fuente y dato de actividad; importar CSV.                                        | Emission Source Registered; Activity Data Recorded; CSV Data Imported para las filas aceptadas.                   | Validar campos, unidad, periodo, organización y fuente antes de guardar; informar filas rechazadas. La evidencia, si existe, se vincula al dato correspondiente. |
-| Cálculo      | Analista: seleccionar factor y solicitar cálculo.                                                                 | Emission Factor Selected; Carbon Footprint Calculated.                                                            | Solo calcular cuando existan datos válidos y factor aplicable; conservar el periodo, unidades y factores usados.                                                 |
-| Análisis     | Sistema: actualizar indicadores e historial tras el cálculo; responsable de sostenibilidad: consultar resultados. | Environmental Dashboard Updated; Emissions History Updated, si esas actualizaciones están disponibles.            | Revisar emisiones por periodo y alcance; la falta de datos no equivale a cero emisiones.                                                                         |
-| Reducción    | Responsable: crear meta, plan e iniciativa; revisar avance.                                                       | Reduction Goal Created; Reduction Plan Created; Environmental Initiative Registered; Reduction Progress Reviewed. | Comparar el avance con la línea base y la fecha objetivo; investigar desviaciones y decidir acciones.                                                            |
-| Reporte      | Responsable: solicitar reporte del periodo.                                                                       | Environmental Report Generated.                                                                                   | Consolidar resultados y evidencias disponibles para consulta o descarga; la auditoría es una revisión posterior, no una aprobación automática.                   |
+### Domain Events (Eventos de Dominio)
 
-**Excepciones y puntos abiertos:** validar el tratamiento propuesto de filas CSV inválidas y definir el de duplicadas, factores ausentes, datos incompletos, permisos, versiones de cálculo y cierre de periodos. La disponibilidad de proveedores externos, notificaciones, aprobaciones y exportación PDF debe confirmarse con el equipo; no se presupone que un servicio externo concreto ya exista. Las historias US-11, US-12, US-45, US-46, US-34, US-21, US-38, US-40, US-41 y US-27 cubren partes de este flujo; la gestión de evidencias y el cierre de periodos requieren definición adicional.
+Los eventos se listan en el orden en que ocurren dentro de la línea de tiempo del negocio:
 
-El repositorio contiene `assets/chapter-02/big-picture-event-storming.svg`; su relación con el tablero de Miro y su sincronización con este flujo deben verificarse antes de usarlo como evidencia definitiva. El enlace al tablero no está documentado en esta sección.
+| #   | Domain Event                        | Evento de dominio                    | Actor                                 | Sistema externo          |
+| --- | ----------------------------------- | ------------------------------------ | ------------------------------------- | ------------------------ |
+| 1   | Organization Registered             | Organización registrada              | Organization Administrator            | —                        |
+| 2   | Facility Registered                 | Sede o planta registrada             | Organization Administrator            | —                        |
+| 3   | User Invited                        | Usuario invitado                     | Organization Administrator            | Email Service            |
+| 4   | Emission Source Registered          | Fuente de emisión registrada         | Environmental Analyst                 | —                        |
+| 5   | Activity Data Recorded              | Dato de actividad registrado         | Operations Supervisor                 | —                        |
+| 6   | Environmental Evidence Uploaded     | Evidencia ambiental cargada          | Operations Supervisor                 | —                        |
+| 7   | CSV Data Imported                   | Datos CSV importados                 | Environmental Analyst                 | Spreadsheet / CSV File   |
+| 8   | External System Data Received       | Datos de sistema externo recibidos   | —                                     | Enterprise System (ERP)  |
+| 9   | Emission Factor Selected            | Factor de emisión seleccionado       | Environmental Analyst                 | Emission Factor Database |
+| 10  | Carbon Footprint Calculated         | Huella de carbono calculada          | Environmental Analyst                 | —                        |
+| 11  | Reduction Goal Created              | Meta de reducción creada             | Sustainability Lead                   | —                        |
+| 12  | Reduction Plan Created              | Plan de reducción creado             | Sustainability Lead                   | —                        |
+| 13  | Environmental Initiative Registered | Iniciativa ambiental registrada      | Sustainability Lead                   | —                        |
+| 14  | Reduction Progress Reviewed         | Avance de reducción revisado         | Management                            | —                        |
+| 15  | Environmental Report Generated      | Reporte ambiental generado           | Sustainability Lead                   | —                        |
+| 16  | Audit Evidence Reviewed             | Evidencia de auditoría revisada      | External Auditor / Certification Body | —                        |
+
+### Actors (Actores)
+
+- **Organization Administrator (Administrador de la organización):** registra la empresa, configura sus sedes e invita a los usuarios que participarán en la gestión ambiental.
+- **Environmental Analyst (Analista ambiental):** registra las fuentes de emisión, importa datos desde hojas de cálculo, selecciona los factores de emisión y obtiene la huella de carbono.
+- **Operations Supervisor (Supervisor de operaciones):** registra los consumos de energía, combustible, transporte y materiales de las operaciones y adjunta las evidencias que los respaldan.
+- **Sustainability Lead (Responsable de sostenibilidad):** define metas de reducción, planes e iniciativas, y genera los reportes ambientales para clientes, certificaciones o auditorías.
+- **Management (Gerencia):** revisa el avance de las metas de reducción y toma decisiones a partir de los resultados.
+- **External Auditor / Certification Body (Auditor externo / Certificadora):** revisa los reportes y evidencias para verificar la consistencia y trazabilidad de la información ambiental.
+
+### External Systems (Sistemas Externos)
+
+- **Spreadsheet / CSV File:** hojas de cálculo en las que las organizaciones mantienen hoy sus registros ambientales y que se importan a EcoTrack.
+- **Enterprise System (ERP):** sistema empresarial desde el cual se pueden recibir consumos y datos operativos.
+- **Emission Factor Database:** fuente de factores de emisión de referencia utilizados para convertir los datos de actividad en emisiones de CO₂e.
+- **Email Service:** servicio de correo utilizado para enviar las invitaciones a los usuarios de la organización.
+
 
 ### Domain Events (Eventos de Dominio)
 
@@ -1182,113 +1212,108 @@ Reglas de negocio que reaccionan ante eventos especificos y activan nuevas accio
 
 ## 2.5. Ubiquitous Language
 
-El Ubiquitous Language establece un vocabulario comun para que el equipo Horizon, los usuarios y los stakeholders utilicen los mismos conceptos durante el analisis, diseno y desarrollo de EcoTrack. Los terminos se presentan en ingles, su equivalente en espanol y una definicion contextualizada al dominio de gestion ambiental empresarial.
+El Ubiquitous Language establece un vocabulario común para que el equipo Horizon, los usuarios y los stakeholders utilicen los mismos conceptos durante el análisis, diseño y desarrollo de EcoTrack. Los términos se presentan en inglés, con su equivalente en español y una definición contextualizada al dominio de gestión ambiental empresarial.
 
-- **Identity & Access Management**
+Los términos se ordenan empezando por los Bounded Contexts core del negocio (Carbon Footprint Calculation, Emissions Management y Goals & Reduction Plans), seguidos de los de soporte. Identity & Access Management es un contexto genérico, por lo que se ubica al final. Se excluyen los términos puramente técnicos, como inicio de sesión, credenciales, API o errores de validación, porque no forman parte del lenguaje del negocio.
 
-| Term (English)             | Term (Spanish)                | Definition (in Spanish)                                                                               |
-| -------------------------- | ----------------------------- | ----------------------------------------------------------------------------------------------------- |
-| User                       | Usuario                       | Persona que interactua con EcoTrack de acuerdo con los permisos asignados dentro de una organizacion. |
-| Organization Administrator | Administrador de organizacion | Usuario responsable de configurar la empresa, invitar integrantes y administrar roles y permisos.     |
-| Register User              | Registrar usuario             | Accion de crear una cuenta nueva para acceder a EcoTrack.                                             |
-| Login                      | Iniciar sesion                | Proceso de autenticacion mediante credenciales validas para acceder a la plataforma.                  |
-| Credentials                | Credenciales                  | Conjunto de datos, como correo y contrasena, utilizados para verificar la identidad de un usuario.    |
-| User Invited               | Usuario invitado              | Evento que indica que una persona fue invitada a formar parte de una organizacion.                    |
-| User Authenticated         | Usuario autenticado           | Evento que confirma que las credenciales fueron verificadas y se inicio una sesion valida.            |
+- **Carbon Footprint Calculation (Core)**
 
-- **Organization Management**
+| Term (English)                   | Term (Spanish)                        | Definition (in Spanish)                                                                                     |
+| -------------------------------- | ------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| Carbon Footprint                 | Huella de carbono                     | Total de emisiones de gases de efecto invernadero de una organización durante un periodo, expresado en CO₂e. |
+| Carbon Dioxide Equivalent (CO₂e) | Dióxido de carbono equivalente (CO₂e) | Unidad común que expresa el efecto climático de diferentes gases de efecto invernadero.                     |
+| Emission Factor                  | Factor de emisión                     | Coeficiente que convierte un dato de actividad en una cantidad estimada de emisiones.                       |
+| Footprint Calculation            | Cálculo de huella                     | Aplicación de factores de emisión a los datos de actividad de un periodo para obtener la huella.            |
+| Emissions History                | Historial de emisiones                | Registro cronológico de los cálculos realizados y sus resultados.                                           |
+| Emission Factor Selected         | Factor de emisión seleccionado        | Evento que indica que se eligió el factor aplicable a un dato de actividad.                                 |
+| Carbon Footprint Calculated      | Huella de carbono calculada           | Evento que confirma la obtención de resultados de emisiones por alcance, fuente, sede y periodo.            |
+
+- **Emissions Management (Core)**
+
+| Term (English)                  | Term (Spanish)               | Definition (in Spanish)                                                                                |
+| ------------------------------- | ---------------------------- | ------------------------------------------------------------------------------------------------------ |
+| Emission Source                 | Fuente de emisión            | Actividad, equipo, proceso o recurso que genera emisiones de gases de efecto invernadero.              |
+| Activity Data                   | Dato de actividad            | Medida operativa utilizada en un cálculo, como kWh, litros de combustible, kilómetros o toneladas.     |
+| Scope 1                         | Alcance 1                    | Emisiones directas provenientes de fuentes propiedad de la empresa o controladas por ella.             |
+| Scope 2                         | Alcance 2                    | Emisiones indirectas asociadas con la electricidad o energía adquirida por la empresa.                 |
+| Scope 3                         | Alcance 3                    | Otras emisiones indirectas generadas a lo largo de la cadena de valor de la organización.              |
+| Reporting Period                | Periodo de reporte           | Intervalo de tiempo utilizado para registrar, calcular, comparar y reportar emisiones.                 |
+| Environmental Evidence          | Evidencia ambiental          | Archivo, recibo, fotografía o documento que respalda un dato de actividad registrado.                  |
+| Emission Source Registered      | Fuente de emisión registrada | Evento que indica que una fuente de emisión fue asociada a una sede y a un alcance.                    |
+| Activity Data Recorded          | Dato de actividad registrado | Evento que indica que un consumo o actividad fue almacenado para un periodo y una fuente determinados. |
+| Environmental Evidence Uploaded | Evidencia ambiental cargada  | Evento que indica que se adjuntó un respaldo a un dato de actividad.                                   |
+
+- **Goals & Reduction Plans (Core)**
+
+| Term (English)                      | Term (Spanish)                  | Definition (in Spanish)                                                                      |
+| ----------------------------------- | ------------------------------- | -------------------------------------------------------------------------------------------- |
+| Reduction Goal                      | Meta de reducción               | Resultado medible definido para disminuir emisiones dentro de un plazo.                      |
+| Baseline                            | Línea base                      | Valor de emisiones de un periodo de referencia contra el cual se mide el avance de una meta. |
+| Reduction Plan                      | Plan de reducción               | Conjunto organizado de acciones, responsables y fechas para alcanzar una meta.               |
+| Environmental Initiative            | Iniciativa ambiental            | Acción específica ejecutada para mejorar el desempeño ambiental de la organización.          |
+| Progress                            | Avance                          | Nivel de cumplimiento alcanzado respecto de una meta.                                        |
+| Reduction Goal Created              | Meta de reducción creada        | Evento que confirma que una meta fue registrada con su línea base, valor objetivo y fecha.   |
+| Reduction Plan Created              | Plan de reducción creado        | Evento que confirma que se asoció un plan de acción a una meta.                              |
+| Environmental Initiative Registered | Iniciativa ambiental registrada | Evento que indica que se agregó una iniciativa a un plan de reducción.                       |
+| Reduction Progress Reviewed         | Avance de reducción revisado    | Evento que indica que se evaluaron los resultados e iniciativas asociados a una meta.        |
+
+- **Organization Management (Supporting)**
 
 | Term (English)          | Term (Spanish)          | Definition (in Spanish)                                                                             |
 | ----------------------- | ----------------------- | --------------------------------------------------------------------------------------------------- |
-| Organization            | Organizacion            | Empresa registrada en EcoTrack que centraliza su informacion ambiental, usuarios, sedes y reportes. |
-| Facility                | Sede o planta           | Ubicacion fisica donde se realizan operaciones y se registran consumos, fuentes y emisiones.        |
-| Business Unit           | Unidad de negocio       | Division organizacional utilizada para agrupar areas, procesos u operaciones dentro de una empresa. |
-| Register Organization   | Registrar organizacion  | Accion mediante la cual un administrador incorpora los datos generales de una empresa.              |
-| Register Facility       | Registrar sede          | Accion de agregar una sede, planta, almacen o centro operativo a una organizacion.                  |
-| Organization Registered | Organizacion registrada | Evento que confirma la creacion de una organizacion dentro de EcoTrack.                             |
-| Facility Registered     | Sede registrada         | Evento que confirma que una sede o planta fue asociada correctamente con una organizacion.          |
+| Organization            | Organización            | Empresa registrada en EcoTrack que centraliza su información ambiental, usuarios, sedes y reportes. |
+| Facility                | Sede o planta           | Ubicación física donde se realizan operaciones y se registran consumos, fuentes y emisiones.        |
+| Business Unit           | Unidad de negocio       | División organizacional que agrupa áreas, procesos u operaciones dentro de una empresa.             |
+| Organization Registered | Organización registrada | Evento que confirma la creación de una organización dentro de EcoTrack.                             |
+| Facility Registered     | Sede registrada         | Evento que confirma que una sede o planta fue asociada a una organización.                          |
 
-- **Emissions Management**
+- **Analytics & Reports (Supporting)**
 
-| Term (English)         | Term (Spanish)               | Definition (in Spanish)                                                                                |
-| ---------------------- | ---------------------------- | ------------------------------------------------------------------------------------------------------ |
-| Emission Source        | Fuente de emision            | Actividad, equipo, proceso o recurso que genera emisiones de gases de efecto invernadero.              |
-| Activity Data          | Dato de actividad            | Medida operativa utilizada en un calculo, como kWh, litros de combustible, kilometros o toneladas.     |
-| Scope 1                | Alcance 1                    | Emisiones directas provenientes de fuentes propiedad de la empresa o controladas por ella.             |
-| Scope 2                | Alcance 2                    | Emisiones indirectas asociadas con la electricidad o energia adquirida por la empresa.                 |
-| Scope 3                | Alcance 3                    | Otras emisiones indirectas generadas a lo largo de la cadena de valor de la organizacion.              |
-| Reporting Period       | Periodo de reporte           | Intervalo de tiempo utilizado para registrar, calcular, comparar y reportar emisiones.                 |
-| Environmental Evidence | Evidencia ambiental          | Archivo, recibo, fotografia o documento que respalda un dato de actividad registrado.                  |
-| Activity Data Recorded | Dato de actividad registrado | Evento que indica que un consumo o actividad fue almacenado para un periodo y una fuente determinados. |
+| Term (English)                 | Term (Spanish)                  | Definition (in Spanish)                                                                        |
+| ------------------------------ | ------------------------------- | ---------------------------------------------------------------------------------------------- |
+| Environmental Indicator        | Indicador ambiental             | Métrica empleada para evaluar el desempeño ambiental de una organización.                      |
+| Period Comparison              | Comparación de periodos         | Contraste de las emisiones de dos periodos para identificar aumentos o reducciones.            |
+| Environmental Report           | Reporte ambiental               | Documento que consolida resultados, indicadores, periodos y evidencias ambientales.            |
+| Audit Evidence                 | Evidencia de auditoría          | Registro verificable que sustenta un dato, cálculo o resultado ante una revisión externa.      |
+| Environmental Report Generated | Reporte ambiental generado      | Evento que confirma que el reporte fue creado y está disponible para consulta o descarga.      |
+| Audit Evidence Reviewed        | Evidencia de auditoría revisada | Evento que indica que un auditor externo revisó los reportes y evidencias de la organización. |
 
-- **Carbon Footprint Calculation**
+- **Data Integration (Supporting)**
 
-| Term (English)                   | Term (Spanish)                        | Definition (in Spanish)                                                                              |
-| -------------------------------- | ------------------------------------- | ---------------------------------------------------------------------------------------------------- |
-| Emission Factor                  | Factor de emision                     | Coeficiente que convierte un dato de actividad en una cantidad estimada de emisiones.                |
-| Carbon Footprint                 | Huella de carbono                     | Total de emisiones de gases de efecto invernadero generadas por una organizacion durante un periodo. |
-| Carbon Dioxide Equivalent (CO2e) | Dioxido de carbono equivalente (CO2e) | Unidad comun que expresa el efecto climatico de diferentes gases de efecto invernadero.              |
-| Calculate Carbon Footprint       | Calcular huella de carbono            | Accion que aplica factores de emision a los datos de actividad validados.                            |
-| Carbon Footprint Calculated      | Huella de carbono calculada           | Evento que confirma la obtencion de resultados de emisiones por alcance, fuente, sede y periodo.     |
-| Emissions History                | Historial de emisiones                | Registro cronologico de los calculos realizados y sus resultados anteriores.                         |
-| Emission Factor Selected         | Factor de emision seleccionado        | Evento que indica que se eligio el factor aplicable para procesar un dato de actividad.              |
-
-- **Goals & Reduction Plans**
-
-| Term (English)              | Term (Spanish)               | Definition (in Spanish)                                                                      |
-| --------------------------- | ---------------------------- | -------------------------------------------------------------------------------------------- |
-| Reduction Goal              | Meta de reduccion            | Resultado medible definido para disminuir emisiones, consumos o impactos dentro de un plazo. |
-| Reduction Plan              | Plan de reduccion            | Conjunto organizado de acciones, responsables y fechas para alcanzar una meta ambiental.     |
-| Environmental Initiative    | Iniciativa ambiental         | Accion especifica ejecutada para mejorar el desempeno ambiental de la organizacion.          |
-| Progress                    | Avance                       | Medida que representa el nivel de cumplimiento alcanzado respecto de una meta.               |
-| Create Reduction Goal       | Crear meta de reduccion      | Accion de establecer un valor objetivo, una linea base y una fecha limite.                   |
-| Reduction Goal Created      | Meta de reduccion creada     | Evento que confirma que una meta ambiental fue registrada correctamente.                     |
-| Reduction Progress Reviewed | Avance de reducción revisado | Evento que indica que un usuario evaluo resultados e iniciativas asociados con una meta.     |
-
-- **Analytics & Reports**
-
-| Term (English)                  | Term (Spanish)                  | Definition (in Spanish)                                                                           |
-| ------------------------------- | ------------------------------- | ------------------------------------------------------------------------------------------------- |
-| Dashboard                       | Panel de indicadores            | Vista que resume consumos, emisiones, tendencias, comparaciones y avance de metas.                |
-| Environmental Indicator         | Indicador ambiental             | Metrica empleada para evaluar el desempeno ambiental de una organizacion.                         |
-| Environmental Report            | Reporte ambiental               | Documento que consolida resultados, indicadores, periodos y evidencias ambientales.               |
-| Audit Evidence                  | Evidencia de auditoria          | Registro verificable que sustenta un dato, calculo o resultado ante una revision externa.         |
-| Generate Environmental Report   | Generar reporte ambiental       | Accion de consolidar resultados aprobados en un documento descargable.                            |
-| Environmental Dashboard Updated | Dashboard ambiental actualizado | Evento que confirma que los indicadores reflejan los calculos y datos mas recientes.              |
-| Environmental Report Generated  | Reporte ambiental generado      | Evento que confirma que el reporte fue creado y se encuentra disponible para consulta o descarga. |
-
-- **Data Integration**
-
-| Term (English)                | Term (Spanish)                     | Definition (in Spanish)                                                                               |
-| ----------------------------- | ---------------------------------- | ----------------------------------------------------------------------------------------------------- |
-| CSV Import                    | Importacion CSV                    | Proceso de carga masiva de datos ambientales mediante un archivo con estructura definida.             |
-| EcoTrack API                  | API de EcoTrack                    | Interfaz que permite recibir o consultar informacion desde sistemas empresariales externos.           |
-| External System               | Sistema externo                    | Aplicacion, ERP u otra fuente que intercambia informacion con EcoTrack.                               |
-| Import Activity Data          | Importar datos de actividad        | Accion de cargar multiples registros ambientales desde un archivo o una integracion.                  |
-| CSV Data Imported             | Datos CSV importados               | Evento que confirma que las filas validas de un archivo fueron incorporadas a la plataforma.          |
-| External System Data Received | Datos de sistema externo recibidos | Evento que indica que EcoTrack recibio informacion mediante una integracion autorizada.               |
-| Validation Error              | Error de validacion                | Resultado que identifica un dato incompleto, inconsistente o incompatible con las reglas del dominio. |
+| Term (English)                | Term (Spanish)                     | Definition (in Spanish)                                                                   |
+| ----------------------------- | ---------------------------------- | ----------------------------------------------------------------------------------------- |
+| CSV Import                    | Importación CSV                    | Carga masiva de datos de actividad mediante un archivo con estructura definida.           |
+| Import Template               | Plantilla de importación           | Archivo de ejemplo que indica las columnas y formatos que debe tener una importación.     |
+| Rejected Row                  | Registro rechazado                 | Fila de una importación que no se incorpora por estar incompleta o ser inconsistente.     |
+| External System               | Sistema externo                    | Aplicación, ERP u otra fuente que intercambia información con EcoTrack.                   |
+| CSV Data Imported             | Datos CSV importados               | Evento que confirma que las filas válidas de un archivo fueron incorporadas.              |
+| External System Data Received | Datos de sistema externo recibidos | Evento que indica que EcoTrack recibió información desde un sistema externo autorizado.   |
 
 - **Plans & Subscriptions**
 
-| Term (English)       | Term (Spanish)         | Definition (in Spanish)                                                                      |
-| -------------------- | ---------------------- | -------------------------------------------------------------------------------------------- |
-| Subscription         | Suscripcion            | Relacion activa entre una organizacion y el plan de servicio contratado en EcoTrack.         |
-| Basic Plan           | Plan Basico            | Plan inicial con funcionalidades esenciales para registrar emisiones y consultar resultados. |
-| Pro Plan             | Plan Pro               | Plan con capacidades ampliadas de analitica, reportes, metas e importacion de datos.         |
-| Enterprise Plan      | Plan Empresa           | Plan orientado a organizaciones con multiples sedes, integraciones y necesidades avanzadas.  |
-| Subscription Started | Suscripcion iniciada   | Evento que indica que una organizacion comenzo a utilizar un plan determinado.               |
-| Plan Changed         | Plan modificado        | Evento que confirma la actualizacion del plan contratado por una organizacion.               |
-| Billing Period       | Periodo de facturacion | Intervalo utilizado para calcular y gestionar el cobro recurrente de una suscripcion.        |
+| Term (English)  | Term (Spanish) | Definition (in Spanish)                                                                      |
+| --------------- | -------------- | -------------------------------------------------------------------------------------------- |
+| Subscription    | Suscripción    | Relación activa entre una organización y el plan de servicio contratado en EcoTrack.         |
+| Basic Plan      | Plan Básico    | Plan inicial con funcionalidades esenciales para registrar emisiones y consultar resultados. |
+| Pro Plan        | Plan Pro       | Plan con capacidades ampliadas de analítica, reportes, metas e importación de datos.         |
+| Enterprise Plan | Plan Empresa   | Plan orientado a organizaciones con múltiples sedes, integraciones y necesidades avanzadas.  |
 
-### Precisiones y consistencia entre términos
+- **Identity & Access Management (Generic)**
 
-- **Dato de actividad vs. emisión:** el dato de actividad es una cantidad y unidad de una actividad (por ejemplo, kWh o litros); la emisión es el resultado estimado al aplicar un factor compatible. Agua y residuos pueden ser indicadores ambientales sin que su registro, por sí solo, constituya una emisión calculada.
-- **Factor de emisión:** debe identificarse junto con su fuente, vigencia, unidad y ámbito aplicable; su compatibilidad con el dato es una condición de cálculo propuesta (US-46 y US-34).
-- **Huella de carbono:** en este informe designa el resultado de emisiones GEI estimadas para una organización, periodo y límites de inventario definidos, expresado en CO₂e. La cobertura depende de los datos y alcances incluidos; no debe interpretarse un alcance sin datos como cero.
-- **Meta de reducción:** distinguir la línea base, el indicador y la unidad del valor objetivo y la fecha límite. Un plan o iniciativa describe cómo se intentará alcanzar la meta, no constituye por sí solo una reducción demostrada.
-- **Eventos y comandos:** `Register Facility` es una acción solicitada; `Facility Registered` es el hecho confirmado. De igual forma, `Create Reduction Goal` precede a `Reduction Goal Created`. Para el seguimiento se utiliza el nombre `Reduction Progress Reviewed` de 2.4; el alias anterior `Progress Reviewed` se refiere al mismo evento.
-- **Políticas y sistemas externos:** las reglas de 2.4 y los servicios de integración son propuestas de dominio; su implementación y alcance deben confirmarse en el backlog y la arquitectura.
+| Term (English)             | Term (Spanish)                | Definition (in Spanish)                                                                               |
+| -------------------------- | ----------------------------- | ----------------------------------------------------------------------------------------------------- |
+| User                       | Usuario                       | Persona que interactúa con EcoTrack de acuerdo con los permisos asignados dentro de una organización. |
+| Organization Administrator | Administrador de organización | Usuario responsable de configurar la empresa, invitar integrantes y asignar roles.                    |
+| Role                       | Rol                           | Conjunto de responsabilidades que determina qué puede hacer un usuario dentro de la organización.     |
+| Invitation                 | Invitación                    | Solicitud enviada a una persona para que se una a una organización en EcoTrack.                       |
+| User Invited               | Usuario invitado              | Evento que indica que una persona fue invitada a formar parte de una organización.                    |
+
+### Precisiones entre términos
+
+- **Dato de actividad vs. emisión:** el dato de actividad es una cantidad y una unidad (por ejemplo, kWh o litros); la emisión es el resultado de aplicarle un factor de emisión compatible.
+- **Huella de carbono:** es el total de emisiones estimadas de una organización para un periodo, expresado en CO₂e. Un alcance sin datos registrados no equivale a cero emisiones.
+- **Meta, plan e iniciativa:** la meta define cuánto se quiere reducir y para cuándo; el plan y sus iniciativas describen cómo se intentará lograrlo.
+
 
 ---
 
