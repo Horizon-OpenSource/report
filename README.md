@@ -3625,17 +3625,17 @@ Creación de cuentas, inicio de sesión, recuperación de contraseña, invitaci�
 
 ![EcoTrack Platform - IAM Backend Application Layer](docs/diagrams/class/backend/ecotrack-iam-backend-application-layer-class-diagram.png)
 
-**EcoTrack Platform - IAM Backend Domain Layer - User Aggregate**
+**EcoTrack Platform - IAM Backend Domain Layer - User Account and Session**
 
-![EcoTrack Platform - IAM Backend Domain Layer - User Aggregate](docs/diagrams/class/backend/ecotrack-iam-backend-domain-user-aggregate-class-diagram.png)
+![EcoTrack Platform - IAM Backend Domain Layer - User Account and Session](docs/diagrams/class/backend/ecotrack-iam-backend-domain-user-aggregate-class-diagram.png)
 
-**EcoTrack Platform - IAM Backend Domain Layer - Invitation Aggregate**
+**EcoTrack Platform - IAM Backend Domain Layer - ActionCode (Invitation)**
 
-![EcoTrack Platform - IAM Backend Domain Layer - Invitation Aggregate](docs/diagrams/class/backend/ecotrack-iam-backend-domain-invitation-aggregate-class-diagram.png)
+![EcoTrack Platform - IAM Backend Domain Layer - ActionCode (Invitation)](docs/diagrams/class/backend/ecotrack-iam-backend-domain-invitation-aggregate-class-diagram.png)
 
-**EcoTrack Platform - IAM Backend Domain Layer - PasswordResetToken Aggregate**
+**EcoTrack Platform - IAM Backend Domain Layer - ActionCode (Password Reset)**
 
-![EcoTrack Platform - IAM Backend Domain Layer - PasswordResetToken Aggregate](docs/diagrams/class/backend/ecotrack-iam-backend-domain-password-reset-aggregate-class-diagram.png)
+![EcoTrack Platform - IAM Backend Domain Layer - ActionCode (Password Reset)](docs/diagrams/class/backend/ecotrack-iam-backend-domain-password-reset-aggregate-class-diagram.png)
 
 **EcoTrack Platform - IAM Backend Infrastructure Layer**
 

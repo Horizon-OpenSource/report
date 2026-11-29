@@ -1,0 +1,14 @@
+digraph G {
+graph [bgcolor="white", rankdir=TB, pad=0.3, nodesep=0.45, ranksep=0.65, dpi=145, labelloc=t, fontsize=20, fontname="Arial", label="EcoTrack Platform - IAM Frontend Presentation Layer"]
+node [shape=plain, fontname="Arial"];
+edge [fontname="Arial", fontsize=10, color="#536B7C", fontcolor="#36536A"];
+"AuthPage" [label=<<TABLE BORDER="1" COLOR="#0B6FB3" CELLBORDER="1" CELLSPACING="0" CELLPADDING="7"><TR><TD BGCOLOR="#EAF3FC" ALIGN="CENTER"><FONT POINT-SIZE="11">«class»</FONT><BR/><B>AuthPage</B></TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">- auth: AuthService<BR ALIGN="LEFT"/>- busy: signal<BR ALIGN="LEFT"/>- error: signal<BR ALIGN="LEFT"/>- message: signal<BR ALIGN="LEFT"/>- fullName: string<BR ALIGN="LEFT"/>- email: string<BR ALIGN="LEFT"/>- password: string<BR ALIGN="LEFT"/>- confirmPassword: string</TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">+ ngOnInit(): Promise&lt;void&gt;<BR ALIGN="LEFT"/>+ submit(): Promise&lt;void&gt;<BR ALIGN="LEFT"/>+ cancelInvitation(): void</TD></TR></TABLE>>];
+"UsersPage" [label=<<TABLE BORDER="1" COLOR="#0B6FB3" CELLBORDER="1" CELLSPACING="0" CELLPADDING="7"><TR><TD BGCOLOR="#EAF3FC" ALIGN="CENTER"><FONT POINT-SIZE="11">«class»</FONT><BR/><B>UsersPage</B></TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">- service: MembershipService<BR ALIGN="LEFT"/>- users: signal<BR ALIGN="LEFT"/>- busy: signal<BR ALIGN="LEFT"/>- email: string<BR ALIGN="LEFT"/>- selectedRole: Role</TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">+ ngOnInit(): Promise&lt;void&gt;<BR ALIGN="LEFT"/>+ loadUsers(): Promise&lt;void&gt;<BR ALIGN="LEFT"/>+ invite(): Promise&lt;void&gt;<BR ALIGN="LEFT"/>+ changeRole(user: Account, role: Role): Promise&lt;void&gt;</TD></TR></TABLE>>];
+"AuthService" [label=<<TABLE BORDER="1" COLOR="#0B6FB3" CELLBORDER="1" CELLSPACING="0" CELLPADDING="7"><TR><TD BGCOLOR="#EAF3FC" ALIGN="CENTER"><FONT POINT-SIZE="11">«reference»</FONT><BR/><B>AuthService</B></TD></TR></TABLE>>];
+"MembershipService" [label=<<TABLE BORDER="1" COLOR="#0B6FB3" CELLBORDER="1" CELLSPACING="0" CELLPADDING="7"><TR><TD BGCOLOR="#EAF3FC" ALIGN="CENTER"><FONT POINT-SIZE="11">«reference»</FONT><BR/><B>MembershipService</B></TD></TR></TABLE>>];
+"OnInit" [label=<<TABLE BORDER="1" COLOR="#0B6FB3" CELLBORDER="1" CELLSPACING="0" CELLPADDING="7"><TR><TD BGCOLOR="#EAF3FC" ALIGN="CENTER"><FONT POINT-SIZE="11">«reference»</FONT><BR/><B>OnInit</B></TD></TR></TABLE>>];
+"AuthPage" -> "AuthService" [label="uses",style=dashed,arrowhead=vee];
+"UsersPage" -> "MembershipService" [label="uses",style=dashed,arrowhead=vee];
+"AuthPage" -> "OnInit" [label="implements",style=dashed,arrowhead=empty];
+"UsersPage" -> "OnInit" [label="implements",style=dashed,arrowhead=empty];
+}

@@ -1,123 +1,48 @@
 @startuml
-title EcoTrack Platform - IAM Backend Domain Layer - Invitation Aggregate
+title EcoTrack Platform - IAM Backend Domain Layer — ActionCode (Invitation)
 skinparam backgroundColor #FFFFFF
 skinparam shadowing false
 skinparam classAttributeIconSize 0
-skinparam classFontStyle bold
-skinparam class {
-  BackgroundColor #EAF3FC
-  BorderColor #0B6FB3
-  ArrowColor #4A4A4A
-  FontColor #17324D
-}
-skinparam enum {
-  BackgroundColor #FDF3E3
-  BorderColor #C9832B
-  FontColor #5A3E12
-}
+skinparam classBackgroundColor #EAF3FC
+skinparam classBorderColor #0B6FB3
 hide circle
-
-package "Domain / Invitation Aggregate" {
-
-  package "Aggregates" {
-    class Invitation <<Aggregate Root>> {
-      -id: InvitationId
-      -organizationId: OrganizationId
-      -email: Email
-      -role: RoleType
-      -token: InvitationToken
-      -status: InvitationStatus
-      -invitedByUserId: UserId
-      -expiresAt: LocalDateTime
-      +accept(): void
-      +isExpired(): boolean
-    }
-  }
-
-  package "Value Objects" {
-    enum RoleType {
-      ADMINISTRATOR
-      ENVIRONMENTAL_ANALYST
-      SUSTAINABILITY_MANAGER
-    }
-    class InvitationId <<Value Object>> {
-      -value: UUID
-    }
-    class OrganizationId <<Value Object>> {
-      -value: UUID
-    }
-    class UserId <<Value Object>> {
-      -value: UUID
-    }
-    class Email <<Value Object>> {
-      -value: String
-      +isValid(): boolean
-    }
-    class InvitationToken <<Value Object>> {
-      -value: String
-    }
-    enum InvitationStatus {
-      PENDING
-      ACCEPTED
-      EXPIRED
-    }
-  }
-
-  package "Commands" {
-    class InviteUserCommand {
-      +organizationId: OrganizationId
-      +email: Email
-      +role: RoleType
-    }
-    class AcceptInvitationCommand {
-      +token: InvitationToken
-      +fullName: String
-      +password: String
-    }
-  }
-
-  package "Events" {
-    class UserInvitedEvent {
-      +invitationId: InvitationId
-      +organizationId: OrganizationId
-      +email: Email
-      +occurredOn: LocalDateTime
-    }
-    class InvitationAcceptedEvent {
-      +invitationId: InvitationId
-      +userId: UserId
-      +occurredOn: LocalDateTime
-    }
-  }
-
-  package "Repositories" {
-    interface InvitationRepository {
-      +findByToken(token: InvitationToken): Invitation
-      +findByOrganizationId(organizationId: OrganizationId): List<Invitation>
-      +save(invitation: Invitation): Invitation
-    }
-  }
-
-  Invitation "1" *-- "1" RoleType : assigned
-  Invitation "1" *-- "1" InvitationToken : secured by
-  Invitation "1" *-- "1" InvitationStatus : currently in
-  InvitationRepository ..> Invitation : persists
-  Invitation "1" *-- "1" InvitationId : identified by
+hide empty members
+class ActionCode {
+  -tokenHash: String
+  -kind: ActionCodeType
+  -accountId: Long
+  -organizationId: Long
+  -email: String
+  -role: Role
+  -expiresAt: Instant
+  +isValidFor(expectedKind: ActionCodeType): boolean
 }
-
-package "Interfaces REST" as Backend_iam_Interfaces_REST <<layer>> {
+enum ActionCodeType {
+  PASSWORD_RESET
+  INVITATION
 }
-package "Application" as Backend_iam_Application <<layer>> {
+enum Role {
+  ADMIN
+  ENVIRONMENTAL_ANALYST
+  SUSTAINABILITY_LEAD
+  OPERATIONS_MANAGER
 }
-package "Infrastructure" as Backend_iam_Infrastructure <<layer>> {
+class UserAccount {
+  -id: Long
+  -fullName: String
+  -email: String
+  -passwordHash: String
+  -organizationId: Long
+  -role: Role
+  -active: boolean
+  -createdAt: Instant
+  +assignOrganization(organizationId: Long, role: Role): void
+  +changePassword(passwordHash: String): void
+  +changeRole(role: Role): void
+  +deactivate(): void
 }
-package "Domain / User Aggregate" as Backend_iam_UserAgg <<layer>> {
-}
-
-Backend_iam_Interfaces_REST ..> Invitation : resources from
-Backend_iam_Application ..> InviteUserCommand : handles
-Backend_iam_Application ..> AcceptInvitationCommand : handles
-Backend_iam_Infrastructure ..> InvitationRepository : implements
-Invitation ..> Backend_iam_UserAgg : accepted into
-
+ActionCode --> ActionCodeType : kind = INVITATION
+ActionCode --> Role : invited role
+ActionCode ..> UserAccount : accountId (logical reference)
+caption Invitation uses ActionCode; no separate Invitation aggregate.
 @enduml
