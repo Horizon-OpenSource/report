@@ -1454,6 +1454,26 @@ La secuencia propuesta es centralizar datos, reducir el esfuerzo de reporte y ut
 
 ---
 
+### Trazabilidad entre Lean UX, Impact Mapping y User Stories
+
+Con la finalidad de mantener la coherencia entre los artefactos de definición del producto, se establece la relación entre las hipótesis del proceso Lean UX, los objetivos de negocio del Impact Mapping y las historias correspondientes a las funcionalidades de EcoTrack.
+
+| Hipótesis | Funcionalidad                                                                      | Business Goal relacionado | User Stories y Technical Stories                                            |
+| --------- | ---------------------------------------------------------------------------------- | ------------------------- | --------------------------------------------------------------------------- |
+| H1        | Registro y gestión de emisiones y datos de actividad.                              | Business Goal 1           | US-11, US-12, US-13, US-14, US-15, US-18, US-19, US-45                      |
+| H2        | Cálculo automático de huella de carbono.                                           | Business Goal 2           | US-34, US-35, US-36, US-37, US-46                                           |
+| H3        | Dashboard e indicadores ambientales.                                               | Business Goal 2 y 3       | US-16, US-17, US-20, US-26                                                  |
+| H4        | Gestión de metas, planes de reducción e iniciativas ambientales.                   | Business Goal 3           | US-21, US-22, US-23, US-24, US-25, US-38, US-39, US-40                      |
+| H5        | Generación, consulta y descarga de reportes ambientales.                           | Business Goal 2           | US-27, US-28, US-29, US-30                                                  |
+| H6        | Gestión de organizaciones, sedes, unidades de negocio, usuarios, roles y permisos. | Business Goal 1           | US-06, US-07, US-08, US-09, US-10, US-31, US-32, US-33, US-44, US-47, TS-04 |
+| H7        | Importación masiva de información ambiental e integración mediante API.            | Business Goal 1 y 2       | US-41, TS-01, TS-02, TS-03                                                  |
+
+Esta trazabilidad permite identificar cómo las funcionalidades propuestas contribuyen a los objetivos de negocio y a los beneficios esperados por los segmentos objetivo.
+
+Las métricas de las hipótesis Lean UX y los objetivos SMART corresponden a diferentes condiciones y periodos de evaluación. Su cumplimiento deberá determinarse mediante las actividades de validación correspondientes y no representa un resultado garantizado por la implementación de las funcionalidades.
+
+---
+
 ## 3.3. Product Backlog
 
 El Product Backlog de EcoTrack reúne y prioriza las User Stories y Technical Stories identificadas para el desarrollo del producto. La priorización considera principalmente el valor que cada historia aporta a los segmentos objetivo, así como las funcionalidades necesarias para construir progresivamente la propuesta de valor de EcoTrack.
