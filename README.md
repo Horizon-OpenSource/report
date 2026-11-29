@@ -62,6 +62,7 @@ Noviembre 2026
 | 0.14    | 13/11/2026 | Lacuta Lima, Alex Rodrigo      | Se actualizaron los diagramas de Event Storming, arquitectura, clases y base de datos del Capítulo IV. Se documentaron los avances de implementación de Carbon Footprint Calculation en Spring Boot y Angular.                                                                                                                                         |
 | 0.15    | 13/11/2026 | Tello Murga, Javier Oswaldo    | Se integraron las correcciones del informe correspondientes al AV2, se documentó el Sprint 3 con evidencias de los repositorios, pruebas de Swagger, colaboración y despliegues. Se incorporó la actualización del Landing Page con los videos About-the-Product y About-the-Team, las conclusiones del AV2 y las actualizaciones del Student Outcome. |
 | 0.16    | 29/11/2026 | Lacuta Lima, Alex Rodrigo      | Se corrigieron en el Capítulo II las tildes, las preguntas de entrevistas y las traducciones, y se rehízo el Big Picture Event Storming. Se actualizó el Capítulo IV a partir del código implementado: Design-Level Event Storming, diagramas C4, de componentes, de clases y de base de datos por bounded context, Information Architecture y diseños UX/UI de Emissions Management, Carbon Footprint Calculation, Goals & Reduction Plans y Data Integration. Se actualizó el Capítulo V (5.1 y evidencias del Sprint 4). |
+| 0.17 | 29/11/2026 | Tello Murga, Javier Oswaldo | Se actualizó la sección de colaboración TB2, el seguimiento de hallazgos de validación, las conclusiones y recomendaciones, las referencias técnicas y el anexo de exposiciones; se conservaron las limitaciones y pendientes verificables. |
 
 ---
 
@@ -174,7 +175,19 @@ Durante el desarrollo del TB2, el equipo Horizon continuó utilizando GitHub par
 
 ### Project Report Collaboration Insights
 
-<!-- Incorporar gráficos de contribuciones y evidencias de colaboración al finalizar el TB2. -->
+#### GitHub Contributors
+
+La siguiente evidencia registra la actividad del Project Report durante el cierre del TB2. El historial conserva las contribuciones de las entregas anteriores y las actividades de los dos integrantes activos del Sprint 4.
+
+![Project Report Contributors - TB2](assets/collaboration-insights/tb2-report-contributors.png)
+
+#### Commit History and Pull Requests
+
+- [Historial de commits de la rama de correcciones TB2](https://github.com/Horizon-OpenSource/report/commits/feature/tb2-report-corrections).
+- [Pull Requests del Project Report](https://github.com/Horizon-OpenSource/report/pulls?q=is%3Apr).
+- [PR de correcciones del Capítulo II](https://github.com/Horizon-OpenSource/report/pull/31) y [PR del Capítulo IV](https://github.com/Horizon-OpenSource/report/pull/33).
+
+El trabajo del TB2 incluye la revisión de artefactos de investigación, requisitos, arquitectura y diseño, la actualización de diagramas, la integración de evidencias de implementación y la documentación del Sprint 4. La release final del informe debe publicarse después de integrar y revisar esta versión.
 
 ---
 
@@ -295,12 +308,14 @@ Durante el desarrollo del TB2, el equipo Horizon continuó utilizando GitHub par
    - [5.4. Video About-the-Product](#54-video-about-the-product)
 
 7. [Conclusiones](#conclusiones)
+   - [Conclusiones y recomendaciones](#conclusiones-y-recomendaciones)
 
 8. [Video About-the-Team](#video-about-the-team)
 
 9. [Bibliografía](#bibliografía)
 
 10. [Anexos](#anexos)
+    - [Anexo A. Videos de Exposiciones](#anexo-a-videos-de-exposiciones)
 
 ---
 
@@ -5845,12 +5860,12 @@ El seguimiento de estas actividades conserva los estados documentados al cierre 
 Los estados corresponden al avance documentado del Sprint 4
 al 29 de noviembre de 2026.
 
-Las tareas de implementacion se distinguen de aquellas que
-requieren validacion adicional.
+Las tareas de implementación se distinguen de aquellas que
+requieren validación adicional.
 
-El proveedor SMTP, el formulario de contacto, la validacion
+El proveedor SMTP, el formulario de contacto, la validación
 de usuarios y los entregables finales mantienen sus estados
-segun las evidencias disponibles.
+según las evidencias disponibles.
 
 
 Los estados de los Work Items se actualizan considerando las evidencias de implementación, pruebas, commits y Pull Requests disponibles.
@@ -6668,6 +6683,22 @@ Recomendación: Usar el idioma del navegador como valor por defecto y guardar la
 
 ---
 
+#### Seguimiento de hallazgos de validación — TB2
+
+Las cuatro entrevistas V01–V04 y las evaluaciones heurísticas anteriores constituyen la línea base de validación registrada durante el Sprint 3. En el Sprint 4 se amplió el alcance funcional de EcoTrack; por ello, se distingue entre la implementación disponible y la comprobación de su efecto con usuarios. No se presentan como realizadas nuevas sesiones de validación sin sus registros correspondientes.
+
+| Hallazgo de la evaluación anterior | Respuesta o seguimiento en TB2 | Estado de validación |
+| --- | --- | --- |
+| Dificultad para encontrar el historial de cálculos y comprender el periodo o el factor de emisión | Se incorporaron consultas de resultados e historial en Carbon Footprint Calculation. Se recomienda verificar nuevamente la ubicación, el formato mensual y la explicación de los factores. | Requiere nueva sesión de usabilidad. |
+| Necesidad de importar información y generar reportes | Data Integration incorpora importación CSV, vista previa y validación por fila. Analytics & Reports incorpora reportes y descarga mediante el backend. | Implementación documentada; aceptación por usuarios por comprobar. |
+| Dificultad para interpretar los alcances y completar formularios de emisiones | Se mantienen las operaciones de registro, clasificación y filtrado de Emissions Management. Se recomienda incorporar ejemplos contextualizados y comprobar su comprensión. | Requiere validación específica. |
+| Solicitud de filtro por sede y datos de auditoría | Se mantiene como oportunidad de mejora; la existencia de filtros técnicos no demuestra por sí sola que la interfaz satisfaga este hallazgo. | Pendiente de comprobar. |
+| Preferencia de idioma y consistencia de las interfaces | El frontend incluye recursos de internacionalización y se realizaron correcciones de interfaz. | Requiere comprobar la persistencia del idioma y accesibilidad. |
+
+Los resultados disponibles permiten identificar oportunidades de mejora y sustentar la evolución funcional del producto, pero no permiten afirmar que todas las recomendaciones se resolvieron ni que se alcanzaron las métricas de Lean UX. Para cerrar la validación se requieren sesiones adicionales con representantes de ambos segmentos, sus grabaciones, resultados y evidencias de las correcciones aplicadas.
+
+---
+
 ## 5.4. Video About-the-Product
 
 El equipo Horizon elaboró el video About-the-Product con el propósito de presentar EcoTrack, una plataforma web orientada a facilitar la gestión de emisiones y el cálculo de la huella de carbono en las organizaciones.
@@ -6762,13 +6793,29 @@ Como recomendaciones para las siguientes iteraciones, se propone completar la in
 
 Finalmente, se concluye que el AV2 representó un avance importante en la construcción de EcoTrack al incorporar servicios backend reales, fortalecer la arquitectura del producto, actualizar la documentación técnica y mejorar los materiales de comunicación. Sin embargo, el cumplimiento integral de los objetivos funcionales y de las hipótesis de negocio requerirá finalizar la integración de componentes y completar la validación con los usuarios objetivo.
 
+### TB2
+
+Durante el TB2, el equipo Horizon consolidó la evolución de EcoTrack como una solución web para la gestión de información ambiental de organizaciones. El Sprint 4 integró las funcionalidades de los siete Bounded Contexts: Organization Management, Emissions Management, Carbon Footprint Calculation, Goals and Reduction Plans, Analytics & Reports, Data Integration e Identity and Access Management. La implementación documentada incorpora el registro y consulta de información organizacional, fuentes y datos de actividad, cálculo de huella, metas y planes de reducción, indicadores, reportes, importación CSV, integración mediante API y mecanismos de autenticación y autorización.
+
+La arquitectura de la solución se materializó mediante una Frontend Web Application desarrollada en Angular y RESTful Web Services desarrollados en Java y Spring Boot. Se aplicaron principios de Domain-Driven Design, separación de responsabilidades por capas y contratos entre Bounded Contexts. La documentación de los servicios mediante OpenAPI, los diagramas de arquitectura, clases y base de datos y los registros de colaboración permiten relacionar los requisitos del producto con la implementación. Las pruebas automatizadas y evidencias de ejecución disponibles aportan sustento técnico al avance, sin reemplazar la validación de todos los escenarios en producción.
+
+El proceso de implementación y despliegue permitió publicar las versiones v1.3.0 del Landing Page y v1.0.0 de la Frontend Web Application y del Backend Web Services. Las evidencias del Sprint 4 documentan el uso de GitHub Pages y Microsoft Azure. El entorno Azure utiliza H2 como alternativa temporal de demostración; se mantiene pendiente la comprobación de persistencia después de reinicios y la entrega efectiva de mensajes mediante un proveedor SMTP. Por tanto, el despliegue documentado no debe interpretarse como una certificación de preparación para producción.
+
+El trabajo colaborativo de los integrantes activos, Alex Lacuta y Javier Tello, permitió distribuir las responsabilidades técnicas y documentales, preservar las contribuciones históricas de otros integrantes y consolidar el proyecto mediante Git, GitFlow, Conventional Commits y Pull Requests. La organización de los artefactos, los registros de ejecución y la comunicación de los alcances y limitaciones contribuyen al desarrollo de la competencia ABET Student Outcome 3, tanto en la comunicación técnica escrita como en la coordinación del equipo.
+
+En relación con el proceso Lean UX, las cuatro entrevistas de validación registradas permitieron identificar dificultades en la comprensión de los alcances, la consulta de resultados, la importación de datos y la experiencia de navegación. El Sprint 4 incorporó funcionalidades relacionadas con varios de estos hallazgos. Sin embargo, no se dispone de evidencia suficiente de una nueva ronda de validación de todos los componentes para afirmar que los resultados esperados del negocio o los criterios de éxito se alcanzaron íntegramente.
+
+Como recomendaciones, se propone verificar la persistencia en una base de datos de producción, configurar y comprobar el envío de correo electrónico, validar el formulario de contacto y los flujos de registro e invitación, reforzar las pruebas de seguridad y accesibilidad, utilizar factores de emisión documentados y realizar nuevas sesiones de validación con representantes de ambos segmentos objetivo. Asimismo, se recomienda mantener actualizados los diagramas, contratos de API, requisitos y registros de cambios para facilitar el mantenimiento y la evolución de EcoTrack.
+
+Finalmente, se concluye que EcoTrack alcanzó una implementación integrada que demuestra la viabilidad técnica de su propuesta de valor. El cierre académico distingue las funcionalidades implementadas y las evidencias disponibles de las actividades que aún necesitan comprobación, evitando atribuir resultados de negocio o de usabilidad que todavía no han sido medidos.
+
 ---
 
 ## Video About-the-Team
 
 El equipo Horizon elaboró el video About-the-Team con el objetivo de presentar a sus integrantes y comunicar el proceso de desarrollo del proyecto EcoTrack durante el ciclo académico 2026-20.
 
-El material audiovisual presenta a los cuatro integrantes del equipo: Javier Tello, Aaron Espinoza, Alex Lacuta y Harrison Payesa, quienes asumieron responsabilidades en los diferentes Bounded Contexts del proyecto.
+El material audiovisual de la entrega anterior presenta a Javier Tello, Aaron Espinoza, Alex Lacuta y Harrison Payesa, quienes participaron en diferentes etapas del proyecto. En el Sprint 4, los integrantes activos del equipo Horizon son Alex Lacuta y Javier Tello. Se conserva el video anterior como evidencia histórica; su contenido no equivale a un nuevo testimonio del equipo activo para TB2.
 
 El video tiene como finalidad comunicar las experiencias de trabajo colaborativo, los desafíos del desarrollo de software y los aprendizajes adquiridos durante la implementación de EcoTrack.
 
@@ -6800,6 +6847,16 @@ Ministerio de Comercio Exterior y Turismo. (2026, 3 de febrero). _Mincetur: Expo
 
 Instituto Nacional de Estadística e Informática. (2025). _Perú: Estructura Empresarial, 2024_. INEI. https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib2045/libro.pdf
 
+## Referencias técnicas del producto — TB2
+
+Horizon. (2026). _EcoTrack Landing Page (v1.3.0)_. GitHub. https://github.com/Horizon-OpenSource/landing-page/releases/tag/v1.3.0
+
+Horizon. (2026). _EcoTrack Backend Web Services (v1.0.0)_. GitHub. https://github.com/Horizon-OpenSource/backend-web-services/releases/tag/v1.0.0
+
+Horizon. (2026). _EcoTrack Frontend Web Application (v1.0.0)_. GitHub. https://github.com/Horizon-OpenSource/frontend-web-application/releases/tag/v1.0.0
+
+Horizon. (2026). _HORIZON-ECOTRACK: Product Backlog and Sprint Backlogs_. Trello. https://trello.com/b/Hp12BlSW/horizon-ecotrack
+
 ---
 
 # Anexos
@@ -6812,6 +6869,8 @@ En el presente anexo se registran de manera progresiva los videos de exposición
 | ------- | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | AV1     | EcoTrack - Exposición AV1 | [Video de Exposición AV1](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202218387_upc_edu_pe/IQDkJugSWGACS7no1S8vH57WAX2XN8u_QVTTxHqsGHMz4I8?e=gDwAez&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)      |
 | TB1     | EcoTrack - Exposición TB1 | [Video de Exposición TB1](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202218387_upc_edu_pe/IQD8SwTTqZMDQJhLGBDxm6TsAaDrHKqwEz0q-pq9FvZZmHY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=9Y4hJ3) |
+| AV2 | EcoTrack - Exposición AV2 | Enlace de Microsoft Stream pendiente de incorporar. |
+| TB2 | EcoTrack - Exposición TB2 | Enlace de Microsoft Stream pendiente de incorporar. |
 
 ### AV1
 
@@ -6847,4 +6906,16 @@ Asimismo, se explica la colaboración del equipo mediante GitHub, incluyendo com
 
 **Microsoft Stream / Clipchamp:**
 
-[Pendiente de insertar el enlace de la exposición AV2]
+Enlace de Microsoft Stream pendiente de incorporar.
+
+### TB2
+
+**Nombre del archivo:**
+
+`upc-pre-202620-1asi0729-7753-horizon-expo-tb2.mp4`
+
+La exposición final del TB2 debe presentar las correcciones de los artefactos del proyecto, la implementación de los siete Bounded Contexts, las evidencias de integración y despliegue, los resultados de validación disponibles, las limitaciones y la colaboración del equipo activo.
+
+**Microsoft Stream / Clipchamp:**
+
+Enlace de Microsoft Stream pendiente de incorporar.
