@@ -3801,7 +3801,7 @@ Creación de cuentas, inicio de sesión, recuperación de contraseña, invitaci�
 
 ## 4.8. Database Design
 
-En esta sección se presenta el diseño de la base de datos relacional de EcoTrack, implementada en MySQL. Cada bounded context es dueño de sus tablas: las claves foráneas (FK) solo se usan dentro de un mismo contexto, y las referencias a otros contextos (marcadas como REF) se guardan como identificadores, sin clave foránea, porque esa información se consulta a través de los contratos publicados (facades). Los diagramas de Carbon Footprint Calculation, Emissions Management, Goals and Reduction Plans y Data Integration se obtuvieron de las entidades JPA implementadas, con los nombres, tipos, restricciones y claves únicas reales.
+En esta sección se presenta el diseño de la base de datos relacional de EcoTrack, con MySQL en desarrollo local y H2 en el entorno académico desplegado en Azure. Cada bounded context es dueño de sus tablas: las claves foráneas (FK) solo se usan dentro de un mismo contexto, y las referencias a otros contextos (marcadas como REF) se guardan como identificadores, sin clave foránea, porque esa información se consulta a través de los contratos publicados (facades). Los diagramas de Carbon Footprint Calculation, Emissions Management, Goals and Reduction Plans y Data Integration se obtuvieron de las entidades JPA implementadas, con los nombres, tipos, restricciones y claves únicas reales.
 
 ### 4.8.1. Database Diagrams
 
@@ -3829,11 +3829,25 @@ En esta sección se presenta el diseño de la base de datos relacional de EcoTra
 
 `import_batches` registra cada importación (desde CSV o desde la EcoTrack API) con su estado y cantidad de filas, y `import_row_issues` las filas rechazadas con su línea y motivo. `api_keys` guarda solo el prefijo y el hash SHA-256 de cada clave, con su fecha de último uso y de revocación.
 
-#### 4.8.1.5. Organization Management, Analytics and Reports and IAM Database Diagram
+#### 4.8.1.5. Organization Management Database Diagram
 
-![EcoTrack Platform - Organization Management, Analytics and Reports and IAM Database Diagram](docs/database/ecotrack-database-diagram.png)
+![EcoTrack Platform - Organization Management Database Diagram](docs/database/ecotrack-organization-management-database-diagram.png)
 
-Tablas de los bounded contexts Organization Management, Analytics and Reports e IAM.
+Las tablas `organizations`, `sites`, `business_units` y `organization_activities` almacenan la organización, sus sedes, unidades de negocio y actividades. La asociación `business_units.site_id` se declara mediante `@ManyToOne` y `@JoinColumn`; las demás relaciones por `organization_id` se representan como identificadores lógicos, no como claves foráneas declaradas.
+
+#### 4.8.1.6. Analytics and Reports Database Diagram
+
+![EcoTrack Platform - Analytics and Reports Database Diagram](docs/database/ecotrack-analytics-and-reports-database-diagram.png)
+
+`environmental_indicators` almacena indicadores ambientales por organización, alcance y periodo. `sustainability_reports` almacena reportes, tipo, periodo opcional, total, estado y fecha de generación. Ambas tablas contienen referencias a la organización sin una clave foránea entre Bounded Contexts. La integración final consulta resultados de Carbon Footprint Calculation mediante una ACL; no se representa una relación física inexistente entre indicadores y reportes.
+
+#### 4.8.1.7. Identity and Access Management Database Diagram
+
+![EcoTrack Platform - Identity and Access Management Database Diagram](docs/database/ecotrack-iam-database-diagram.png)
+
+`user_accounts` mantiene cuentas, correo único, hash de contraseña, organización y rol. `user_sessions` conserva hashes de tokens y su vigencia. `iam_action_codes` registra hashes de códigos de invitación o recuperación y sus fechas de expiración. Las referencias a cuentas y organizaciones son identificadores lógicos en las entidades JPA. El envío efectivo mediante SMTP permanece pendiente de configuración.
+
+Los diagramas complementarios se basan en las entidades JPA del backend v1.0.0. Los tipos SQL representan el mapeo lógico y pueden variar entre MySQL y H2. Las relaciones discontinuas indican referencias por ID y no restricciones físicas verificadas mediante una inspección de la base desplegada.
 
 ---
 

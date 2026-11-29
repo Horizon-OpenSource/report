@@ -1,0 +1,65 @@
+@startuml
+title EcoTrack Platform - Organization Management Database Diagram
+hide circle
+skinparam linetype ortho
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam nodesep 40
+skinparam ranksep 40
+skinparam object {
+  BackgroundColor #FFFFFF
+  BorderColor #555555
+  HeaderBackgroundColor #C9C9C9
+  FontColor #17324D
+}
+skinparam ArrowColor #444444
+map organizations {
+  PK id => bigint
+  name => varchar(150) NN
+  industry => varchar(100) NN
+  address_line1 => varchar(255) NN
+  address_line2 => varchar(255)
+  city => varchar(255) NN
+  state_province => varchar(255) NN
+  postal_code => varchar(255)
+  country => varchar(255) NN
+  contact_email => varchar(255) NN
+  phone => varchar(255) NN
+  active_users => integer NN
+}
+map sites {
+  PK id => bigint
+  ID organization_id => bigint NN
+  name => varchar(150) NN
+  location => varchar(255) NN
+  active => boolean NN
+  assigned_users => integer NN
+}
+map business_units {
+  PK id => bigint
+  ID organization_id => bigint NN
+  FK site_id => bigint NN
+  name => varchar(150) NN
+  code => varchar(50) NN
+  responsible => varchar(150) NN
+  description => varchar(500)
+  active => boolean NN
+  emission_source_count => integer NN
+}
+map organization_activities {
+  PK id => bigint
+  ID organization_id => bigint NN
+  type => varchar(80) NN
+  description => varchar(500) NN
+  occurred_at => timestamp NN
+}
+organizations ..> sites : organization_id
+organizations ..> business_units : organization_id
+organizations ..> organization_activities : organization_id
+sites ||--o{ business_units : site_id
+legend bottom
+  PK: primary key | FK: explicit foreign key | UQ: unique | NN: not null
+  ID: logical identifier within this context, not an explicit JPA foreign key.
+  SQL types are logical JPA mappings; physical types vary by database engine.
+endlegend
+@enduml
