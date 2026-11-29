@@ -1,0 +1,156 @@
+@startuml
+title EcoTrack Platform - Data Integration Backend Domain Layer
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam classFontStyle bold
+skinparam class {
+  BackgroundColor #EAF3FC
+  BorderColor #0B6FB3
+  ArrowColor #4A4A4A
+  FontColor #17324D
+}
+skinparam enum {
+  BackgroundColor #FDF3E3
+  BorderColor #C9832B
+  FontColor #5A3E12
+}
+hide circle
+
+package "Domain" {
+  package "Aggregates" {
+    class ImportBatch <<Aggregate Root>> {
+      -id: ImportBatchId
+      -organizationId: OrganizationId
+      -fileName: FileName
+      -status: ImportStatus
+      -importedAt: LocalDateTime
+      +markAsProcessed(): void
+      +markAsFailed(): void
+    }
+    class ApiKey <<Aggregate Root>> {
+      -id: ApiKeyId
+      -organizationId: OrganizationId
+      -keyHash: ApiKeyHash
+      -createdAt: LocalDateTime
+      -revokedAt: LocalDateTime
+      +isValid(): boolean
+      +revoke(): void
+    }
+  }
+
+  package "Value Objects" {
+    class ApiKeyId <<Value Object>> {
+      -value: UUID
+    }
+    class FacilityId <<Value Object>> {
+      -value: UUID
+    }
+    class ImportBatchId <<Value Object>> {
+      -value: UUID
+    }
+    class OrganizationId <<Value Object>> {
+      -value: UUID
+    }
+    enum ScopeType <<Value Object>> {
+      SCOPE_1
+      SCOPE_2
+      SCOPE_3
+    }
+    class ActivityQuantity <<Value Object>> {
+      -amount: BigDecimal
+      -unit: String
+      +isPositive(): boolean
+    }
+    class FileName <<Value Object>> {
+      -value: String
+      +hasCsvExtension(): boolean
+    }
+    class ApiKeyHash <<Value Object>> {
+      -value: String
+    }
+    enum ImportStatus <<Value Object>> {
+      PENDING
+      PROCESSED
+      FAILED
+    }
+  }
+
+  package "Commands" {
+    class ImportCsvFileCommand {
+      +organizationId: OrganizationId
+      +fileName: FileName
+    }
+    class GenerateApiKeyCommand {
+      +organizationId: OrganizationId
+    }
+    class RevokeApiKeyCommand {
+      +keyId: ApiKeyId
+    }
+    class RegisterEmissionViaApiCommand {
+      +facilityId: FacilityId
+      +name: String
+      +scope: ScopeType
+      +quantity: ActivityQuantity
+    }
+  }
+
+  package "Queries" {
+    class GetImportHistoryQuery {
+      +organizationId: OrganizationId
+    }
+    class QueryEmissionsViaApiQuery {
+      +organizationId: OrganizationId
+    }
+    class QueryFootprintResultsViaApiQuery {
+      +organizationId: OrganizationId
+    }
+  }
+
+  package "Events" {
+    class CsvDataImportedEvent {
+      +importBatchId: ImportBatchId
+      +occurredOn: LocalDateTime
+    }
+    class ExternalEmissionRegisteredEvent {
+      +organizationId: OrganizationId
+      +occurredOn: LocalDateTime
+    }
+  }
+
+  package "Repositories" {
+    interface ImportBatchRepository {
+      +findByOrganizationId(organizationId: OrganizationId): List<ImportBatch>
+      +save(batch: ImportBatch): ImportBatch
+    }
+    interface ApiKeyRepository {
+      +findByKeyHash(keyHash: ApiKeyHash): ApiKey
+      +save(apiKey: ApiKey): ApiKey
+    }
+  }
+
+  ImportBatch "1" *-- "1" ImportStatus : currently in
+  ImportBatch "1" *-- "1" FileName : named
+  ApiKey "1" *-- "1" ApiKeyHash : secured by
+  ImportBatchRepository ..> ImportBatch : persists
+  ApiKeyRepository ..> ApiKey : persists
+  ImportBatch "1" *-- "1" ImportBatchId : identified by
+  ApiKey "1" *-- "1" ApiKeyId : identified by
+}
+
+package "Interfaces REST" as Backend_dataint_Interfaces_REST <<layer>> {
+}
+package "Application" as Backend_dataint_Application <<layer>> {
+}
+package "Infrastructure" as Backend_dataint_Infrastructure <<layer>> {
+}
+
+Backend_dataint_Interfaces_REST ..> ImportBatch : resources from
+Backend_dataint_Application ..> ImportCsvFileCommand : handles
+Backend_dataint_Application ..> GenerateApiKeyCommand : handles
+Backend_dataint_Application ..> RevokeApiKeyCommand : handles
+Backend_dataint_Application ..> RegisterEmissionViaApiCommand : handles
+Backend_dataint_Infrastructure ..> ImportBatchRepository : implements
+Backend_dataint_Infrastructure ..> ApiKeyRepository : implements
+
+@enduml

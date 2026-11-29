@@ -1,0 +1,143 @@
+@startuml
+title EcoTrack Platform - Analytics and Reports Backend Domain Layer
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam classFontStyle bold
+skinparam class {
+  BackgroundColor #EAF3FC
+  BorderColor #0B6FB3
+  ArrowColor #4A4A4A
+  FontColor #17324D
+}
+skinparam enum {
+  BackgroundColor #FDF3E3
+  BorderColor #C9832B
+  FontColor #5A3E12
+}
+hide circle
+
+package "Domain" {
+  package "Aggregates" {
+    class EnvironmentalIndicator <<Aggregate Root>> {
+      -id: IndicatorId
+      -organizationId: OrganizationId
+      -type: IndicatorType
+      -value: IndicatorValue
+      -period: ReportingPeriod
+    }
+    class SustainabilityReport <<Aggregate Root>> {
+      -id: ReportId
+      -organizationId: OrganizationId
+      -period: ReportingPeriod
+      -status: ReportStatus
+      -generatedAt: LocalDateTime
+      +markAsDownloaded(): void
+    }
+  }
+
+  package "Value Objects" {
+    class IndicatorId <<Value Object>> {
+      -value: UUID
+    }
+    class OrganizationId <<Value Object>> {
+      -value: UUID
+    }
+    class ReportId <<Value Object>> {
+      -value: UUID
+    }
+    enum ReportStatus <<Value Object>> {
+      GENERATED
+      DOWNLOADED
+    }
+    enum IndicatorType <<Value Object>> {
+      TOTAL_EMISSIONS
+      EMISSIONS_BY_SCOPE
+      GOAL_PROGRESS
+    }
+    class ReportingPeriod <<Value Object>> {
+      -year: int
+      -month: int
+      +toString(): String
+    }
+    class IndicatorValue <<Value Object>> {
+      -amount: BigDecimal
+      -unit: String
+    }
+  }
+
+  package "Commands" {
+    class GenerateConsolidatedReportCommand {
+      +organizationId: OrganizationId
+    }
+    class GenerateReportByPeriodCommand {
+      +organizationId: OrganizationId
+      +period: ReportingPeriod
+    }
+    class DownloadReportCommand {
+      +reportId: ReportId
+    }
+  }
+
+  package "Queries" {
+    class GetDashboardQuery {
+      +organizationId: OrganizationId
+    }
+    class ComparePeriodsQuery {
+      +from: ReportingPeriod
+      +to: ReportingPeriod
+    }
+    class GetSummaryQuery {
+      +organizationId: OrganizationId
+    }
+    class GetReportsHistoryQuery {
+      +organizationId: OrganizationId
+    }
+  }
+
+  package "Events" {
+    class SustainabilityReportGeneratedEvent {
+      +reportId: ReportId
+      +occurredOn: LocalDateTime
+    }
+  }
+
+  package "Repositories" {
+    interface EnvironmentalIndicatorRepository {
+      +save(indicator: EnvironmentalIndicator): EnvironmentalIndicator
+      +findByOrganizationId(organizationId: OrganizationId): List<EnvironmentalIndicator>
+    }
+    interface SustainabilityReportRepository {
+      +findById(id: ReportId): SustainabilityReport
+      +findByOrganizationId(organizationId: OrganizationId): List<SustainabilityReport>
+      +save(report: SustainabilityReport): SustainabilityReport
+    }
+  }
+
+  SustainabilityReport "1" *-- "1" ReportStatus : currently in
+  SustainabilityReport "1" *-- "1" ReportingPeriod : covers
+  EnvironmentalIndicator "1" *-- "1" IndicatorType : classified as
+  EnvironmentalIndicator "1" *-- "1" IndicatorValue : measured as
+  EnvironmentalIndicator "1" *-- "1" ReportingPeriod : covers
+  SustainabilityReport "0..*" --> "0..*" EnvironmentalIndicator : summarizes
+  EnvironmentalIndicatorRepository ..> EnvironmentalIndicator : persists
+  SustainabilityReportRepository ..> SustainabilityReport : persists
+  EnvironmentalIndicator "1" *-- "1" IndicatorId : identified by
+  SustainabilityReport "1" *-- "1" ReportId : identified by
+}
+
+package "Interfaces REST" as Backend_analytics_Interfaces_REST <<layer>> {
+}
+package "Application" as Backend_analytics_Application <<layer>> {
+}
+package "Infrastructure" as Backend_analytics_Infrastructure <<layer>> {
+}
+
+Backend_analytics_Interfaces_REST ..> SustainabilityReport : resources from
+Backend_analytics_Application ..> GenerateConsolidatedReportCommand : handles
+Backend_analytics_Application ..> GenerateReportByPeriodCommand : handles
+Backend_analytics_Application ..> DownloadReportCommand : handles
+Backend_analytics_Infrastructure ..> EnvironmentalIndicatorRepository : implements
+Backend_analytics_Infrastructure ..> SustainabilityReportRepository : implements
+
+@enduml
