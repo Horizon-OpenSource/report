@@ -95,6 +95,7 @@ Noviembre 2026
 | 0.13    | 13/11/2026 | Espinoza Flores, Aaron André   | Se actualizaron las correcciones del Capítulo III, incluyendo criterios de aceptación, terminología de eventos y métricas del Impact Mapping. Se incorporaron evidencias del backend de Emissions Management y sus mejoras en Angular.                                                                                                                 |
 | 0.14    | 13/11/2026 | Lacuta Lima, Alex Rodrigo      | Se actualizaron los diagramas de Event Storming, arquitectura, clases y base de datos del Capítulo IV. Se documentaron los avances de implementación de Carbon Footprint Calculation en Spring Boot y Angular.                                                                                                                                         |
 | 0.15    | 13/11/2026 | Tello Murga, Javier Oswaldo    | Se integraron las correcciones del informe correspondientes al AV2, se documentó el Sprint 3 con evidencias de los repositorios, pruebas de Swagger, colaboración y despliegues. Se incorporó la actualización del Landing Page con los videos About-the-Product y About-the-Team, las conclusiones del AV2 y las actualizaciones del Student Outcome. |
+| 0.16    | 29/11/2026 | Lacuta Lima, Alex Rodrigo      | Se corrigieron en el Capítulo II las tildes, las preguntas de entrevistas y las traducciones, y se rehízo el Big Picture Event Storming. Se actualizó el Capítulo IV a partir del código implementado: Design-Level Event Storming, diagramas C4, de componentes, de clases y de base de datos por bounded context, Information Architecture y diseños UX/UI de Emissions Management, Carbon Footprint Calculation, Goals & Reduction Plans y Data Integration. Se actualizó el Capítulo V (5.1 y evidencias del Sprint 4). |
 
 ---
 
@@ -111,7 +112,7 @@ Los repositorios de EcoTrack se encuentran alojados en la organización pública
 | **Landing Page**               | [Horizon-OpenSource/landing-page](https://github.com/Horizon-OpenSource/landing-page)                         |
 | **Frontend Web Application**   | [Horizon-OpenSource/frontend-web-application](https://github.com/Horizon-OpenSource/frontend-web-application) |
 | **Backend Web Services**       | [Horizon-OpenSource/backend-web-services](https://github.com/Horizon-OpenSource/backend-web-services)         |
-| **EcoTrack Platform Mock API** | [Horizon-OpenSource/ecotrack-platform-mock](https://github.com/Horizon-OpenSource/ecotrack-platform-mock)     |
+| **EcoTrack Platform Mock API** (histórico, Sprint 2) | [Horizon-OpenSource/ecotrack-platform-mock](https://github.com/Horizon-OpenSource/ecotrack-platform-mock) |
 
 ---
 
@@ -303,22 +304,21 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 
 | Integrante                     | Entrega | Acciones realizadas                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         | Conclusiones                                                                                                                                                                                                                                                                                                                                                                   |
 | ------------------------------ | ------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Rolando Andre Torres Diaz      | AV1     | Participé en las reuniones del equipo aportando ideas y explicando los avances de las partes que desarrollé en EcoTrack, principalmente relacionadas con las User Stories, Product Backlog e Impact Mapping. También preparé estos temas para poder explicarlos de manera clara durante la exposición del proyecto.                                                                                                                                                                                         | Durante el AV1 pude mejorar la forma en que explico mis ideas y los avances realizados, utilizando un lenguaje más claro y ordenado para que mis compañeros y el docente puedan comprender el trabajo desarrollado.                                                                                                                                                            |
 | Lacuta Lima, Alex Rodrigo      | AV1     | Participé en las reuniones del equipo explicando las decisiones relacionadas con la arquitectura de EcoTrack, incluyendo el Event Storming, los diagramas de Context, Containers y Components, así como los Class Diagrams y Database Diagrams. También coordiné con los demás integrantes para que la arquitectura propuesta mantuviera relación con los requisitos y funcionalidades del producto.                                                                                                        | Durante el AV1 fortalecí mi capacidad para explicar conceptos técnicos de arquitectura y diseño de software de manera comprensible, relacionando los diferentes diagramas con el funcionamiento general de EcoTrack y adaptando mis explicaciones al contexto de las reuniones del equipo.                                                                                     |
 | Lacuta Lima, Alex Rodrigo      | TB1     | Participé en las reuniones del equipo explicando las correcciones realizadas al Design-Level Event Storming para los Bounded Contexts de EcoTrack, así como la actualización de los Class Diagrams de Frontend y Backend y del Database Design. Durante el Sprint 2 lideré el aspecto Carbon Footprint Calculation, comunicando al equipo el flujo de cálculo, la selección de factores de emisión y la consulta de resultados por alcance y periodo para coordinar su integración con los demás módulos.   | Durante el TB1 fortalecí mi capacidad para explicar cómo las decisiones de arquitectura se trasladan a la implementación, comunicando de forma clara la relación entre los diagramas, los Bounded Contexts y las funcionalidades desarrolladas en la Frontend Web Application.                                                                                                 |
+| Lacuta Lima, Alex Rodrigo      | AV2     | Expliqué las mejoras realizadas en los artefactos de arquitectura y diseño del Capítulo IV, así como los avances del backend de Carbon Footprint Calculation. Participé en la coordinación de los componentes relacionados con factores de emisión, cálculos de huella de carbono y pruebas de los servicios desarrollados.                                                                                                                                                                                 | Fortalecí mi capacidad para comunicar decisiones de arquitectura e implementación, relacionando conceptos técnicos con los objetivos funcionales de EcoTrack.                                                                                                                                                                                                                  |
+| Lacuta Lima, Alex Rodrigo      | TF      | Expliqué al equipo y al delegado cómo se integran los bounded contexts Emissions Management, Carbon Footprint Calculation, Goals & Reduction Plans y Data Integration mediante facades publicadas y anti-corruption layers, sin compartir tablas entre contextos. Coordiné el orden de revisión e integración de las Pull Requests encadenadas del backend y del frontend, y comuniqué los puntos pendientes que dependían de otros contextos (IAM, despliegue y diseño responsive). | Aprendí a explicar las dependencias entre bounded contexts en términos de contratos y a acordar con el equipo el orden de integración, comunicando con claridad lo terminado y lo pendiente. |
 | Espinoza Flores, Aaron André   | AV1     | Participé en las reuniones y coordinaciones del equipo explicando los resultados obtenidos durante el análisis de competidores, las entrevistas realizadas a los segmentos objetivo y los principales hallazgos obtenidos mediante las técnicas de Needfinding. También comuniqué las necesidades y problemas identificados para que pudieran ser considerados en la definición de EcoTrack.                                                                                                                | Durante el AV1 mejoré mi capacidad para comunicar resultados de investigación y análisis de usuarios, explicando de forma más ordenada los hallazgos obtenidos y su relación con las necesidades de los segmentos objetivo y la propuesta de valor de EcoTrack.                                                                                                                |
 | Espinoza Flores, Aaron André   | TB1     | Participé en las reuniones del equipo explicando las correcciones realizadas a partir del feedback del AV1, relacionadas con los timings de las entrevistas, la trazabilidad de los User Personas, el Big Picture Event Storming y el Impact Mapping con objetivos SMART. Durante el Sprint 2 lideré el aspecto Emissions Management, comunicando al equipo los avances en el registro, clasificación, consulta, edición, eliminación, búsqueda y filtrado de emisiones.                                    | Durante el TB1 mejoré mi capacidad para comunicar correcciones y avances de manera ordenada, explicando cómo los ajustes realizados en los artefactos de investigación se relacionan con las funcionalidades implementadas en EcoTrack.                                                                                                                                        |
+| Espinoza Flores, Aaron André   | AV2     | Comuniqué los avances y correcciones correspondientes a Emissions Management, incluyendo el desarrollo de servicios REST, la persistencia de datos, las validaciones de formularios y las mejoras de la interfaz Angular. También abordé las correcciones de los criterios de aceptación y la relación entre los requisitos y las funcionalidades implementadas.                                                                                                                                            | Mejoré mi capacidad para transmitir información técnica de manera clara, relacionando las necesidades de los usuarios con la implementación de los servicios y las mejoras de la aplicación.                                                                                                                                                                                   |
 | Payesa Torres, Harrison Hubert | AV1     | Participé en las reuniones y discusiones del equipo relacionadas con el funcionamiento y objetivo de EcoTrack, aportando ideas sobre la estructura y comportamiento de la Web Application. También expliqué las decisiones tomadas para el diseño de las interfaces y los diferentes flujos de interacción desarrollados en Figma.                                                                                                                                                                          | Durante el AV1 fortalecí mi capacidad para comunicar ideas de diseño y explicar de manera clara las decisiones relacionadas con el funcionamiento de la aplicación, adaptando la explicación según los integrantes y el contexto de la discusión.                                                                                                                              |
 | Payesa Torres, Harrison Hubert | TB1     | Participé en las reuniones del equipo explicando las correcciones y ampliaciones realizadas en el diseño UX/UI de la Web Application, incluyendo wireframes, wireflows, mock-ups y user flows faltantes según el feedback del AV1. Durante el Sprint 2 lideré el aspecto Analytics & Reports, comunicando al equipo los avances en indicadores ambientales, visualización por alcance, comparación de periodos y reportes.                                                                                  | Durante el TB1 fortalecí mi capacidad para comunicar decisiones de diseño y su implementación, explicando de forma clara cómo las interfaces diseñadas en Figma se trasladan a la Frontend Web Application y adaptando la explicación según el contexto de la discusión.                                                                                                       |
 | Payesa Torres, Harrison Hubert | AV2     | Participé en las reuniones del equipo explicando cómo la Frontend Web Application se conecta con el backend de Analytics & Reports desarrollado con Spring Boot, los endpoints de indicadores, comparación de periodos y reportes documentados con Swagger, y las correcciones realizadas a los wireframes y mock-ups para relacionarlos con las User Stories.                                                                                                                                              | Durante el AV2 fortalecí mi capacidad para explicar decisiones técnicas a distintos interlocutores, adaptando el nivel de detalle entre la conexión del frontend con el backend y las decisiones de diseño de las interfaces.                                                                                                                                                  |
+| Payesa Torres, Harrison Hubert | AV2     | Comuniqué los avances del Bounded Context Analytics & Reports, explicando la implementación de servicios REST, la consulta de indicadores ambientales y la integración parcial con Angular. Asimismo, participé en la revisión de los diseños UX/UI y su relación con las User Stories, además de la documentación y organización de evidencias del AV2.                                                                                                                                                    | Mejoré mi capacidad para explicar soluciones técnicas y decisiones de diseño, manteniendo coherencia entre los requisitos, las interfaces y los servicios implementados.                                                                                                                                                                                                       |
 | Tello Murga, Javier Oswaldo    | AV1     | Lideré gran parte de las reuniones de coordinación de la primera entrega, organizando los avances del equipo y explicando las decisiones relacionadas con la propuesta de EcoTrack, el alcance del producto, la estructura del reporte y la implementación del Landing Page. También comuniqué los avances del Sprint 1, el proceso de integración mediante GitHub y el despliegue de la primera versión del Landing Page.                                                                                  | Durante el AV1 fortalecí mi capacidad de liderazgo y comunicación oral al coordinar el trabajo de los integrantes, explicar decisiones funcionales y técnicas y comunicar los avances del proyecto de forma clara. Esto me permitió adaptar la información según se tratara de coordinación interna, revisión del producto o preparación para la exposición frente al docente. |
 | Tello Murga, Javier Oswaldo    | TB1     | Lideré las reuniones de coordinación del TB1, incluyendo el Sprint Planning 2, en el que se revisaron los resultados del Sprint 1 y se definió el alcance de la segunda iteración. Comuniqué la distribución del trabajo por aspectos funcionales, lideré Organization Management y coordiné la integración entre el Landing Page y la Frontend Web Application. También expliqué al equipo las correcciones realizadas al Capítulo I, las User Stories, Epics y la nueva priorización del Product Backlog. | Durante el TB1 fortalecí mi capacidad de liderazgo y comunicación oral al coordinar el desarrollo paralelo de los integrantes, comunicar decisiones de alcance y prioridad, y mantener alineado al equipo durante la integración de los avances del Sprint 2.                                                                                                                  |
-| Integrante                     | Entrega | Acciones realizadas                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         | Conclusiones                                                                                                                                                                                                                                                                                                                                                                   |
-| ---                            | ---     | ---                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         | ---                                                                                                                                                                                                                                                                                                                                                                            |
 | Tello Murga, Javier Oswaldo    | AV2     | Coordiné los avances del Sprint 3 y comuniqué al equipo las decisiones relacionadas con Organization Management, la integración de los servicios Spring Boot, el despliegue del backend en Azure y las actualizaciones del Landing Page. Asimismo, participé en la coordinación de evidencias técnicas y la preparación de los materiales audiovisuales About-the-Product y About-the-Team.                                                                                                                 | Fortalecí mi capacidad de comunicación oral y coordinación, explicando avances técnicos de forma organizada y adaptando la información a las necesidades del equipo y de la presentación del proyecto.                                                                                                                                                                         |
-| Espinoza Flores, Aaron André   | AV2     | Comuniqué los avances y correcciones correspondientes a Emissions Management, incluyendo el desarrollo de servicios REST, la persistencia de datos, las validaciones de formularios y las mejoras de la interfaz Angular. También abordé las correcciones de los criterios de aceptación y la relación entre los requisitos y las funcionalidades implementadas.                                                                                                                                            | Mejoré mi capacidad para transmitir información técnica de manera clara, relacionando las necesidades de los usuarios con la implementación de los servicios y las mejoras de la aplicación.                                                                                                                                                                                   |
-| Lacuta Lima, Alex Rodrigo      | AV2     | Expliqué las mejoras realizadas en los artefactos de arquitectura y diseño del Capítulo IV, así como los avances del backend de Carbon Footprint Calculation. Participé en la coordinación de los componentes relacionados con factores de emisión, cálculos de huella de carbono y pruebas de los servicios desarrollados.                                                                                                                                                                                 | Fortalecí mi capacidad para comunicar decisiones de arquitectura e implementación, relacionando conceptos técnicos con los objetivos funcionales de EcoTrack.                                                                                                                                                                                                                  |
-| Payesa Torres, Harrison Hubert | AV2     | Comuniqué los avances del Bounded Context Analytics & Reports, explicando la implementación de servicios REST, la consulta de indicadores ambientales y la integración parcial con Angular. Asimismo, participé en la revisión de los diseños UX/UI y su relación con las User Stories, además de la documentación y organización de evidencias del AV2.                                                                                                                                                    | Mejoré mi capacidad para explicar soluciones técnicas y decisiones de diseño, manteniendo coherencia entre los requisitos, las interfaces y los servicios implementados.                                                                                                                                                                                                       |
+| Torres Diaz, Rolando Andre     | AV1     | Participé en las reuniones del equipo aportando ideas y explicando los avances de las partes que desarrollé en EcoTrack, principalmente relacionadas con las User Stories, Product Backlog e Impact Mapping. También preparé estos temas para poder explicarlos de manera clara durante la exposición del proyecto.                                                                                                                                                                                         | Durante el AV1 pude mejorar la forma en que explico mis ideas y los avances realizados, utilizando un lenguaje más claro y ordenado para que mis compañeros y el docente puedan comprender el trabajo desarrollado.                                                                                                                                                            |
 
 ---
 
@@ -328,22 +328,21 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 
 | Integrante                     | Entrega | Acciones realizadas                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   | Conclusiones                                                                                                                                                                                                                                                                                                                                                                                                                    |
 | ------------------------------ | ------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Rolando Andre Torres Diaz      | AV1     | Participé en la redacción y actualización de diferentes partes del Project Report de EcoTrack, principalmente en las User Stories, Epics, Product Backlog, Requirements Specification, bibliografía e Impact Mapping. También organicé la información en Markdown y registré los avances realizados mediante commits en GitHub.                                                                                                                                                                                                                                                       | Durante el AV1 pude mejorar mi forma de redactar y organizar la información del proyecto, procurando que las ideas sean claras, mantengan un orden adecuado y tengan relación con los demás artefactos desarrollados en EcoTrack.                                                                                                                                                                                               |
 | Lacuta Lima, Alex Rodrigo      | AV1     | Participé en la documentación del diseño técnico y arquitectura de EcoTrack, desarrollando las secciones correspondientes al Design-Level Event Storming, Software Architecture Context Diagram, Container Diagrams, Components Diagrams, Class Diagrams y Database Diagrams. También redacté las explicaciones necesarias para relacionar estos artefactos con los componentes y responsabilidades de la solución.                                                                                                                                                                   | Durante el AV1 fortalecí mi capacidad para comunicar por escrito decisiones técnicas y arquitectónicas, procurando que los diagramas y sus explicaciones mantengan consistencia entre sí y permitan comprender de manera progresiva la estructura propuesta para EcoTrack.                                                                                                                                                      |
 | Lacuta Lima, Alex Rodrigo      | TB1     | Completé y corregí el Design-Level Event Storming para los Bounded Contexts definidos en EcoTrack, y actualicé los Class Diagrams de Frontend y Backend junto con el Database Design del Capítulo IV. Durante el Sprint 2 implementé el aspecto Carbon Footprint Calculation y registré los avances mediante commits y Pull Requests en GitHub.                                                                                                                                                                                                                                       | Durante el TB1 fortalecí mi capacidad para documentar por escrito decisiones técnicas de manera consistente, manteniendo la coherencia entre los artefactos de arquitectura y la implementación realizada en la Frontend Web Application.                                                                                                                                                                                       |
+| Lacuta Lima, Alex Rodrigo      | AV2     | Realicé correcciones en los diagramas de Event Storming, arquitectura, clases y base de datos del Project Report. Desarrollé avances del backend de Carbon Footprint Calculation, incluyendo factores de emisión, operaciones de cálculo y consultas de resultados. También incorporé ajustes relacionados con las pruebas del módulo Angular y documenté mis contribuciones mediante commits y Pull Requests en GitHub.                                                                                                                                                              | Fortalecí mi capacidad para representar y documentar decisiones técnicas mediante diagramas, código y evidencias que explican la arquitectura de EcoTrack.                                                                                                                                                                                                                                                                      |
+| Lacuta Lima, Alex Rodrigo      | TF      | Corregí el Capítulo II (preguntas de entrevistas, traducciones y Big Picture Event Storming) y actualicé el Capítulo IV con diagramas generados a partir del código implementado: Event Storming, C4, componentes, clases y base de datos por bounded context, además de los wireframes, mock-ups, wireflows y user flows de mis módulos. En el Capítulo V documenté la configuración del entorno, las convenciones, el despliegue y las evidencias del Sprint 4. Implementé y documenté con OpenAPI los servicios y módulos Angular de Emissions Management, Carbon Footprint Calculation, Goals & Reduction Plans y Data Integration. | Aprendí a mantener la documentación alineada con el código, de modo que cada diagrama, flujo y evidencia del informe corresponda a una funcionalidad implementada y verificable. |
 | Espinoza Flores, Aaron André   | AV1     | Participé en la elaboración del Capítulo II del Project Report, documentando el análisis competitivo, las estrategias frente a competidores, el diseño y registro de entrevistas, el análisis de los resultados y los artefactos de Needfinding. Asimismo, desarrollé User Personas, User Task Matrix, User Journey Mapping, Empathy Mapping, Big Picture Event Storming y Ubiquitous Language.                                                                                                                                                                                       | Durante el AV1 mejoré mi capacidad para organizar y comunicar por escrito información obtenida de investigación y entrevistas, transformando los hallazgos de los usuarios en artefactos claros que permiten comprender mejor sus necesidades y relacionarlas con el desarrollo de EcoTrack.                                                                                                                                    |
 | Espinoza Flores, Aaron André   | TB1     | Corregí y actualicé artefactos del Capítulo II y del Capítulo III a partir del feedback del AV1, incluyendo los timings de las entrevistas, la trazabilidad de los User Personas, el Big Picture Event Storming y el Impact Mapping con objetivos SMART. Durante el Sprint 2 implementé el aspecto Emissions Management y registré los avances mediante commits y Pull Requests en GitHub.                                                                                                                                                                                            | Durante el TB1 mejoré mi capacidad para corregir y precisar documentación escrita, asegurando que los artefactos de investigación mantengan trazabilidad con los requisitos y funcionalidades desarrolladas en EcoTrack.                                                                                                                                                                                                        |
+| Espinoza Flores, Aaron André   | AV2     | Actualicé la documentación de requisitos y criterios de aceptación del Project Report, mejorando la terminología y las métricas relacionadas con las funcionalidades del producto. Desarrollé los servicios backend de Emissions Management, incluyendo controladores REST, persistencia JPA, manejo de errores y documentación técnica. En Angular implementé mejoras relacionadas con validaciones, búsqueda, filtros, sincronización y gestión de registros. Registré los cambios mediante commits y Pull Requests.                                                                | Mejoré mi capacidad para documentar requisitos y soluciones técnicas de manera precisa, manteniendo la trazabilidad entre las funcionalidades implementadas y las necesidades del producto.                                                                                                                                                                                                                                     |
 | Payesa Torres, Harrison Hubert | AV1     | Participé en la documentación del diseño de la Web Application de EcoTrack, desarrollando en Figma los Mock-ups, Wireframes, User Flow Diagrams y el prototipo de las principales funcionalidades. También contribuí a documentar estos avances en el Project Report y a mantener una organización consistente de las interfaces y sus respectivos flujos.                                                                                                                                                                                                                            | Durante el AV1 mejoré mi capacidad para comunicar por escrito las decisiones de diseño y funcionamiento de la aplicación, organizando la información de manera clara y coherente con los diferentes artefactos desarrollados para EcoTrack.                                                                                                                                                                                     |
 | Payesa Torres, Harrison Hubert | TB1     | Corregí y amplié las secciones 4.4 Web Applications UX/UI Design y 4.5 Web Applications Prototyping, incorporando los wireframes, wireflows, mock-ups y user flows faltantes según el feedback del AV1. Durante el Sprint 2 implementé el aspecto Analytics & Reports y registré los avances mediante commits y Pull Requests en GitHub.                                                                                                                                                                                                                                              | Durante el TB1 mejoré mi capacidad para documentar decisiones de diseño de manera completa y organizada, manteniendo la coherencia entre los artefactos UX/UI, las User Stories y la implementación de la Frontend Web Application.                                                                                                                                                                                             |
 | Payesa Torres, Harrison Hubert | AV2     | Corregí las secciones 4.4 Web Applications UX/UI Design y 4.5 Web Applications Prototyping, relacionando los wireframes y mock-ups con las User Stories. Durante el Sprint 3 implementé el primer avance del backend de Analytics & Reports con Spring Boot, documenté sus endpoints con OpenAPI, actualicé el README del contexto en el frontend y registré los avances mediante commits y Pull Requests en GitHub.                                                                                                                                                                  | Durante el AV2 mejoré mi capacidad para documentar por escrito decisiones técnicas, manteniendo la trazabilidad entre las User Stories, los diseños UX/UI, la documentación de los endpoints y su implementación.                                                                                                                                                                                                               |
+| Payesa Torres, Harrison Hubert | AV2     | Actualicé las secciones 4.4 Web Applications UX/UI Design y 4.5 Web Applications Prototyping, relacionando los diseños con las User Stories. Desarrollé los servicios backend de Analytics & Reports mediante Spring Boot, incorporando consultas de indicadores, generación de reportes, persistencia JPA y documentación OpenAPI. Implementé avances de integración con Angular, actualicé la documentación de su Bounded Context y consolidé las grabaciones de entrevistas en un video de Microsoft Stream.                                                                       | Mejoré mi capacidad para comunicar por escrito decisiones funcionales y técnicas, relacionando los artefactos UX/UI, los servicios backend y la documentación del proyecto.                                                                                                                                                                                                                                                     |
 | Tello Murga, Javier Oswaldo    | AV1     | Participé en la redacción, revisión e integración de diferentes secciones del Project Report, incluyendo Student Outcome, Capítulo I, Style Guidelines, Information Architecture y el Capítulo V. Asimismo, documenté el proceso de implementación del Sprint 1, las herramientas y convenciones de desarrollo, los commits realizados, las evidencias de ejecución, colaboración y despliegue del Landing Page. También realicé revisiones para mantener consistencia entre el alcance de EcoTrack, las User Stories, el diseño y la implementación.                                 | Durante el AV1 fortalecí mi capacidad para comunicar por escrito información funcional, técnica y de gestión de manera estructurada. La elaboración e integración de diferentes capítulos me permitió mejorar la coherencia entre los artefactos del proyecto y presentar evidencias claras sobre el proceso seguido por el equipo desde la definición del producto hasta la implementación y despliegue de su primera versión. |
 | Tello Murga, Javier Oswaldo    | TB1     | Corregí el Capítulo I, actualicé las User Stories y Epics, reconstruí y prioricé el Product Backlog, actualicé el enlace público de Trello y corregí las referencias del repositorio Frontend y los perfiles del equipo. También documenté el Sprint 2, incluyendo Sprint Planning, Aspect Leaders and Collaborators, Sprint Backlog y evidencias de deployment, y mantuve actualizado el Project Report correspondiente al TB1.                                                                                                                                                      | Durante el TB1 fortalecí mi capacidad para comunicar por escrito información funcional, técnica y de gestión, manteniendo la documentación del proyecto alineada con los cambios realizados en el Product Backlog, el alcance funcional y la implementación del Sprint 2.                                                                                                                                                       |
-| Integrante                     | Entrega | Acciones realizadas                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   | Conclusiones                                                                                                                                                                                                                                                                                                                                                                                                                    |
-| ---                            | ---     | ---                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   | ---                                                                                                                                                                                                                                                                                                                                                                                                                             |
 | Tello Murga, Javier Oswaldo    | AV2     | Realicé correcciones e integración del Project Report, documentando el Sprint 3, sus Work Items, evidencias de desarrollo, ejecución de servicios, documentación OpenAPI y despliegues. Implementé los servicios REST de Organization Management utilizando Spring Boot, CQRS y JPA, además de integrar parcialmente el frontend con dichos servicios. Actualicé la Landing Page incorporando los videos About-the-Product y About-the-Team y los botones de acceso a la Web Application. También organicé las tareas del Sprint 3 en Trello y documenté los avances mediante GitHub. | Fortalecí mi capacidad para elaborar documentación técnica, integrando evidencias de diferentes repositorios y manteniendo coherencia entre la implementación, los requisitos y los entregables.                                                                                                                                                                                                                                |
-| Espinoza Flores, Aaron André   | AV2     | Actualicé la documentación de requisitos y criterios de aceptación del Project Report, mejorando la terminología y las métricas relacionadas con las funcionalidades del producto. Desarrollé los servicios backend de Emissions Management, incluyendo controladores REST, persistencia JPA, manejo de errores y documentación técnica. En Angular implementé mejoras relacionadas con validaciones, búsqueda, filtros, sincronización y gestión de registros. Registré los cambios mediante commits y Pull Requests.                                                                | Mejoré mi capacidad para documentar requisitos y soluciones técnicas de manera precisa, manteniendo la trazabilidad entre las funcionalidades implementadas y las necesidades del producto.                                                                                                                                                                                                                                     |
-| Lacuta Lima, Alex Rodrigo      | AV2     | Realicé correcciones en los diagramas de Event Storming, arquitectura, clases y base de datos del Project Report. Desarrollé avances del backend de Carbon Footprint Calculation, incluyendo factores de emisión, operaciones de cálculo y consultas de resultados. También incorporé ajustes relacionados con las pruebas del módulo Angular y documenté mis contribuciones mediante commits y Pull Requests en GitHub.                                                                                                                                                              | Fortalecí mi capacidad para representar y documentar decisiones técnicas mediante diagramas, código y evidencias que explican la arquitectura de EcoTrack.                                                                                                                                                                                                                                                                      |
-| Payesa Torres, Harrison Hubert | AV2     | Actualicé las secciones 4.4 Web Applications UX/UI Design y 4.5 Web Applications Prototyping, relacionando los diseños con las User Stories. Desarrollé los servicios backend de Analytics & Reports mediante Spring Boot, incorporando consultas de indicadores, generación de reportes, persistencia JPA y documentación OpenAPI. Implementé avances de integración con Angular, actualicé la documentación de su Bounded Context y consolidé las grabaciones de entrevistas en un video de Microsoft Stream.                                                                       | Mejoré mi capacidad para comunicar por escrito decisiones funcionales y técnicas, relacionando los artefactos UX/UI, los servicios backend y la documentación del proyecto.                                                                                                                                                                                                                                                     |
+| Torres Diaz, Rolando Andre     | AV1     | Participé en la redacción y actualización de diferentes partes del Project Report de EcoTrack, principalmente en las User Stories, Epics, Product Backlog, Requirements Specification, bibliografía e Impact Mapping. También organicé la información en Markdown y registré los avances realizados mediante commits en GitHub.                                                                                                                                                                                                                                                       | Durante el AV1 pude mejorar mi forma de redactar y organizar la información del proyecto, procurando que las ideas sean claras, mantengan un orden adecuado y tengan relación con los demás artefactos desarrollados en EcoTrack.                                                                                                                                                                                               |
 
 ---
 
@@ -1547,7 +1546,7 @@ Los componentes web de EcoTrack se adaptan a diferentes resoluciones de pantalla
 
 En Desktop se aprovecha una distribución más amplia en columnas; en Tablet se reduce el número de columnas manteniendo separación y jerarquía; y en Mobile los componentes se organizan principalmente en una sola columna, priorizando la interacción táctil y la claridad del contenido.
 
-## ![EcoTrack Responsive Behavior](./assets/chapter-04/style-guidelines/web/responsive-behavior.png)
+![EcoTrack Responsive Behavior](./assets/chapter-04/style-guidelines/web/responsive-behavior.png)
 
 ## 4.2. Information Architecture
 
@@ -1580,7 +1579,7 @@ La estructura general planteada para el Landing Page sigue el siguiente orden:
 
 La sección Plans permitirá presentar las alternativas de suscripción de EcoTrack de acuerdo con el modelo SaaS planteado para la solución. En esta etapa todavía no se especifican nombres, precios o características particulares de los planes, debido a que estos deberán definirse posteriormente como parte del modelo de negocio.
 
-En la Web Application se mantendrá una estructura jerárquica basada en los principales módulos funcionales de EcoTrack, como Dashboard, Emissions, Goals y Reports. Cuando corresponda, los registros podrán organizarse cronológicamente para facilitar la consulta de información asociada a distintos periodos.
+En la Web Application se mantiene una estructura jerárquica basada en sus módulos funcionales: Dashboard, Organization, Emissions, Carbon Footprint, Goals, Data Integration y Reports. Dentro de cada módulo, los registros se organizan por periodo (AAAA-MM) para facilitar la consulta de información de distintos periodos.
 
 ![EcoTrack Organization System](./assets/chapter-04/information-architecture/organization-system.png)
 
@@ -1590,9 +1589,9 @@ El Labeling System de EcoTrack busca representar la información y las acciones 
 
 En la Landing Page se utilizarán etiquetas reconocibles para identificar las principales secciones de contenido. Entre ellas se consideran Home, Features, How It Works, Emission Scopes, Standards, Plans y Contact. Asimismo, las llamadas a la acción utilizarán etiquetas como Get Started y Learn More, permitiendo que el visitante identifique rápidamente la acción esperada.
 
-En la Web Application se utilizarán etiquetas asociadas directamente con los principales módulos funcionales de EcoTrack, como Dashboard, Emissions, Goals, Reports, Organization y Profile. Dentro del módulo Emissions se mantendrán las etiquetas Scope 1, Scope 2 y Scope 3 para representar la clasificación de emisiones considerada por la plataforma.
+En la Web Application se utilizan etiquetas asociadas directamente con sus módulos funcionales: Dashboard, Organization, Emissions, Carbon Footprint, Goals, Data Integration y Reports. En Emissions y Carbon Footprint se mantienen las etiquetas Scope 1, Scope 2 y Scope 3 para representar la clasificación de emisiones. Todas las etiquetas están disponibles en inglés (idioma por defecto) y en español.
 
-Las acciones dentro de la interfaz utilizarán labels cortos y consistentes, por ejemplo Add Emission, View Details, Generate Report, Create Goal, Edit, Delete, Save y Cancel. De esta manera, una misma acción conservará la misma denominación en diferentes partes del producto.
+Las acciones dentro de la interfaz utilizan labels cortos y consistentes, por ejemplo Add emission, View details, Calculate footprint, Create goal, Add plan, Create API key, Generate report, Edit, Delete, Save y Cancel. De esta manera, una misma acción conservará la misma denominación en diferentes partes del producto.
 
 La selección de estas etiquetas busca mantener simplicidad, facilitar el reconocimiento de la información y mantener una terminología coherente entre el Landing Page y la Web Application.
 
@@ -1600,9 +1599,9 @@ La selección de estas etiquetas busca mantener simplicidad, facilitar el recono
 | ------------------- | ------------------------------------------------------------------------------------ |
 | Landing Page        | Home, Features, How It Works, Emission Scopes, Standards, Plans, Contact             |
 | Call To Action      | Get Started, Learn More                                                              |
-| Web Application     | Dashboard, Emissions, Goals, Reports, Organization, Profile                          |
+| Web Application     | Dashboard, Organization, Emissions, Carbon Footprint, Goals, Data Integration, Reports |
 | Emission Categories | Scope 1, Scope 2, Scope 3                                                            |
-| Actions             | Add Emission, View Details, Generate Report, Create Goal, Edit, Delete, Save, Cancel |
+| Actions             | Add emission, View details, Calculate footprint, Create goal, Add plan, Create API key, Generate report, Edit, Delete, Save, Cancel |
 
 ### 4.2.3. SEO Tags and Meta Tags
 
@@ -4098,9 +4097,9 @@ El proceso de despliegue de la versión final es:
 
 ## 5.2. Landing Page, Services & Applications Implementation
 
-# 5.2.1. Sprint 1
+### 5.2.1. Sprint 1
 
-### 5.2.1.1. Sprint Planning 1
+#### 5.2.1.1. Sprint Planning 1
 
 El Sprint Planning 1 se realizó al inicio de la segunda semana del proyecto con la participación de todos los integrantes de Horizon. La reunión se llevó a cabo de manera presencial en el salón de clases después de finalizar la sesión del curso.
 
@@ -4119,7 +4118,7 @@ La coordinación iniciada durante la reunión presencial continuó el mismo día
 | **Sprint 0 Review Summary**        | No aplica. Sprint 1 corresponde a la primera iteración de desarrollo del proyecto.                                                               |
 | **Sprint 0 Retrospective Summary** | No aplica. Al tratarse del primer Sprint, no existe una iteración anterior sobre la cual realizar una retrospectiva.                             |
 
-#### Sprint Goal & User Stories
+##### Sprint Goal & User Stories
 
 El objetivo del Sprint 1 se orienta a proporcionar a los potenciales clientes de EcoTrack un primer punto de contacto digital que permita comprender la propuesta de valor de la solución y acceder a información relevante sobre el producto.
 
@@ -4149,7 +4148,7 @@ Las User Stories consideradas para el alcance de Sprint 1 corresponden a las his
 
 El alcance seleccionado mantiene coherencia con la prioridad definida en el Product Backlog, donde las primeras User Stories están orientadas al Landing Page. De esta manera, el Sprint permite disponer de una primera versión visible y desplegada de EcoTrack que servirá como base para las siguientes iteraciones del producto.
 
-### 5.2.1.2. Aspect Leaders and Collaborators
+#### 5.2.1.2. Aspect Leaders and Collaborators
 
 Durante Sprint 1, el equipo Horizon organizó el trabajo mediante una Leadership-and-Collaboration Matrix (LACX). Esta matriz permite identificar qué integrante asumió el liderazgo de cada aspecto considerado dentro del alcance del Sprint y qué miembros participaron como colaboradores.
 
@@ -4182,7 +4181,7 @@ La distribución presentada refleja la dinámica utilizada durante Sprint 1. Aun
 
 La coordinación del equipo se realizó mediante reuniones presenciales antes y después de las sesiones del curso, así como mediante Discord y WhatsApp. Esta colaboración permitió revisar avances de manera progresiva y mantener alineados tanto los contenidos del Project Report como la implementación del producto.
 
-### 5.2.1.3. Sprint Backlog 1
+#### 5.2.1.3. Sprint Backlog 1
 
 El Sprint Backlog 1 reúne las User Stories seleccionadas para alcanzar el objetivo de la primera iteración de EcoTrack. El trabajo se concentró en implementar y publicar la primera versión del Landing Page, permitiendo presentar la propuesta de valor del producto, sus beneficios, funcionalidades principales, planes disponibles y canales de contacto.
 
@@ -4214,7 +4213,7 @@ Las User Stories fueron descompuestas en Work Items considerando las actividades
 
 Al cierre del Sprint 1, las User Stories seleccionadas fueron completadas y la primera versión estable del Landing Page quedó publicada mediante GitHub Pages. Las actividades transversales de responsividad, internacionalización, accesibilidad, revisión y despliegue permitieron complementar las funcionalidades asociadas directamente con cada historia.
 
-### 5.2.1.4. Development Evidence for Sprint Review
+#### 5.2.1.4. Development Evidence for Sprint Review
 
 Durante Sprint 1, el equipo Horizon implementó progresivamente la primera versión del Landing Page de EcoTrack. El desarrollo fue organizado mediante feature branches que posteriormente fueron integradas a `develop` a través de merges y Pull Requests.
 
@@ -4273,7 +4272,7 @@ Entre las contribuciones realizadas durante Sprint 1 se identifican:
 
 Finalmente, los cambios de las diferentes feature branches fueron integrados en `develop` y posteriormente consolidados en `main` mediante el Pull Request #7. Este proceso produjo la versión estable utilizada para el despliegue del Landing Page y para la release `v1.0.0`.
 
-### 5.2.1.5. Execution Evidence for Sprint Review
+#### 5.2.1.5. Execution Evidence for Sprint Review
 
 Durante Sprint 1, Horizon completó la primera versión funcional del Landing Page de EcoTrack. La implementación permite presentar públicamente la propuesta de valor del producto, sus segmentos objetivo, principales capacidades, proceso de funcionamiento, información sobre emisiones, planes disponibles y canales de contacto.
 
@@ -4286,43 +4285,43 @@ https://horizon-opensource.github.io/landing-page/
 
 A continuación, se presentan las principales vistas implementadas durante el Sprint.
 
-#### Landing Page Hero
+##### Landing Page Hero
 
 La vista inicial presenta la identidad de EcoTrack y comunica su propuesta principal de valor relacionada con la centralización, medición y gestión de la huella de carbono organizacional.
 
 ![EcoTrack Landing Page Hero](assets/chapter-05/sprint-01-hero.png)
 
-#### Target Customer Segments
+##### Target Customer Segments
 
 La sección de segmentos objetivo presenta los principales grupos de organizaciones para los cuales EcoTrack ha sido diseñado: empresas exportadoras y corporaciones o medianas empresas industriales.
 
 ![EcoTrack Target Customer Segments](assets/chapter-05/sprint-01-target-segments.png)
 
-#### Core Capabilities
+##### Core Capabilities
 
 La sección de capacidades principales comunica las funcionalidades centrales consideradas dentro de EcoTrack, incluyendo gestión organizacional, gestión de emisiones, cálculo de huella de carbono, metas y planes de reducción, y analítica y reportes.
 
 ![EcoTrack Core Capabilities](assets/chapter-05/sprint-01-features.png)
 
-#### How EcoTrack Works
+##### How EcoTrack Works
 
 La sección How It Works resume el flujo general que sigue una organización al utilizar EcoTrack, desde el registro de emisiones hasta la generación de información útil para el seguimiento y reporte ambiental.
 
 ![EcoTrack How It Works](assets/chapter-05/sprint-01-how-it-works.png)
 
-#### Subscription Plans
+##### Subscription Plans
 
 La Landing Page presenta los planes comerciales disponibles para EcoTrack, permitiendo que los potenciales clientes comparen las alternativas definidas para diferentes niveles de necesidad y tamaño organizacional.
 
 ![EcoTrack Subscription Plans](assets/chapter-05/sprint-01-plans-contact.png)
 
-#### Contact Section
+##### Contact Section
 
 La sección de contacto permite que los potenciales clientes identifiquen los canales disponibles para solicitar información adicional sobre EcoTrack y establecer comunicación con el equipo Horizon.
 
 ![EcoTrack Contact Section](assets/chapter-05/sprint-01-contact.png)
 
-#### Sprint 1 Execution Video
+##### Sprint 1 Execution Video
 
 Como evidencia complementaria de ejecución, el equipo realizó una demostración de la versión desplegada del Landing Page. El video presenta la navegación entre las principales secciones, el comportamiento responsive, el cambio de idioma y las funcionalidades implementadas durante Sprint 1.
 
@@ -4331,7 +4330,7 @@ https://youtu.be/u3VgMwPC1w8
 
 La evidencia presentada permite comprobar el cumplimiento del Sprint Goal, ya que los visitantes pueden acceder públicamente al Landing Page, navegar por sus principales secciones e identificar la propuesta de valor, capacidades, planes y mecanismos de contacto de EcoTrack.
 
-### 5.2.1.6. Services Documentation Evidence for Sprint Review
+#### 5.2.1.6. Services Documentation Evidence for Sprint Review
 
 Durante Sprint 1, el alcance de implementación del equipo Horizon estuvo enfocado en el desarrollo y despliegue de la primera versión del Landing Page de EcoTrack.
 
@@ -4361,7 +4360,7 @@ Para Sprint 1, el estado de documentación de servicios es el siguiente:
 
 La ausencia de endpoints documentados en esta iteración responde al alcance planificado del Sprint y no representa una funcionalidad pendiente dentro de los objetivos definidos para Sprint 1. La implementación y documentación de Web Services será incorporada progresivamente cuando estos productos formen parte del alcance de los siguientes Sprints.
 
-### 5.2.1.7. Software Deployment Evidence for Sprint Review
+#### 5.2.1.7. Software Deployment Evidence for Sprint Review
 
 Durante Sprint 1, Horizon realizó el despliegue de la primera versión estable del Landing Page de EcoTrack. El objetivo del proceso fue disponer de una versión pública y accesible del producto que permitiera validar el resultado de la implementación realizada durante la iteración.
 
@@ -4387,7 +4386,7 @@ La información principal del despliegue es la siguiente:
 | Public URL               | https://horizon-opensource.github.io/landing-page/  |
 | Status                   | Deployed                                            |
 
-#### GitHub Pages Configuration
+##### GitHub Pages Configuration
 
 Para realizar la publicación, se configuró GitHub Pages desde la sección de configuración del repositorio del Landing Page. La rama `main` fue utilizada como fuente para publicar la versión estable del producto.
 
@@ -4406,7 +4405,7 @@ El proceso aplicado durante Sprint 1 fue el siguiente:
 7. Se comprobó la navegación y visualización de las principales secciones de EcoTrack desde la versión desplegada.
 8. La versión estable fue identificada mediante la release `v1.0.0`.
 
-#### Deployed Landing Page
+##### Deployed Landing Page
 
 Como resultado del proceso de deployment, la Landing Page quedó disponible públicamente mediante la siguiente dirección:
 
@@ -4421,7 +4420,7 @@ El despliegue permitió cumplir con uno de los principales resultados esperados 
 
 La publicación realizada durante Sprint 1 servirá como base para las siguientes iteraciones, en las que el Landing Page podrá continuar evolucionando junto con la futura Frontend Web Application y los RESTful Web Services.
 
-### 5.2.1.8. Team Collaboration Insights during Sprint
+#### 5.2.1.8. Team Collaboration Insights during Sprint
 
 Durante Sprint 1, los integrantes de Horizon colaboraron en la implementación de la primera versión del Landing Page de EcoTrack utilizando Git y GitHub como principales herramientas para la gestión e integración del código fuente.
 
@@ -4439,7 +4438,7 @@ Las principales contribuciones realizadas por los integrantes durante Sprint 1 f
 | Tello Murga, Javier Oswaldo    | `JavierTello20` | Liderazgo e integración general del desarrollo. Implementación de estructura inicial, navegación, Hero, problema y beneficios, segmentos objetivo, capacidades principales, emission scopes, How It Works, responsividad, animaciones, refinamiento de contenido, integración y despliegue. |
 | Torres Diaz, Rolando Andre     | `ROLO194`       | Implementación de los planes de suscripción y mejoras responsive relacionadas con la sección de pricing.                                                                                                                                                                                    |
 
-#### GitHub Collaboration Evidence
+##### GitHub Collaboration Evidence
 
 La siguiente evidencia muestra la participación de los integrantes de Horizon en el repositorio del Landing Page durante Sprint 1:
 
@@ -4469,7 +4468,7 @@ feature/i18n-accessibility
 
 ---
 
-# 5.2.2. Sprint 2
+### 5.2.2. Sprint 2
 
 Durante Sprint 2, Horizon orientó el trabajo hacia la evolución de EcoTrack desde la primera versión pública del Landing Page hacia una primera versión funcional de la Frontend Web Application.
 
@@ -4481,7 +4480,7 @@ La implementación de la Frontend Web Application se realiza utilizando Angular,
 
 ---
 
-## 5.2.2.1. Sprint Planning 2
+#### 5.2.2.1. Sprint Planning 2
 
 El Sprint Planning 2 se realizó luego de la finalización de la primera iteración del proyecto. Durante la reunión, los integrantes participantes revisaron los resultados obtenidos en Sprint 1 y definieron el alcance de desarrollo correspondiente a Sprint 2.
 
@@ -4502,7 +4501,7 @@ La planificación también considera actividades de integración entre los compo
 | **Sprint 1 Review Summary**        | Durante Sprint 1 se implementó y desplegó la primera versión estable del Landing Page de EcoTrack. Esta versión permitió presentar públicamente la propuesta de valor del producto, sus segmentos objetivo, principales capacidades, planes y mecanismos de contacto. También se establecieron los repositorios, GitFlow Workflow y prácticas iniciales de colaboración utilizadas por Horizon. |
 | **Sprint 1 Retrospective Summary** | Luego de Sprint 1 se identificó la necesidad de mantener una mayor trazabilidad entre Product Backlog, Sprint Backlog, UX/UI e implementación. Asimismo, se decidió distribuir Sprint 2 por áreas funcionales para facilitar el desarrollo paralelo de la Frontend Web Application y posteriormente realizar una integración conjunta de los avances.                                           |
 
-### Sprint Goal & User Stories
+##### Sprint Goal & User Stories
 
 El objetivo de Sprint 2 se orienta a implementar y desplegar la primera versión funcional de la Frontend Web Application de EcoTrack, complementada con una nueva versión del Landing Page.
 
@@ -4561,7 +4560,7 @@ El alcance seleccionado permite avanzar sobre los principales procesos operativo
 
 ---
 
-## 5.2.2.2. Aspect Leaders and Collaborators
+#### 5.2.2.2. Aspect Leaders and Collaborators
 
 Durante Sprint 2, Horizon organizó el trabajo mediante una Leadership-and-Collaboration Matrix (LACX). Esta matriz permite establecer el liderazgo principal de cada aspecto funcional considerado dentro del alcance de la iteración y la participación de los demás integrantes como colaboradores.
 
@@ -4595,7 +4594,7 @@ La coordinación del Sprint se realiza principalmente mediante Discord, WhatsApp
 
 ---
 
-## 5.2.2.3. Sprint Backlog 2
+#### 5.2.2.3. Sprint Backlog 2
 
 El Sprint Backlog 2 reúne las User Stories y Work Items seleccionados para alcanzar el objetivo de la segunda iteración de EcoTrack.
 
@@ -4672,7 +4671,7 @@ Las User Stories fueron descompuestas en Work Items de acuerdo con las principal
 | Sprint 2 | —        | Tarea transversal del Sprint                 | T-40    | Integrar los módulos del frontend                  | Integrar rutas y navegación de los cuatro bounded contexts.                                                                                               |                  3 | JavierTello20 | Done        |
 | Sprint 2 | —        | Tarea transversal del Sprint                 | T-71    | Desplegar la aplicación frontend en Azure          | Desplegar y verificar la primera versión del frontend en Azure App Service; implementación registrada el 05/10/2026.                                      |                  3 | JavierTello20 | Done        |
 
-### Evidencia de organización y seguimiento en Trello
+##### Evidencia de organización y seguimiento en Trello
 
 El equipo Horizon utilizó Trello para organizar y dar seguimiento a las User Stories seleccionadas para Sprint 2, distribuyendo las actividades según los Bounded Contexts y responsabilidades asignadas.
 
@@ -4684,7 +4683,7 @@ Esta actualización constituye una reconstrucción documental basada en las func
 
 _Figura: Organización del Sprint 2 en Trello, con User Stories distribuidas según su estado documentado al cierre de TB1._
 
-### Desglose de tareas por User Story
+##### Desglose de tareas por User Story
 
 Para mejorar la trazabilidad del trabajo, las User Stories fueron organizadas en tareas específicas de implementación, integración y verificación, procurando que ninguna tarea supere las ocho horas estimadas.
 
@@ -4698,7 +4697,7 @@ _Figura: Ejemplo de desglose de la User Story US-06, correspondiente al registro
 
 ---
 
-## 5.2.2.4. Development Evidence for Sprint Review
+#### 5.2.2.4. Development Evidence for Sprint Review
 
 Durante Sprint 2, Horizon trabaja en la implementación de una nueva versión del Landing Page y la primera versión de la Frontend Web Application de EcoTrack.
 
@@ -4770,7 +4769,7 @@ Estas evidencias permiten identificar tanto las contribuciones individuales como
 
 **Repositorio:** [EcoTrack Frontend Web Application](https://github.com/Horizon-OpenSource/frontend-web-application)
 
-#### Actualización correctiva del Landing Page — v1.1.0
+##### Actualización correctiva del Landing Page — v1.1.0
 
 Como parte de la atención a las observaciones recibidas en TB1, se desarrollaron posteriormente mejoras correctivas sobre el Landing Page de EcoTrack, correspondientes a la versión v1.1.0.
 
@@ -4798,13 +4797,13 @@ _Figura: Commits y confirmación de integración de la Pull Request #8 en la ram
 
 ---
 
-## 5.2.2.5. Execution Evidence for Sprint Review
+#### 5.2.2.5. Execution Evidence for Sprint Review
 
 La evidencia de ejecución de Sprint 2 se organiza considerando los dos productos que forman parte del alcance de TB1: la nueva versión del Landing Page y la primera versión de la Frontend Web Application de EcoTrack.
 
 Las principales vistas implementadas deberán evidenciar los cuatro aspectos funcionales desarrollados durante la iteración y los principales flujos de navegación disponibles.
 
-### Landing Page V2 — v1.1.0
+##### Landing Page V2 — v1.1.0
 
 Como parte de la atención a las observaciones de TB1, se realizó posteriormente una actualización correctiva del Landing Page de EcoTrack, correspondiente a la versión v1.1.0.
 
@@ -4831,31 +4830,31 @@ Asimismo, se revisó la internacionalización de las etiquetas accesibles del me
 
 _Figura: Verificación del menú de navegación responsive de EcoTrack en vista móvil._
 
-### Organization Management
+##### Organization Management
 
 Organization Management comprende las vistas relacionadas con el registro de la organización, consulta y actualización de su información, gestión de sedes y unidades de negocio.
 
 ![Sprint 2 Organization Management](assets/chapter-05/sprint-02-organization-management.png)
 
-### Emissions Management
+##### Emissions Management
 
 Emissions Management comprende los flujos relacionados con el registro, clasificación, consulta, modificación, búsqueda y filtrado de información de emisiones y datos de actividad.
 
 ![Sprint 2 Emissions Management](assets/chapter-05/sprint-02-emissions-management.png)
 
-### Carbon Footprint Calculation
+##### Carbon Footprint Calculation
 
 Carbon Footprint Calculation comprende los flujos relacionados con la selección de factores de emisión, cálculo de huella de carbono y consulta de los resultados obtenidos por alcance y periodo.
 
 ![Sprint 2 Carbon Footprint Calculation](assets/chapter-05/sprint-02-carbon-footprint.png)
 
-### Analytics & Reports
+##### Analytics & Reports
 
 Analytics & Reports comprende la visualización de indicadores ambientales, emisiones por alcance, comparaciones entre periodos, resumen ambiental y generación y consulta de reportes.
 
 ![Sprint 2 Analytics and Reports](assets/chapter-05/sprint-02-analytics-reports.png)
 
-### Sprint 2 Product Navigation Video
+##### Sprint 2 Product Navigation Video
 
 Con el propósito de evidenciar el funcionamiento de la primera versión de EcoTrack, se elaboró un video de navegación que presenta los principales flujos de la Frontend Web Application desarrollada durante Sprint 2.
 
@@ -4878,7 +4877,7 @@ _Figura: Evidencia del video de navegación de la Frontend Web Application de Ec
 
 ---
 
-## 5.2.2.6. Services Documentation Evidence for Sprint Review
+#### 5.2.2.6. Services Documentation Evidence for Sprint Review
 
 Durante Sprint 2, el alcance de implementación de Horizon se concentra en la evolución del Landing Page y en el desarrollo de la primera versión de la Frontend Web Application.
 
@@ -4903,11 +4902,11 @@ Las definiciones del dominio, User Stories, arquitectura y flujos funcionales es
 
 ---
 
-## 5.2.2.7. Software Deployment Evidence for Sprint Review
+#### 5.2.2.7. Software Deployment Evidence for Sprint Review
 
 Durante Sprint 2, Horizon considera el despliegue de una nueva versión del EcoTrack Landing Page y de la primera versión de la Frontend Web Application.
 
-### Landing Page V2 Deployment
+##### Landing Page V2 Deployment
 
 La actualización del Landing Page correspondiente a la versión objetivo v1.1.0 se realizó posteriormente a la entrega original de TB1, como parte de las acciones correctivas implementadas por el equipo Horizon.
 
@@ -4917,7 +4916,7 @@ Las evidencias de GitHub Actions, la configuración de GitHub Pages y los datos 
 
 **URL pública:** [EcoTrack Landing Page](https://horizon-opensource.github.io/landing-page/)
 
-### Frontend Web Application Deployment
+##### Frontend Web Application Deployment
 
 Durante Sprint 2, el equipo Horizon desarrolló y publicó la primera versión de la Frontend Web Application de EcoTrack, implementada con Angular e integrada con una Mock REST API.
 
@@ -4962,7 +4961,7 @@ https://frontend-web-application-hsguchejhuepgybe.northcentralus-01.azurewebsite
 
 https://github.com/Horizon-OpenSource/frontend-web-application
 
-#### Despliegue correctivo del Landing Page — v1.1.0
+##### Despliegue correctivo del Landing Page — v1.1.0
 
 Como parte de la atención a las observaciones recibidas en TB1, se realizó posteriormente el despliegue de una actualización correctiva del Landing Page de EcoTrack.
 
@@ -5004,7 +5003,7 @@ _Figura: Configuración de GitHub Pages para la publicación del Landing Page de
 
 ---
 
-## 5.2.2.8. Team Collaboration Insights during Sprint
+#### 5.2.2.8. Team Collaboration Insights during Sprint
 
 Durante Sprint 2, los integrantes participantes organizaron el trabajo de implementación utilizando Trello, GitHub y GitFlow.
 
@@ -5019,7 +5018,7 @@ Las principales responsabilidades consideradas durante Sprint 2 son las siguient
 | Payesa Torres, Harrison Hubert | `Harrison1024`  | Liderazgo e implementación del aspecto Analytics & Reports, incluyendo indicadores ambientales, visualización por alcance, comparación de periodos y funcionalidades relacionadas con reportes. |
 | Tello Murga, Javier Oswaldo    | `JavierTello20` | Liderazgo e implementación de Organization Management, evolución del Landing Page, integración general de la Frontend Web Application, documentación del Sprint y preparación de deployment.    |
 
-### Landing Page Collaboration Evidence
+##### Landing Page Collaboration Evidence
 
 La evidencia de desarrollo y colaboración correspondiente a la actualización correctiva del Landing Page v1.1.0 se encuentra documentada en la sección `5.2.2.4 Development Evidence for Sprint Review`.
 
@@ -5027,7 +5026,7 @@ En dicha sección se presentan los commits realizados, la Pull Request #8 y su i
 
 La descripción de las responsabilidades y actividades realizadas durante esta actualización se detalla posteriormente en el apartado **Colaboración en la actualización correctiva del Landing Page — v1.1.0**.
 
-### Frontend Web Application Collaboration Evidence
+##### Frontend Web Application Collaboration Evidence
 
 Durante Sprint 2, el equipo Horizon organizó el desarrollo de la Frontend Web Application de EcoTrack mediante la distribución de responsabilidades por Bounded Context. Cada integrante asumió la implementación de un módulo funcional, utilizando Angular y los servicios proporcionados por la Mock REST API.
 
@@ -5060,7 +5059,7 @@ Estas evidencias permiten verificar la participación individual en el desarroll
 
 **Repositorio:** [EcoTrack Frontend Web Application](https://github.com/Horizon-OpenSource/frontend-web-application)
 
-#### Colaboración en la actualización correctiva del Landing Page — v1.1.0
+##### Colaboración en la actualización correctiva del Landing Page — v1.1.0
 
 Durante la revisión posterior a TB1, se identificó que la primera versión del Landing Page de EcoTrack ya contaba con una estructura funcional y las principales secciones necesarias para comunicar la propuesta de valor del producto.
 
@@ -5090,9 +5089,9 @@ Las evidencias visuales de los commits y de la Pull Request se encuentran docume
 
 ---
 
-# 5.2.3. Sprint 3
+### 5.2.3. Sprint 3
 
-## 5.2.3.1. Sprint Planning 3
+#### 5.2.3.1. Sprint Planning 3
 
 El Sprint Planning 3 se realizó el 19 de octubre de 2026, a las 11:00 p. m., mediante Discord, con la participación de los cuatro integrantes del equipo Horizon.
 
@@ -5113,7 +5112,7 @@ Asimismo, se consideraron actividades complementarias relacionadas con la evoluc
 | **Sprint 2 Review Summary**        | Durante Sprint 2 se desarrolló la primera versión de la Frontend Web Application de EcoTrack utilizando Angular y una Mock REST API. El equipo implementó funcionalidades correspondientes a los cuatro Bounded Contexts, realizó actividades de integración y desplegó una primera versión de la aplicación en Microsoft Azure. A partir de la revisión posterior de las evidencias, se identificaron funcionalidades de Carbon Footprint Calculation que requerían trabajo adicional para completar su integración. |
 | **Sprint 2 Retrospective Summary** | La revisión del trabajo realizado en Sprint 2 permitió identificar oportunidades para mejorar las pruebas de integración, fortalecer la coordinación entre los componentes desarrollados de manera independiente y reemplazar progresivamente los datos simulados por servicios reales. También se consideró necesario mejorar la documentación técnica y mantener una mayor trazabilidad de las tareas y los cambios implementados.                                                                                  |
 
-### Sprint Goal & User Stories
+##### Sprint Goal & User Stories
 
 El objetivo de Sprint 3 se centra en evolucionar EcoTrack hacia una aplicación que disponga de servicios backend propios, manteniendo la continuidad funcional de los cuatro Bounded Contexts desarrollados en el Sprint anterior.
 
@@ -5125,7 +5124,7 @@ El objetivo de Sprint 3 se centra en evolucionar EcoTrack hacia una aplicación 
 >
 > **Confirmaremos el cumplimiento del objetivo cuando** los servicios correspondientes a los cuatro Bounded Contexts estén implementados, se encuentren disponibles en el entorno desplegado y puedan someterse a pruebas funcionales, mientras la aplicación Angular avance en su integración con dichos servicios.
 
-### Distribución del trabajo planificado
+##### Distribución del trabajo planificado
 
 Para Sprint 3, el equipo mantuvo la asignación de responsabilidades por Bounded Context, considerando tanto la implementación de los Web Services como las mejoras de la Frontend Web Application.
 
@@ -5140,7 +5139,7 @@ Adicionalmente, se contempló la actualización del Landing Page, la publicació
 
 La descomposición de estas actividades en Work Items, sus estimaciones y su relación con las User Stories se desarrolla en el Sprint Backlog 3.
 
-## 5.2.3.2. Aspect Leaders and Collaborators
+#### 5.2.3.2. Aspect Leaders and Collaborators
 
 Durante Sprint 3, el equipo Horizon mantuvo la distribución de responsabilidades establecida durante el Sprint anterior, utilizando una Leadership-and-Collaboration Matrix (LACX) para identificar al líder de cada Bounded Context y la participación colaborativa de los demás integrantes.
 
@@ -5176,7 +5175,7 @@ Adicionalmente, durante Sprint 3 se trabajó en la evolución del Landing Page, 
 
 La coordinación del equipo se realizó principalmente mediante Discord, GitHub y otros canales de comunicación utilizados por Horizon.
 
-## 5.2.3.3. Sprint Backlog 3
+#### 5.2.3.3. Sprint Backlog 3
 
 El Sprint Backlog 3 comprende las actividades de desarrollo realizadas por el equipo Horizon para evolucionar EcoTrack hacia una solución que incorpore servicios backend propios, manteniendo las funcionalidades de la Frontend Web Application.
 
@@ -5190,7 +5189,7 @@ El seguimiento de estas actividades se consolidará posteriormente en el tablero
 
 **Sprint Board:** https://trello.com/b/Hp12BlSW/horizon-ecotrack
 
-### Sprint 3 Work Items
+##### Sprint 3 Work Items
 
 A partir de la revisión de los repositorios `backend-web-services` y `frontend-web-application`, se identificaron las siguientes actividades correspondientes a Sprint 3.
 
@@ -5251,9 +5250,9 @@ El despliegue de la nueva versión frontend y la integración completa entre los
 
 El tablero Trello será actualizado posteriormente para reflejar esta reconstrucción documental, sin atribuirle un historial de movimientos que no fue registrado durante el Sprint.
 
-## 5.2.3.4. Development Evidence for Sprint Review
+#### 5.2.3.4. Development Evidence for Sprint Review
 
-### Backend Web Services Development Evidence
+##### Backend Web Services Development Evidence
 
 Durante Sprint 3, los integrantes de Horizon implementaron los servicios backend correspondientes a los cuatro Bounded Contexts de EcoTrack, utilizando Java, Spring Boot y Spring Data JPA.
 
@@ -5278,7 +5277,7 @@ Los commits registrados entre el 11 y el 13 de noviembre de 2026 evidencian la i
 
 ![Backend Commits 3](assets/chapter-05/sprint-03-backend-commits-03.png)
 
-### Frontend Web Application Development Evidence
+##### Frontend Web Application Development Evidence
 
 Durante Sprint 3, el equipo Horizon realizó mejoras en los módulos Angular de EcoTrack, incorporando validaciones, correcciones funcionales, pruebas automatizadas y avances en la integración con los servicios Spring Boot.
 
@@ -5304,7 +5303,7 @@ Los commits evidencian la participación de los integrantes en sus respectivos B
 
 ![Frontend Commits 3](assets/chapter-05/sprint-03-frontend-commits-03.png)
 
-### Landing Page Development Evidence
+##### Landing Page Development Evidence
 
 Durante Sprint 3, Javier Tello realizó la actualización del Landing Page de EcoTrack, incorporando las secciones audiovisuales About-the-Product y About-the-Team.
 
@@ -5322,7 +5321,7 @@ Estos cambios fueron integrados mediante un Pull Request a la rama `develop`.
 
 ![Landing Page Commits](assets/chapter-05/sprint-03-landing-commits.png)
 
-### Project Report Development Evidence
+##### Project Report Development Evidence
 
 Durante la preparación del AV2, los integrantes de Horizon realizaron mejoras colaborativas en el Project Report, incorporando correcciones de requisitos, actualizaciones de diagramas, evidencias de implementación y documentación de entrevistas.
 
@@ -5343,13 +5342,13 @@ Los commits registrados entre el 11 y el 13 de noviembre de 2026 evidencian la p
 
 ![Report Commits 2](assets/chapter-05/sprint-03-report-commits-02.png)
 
-## 5.2.3.5. Execution Evidence for Sprint Review
+#### 5.2.3.5. Execution Evidence for Sprint Review
 
 Durante Sprint 3, el equipo Horizon realizó pruebas de ejecución de los RESTful Web Services de EcoTrack mediante Swagger UI, utilizando el backend desplegado en Microsoft Azure.
 
 Las siguientes evidencias muestran la ejecución de endpoints correspondientes a los Bounded Contexts implementados.
 
-### Organization Management Execution Evidence
+##### Organization Management Execution Evidence
 
 Se ejecutó el endpoint `GET /api/v1/organizations`, obteniendo una respuesta HTTP `200 OK` con los registros de organizaciones almacenados en la base de datos.
 
@@ -5359,7 +5358,7 @@ La respuesta JSON permitió verificar la consulta de información organizacional
 
 ![Organization Management Execution](assets/chapter-05/sprint-03-execution-organizations-get.png)
 
-### Carbon Footprint Calculation Execution Evidence
+##### Carbon Footprint Calculation Execution Evidence
 
 Se ejecutó el endpoint `GET /api/v1/emission-factors`, aplicando el filtro `SCOPE_1`.
 
@@ -5369,7 +5368,7 @@ El servicio respondió con HTTP `200 OK`, confirmando que la consulta fue proces
 
 ![Emission Factors Execution](assets/chapter-05/sprint-03-execution-emission-factors.png)
 
-### Analytics & Reports Execution Evidence
+##### Analytics & Reports Execution Evidence
 
 Se ejecutó el endpoint `GET /api/v1/analytics/dashboard`, utilizando el identificador de organización `1`.
 
@@ -5381,7 +5380,7 @@ El servicio respondió con HTTP `200 OK` y devolvió información ambiental en f
 
 Las evidencias presentadas permiten verificar la ejecución de consultas REST del backend desplegado en Microsoft Azure. No obstante, no representan una validación completa de todos los endpoints ni de la integración con Angular.
 
-## 5.2.3.6. Services Documentation Evidence for Sprint Review
+#### 5.2.3.6. Services Documentation Evidence for Sprint Review
 
 Durante Sprint 3, el equipo Horizon incorporó documentación OpenAPI 3.1 mediante Swagger UI para los RESTful Web Services de EcoTrack desarrollados con Java y Spring Boot.
 
@@ -5403,11 +5402,11 @@ Las siguientes capturas muestran la documentación de servicios para factores de
 
 Estas evidencias permiten verificar la disponibilidad de la documentación técnica del backend y la definición de operaciones REST para los módulos implementados.
 
-## 5.2.3.7. Software Deployment Evidence for Sprint Review
+#### 5.2.3.7. Software Deployment Evidence for Sprint Review
 
 Durante Sprint 3, el equipo Horizon realizó el despliegue de los Backend Web Services y actualizó la Landing Page de EcoTrack, permitiendo acceder públicamente a ambos componentes.
 
-### Backend Web Services Deployment
+##### Backend Web Services Deployment
 
 El backend de EcoTrack fue desplegado en Microsoft Azure mediante Azure App Service, utilizando Java y Spring Boot sobre un entorno Linux.
 
@@ -5419,7 +5418,7 @@ La evidencia muestra el recurso `ecotrack-backend-av2` en estado **En ejecución
 
 ![Backend Deployment](assets/chapter-05/sprint-03-backend-deployment.png)
 
-### Landing Page Deployment
+##### Landing Page Deployment
 
 La Landing Page de EcoTrack se encuentra publicada mediante GitHub Pages. Durante Sprint 3, Javier Tello incorporó los videos About-the-Product y About-the-Team, además de configurar los botones de acceso a la Frontend Web Application.
 
@@ -5433,19 +5432,19 @@ La captura evidencia la disponibilidad pública del sitio web y su interfaz prin
 
 Estas evidencias muestran la publicación del backend y la Landing Page de EcoTrack. La integración completa y el despliegue de la nueva versión frontend no forman parte de las evidencias presentadas en esta sección.
 
-## 5.2.3.8. Team Collaboration Insights during Sprint
+#### 5.2.3.8. Team Collaboration Insights during Sprint
 
 Durante Sprint 3, el equipo Horizon trabajó colaborativamente en el desarrollo de EcoTrack mediante GitHub, utilizando ramas de desarrollo, commits y Pull Requests para integrar los avances de cada Bounded Context.
 
 Cada integrante asumió responsabilidades específicas, manteniendo la coordinación para la implementación de servicios backend, mejoras frontend y actualización del informe.
 
-### Backend Web Services Collaboration
+##### Backend Web Services Collaboration
 
 Durante el periodo del 6 al 13 de noviembre de 2026, GitHub registró 42 commits en todas las ramas, realizados por cuatro autores, y cuatro Pull Requests integrados correspondientes a los Bounded Contexts del backend.
 
 ![Backend Collaboration](assets/chapter-05/sprint-03-backend-collaboration.png)
 
-### Landing Page Collaboration
+##### Landing Page Collaboration
 
 Javier Tello realizó las actualizaciones del Landing Page, incorporando los videos About-the-Product y About-the-Team, además de configurar el acceso hacia la aplicación web.
 
@@ -5453,7 +5452,7 @@ GitHub registra la publicación de la versión `v1.2.0` correspondiente a Sprint
 
 ![Landing Collaboration](assets/chapter-05/sprint-03-landing-collaboration.png)
 
-### Frontend Web Application Collaboration
+##### Frontend Web Application Collaboration
 
 Los integrantes desarrollaron mejoras de forma independiente en sus respectivos Bounded Contexts de Angular.
 
@@ -5461,7 +5460,7 @@ La gráfica de Contributors presenta el historial general de participación. Los
 
 ![Frontend Collaboration](assets/chapter-05/sprint-03-frontend-collaboration.png)
 
-### Project Report Collaboration
+##### Project Report Collaboration
 
 El equipo también participó en la actualización del Project Report, incorporando correcciones de requisitos, mejoras de diagramas y documentación de evidencias.
 
@@ -5473,23 +5472,23 @@ En conclusión, Sprint 3 permitió avanzar en el desarrollo colaborativo de los 
 
 ---
 
-# 5.2.4. Sprint 4
+### 5.2.4. Sprint 4
 
-## 5.2.4.1. Sprint Planning 4
-
-<!-- Completar -->
-
-## 5.2.4.2. Aspect Leaders and Collaborators
+#### 5.2.4.1. Sprint Planning 4
 
 <!-- Completar -->
 
-## 5.2.4.3. Sprint Backlog 4
+#### 5.2.4.2. Aspect Leaders and Collaborators
+
+<!-- Completar -->
+
+#### 5.2.4.3. Sprint Backlog 4
 
 En el Sprint 4 se completa la integración de la Web Application con los RESTful Web Services y se implementan los bounded contexts Goals & Reduction Plans y Data Integration. Cada bounded context es dueño de sus datos y se comunica con los demás solo mediante facades publicadas y servicios anti-corruption layer.
 
 **Sprint Board:** https://trello.com/b/Hp12BlSW/horizon-ecotrack
 
-### Sprint 4 Work Items — Emissions Management, Carbon Footprint Calculation, Goals & Reduction Plans y Data Integration
+##### Sprint 4 Work Items — Emissions Management, Carbon Footprint Calculation, Goals & Reduction Plans y Data Integration
 
 | Task ID | Related User Stories         | Task Title                                                                                           | Estimation (Hours) | Assigned To    | Status |
 | ------- | ---------------------------- | ---------------------------------------------------------------------------------------------------- | -----------------: | -------------- | ------ |
@@ -5510,9 +5509,9 @@ En el Sprint 4 se completa la integración de la Web Application con los RESTful
 
 <!-- Completar con los work items de los demás bounded contexts (Organization Management, Analytics & Reports, IAM). -->
 
-## 5.2.4.4. Development Evidence for Sprint Review
+#### 5.2.4.4. Development Evidence for Sprint Review
 
-### Backend Web Services Development Evidence
+##### Backend Web Services Development Evidence
 
 Los commits de las feature branches `feature/emissions-management-tf`, `feature/carbon-footprint-tf`, `feature/goals-reduction-plans-tf`, `feature/data-integration-tf` y `feature/external-footprint-results-tf` del repositorio `backend-web-services` evidencian la implementación de los bounded contexts con Java, Spring Boot y Spring Data JPA, sus facades publicadas y sus pruebas.
 
@@ -5538,7 +5537,7 @@ Los commits de las feature branches `feature/emissions-management-tf`, `feature/
 | Data Integration | alexrodrigoll | `d0b6547` | feat(data-integration): let external systems consult carbon footprint results with an API key | 2026-11-28 |
 | Data Integration | alexrodrigoll | `a3fbc21` | test(data-integration): cover external footprint results queries | 2026-11-28 |
 
-### Frontend Web Application Development Evidence
+##### Frontend Web Application Development Evidence
 
 Los commits de las feature branches `feature/emissions-management-tf`, `feature/carbon-footprint-tf`, `feature/goals-reduction-plans-tf` y `feature/data-integration-tf` del repositorio `frontend-web-application` evidencian la conexión de los módulos con los RESTful Web Services, sin datos fijos ni Mock API.
 
@@ -5556,7 +5555,7 @@ Los commits de las feature branches `feature/emissions-management-tf`, `feature/
 | Data Integration | alexrodrigoll | `3c048e7` | feat(data-integration): add data integration store | 2026-11-28 |
 | Data Integration | alexrodrigoll | `dcbbc06` | feat(data-integration): add CSV import and API key pages | 2026-11-28 |
 
-### Pull Requests
+##### Pull Requests
 
 | Repository | Pull Request | Feature Branch | Base Branch |
 | --- | --- | --- | --- |
@@ -5574,11 +5573,11 @@ Las Pull Requests se integran en ese orden, porque cada rama parte de la anterio
 
 <!-- Completar con los commits de Organization Management, Analytics & Reports e IAM, y agregar las capturas del historial de commits. -->
 
-## 5.2.4.5. Execution Evidence for Sprint Review
+#### 5.2.4.5. Execution Evidence for Sprint Review
 
 <!-- Agregar capturas de la Web Application funcionando contra el backend real: Emissions (listado y registro), Carbon Footprint (cálculo rechazado por datos pendientes y resultados por alcance), Goals (meta con plan e iniciativas) y Data Integration (vista previa de importación CSV y API key creada). -->
 
-## 5.2.4.6. Services Documentation Evidence for Sprint Review
+#### 5.2.4.6. Services Documentation Evidence for Sprint Review
 
 Los endpoints de Emissions Management, Carbon Footprint Calculation, Goals & Reduction Plans y Data Integration están documentados con OpenAPI mediante springdoc y pueden probarse desde Swagger UI (`/swagger-ui/index.html`). La especificación se publica en `/v3/api-docs`.
 
@@ -5610,11 +5609,11 @@ Los endpoints de Emissions Management, Carbon Footprint Calculation, Goals & Red
 
 <!-- Agregar capturas de Swagger UI de cada bounded context ejecutándose contra el backend real. -->
 
-## 5.2.4.7. Software Deployment Evidence for Sprint Review
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review
 
 <!-- Completar -->
 
-## 5.2.4.8. Team Collaboration Insights during Sprint
+#### 5.2.4.8. Team Collaboration Insights during Sprint
 
 <!-- Completar -->
 
