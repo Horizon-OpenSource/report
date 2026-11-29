@@ -5905,13 +5905,192 @@ Los commits de las feature branches `feature/emissions-management-tf`, `feature/
 | frontend-web-application | #13 | `feature/goals-reduction-plans-tf` | `feature/carbon-footprint-tf` |
 | frontend-web-application | #14 | `feature/data-integration-tf` | `feature/goals-reduction-plans-tf` |
 
-Las Pull Requests se integran en ese orden, porque cada rama parte de la anterior.
+Las ramas originales mantenian dependencias acumulativas. Su integracion final se realizo mediante ramas de integracion TB2.
 
-<!-- Completar con los commits de Organization Management, Analytics & Reports e IAM, y agregar las capturas del historial de commits. -->
+##### Complementary Development Evidence
+
+Durante el Sprint 4 se completaron los servicios de Organization Management,
+Analytics & Reports e Identity & Access Management, junto con la integración
+de los siete Bounded Contexts y la actualización del Landing Page.
+
+Las siguientes contribuciones complementan los commits de Alex registrados
+en las tablas anteriores.
+
+| Repository | Bounded Context / Aspect | GitHub User | Commit ID | Commit Message | Date |
+| --- | --- | --- | --- | --- | --- |
+| backend-web-services | Organization Management | JavierTello20 | [5610322](https://github.com/Horizon-OpenSource/backend-web-services/commit/5610322) | feat(organization): implement site persistence layer | 2026-11-29 |
+| backend-web-services | Organization Management | JavierTello20 | [1c6aee9](https://github.com/Horizon-OpenSource/backend-web-services/commit/1c6aee9) | feat(organization): implement site command and query services with REST endpoints | 2026-11-29 |
+| backend-web-services | Organization Management | JavierTello20 | [59f8f28](https://github.com/Horizon-OpenSource/backend-web-services/commit/59f8f28) | feat(organization): implement business unit management REST services | 2026-11-29 |
+| backend-web-services | Organization Management | JavierTello20 | [fc11ff2](https://github.com/Horizon-OpenSource/backend-web-services/commit/fc11ff2) | feat(organization): implement persistent organization activity history | 2026-11-29 |
+| backend-web-services | Organization Management | JavierTello20 | [bd41238](https://github.com/Horizon-OpenSource/backend-web-services/commit/bd41238) | fix(organization): relocate activity entity to correct package | 2026-11-29 |
+| backend-web-services | Analytics & Reports | JavierTello20 | [300c1c5](https://github.com/Horizon-OpenSource/backend-web-services/commit/300c1c5) | feat(analytics): integrate real carbon footprint results through ACL | 2026-11-29 |
+| backend-web-services | Identity & Access Management | JavierTello20 | [e804ae3](https://github.com/Horizon-OpenSource/backend-web-services/commit/e804ae3) | feat(iam): implement user account persistence and password hashing | 2026-11-29 |
+| backend-web-services | Identity & Access Management | JavierTello20 | [4ec50e0](https://github.com/Horizon-OpenSource/backend-web-services/commit/4ec50e0) | feat(iam): implement authentication and secure session management | 2026-11-29 |
+| backend-web-services | Identity & Access Management | JavierTello20 | [1d8b900](https://github.com/Horizon-OpenSource/backend-web-services/commit/1d8b900) | feat(iam): implement organization onboarding and tenant authorization | 2026-11-29 |
+| backend-web-services | Identity & Access Management | JavierTello20 | [2873337](https://github.com/Horizon-OpenSource/backend-web-services/commit/2873337) | feat(iam): implement password recovery invitations and role management | 2026-11-29 |
+| backend-web-services | Integration and Security | JavierTello20 | [488c460](https://github.com/Horizon-OpenSource/backend-web-services/commit/488c460) | feat(security): enforce tenant isolation and role-based access across bounded contexts | 2026-11-29 |
+| backend-web-services | Software Deployment | JavierTello20 | [2f7349e](https://github.com/Horizon-OpenSource/backend-web-services/commit/2f7349e) | chore(deployment): prepare Java 25 and H2 for Azure demo | 2026-11-29 |
+| frontend-web-application | Organization Management | JavierTello20 | [0cc36c9](https://github.com/Horizon-OpenSource/frontend-web-application/commit/0cc36c9) | feat(organization): integrate frontend with Spring Boot REST services | 2026-11-29 |
+| frontend-web-application | Analytics & Reports | JavierTello20 | [d32050b](https://github.com/Horizon-OpenSource/frontend-web-application/commit/d32050b) | feat(analytics): integrate dashboard goals and CSV downloads with backend | 2026-11-29 |
+| frontend-web-application | Identity & Access Management | JavierTello20 | [28c5d5d](https://github.com/Horizon-OpenSource/frontend-web-application/commit/28c5d5d) | feat(iam): implement authentication membership and protected navigation | 2026-11-29 |
+| frontend-web-application | Frontend Integration | JavierTello20 | [acfc674](https://github.com/Horizon-OpenSource/frontend-web-application/commit/acfc674) | fix(frontend): complete landing registration flow and organization navigation | 2026-11-29 |
+| landing-page | Landing Page | JavierTello20 | [4f56a8b](https://github.com/Horizon-OpenSource/landing-page/commit/4f56a8b) | feat(landing): complete TB2 navigation segment CTAs and project information | 2026-11-29 |
+
+
+##### Integration Pull Requests
+
+| Repository | Pull Request | Description |
+| --- | --- | --- |
+| Backend Web Services | [#11](https://github.com/Horizon-OpenSource/backend-web-services/pull/11) | Integración de los siete Bounded Contexts y seguridad transversal. |
+| Backend Web Services | [#12](https://github.com/Horizon-OpenSource/backend-web-services/pull/12) | Compatibilidad con Java 25 y H2 para Azure. |
+| Frontend Web Application | [#15](https://github.com/Horizon-OpenSource/frontend-web-application/pull/15) | Integración de los siete Bounded Contexts. |
+| Frontend Web Application | [#16](https://github.com/Horizon-OpenSource/frontend-web-application/pull/16) | Ajustes finales de navegación y registro. |
+| Landing Page | [#12](https://github.com/Horizon-OpenSource/landing-page/pull/12) | Actualización de CTA, planes, equipo y localización. |
+| Landing Page | [#13](https://github.com/Horizon-OpenSource/landing-page/pull/13) | Release final v1.3.0. |
+| Project Report | [#31](https://github.com/Horizon-OpenSource/report/pull/31) | Correcciones del Capítulo II. |
+| Project Report | [#33](https://github.com/Horizon-OpenSource/report/pull/33) | Correcciones de arquitectura, diseño y documentación. |
+
+Los commits de las ramas encadenadas de Alex fueron incorporados mediante
+los Pull Requests de integración del backend y frontend. Los Pull Requests
+redundantes se cerraron posteriormente, preservando el historial y la
+autoría de sus contribuciones.
+
+##### Automated Testing Evidence
+
+Se ejecutaron pruebas automatizadas de los servicios backend y del frontend,
+además de comprobaciones de autenticación, aislamiento por organización
+y autorización.
+
+
+![ Analytics & Reports - Backend automated tests ](./assets/chapter-05/sprint-04-analytics-backend-tests.png)
+
+*Analytics & Reports - Backend automated tests*
+
+![ Analytics & Reports - Frontend automated tests ](./assets/chapter-05/sprint-04-analytics-frontend-tests.png)
+
+*Analytics & Reports - Frontend automated tests*
+
+![ Backend integration tests ](./assets/chapter-05/sprint-04-backend-integration-tests.png)
+
+*Backend integration tests*
+
+![ Backend authentication and security verification ](./assets/chapter-05/sprint-04-backend-security-tests.png)
+
+*Backend authentication and security verification*
 
 #### 5.2.4.5. Execution Evidence for Sprint Review
 
-<!-- Agregar capturas de la Web Application funcionando contra el backend real: Emissions (listado y registro), Carbon Footprint (cálculo rechazado por datos pendientes y resultados por alcance), Goals (meta con plan e iniciativas) y Data Integration (vista previa de importación CSV y API key creada). -->
+Durante el Sprint 4 se integraron los siete Bounded Contexts de EcoTrack
+mediante la comunicación entre Angular y los RESTful Web Services
+implementados con Spring Boot.
+
+Las pruebas funcionales locales fueron realizadas con datos ficticios.
+Posteriormente se desplegaron los productos y se registraron evidencias
+de ejecución en Azure App Service.
+
+##### Identity & Access Management
+
+El flujo incluye el registro de usuarios, inicio de sesión,
+asignación inicial de una organización, consulta de usuarios
+y cierre de sesión.
+
+
+![ Account registration ](./assets/chapter-05/sprint-04-iam-sign-up.png)
+
+*Account registration*
+
+![ User authentication ](./assets/chapter-05/sprint-04-iam-sign-in.png)
+
+*User authentication*
+
+![ Users and permissions ](./assets/chapter-05/sprint-04-iam-users.png)
+
+*Users and permissions*
+
+![ Password recovery interface ](./assets/chapter-05/sprint-04-iam-forgot-password.png)
+
+*Password recovery interface*
+
+##### Organization Management
+
+![ Organization registration ](./assets/chapter-05/sprint-04-organization-registration.png)
+
+*Organization registration*
+
+![ Organization overview ](./assets/chapter-05/sprint-04-organization-overview.png)
+
+*Organization overview*
+
+![ Site management ](./assets/chapter-05/sprint-04-organization-sites.png)
+
+*Site management*
+
+![ Business unit management ](./assets/chapter-05/sprint-04-organization-business-units.png)
+
+*Business unit management*
+
+![ Organization network ](./assets/chapter-05/sprint-04-organization-network.png)
+
+*Organization network*
+
+![ Organization activity history ](./assets/chapter-05/sprint-04-organization-activities.png)
+
+*Organization activity history*
+
+##### Azure Web Application Execution
+
+![ Azure sign-in interface ](./assets/chapter-05/sprint-04-frontend-azure-login.png)
+
+*Azure sign-in interface*
+
+![ Azure account registration ](./assets/chapter-05/sprint-04-azure-sign-up.png)
+
+*Azure account registration*
+
+![ Azure organization registration ](./assets/chapter-05/sprint-04-azure-organization-registration.png)
+
+*Azure organization registration*
+
+![ Organization Management in Azure ](./assets/chapter-05/sprint-04-azure-organization.png)
+
+*Organization Management in Azure*
+
+![ Emissions Management in Azure ](./assets/chapter-05/sprint-04-azure-emissions.png)
+
+*Emissions Management in Azure*
+
+![ Carbon Footprint Calculation in Azure ](./assets/chapter-05/sprint-04-azure-carbon-footprint.png)
+
+*Carbon Footprint Calculation in Azure*
+
+![ Analytics dashboard in Azure ](./assets/chapter-05/sprint-04-azure-dashboard.png)
+
+*Analytics dashboard in Azure*
+
+![ Goals & Reduction Plans in Azure ](./assets/chapter-05/sprint-04-azure-goals.png)
+
+*Goals & Reduction Plans in Azure*
+
+![ Reports in Azure ](./assets/chapter-05/sprint-04-azure-reports.png)
+
+*Reports in Azure*
+
+![ Data Integration in Azure ](./assets/chapter-05/sprint-04-azure-data-integration.png)
+
+*Data Integration in Azure*
+
+![ Identity & Access Management in Azure ](./assets/chapter-05/sprint-04-azure-iam-users.png)
+
+*Identity & Access Management in Azure*
+
+
+##### Execution Scope and Limitations
+
+- Se reportaron pruebas funcionales locales del flujo principal.
+- Las capturas de Azure documentan las interfaces y el entorno desplegado.
+- Los factores de emisión utilizados son ilustrativos.
+- El envío real de correos de recuperación e invitación permanece pendiente.
+- La persistencia de H2 tras reinicios requiere una comprobación adicional.
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
 
@@ -5923,8 +6102,8 @@ Los endpoints de Emissions Management, Carbon Footprint Calculation, Goals & Red
 | Emissions Management | GET, PUT, DELETE | `/api/v1/emission-sources/{id}` | Consultar, actualizar y eliminar una fuente de emisión. |
 | Emissions Management | GET, POST | `/api/v1/activity-data` | Listar (con filtros por alcance, periodo y sede) y registrar datos de actividad. |
 | Emissions Management | GET, PUT, DELETE | `/api/v1/activity-data/{id}` | Consultar, actualizar y eliminar un dato de actividad. |
-| Carbon Footprint Calculation | GET, POST | `/api/v1/emission-factors` | Listar y registrar factores de emisión. |
-| Carbon Footprint Calculation | GET, PUT, DELETE | `/api/v1/emission-factors/{id}` | Consultar, actualizar y eliminar un factor de emisión. |
+| Carbon Footprint Calculation | GET | `/api/v1/emission-factors` | Consultar el catalogo de factores. Escritura restringida. |
+| Carbon Footprint Calculation | GET | `/api/v1/emission-factors/{id}` | Consultar un factor. Modificacion y eliminacion restringidas. |
 | Carbon Footprint Calculation | GET | `/api/v1/factor-assignments` | Consultar los factores asignados a los datos de actividad. |
 | Carbon Footprint Calculation | PUT, DELETE | `/api/v1/factor-assignments/{activityDataId}` | Asignar o quitar el factor de un dato de actividad. |
 | Carbon Footprint Calculation | POST, GET | `/api/v1/footprint-calculations` | Calcular la huella de un periodo (todo o nada) y listar los cálculos. |
@@ -5943,15 +6122,189 @@ Los endpoints de Emissions Management, Carbon Footprint Calculation, Goals & Red
 | Data Integration | POST, GET | `/api/v1/external/activity-data` | Enviar y consultar datos de actividad desde un sistema externo (header `X-API-Key`). |
 | Data Integration | GET | `/api/v1/external/footprint-results[/{period}]` | Consultar resultados de huella desde un sistema externo (header `X-API-Key`). |
 
-<!-- Agregar capturas de Swagger UI de cada bounded context ejecutándose contra el backend real. -->
+##### Complementary REST API Documentation
+
+| Bounded Context | HTTP Methods | Endpoint | Description |
+| --- | --- | --- | --- |
+| Organization Management | GET, POST | `/api/v1/organizations` | Consulta y registro inicial de una organización. |
+| Organization Management | GET, PATCH | `/api/v1/organizations/{organizationId}` | Consulta y actualización de la organización. |
+| Organization Management | GET, POST | `/api/v1/organizations/{organizationId}/sites` | Consulta y registro de sedes. |
+| Organization Management | GET, PUT | `/api/v1/organizations/{organizationId}/sites/{siteId}` | Consulta y actualización de sedes. |
+| Organization Management | GET, POST | `/api/v1/organizations/{organizationId}/business-units` | Consulta y registro de unidades de negocio. |
+| Organization Management | GET, PUT, DELETE | `/api/v1/organizations/{organizationId}/business-units/{unitId}` | Gestión de unidades de negocio. |
+| Organization Management | GET | `/api/v1/organizations/{organizationId}/activities` | Historial de actividades. |
+| Analytics & Reports | GET | `/api/v1/analytics/dashboard` | Indicadores del dashboard. |
+| Analytics & Reports | GET | `/api/v1/analytics/summary` | Resumen ambiental. |
+| Analytics & Reports | GET | `/api/v1/analytics/comparison` | Comparación entre periodos. |
+| Analytics & Reports | POST | `/api/v1/analytics/reports/consolidated` | Generar reporte consolidado. |
+| Analytics & Reports | POST | `/api/v1/analytics/reports/period` | Generar reporte por periodo. |
+| Analytics & Reports | GET | `/api/v1/analytics/reports` | Consultar historial de reportes. |
+| Analytics & Reports | GET | `/api/v1/analytics/reports/{reportId}/download` | Descargar reporte CSV. |
+| Identity & Access Management | POST | `/api/v1/auth/sign-up` | Registrar una cuenta. |
+| Identity & Access Management | POST | `/api/v1/auth/sign-in` | Autenticar usuario. |
+| Identity & Access Management | GET | `/api/v1/auth/me` | Consultar cuenta autenticada. |
+| Identity & Access Management | POST | `/api/v1/auth/sign-out` | Revocar sesión. |
+| Identity & Access Management | POST | `/api/v1/auth/forgot-password` | Solicitar recuperación de contraseña. |
+| Identity & Access Management | POST | `/api/v1/auth/reset-password` | Restablecer contraseña con token. |
+| Identity & Access Management | GET | `/api/v1/iam/users` | Consultar integrantes. |
+| Identity & Access Management | POST | `/api/v1/iam/invitations` | Invitar integrante. |
+| Identity & Access Management | POST | `/api/v1/iam/invitations/accept` | Aceptar invitación. |
+| Identity & Access Management | PATCH | `/api/v1/iam/users/{userId}/role` | Modificar rol autorizado. |
+
+Los endpoints protegidos requieren un token Bearer y los permisos
+correspondientes a la organización del usuario. Los endpoints de
+integración externa utilizan el encabezado X-API-Key.
+
+Las operaciones documentadas en OpenAPI pueden estar restringidas
+por las políticas de seguridad de la aplicación.
+
+**Swagger UI:** https://ecotrack-backend-av2-a2cdbrbab9f0hfax.northcentralus-01.azurewebsites.net/swagger-ui/index.html
+
+**OpenAPI specification:** https://ecotrack-backend-av2-a2cdbrbab9f0hfax.northcentralus-01.azurewebsites.net/v3/api-docs
+
+El acceso al backend desplegado se encuentra restringido a direcciones
+IP autorizadas.
+
+
+![ Organization Management REST API documentation ](./assets/chapter-05/sprint-04-organization-swagger.png)
+
+*Organization Management REST API documentation*
+
+![ EcoTrack OpenAPI documentation deployed in Azure ](./assets/chapter-05/sprint-04-swagger-azure.png)
+
+*EcoTrack OpenAPI documentation deployed in Azure*
 
 #### 5.2.4.7. Software Deployment Evidence for Sprint Review
 
-<!-- Completar -->
+Durante el Sprint 4 se desplegaron las versiones integradas de los
+productos de EcoTrack, reutilizando los recursos existentes de Azure
+App Service y GitHub Pages.
+
+##### Deployment Configuration
+
+| Product | Technology | Hosting | Release |
+| --- | --- | --- | --- |
+| Landing Page | HTML, CSS, JavaScript | GitHub Pages | v1.3.0 |
+| Frontend Web Application | Angular, Angular Material | Azure App Service, Node.js 22 | v1.0.0 |
+| Backend Web Services | Java 25, Spring Boot | Azure App Service | v1.0.0 |
+| Local Database | MySQL | Local development | Not applicable |
+| Azure Database | H2 file database | Azure App Service | Academic demonstration |
+
+##### Backend Web Services Deployment
+
+1. Integración de las feature branches en develop.
+2. Configuración de Java 25 y dependencia H2 en runtime.
+3. Compilación mediante Maven Wrapper con clean package.
+4. Generación del archivo platform-0.0.1-SNAPSHOT.jar.
+5. Configuración de variables de entorno en Azure App Service.
+6. Despliegue del JAR mediante Azure CLI.
+7. Configuración de restricciones de acceso por IP.
+8. Activación del perfil org-local para documentación Swagger.
+9. Comprobación del estado RuntimeSuccessful.
+
+
+![ Successful backend deployment in Azure ](./assets/chapter-05/sprint-04-backend-azure-deployment.png)
+
+*Successful backend deployment in Azure*
+
+##### Frontend Web Application Deployment
+
+1. Integración de los siete Bounded Contexts en develop.
+2. Configuración del endpoint del backend desplegado.
+3. Compilación de Angular mediante npm run build.
+4. Generación del ZIP con los archivos de dist/ecotrack/browser.
+5. Normalización de las rutas del ZIP para Linux.
+6. Desactivación de la compilación automática de Oryx.
+7. Configuración de PM2 con soporte de rutas SPA.
+8. Despliegue mediante Azure CLI.
+9. Comprobación del estado RuntimeSuccessful.
+
+
+![ Successful frontend deployment in Azure ](./assets/chapter-05/sprint-04-frontend-azure-deployment.png)
+
+*Successful frontend deployment in Azure*
+
+![ Angular application deployed in Azure ](./assets/chapter-05/sprint-04-frontend-azure-login.png)
+
+*Angular application deployed in Azure*
+
+##### Landing Page Deployment
+
+El Landing Page se actualizó mediante una feature branch,
+se integró en develop y se fusionó posteriormente en main
+para su publicación mediante GitHub Pages.
+
+##### Deployment URLs
+
+| Product | URL |
+| --- | --- |
+| Landing Page | https://horizon-opensource.github.io/landing-page/ |
+| Web Application | https://frontend-web-application-hsguchejhuepgybe.northcentralus-01.azurewebsites.net/ |
+| REST API | https://ecotrack-backend-av2-a2cdbrbab9f0hfax.northcentralus-01.azurewebsites.net/api/v1 |
+| Swagger UI | https://ecotrack-backend-av2-a2cdbrbab9f0hfax.northcentralus-01.azurewebsites.net/swagger-ui/index.html |
+
+##### Final Software Releases
+
+| Repository | Release |
+| --- | --- |
+| Landing Page | [v1.3.0](https://github.com/Horizon-OpenSource/landing-page/releases/tag/v1.3.0) |
+| Backend Web Services | [v1.0.0](https://github.com/Horizon-OpenSource/backend-web-services/releases/tag/v1.0.0) |
+| Frontend Web Application | [v1.0.0](https://github.com/Horizon-OpenSource/frontend-web-application/releases/tag/v1.0.0) |
+
+Los releases históricos del frontend correspondientes a TB1 y AV2,
+y del backend correspondiente a AV2, se publicaron retrospectivamente
+utilizando commits de aquellas entregas.
+
+##### Deployment Limitations
+
+Azure utiliza H2 como alternativa temporal de demostración debido
+a la ausencia de un servidor MySQL disponible en la suscripción.
+
+El entorno requiere datos ficticios y acceso autorizado. La entrega
+real de correos SMTP y la verificación de persistencia tras reinicios
+permanecen pendientes.
 
 #### 5.2.4.8. Team Collaboration Insights during Sprint
 
-<!-- Completar -->
+Durante el Sprint 4, Horizon reorganizó sus actividades entre sus
+dos integrantes activos, manteniendo el historial de contribuciones
+realizadas durante las entregas anteriores.
+
+##### Contribution Summary
+
+| GitHub User | Main Contributions |
+| --- | --- |
+| JavierTello20 | Organization Management, Analytics & Reports, Identity & Access Management, Landing Page, integración, seguridad, despliegue y coordinación del Project Report. |
+| alexrodrigoll | Emissions Management, Carbon Footprint Calculation, Goals & Reduction Plans, Data Integration, arquitectura y diagramas del Project Report. |
+
+##### Integration Evidence
+
+| Repository | Integration Evidence |
+| --- | --- |
+| Backend Web Services | [Integration PR #11](https://github.com/Horizon-OpenSource/backend-web-services/pull/11) |
+| Frontend Web Application | [Integration PR #15](https://github.com/Horizon-OpenSource/frontend-web-application/pull/15) |
+| Landing Page | [Update PR #12](https://github.com/Horizon-OpenSource/landing-page/pull/12) |
+| Project Report | [Chapter II PR #31](https://github.com/Horizon-OpenSource/report/pull/31) |
+| Project Report | [Chapter IV PR #33](https://github.com/Horizon-OpenSource/report/pull/33) |
+| Project Report | [Report integration commit](https://github.com/Horizon-OpenSource/report/commit/bc80c5b) |
+
+##### Repository Collaboration Insights
+
+| Repository | Contributors | Commit History |
+| --- | --- | --- |
+| Landing Page | [Contributors](https://github.com/Horizon-OpenSource/landing-page/graphs/contributors) | [Commits](https://github.com/Horizon-OpenSource/landing-page/commits/develop) |
+| Frontend Web Application | [Contributors](https://github.com/Horizon-OpenSource/frontend-web-application/graphs/contributors) | [Commits](https://github.com/Horizon-OpenSource/frontend-web-application/commits/develop) |
+| Backend Web Services | [Contributors](https://github.com/Horizon-OpenSource/backend-web-services/graphs/contributors) | [Commits](https://github.com/Horizon-OpenSource/backend-web-services/commits/develop) |
+| Project Report | [Contributors](https://github.com/Horizon-OpenSource/report/graphs/contributors) | [Commits](https://github.com/Horizon-OpenSource/report/commits/feature/tb2-report-corrections) |
+
+La integración se realizó mediante merges que preservan el
+historial de ambos integrantes. Los Pull Requests redundantes fueron
+cerrados una vez incorporados sus commits.
+
+Las capturas finales de GitHub Collaboration Insights deben
+incorporarse como complemento de los enlaces anteriores.
+
+
 
 ---
 
