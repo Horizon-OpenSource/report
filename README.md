@@ -536,8 +536,6 @@ Sabremos que la propuesta está generando resultados cuando, durante las validac
 - Creemos que un modelo Software as a Service (SaaS) puede permitir que EcoTrack sea utilizado por organizaciones con diferentes necesidades.
 - Creemos que las empresas podrían valorar una solución que reduzca la dependencia de hojas de cálculo y procesos manuales.
 - Creemos que ofrecer diferentes planes de suscripción puede facilitar la adaptación de EcoTrack a empresas de distintos tamaños.
-- Creemos que al menos el 70 % de las organizaciones registradas podrán configurar su organización, sedes y usuarios sin asistencia técnica especializada.
-- Creemos que la importación masiva de datos y la integración mediante API pueden reducir en al menos un 30 % el tiempo requerido para registrar información ambiental, en comparación con el registro manual.
 
 ##### Business Outcome Assumptions
 
@@ -547,6 +545,8 @@ Sabremos que la propuesta está generando resultados cuando, durante las validac
 - Creemos que los dashboards, indicadores y herramientas de seguimiento pueden lograr que al menos el 60 % de las organizaciones activas consulten nuevamente su información ambiental dentro de un periodo de 30 días.
 - Creemos que la generación de reportes desde EcoTrack puede reducir en al menos un 40 % el tiempo requerido para preparar un reporte ambiental correspondiente a un periodo determinado, en comparación con la preparación manual mediante información distribuida.
 - Creemos que al menos el 60 % de las organizaciones que registren una meta ambiental en EcoTrack consultarán o actualizarán su progreso durante el periodo de seguimiento correspondiente.
+- Creemos que al menos el 70 % de las organizaciones registradas podrán configurar su organización, sedes y usuarios sin asistencia técnica especializada.
+- Creemos que la importación masiva de datos y la integración mediante API pueden reducir en al menos un 30 % el tiempo requerido para registrar información ambiental, en comparación con el registro manual.
 
 ##### User Assumptions
 
