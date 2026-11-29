@@ -10,38 +10,61 @@ skinparam class {
   ArrowColor #4A4A4A
   FontColor #17324D
 }
+skinparam enum {
+  BackgroundColor #FDF3E3
+  BorderColor #C9832B
+  FontColor #5A3E12
+}
+skinparam interface {
+  BackgroundColor #EEF7EE
+  BorderColor #2E7D32
+  FontColor #17324D
+}
+skinparam package {
+  BorderColor #9DB3C4
+  FontColor #17324D
+}
 hide circle
+hide empty members
 
-package "Application" {
-  class EmissionSourceStore {
-    +sources: EmissionSourceViewModel[]
-    +loading: boolean
-    +registerEmissionSource(request: RegisterEmissionSourceRequest): void
-    +editEmissionSource(id: number, request: EditEmissionSourceRequest): void
-    +deleteEmissionSource(id: number): void
-    +searchByTerm(term: String): void
-    +filterByScope(scope: String): void
+package "Application Layer" {
+  package "Stores" {
+    class EmissionsStore <<Store>> {
+      -recordsSignal: WritableSignal<EmissionRecord[]>
+      -facilitiesSignal: WritableSignal<FacilityOption[]>
+      -searchSignal: WritableSignal
+      -scopeSignal: WritableSignal<EmissionScope | 'ALL'>
+      -periodSignal: WritableSignal
+      -sourceSignal: WritableSignal
+      +records: Signal
+      +search: Signal
+      +scope: Signal
+      +period: Signal
+      +source: Signal
+      +facilities: Signal
+      +periods: Signal
+      +sourceOptions: Signal
+      +filteredRecords: Signal
+      +totalRecords: Signal
+      +scope1Count: Signal
+      +scope2Count: Signal
+      +scope3Count: Signal
+      +load(): Observable<object>
+      +setSearch(value: string): void
+      +setScope(value: EmissionScope | 'ALL'): void
+      +setPeriod(value: string): void
+      +setSource(value: string): void
+      +clearFilters(): void
+      +create(input: EmissionRecordInput): Observable<EmissionRecord>
+      +update(activityDataId: string, input: EmissionRecordInput): Observable<EmissionRecord>
+      +delete(activityDataId: string): Observable<void>
+    }
   }
-
-  class ActivityDataFacade {
-    +recordActivityData(request: RecordActivityDataRequest): void
-  }
-
-  ActivityDataFacade ..> EmissionSourceStore : coordinates with
 }
-
-package "Presentation" as Frontend_emissions_Presentation <<layer>> {
+package "Other Layers and Bounded Contexts" #F7F9FA {
+  class EmissionsRepository <<Domain>>
+  class OrganizationContextService <<Infrastructure>>
 }
-package "Domain" as Frontend_emissions_Domain <<layer>> {
-}
-package "Infrastructure" as Frontend_emissions_Infrastructure <<layer>> {
-}
-
-Frontend_emissions_Presentation ..> EmissionSourceStore : dispatches
-Frontend_emissions_Presentation ..> ActivityDataFacade : dispatches
-EmissionSourceStore ..> Frontend_emissions_Domain : updates
-ActivityDataFacade ..> Frontend_emissions_Domain : updates
-EmissionSourceStore ..> Frontend_emissions_Infrastructure : requests
-ActivityDataFacade ..> Frontend_emissions_Infrastructure : requests
-
+EmissionsStore ..> EmissionsRepository : inject
+EmissionsStore ..> OrganizationContextService : inject
 @enduml

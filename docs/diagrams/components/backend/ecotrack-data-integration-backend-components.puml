@@ -1,31 +1,53 @@
 @startuml
-!includeurl https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Component.puml
+!include <C4/C4_Component>
 
 title EcoTrack - Data Integration Backend Components Diagram
 
-Container(spa, "EcoTrack SPA", "Angular", "Browser runtime that consumes this bounded context over HTTPS.")
-System_Ext(external, "External Business System", "Sends environmental data through the EcoTrack API using an issued API key.")
+Container(webapp, "Web Application", "Angular", "Calls the REST endpoints of this bounded context.")
+System_Ext(externalBusiness, "External Business System", "Calls the EcoTrack API with an X-API-Key header.")
 
-Container_Boundary(dataIntegration, "Data Integration Backend Bounded Context") {
-  Component(interfaces, "Interfaces REST Layer", "REST / Resources", "The DataIntegrationController translates CSV import, API key and external data resources into commands and queries.")
-  Component(application, "Application Layer", "Command Services / Query Services / Ports", "Coordinates CSV parsing and validation, API key issuance and external data ingestion.")
-  Component(domain, "Domain Layer", "Aggregates / Policies", "Owns import batches, external data records and API key policies.")
-  Component(infrastructure, "Infrastructure Layer", "CSV Parser / JPA / Security Adapters", "Implements the CSV parser, the repositories and API key hashing and validation.")
+Container_Boundary(bc, "Data Integration (RESTful Web Services)") {
+  Component(ActivityImportController, "ActivityImportController", "Spring REST Controller", "CSV import of activity data (US-41). Endpoints under /api/v1/activity-imports.")
+  Component(ApiKeyController, "ApiKeyController", "Spring REST Controller", "API keys that external business systems use to send or consult activity data. Endpoints under /api/v1/api-keys.")
+  Component(ExternalActivityDataController, "ExternalActivityDataController", "Spring REST Controller", "EcoTrack API for external business systems. Endpoints under /api/v1/external/activity-data.")
+  Component(ExternalFootprintResultsController, "ExternalFootprintResultsController", "Spring REST Controller", "EcoTrack API: official carbon footprint results for external business systems (TS-03). Endpoints under /api/v1/external/footprint-results.")
+  Component(DataIntegrationExceptionHandler, "DataIntegrationExceptionHandler", "Spring Controller Advice", "Error responses of the Data Integration REST resources.")
+  Component(ActivityImportService, "ActivityImportService", "Spring Application Service", "Imports activity data from CSV files (US-41) and from external systems.")
+  Component(ApiKeyService, "ApiKeyService", "Spring Application Service", "Issues, lists, revokes and checks the API keys that external business systems use.")
+  Component(FootprintResultsQueryService, "FootprintResultsQueryService", "Spring Application Service", "Carbon footprint results that an external system consults with the API key of its organization (TS-03).")
+  Component(ExternalCarbonFootprintService, "ExternalCarbonFootprintService", "Anti-Corruption Layer", "Anti-corruption layer between Data Integration and Carbon Footprint Calculation.")
+  Component(ExternalEmissionsService, "ExternalEmissionsService", "Anti-Corruption Layer", "Anti-corruption layer between Data Integration and Emissions Management.")
+  Component(ExternalOrganizationService, "ExternalOrganizationService", "Anti-Corruption Layer", "Anti-corruption layer between Data Integration and Organization Management.")
+  Component(JpaApiKeyRepository, "JpaApiKeyRepository", "Spring Data JPA Adapter", "Implements ApiKeyRepository with Spring Data JPA.")
+  Component(JpaImportBatchRepository, "JpaImportBatchRepository", "Spring Data JPA Adapter", "Implements ImportBatchRepository with Spring Data JPA.")
 }
 
-Component_Ext(iamApi, "IAM API", "External Bounded Context", "Validates the requesting user's role for CSV import and API key management.")
-Component_Ext(emissionsApi, "Emissions Management API", "External Bounded Context", "Receives the activity data imported through this context.")
-ContainerDb(db, "EcoTrack Database", "PostgreSQL", "Stores import batches, external data records and API keys.")
+Component_Ext(organizationBc, "Organization Management", "Supporting bounded context", "Confirms that the organization exists (OrganizationsContextFacade).")
+Component_Ext(emissionsBc, "Emissions Management", "Core bounded context", "Publishes emission sources and activity data (EmissionsContextFacade).")
+Component_Ext(footprintBc, "Carbon Footprint Calculation", "Core bounded context", "Publishes the official footprint results (CarbonFootprintContextFacade).")
+ContainerDb(db, "EcoTrack Database", "MySQL", "Tables import_batches, import_row_issues and api_keys.")
 
-Rel(spa, interfaces, "Calls REST endpoints", "JSON / HTTPS")
-Rel(external, interfaces, "Sends data", "EcoTrack API / HTTPS")
-Rel(interfaces, application, "Delegates use cases")
-Rel(application, domain, "Applies business rules")
-Rel(application, iamApi, "Validates user role / API key")
-Rel(application, emissionsApi, "Delivers imported activity data")
-Rel(application, infrastructure, "Requests parsing / persistence")
-Rel(infrastructure, domain, "Maps persisted state")
-Rel(infrastructure, db, "Reads from and writes to")
+Rel(JpaApiKeyRepository, db, "Reads from and writes to", "JPA")
+Rel(JpaImportBatchRepository, db, "Reads from and writes to", "JPA")
+Rel(webapp, ActivityImportController, "Calls", "JSON / HTTPS")
+Rel(ActivityImportController, ActivityImportService, "Uses")
+Rel(webapp, ApiKeyController, "Calls", "JSON / HTTPS")
+Rel(ApiKeyController, ApiKeyService, "Uses")
+Rel(externalBusiness, ExternalActivityDataController, "Calls", "JSON / HTTPS, X-API-Key")
+Rel(ExternalActivityDataController, ApiKeyService, "Uses")
+Rel(ExternalActivityDataController, ActivityImportService, "Uses")
+Rel(externalBusiness, ExternalFootprintResultsController, "Calls", "JSON / HTTPS, X-API-Key")
+Rel(ExternalFootprintResultsController, ApiKeyService, "Uses")
+Rel(ExternalFootprintResultsController, FootprintResultsQueryService, "Uses")
+Rel(ActivityImportService, JpaImportBatchRepository, "Persists through", "ImportBatchRepository")
+Rel(ActivityImportService, ExternalEmissionsService, "Uses")
+Rel(ActivityImportService, ExternalOrganizationService, "Uses")
+Rel(ApiKeyService, JpaApiKeyRepository, "Persists through", "ApiKeyRepository")
+Rel(ApiKeyService, ExternalOrganizationService, "Uses")
+Rel(FootprintResultsQueryService, ExternalCarbonFootprintService, "Uses")
+Rel(ExternalCarbonFootprintService, footprintBc, "Calls", "CarbonFootprintContextFacade")
+Rel(ExternalEmissionsService, emissionsBc, "Calls", "EmissionsContextFacade")
+Rel(ExternalOrganizationService, organizationBc, "Calls", "OrganizationsContextFacade")
 
 SHOW_LEGEND()
 @enduml

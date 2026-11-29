@@ -10,56 +10,61 @@ skinparam class {
   ArrowColor #4A4A4A
   FontColor #17324D
 }
+skinparam enum {
+  BackgroundColor #FDF3E3
+  BorderColor #C9832B
+  FontColor #5A3E12
+}
+skinparam interface {
+  BackgroundColor #EEF7EE
+  BorderColor #2E7D32
+  FontColor #17324D
+}
+skinparam package {
+  BorderColor #9DB3C4
+  FontColor #17324D
+}
 hide circle
+hide empty members
 
-package "Presentation" {
-  class SelectEmissionFactorComponent {
-    +factors: EmissionFactorViewModel[]
-    +onSelect(factorId: number): void
+package "Presentation Layer" {
+  package "Pages" {
+    class FootprintPage <<Page>> {
+      #unit
+      +ngOnInit(): void
+      #onPeriodChange(period: string): void
+      #onFactorChange(change: FactorChange): void
+      #calculate(): Promise<void>
+    }
   }
-
-  class CalculateFootprintComponent {
-    +emissionSourceId: number
-    +emissionFactorId: number
-    +onCalculate(): void
+  package "Components and Dialogs" {
+    class ActivityFactorsTable <<Component>> {
+      +rows
+      +factorChange: output<FactorChange>
+      #displayedColumns
+      #onFactorSelected(activityDataId: string, factorId: string): void
+    }
+    class CalculationHistory <<Component>> {
+      +history
+      #unit
+      #displayedColumns
+    }
+    class ScopeResults <<Component>> {
+      +total
+      +scopes
+      #unit
+    }
   }
-
-  class ResultsByScopeComponent {
-    +results: FootprintResultViewModel[]
+  package "Dialog Data" {
+    interface FactorChange <<View Model>> {
+      +activityDataId: string
+      +factorId: string | null
+    }
   }
-
-  class ResultsByPeriodComponent {
-    +results: FootprintResultViewModel[]
-    +period: String
-  }
-
-  class CalculationHistoryComponent {
-    +history: FootprintResultViewModel[]
-  }
-
-  class FootprintRoutes {
-    +routes: Routes
-  }
-
-  FootprintRoutes ..> SelectEmissionFactorComponent : routes to
-  FootprintRoutes ..> CalculateFootprintComponent : routes to
-  FootprintRoutes ..> ResultsByScopeComponent : routes to
-  FootprintRoutes ..> ResultsByPeriodComponent : routes to
-  FootprintRoutes ..> CalculationHistoryComponent : routes to
 }
-
-package "Application" as Frontend_footprint_Application <<layer>> {
+package "Other Layers and Bounded Contexts" #F7F9FA {
+  class FootprintStore <<Application>>
 }
-package "Domain" as Frontend_footprint_Domain <<layer>> {
-}
-package "Infrastructure" as Frontend_footprint_Infrastructure <<layer>> {
-}
-
-SelectEmissionFactorComponent ..> Frontend_footprint_Application : dispatches
-CalculateFootprintComponent ..> Frontend_footprint_Application : dispatches
-ResultsByScopeComponent ..> Frontend_footprint_Application : dispatches
-ResultsByPeriodComponent ..> Frontend_footprint_Application : dispatches
-CalculationHistoryComponent ..> Frontend_footprint_Application : dispatches
-ResultsByScopeComponent ..> Frontend_footprint_Domain : reads
-
+ActivityFactorsTable --> FactorChange
+FootprintPage ..> FootprintStore : inject
 @enduml

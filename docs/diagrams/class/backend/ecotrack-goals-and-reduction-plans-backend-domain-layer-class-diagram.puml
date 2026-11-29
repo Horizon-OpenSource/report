@@ -15,160 +15,124 @@ skinparam enum {
   BorderColor #C9832B
   FontColor #5A3E12
 }
+skinparam interface {
+  BackgroundColor #EEF7EE
+  BorderColor #2E7D32
+  FontColor #17324D
+}
+skinparam package {
+  BorderColor #9DB3C4
+  FontColor #17324D
+}
 hide circle
+hide empty members
 
-package "Domain" {
+package "Domain Layer" {
   package "Aggregates" {
     class ReductionGoal <<Aggregate Root>> {
-      -id: ReductionGoalId
-      -organizationId: OrganizationId
+      -id: String
+      -organizationId: Long
       -name: String
+      -indicator: GoalIndicator
       -target: GoalTarget
       -status: GoalStatus
-      +edit(name: String, target: GoalTarget): void
+      -createdAt: Instant
+      -plans: List<ReductionPlan>
+      +edit(name: String, indicator: GoalIndicator, target: GoalTarget): void
       +updateStatus(status: GoalStatus): void
-      +createReductionPlan(name: String, description: String): ReductionPlan
-      +progress(current: CarbonEmissions): double
+      +createReductionPlan(name: String, description: String, responsible: String): ReductionPlan
+      +plan(planId: String): ReductionPlan
+      +hasPlan(planId: String): boolean
+      +removePlan(planId: String): void
+      +progress(period: String, currentEmissions: BigDecimal): GoalProgress
+      +belongsTo(organizationId: Long): boolean
     }
   }
-
   package "Entities" {
-    class ReductionPlan <<Entity>> {
-      -id: ReductionPlanId
-      -name: String
-      -description: String
-      +registerInitiative(name: String, description: String): EnvironmentalInitiative
-    }
     class EnvironmentalInitiative <<Entity>> {
-      -id: EnvironmentalInitiativeId
+      -id: String
+      -plan: ReductionPlan
       -name: String
       -description: String
+      -expectedReduction: BigDecimal
+      -status: InitiativeStatus
+      -createdAt: Instant
+      +updateStatus(status: InitiativeStatus): void
+    }
+    class ReductionPlan <<Entity>> {
+      -id: String
+      -goal: ReductionGoal
+      -name: String
+      -description: String
+      -responsible: String
+      -createdAt: Instant
+      -initiatives: List<EnvironmentalInitiative>
+      +registerInitiative(name: String, description: String, expectedReduction: BigDecimal): EnvironmentalInitiative
+      +initiative(initiativeId: String): EnvironmentalInitiative
+      +hasInitiative(initiativeId: String): boolean
+      +removeInitiative(initiativeId: String): void
+      +completionPercentage(): BigDecimal
     }
   }
-
   package "Value Objects" {
-    class EnvironmentalInitiativeId <<Value Object>> {
-      -value: UUID
-    }
-    class ReductionGoalId <<Value Object>> {
-      -value: UUID
-    }
-    class ReductionPlanId <<Value Object>> {
-      -value: UUID
-    }
-    enum GoalStatus <<Value Object>> {
-      ACTIVE
-      ACHIEVED
-      AT_RISK
-    }
-    class OrganizationId <<Value Object>> {
-      -value: UUID
+    class GoalProgress <<Value Object>> {
+      -period: String
+      -currentValue: BigDecimal
+      -percentage: BigDecimal
+      {static} +of(target: GoalTarget, period: String, current: BigDecimal): GoalProgress
     }
     class GoalTarget <<Value Object>> {
-      -reductionValue: BigDecimal
-      -unit: String = "kgCO2e"
+      -baselineValue: BigDecimal
+      -targetValue: BigDecimal
       -targetDate: LocalDate
-      +isReachedBy(current: CarbonEmissions): boolean
-    }
-    class CarbonEmissions <<Value Object>> {
-      -amount: BigDecimal
-      -unit: String
     }
   }
-
-  package "Commands" {
-    class RegisterReductionGoalCommand {
-      +organizationId: OrganizationId
-      +name: String
-      +target: GoalTarget
+  package "Enumerations" {
+    enum GoalIndicator {
+      TOTAL_EMISSIONS
+      SCOPE_1
+      SCOPE_2
+      SCOPE_3
     }
-    class EditReductionGoalCommand {
-      +goalId: ReductionGoalId
-      +name: String
-      +target: GoalTarget
+    enum GoalStatus {
+      ACTIVE
+      AT_RISK
+      ACHIEVED
     }
-    class UpdateGoalStatusCommand {
-      +goalId: ReductionGoalId
-      +status: GoalStatus
-    }
-    class DeleteReductionGoalCommand {
-      +goalId: ReductionGoalId
-    }
-    class CreateReductionPlanCommand {
-      +reductionGoalId: ReductionGoalId
-      +name: String
-      +description: String
-    }
-    class RegisterInitiativeCommand {
-      +reductionPlanId: ReductionPlanId
-      +name: String
-      +description: String
+    enum InitiativeStatus {
+      PLANNED
+      IN_PROGRESS
+      COMPLETED
     }
   }
-
-  package "Queries" {
-    class GetReductionGoalsQuery {
-      +organizationId: OrganizationId
-    }
-    class GetProgressQuery {
-      +organizationId: OrganizationId
-    }
-  }
-
-  package "Events" {
-    class ReductionGoalRegisteredEvent {
-      +goalId: ReductionGoalId
-      +occurredOn: LocalDateTime
-    }
-    class GoalStatusUpdatedEvent {
-      +goalId: ReductionGoalId
-      +status: GoalStatus
-      +occurredOn: LocalDateTime
-    }
-    class ReductionPlanCreatedEvent {
-      +planId: ReductionPlanId
-      +occurredOn: LocalDateTime
-    }
-    class EnvironmentalInitiativeRegisteredEvent {
-      +initiativeId: EnvironmentalInitiativeId
-      +occurredOn: LocalDateTime
+  package "Domain Services and Rules" {
+    class GoalRules <<Domain Service>> {
+      {static} +text(value: String, field: String, maxLength: int): String
+      {static} +optionalText(value: String, field: String, maxLength: int): String
+      {static} +amount(value: BigDecimal, field: String, allowZero: boolean): BigDecimal
+      {static} +positiveId(value: Long, field: String): Long
+      {static} +required(value: T, field: String): T
     }
   }
-
   package "Repositories" {
-    interface ReductionGoalRepository {
-      +findById(id: ReductionGoalId): Optional<ReductionGoal>
-      +findByOrganizationId(organizationId: OrganizationId): List<ReductionGoal>
+    interface ReductionGoalRepository <<Repository>> {
+      +findById(id: String): Optional<ReductionGoal>
+      +findAll(organizationId: Long): List<ReductionGoal>
       +save(goal: ReductionGoal): ReductionGoal
+      +delete(goal: ReductionGoal): void
     }
   }
-
-  ReductionGoal "1" *-- "0..*" ReductionPlan : has >
-  ReductionPlan "1" *-- "0..*" EnvironmentalInitiative : has >
-  ReductionGoal "1" *-- "1" GoalTarget : aims for >
-  ReductionGoal "1" *-- "1" GoalStatus : currently in >
-  ReductionGoal "1" *-- "1" OrganizationId : belongs to >
-  GoalTarget ..> CarbonEmissions : compared with
-  ReductionGoalRepository ..> ReductionGoal : persists
-  ReductionGoal "1" *-- "1" ReductionGoalId : identified by
-  ReductionPlan "1" *-- "1" ReductionPlanId : identified by
-  EnvironmentalInitiative "1" *-- "1" EnvironmentalInitiativeId : identified by
 }
-
-package "Interfaces REST" as Backend_goals_Interfaces_REST <<layer>> {
-}
-package "Application" as Backend_goals_Application <<layer>> {
-}
-package "Infrastructure" as Backend_goals_Infrastructure <<layer>> {
-}
-
-Backend_goals_Interfaces_REST ..> ReductionGoal : resources from
-Backend_goals_Application ..> RegisterReductionGoalCommand : handles
-Backend_goals_Application ..> EditReductionGoalCommand : handles
-Backend_goals_Application ..> UpdateGoalStatusCommand : handles
-Backend_goals_Application ..> DeleteReductionGoalCommand : handles
-Backend_goals_Application ..> CreateReductionPlanCommand : handles
-Backend_goals_Application ..> RegisterInitiativeCommand : handles
-Backend_goals_Infrastructure ..> ReductionGoalRepository : implements
-
+EnvironmentalInitiative --> InitiativeStatus
+ReductionGoal --> GoalIndicator
+ReductionGoal *-- GoalTarget
+ReductionGoal --> GoalStatus
+ReductionGoal *-- "*" ReductionPlan
+ReductionPlan *-- "*" EnvironmentalInitiative
+ReductionGoalRepository ..> ReductionGoal : persists
+ReductionGoal -[hidden]down- EnvironmentalInitiative
+ReductionPlan -[hidden]down- GoalProgress
+GoalTarget -[hidden]down- GoalIndicator
+InitiativeStatus -[hidden]down- GoalRules
+GoalRules -[hidden]down- ReductionGoalRepository
 @enduml

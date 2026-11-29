@@ -15,142 +15,111 @@ skinparam enum {
   BorderColor #C9832B
   FontColor #5A3E12
 }
+skinparam interface {
+  BackgroundColor #EEF7EE
+  BorderColor #2E7D32
+  FontColor #17324D
+}
+skinparam package {
+  BorderColor #9DB3C4
+  FontColor #17324D
+}
 hide circle
+hide empty members
 
-package "Domain" {
+package "Domain Layer" {
   package "Aggregates" {
-    class ImportBatch <<Aggregate Root>> {
-      -id: ImportBatchId
-      -organizationId: OrganizationId
-      -fileName: FileName
-      -status: ImportStatus
-      -importedAt: LocalDateTime
-      +markAsProcessed(): void
-      +markAsFailed(): void
-    }
     class ApiKey <<Aggregate Root>> {
-      -id: ApiKeyId
-      -organizationId: OrganizationId
-      -keyHash: ApiKeyHash
-      -createdAt: LocalDateTime
-      -revokedAt: LocalDateTime
-      +isValid(): boolean
-      +revoke(): void
+      -id: String
+      -organizationId: Long
+      -name: String
+      -keyPrefix: String
+      -keyHash: String
+      -createdAt: Instant
+      -lastUsedAt: Instant
+      -revokedAt: Instant
+      +isActive(): boolean
+      +revoke(when: Instant): void
+      +markUsed(when: Instant): void
     }
   }
-
+  package "Entities" {
+    class ImportBatch <<Entity>> {
+      -id: String
+      -organizationId: Long
+      -channel: IntegrationChannel
+      -sourceName: String
+      -status: ImportStatus
+      -totalRows: int
+      -acceptedRows: int
+      -issues: List<RowIssue>
+      -importedAt: Instant
+      +getRejectedRows(): int
+    }
+  }
   package "Value Objects" {
-    class ApiKeyId <<Value Object>> {
-      -value: UUID
-    }
-    class FacilityId <<Value Object>> {
-      -value: UUID
-    }
-    class ImportBatchId <<Value Object>> {
-      -value: UUID
-    }
-    class OrganizationId <<Value Object>> {
-      -value: UUID
-    }
-    enum ScopeType <<Value Object>> {
-      SCOPE_1
-      SCOPE_2
-      SCOPE_3
-    }
-    class ActivityQuantity <<Value Object>> {
-      -amount: BigDecimal
+    class ActivityRow <<Value Object>> {
+      -rowNumber: int
+      -emissionSourceId: String
+      -period: String
+      -quantity: BigDecimal
       -unit: String
-      +isPositive(): boolean
     }
-    class FileName <<Value Object>> {
-      -value: String
-      +hasCsvExtension(): boolean
+    class "CsvActivityFile.ParsedFile" as CsvActivityFile_ParsedFile <<Value Object>> {
+      -rows: List<ActivityRow>
+      -issues: List<RowIssue>
+      +totalRows(): int
     }
-    class ApiKeyHash <<Value Object>> {
-      -value: String
-    }
-    enum ImportStatus <<Value Object>> {
-      PENDING
-      PROCESSED
-      FAILED
+    class RowIssue <<Value Object>> {
+      -rowNumber: int
+      -message: String
     }
   }
-
-  package "Commands" {
-    class ImportCsvFileCommand {
-      +organizationId: OrganizationId
-      +fileName: FileName
+  package "Enumerations" {
+    enum ImportStatus {
+      COMPLETED
+      PARTIALLY_COMPLETED
+      REJECTED
     }
-    class GenerateApiKeyCommand {
-      +organizationId: OrganizationId
-    }
-    class RevokeApiKeyCommand {
-      +keyId: ApiKeyId
-    }
-    class RegisterEmissionViaApiCommand {
-      +facilityId: FacilityId
-      +name: String
-      +scope: ScopeType
-      +quantity: ActivityQuantity
+    enum IntegrationChannel {
+      CSV
+      API
     }
   }
-
-  package "Queries" {
-    class GetImportHistoryQuery {
-      +organizationId: OrganizationId
+  package "Domain Services and Rules" {
+    class ActivityRowRules <<Domain Service>> {
+      {static} +problemsOf(row: ActivityRow): List<String>
     }
-    class QueryEmissionsViaApiQuery {
-      +organizationId: OrganizationId
+    class CsvActivityFile <<Domain Service>> {
+      {static} +parse(content: String): ParsedFile
     }
-    class QueryFootprintResultsViaApiQuery {
-      +organizationId: OrganizationId
+    class InvalidFileStructureException <<Exception>> {
     }
   }
-
-  package "Events" {
-    class CsvDataImportedEvent {
-      +importBatchId: ImportBatchId
-      +occurredOn: LocalDateTime
-    }
-    class ExternalEmissionRegisteredEvent {
-      +organizationId: OrganizationId
-      +occurredOn: LocalDateTime
-    }
-  }
-
   package "Repositories" {
-    interface ImportBatchRepository {
-      +findByOrganizationId(organizationId: OrganizationId): List<ImportBatch>
-      +save(batch: ImportBatch): ImportBatch
-    }
-    interface ApiKeyRepository {
-      +findByKeyHash(keyHash: ApiKeyHash): ApiKey
+    interface ApiKeyRepository <<Repository>> {
+      +findById(id: String): Optional<ApiKey>
+      +findByKeyHash(keyHash: String): Optional<ApiKey>
+      +findAll(organizationId: Long): List<ApiKey>
       +save(apiKey: ApiKey): ApiKey
     }
+    interface ImportBatchRepository <<Repository>> {
+      +findAll(organizationId: Long): List<ImportBatch>
+      +save(batch: ImportBatch): ImportBatch
+    }
   }
-
-  ImportBatch "1" *-- "1" ImportStatus : currently in
-  ImportBatch "1" *-- "1" FileName : named
-  ApiKey "1" *-- "1" ApiKeyHash : secured by
-  ImportBatchRepository ..> ImportBatch : persists
-  ApiKeyRepository ..> ApiKey : persists
-  ImportBatch "1" *-- "1" ImportBatchId : identified by
-  ApiKey "1" *-- "1" ApiKeyId : identified by
 }
-
-package "Interfaces REST" as Backend_dataint_Interfaces_REST <<layer>> {
-}
-package "Application" as Backend_dataint_Application <<layer>> {
-}
-package "Infrastructure" as Backend_dataint_Infrastructure <<layer>> {
-}
-
-Backend_dataint_Interfaces_REST ..> ImportBatch : resources from
-Backend_dataint_Application ..> ImportCsvFileCommand : handles
-Backend_dataint_Application ..> GenerateApiKeyCommand : handles
-Backend_dataint_Application ..> RevokeApiKeyCommand : handles
-Backend_dataint_Application ..> RegisterEmissionViaApiCommand : handles
-Backend_dataint_Infrastructure ..> ImportBatchRepository : implements
-Backend_dataint_Infrastructure ..> ApiKeyRepository : implements
-
+CsvActivityFile +-- CsvActivityFile_ParsedFile
+CsvActivityFile_ParsedFile --> "*" ActivityRow
+CsvActivityFile_ParsedFile --> "*" RowIssue
+ImportBatch --> IntegrationChannel
+ImportBatch --> ImportStatus
+ImportBatch *-- "*" RowIssue
+ApiKeyRepository ..> ApiKey : persists
+ImportBatchRepository ..> ImportBatch : persists
+ApiKey -[hidden]down- ImportBatch
+ImportBatch -[hidden]down- ActivityRow
+RowIssue -[hidden]down- ImportStatus
+IntegrationChannel -[hidden]down- ActivityRowRules
+InvalidFileStructureException -[hidden]down- ApiKeyRepository
 @enduml

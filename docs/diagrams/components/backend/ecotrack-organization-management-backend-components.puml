@@ -1,9 +1,9 @@
 @startuml
-!includeurl https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Component.puml
+!include <C4/C4_Component>
 
 title EcoTrack - Organization Management Backend Components Diagram
 
-Container(spa, "EcoTrack SPA", "Angular", "Browser runtime that consumes this bounded context over HTTPS.")
+Container(spa, "Web Application", "Angular", "Browser runtime that consumes this bounded context over HTTPS.")
 
 Container_Boundary(orgMgmt, "Organization Management Backend Bounded Context") {
   Component(interfaces, "Interfaces REST Layer", "REST / Resources", "The OrganizationController translates organization, facility and business unit resources into commands and queries.")
@@ -12,8 +12,8 @@ Container_Boundary(orgMgmt, "Organization Management Backend Bounded Context") {
   Component(infrastructure, "Infrastructure Layer", "JPA Adapters", "Implements the organization, facility and business unit repositories.")
 }
 
-Component_Ext(iamApi, "IAM API", "External Bounded Context", "Validates the requesting user's scope and permissions.")
-ContainerDb(db, "EcoTrack Database", "PostgreSQL", "Stores organizations, facilities and business units.")
+Component_Ext(iamApi, "IAM", "External Bounded Context", "Validates the requesting user's scope and permissions.")
+ContainerDb(db, "EcoTrack Database", "MySQL", "Stores organizations, facilities and business units.")
 
 Rel(spa, interfaces, "Calls REST endpoints", "JSON / HTTPS")
 Rel(interfaces, application, "Delegates use cases")

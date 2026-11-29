@@ -10,54 +10,176 @@ skinparam class {
   ArrowColor #4A4A4A
   FontColor #17324D
 }
+skinparam enum {
+  BackgroundColor #FDF3E3
+  BorderColor #C9832B
+  FontColor #5A3E12
+}
+skinparam interface {
+  BackgroundColor #EEF7EE
+  BorderColor #2E7D32
+  FontColor #17324D
+}
+skinparam package {
+  BorderColor #9DB3C4
+  FontColor #17324D
+}
 hide circle
+hide empty members
 
-package "Interfaces REST" {
-  class FootprintController {
-    +getEmissionFactors(): List<EmissionFactorResource>
-    +calculateFootprint(resource: CalculateFootprintResource): FootprintResultResource
-    +getResultsByScope(): List<FootprintResultResource>
-    +getResultsByPeriod(period: String): List<FootprintResultResource>
-    +getHistory(): List<FootprintResultResource>
+package "Interfaces Layer" {
+  package "REST" {
+    class CarbonFootprintExceptionHandler <<Exception Handler>> {
+      +notFound(ex: ResourceNotFoundException): ResponseEntity<Map<String,String>>
+      +conflict(ex: ResourceConflictException): ResponseEntity<Map<String,String>>
+      +incomplete(ex: CalculationIncompleteException): ResponseEntity<Map<String,Object>>
+      +invalidFields(ex: MethodArgumentNotValidException): ResponseEntity<Map<String,String>>
+      +invalidDomain(ex: IllegalArgumentException): ResponseEntity<Map<String,String>>
+      +missingParameter(ex: MissingServletRequestParameterException): ResponseEntity<Map<String,String>>
+      +invalidRequest(): ResponseEntity<Map<String,String>>
+    }
+    class EmissionFactorController <<REST Controller>> {
+      -service: EmissionFactorService
+      +list(scope: FootprintScope): List<EmissionFactorResponse>
+      +get(id: String): EmissionFactorResponse
+      +create(request: EmissionFactorRequest): ResponseEntity<EmissionFactorResponse>
+      +update(id: String, request: EmissionFactorRequest): EmissionFactorResponse
+      +delete(id: String): ResponseEntity<Void>
+    }
+    class FactorAssignmentController <<REST Controller>> {
+      -service: FactorAssignmentService
+      +list(organizationId: Long): List<FactorAssignmentResponse>
+      +assign(activityDataId: String, request: FactorAssignmentRequest): FactorAssignmentResponse
+      +unassign(activityDataId: String, organizationId: Long): ResponseEntity<Void>
+    }
+    class FootprintCalculationController <<REST Controller>> {
+      -service: FootprintCalculationService
+      +calculate(request: CalculateFootprintRequest): ResponseEntity<FootprintCalculationResponse>
+      +list(organizationId: Long, period: String): List<FootprintCalculationResponse>
+      +latest(organizationId: Long): List<FootprintCalculationResponse>
+      +results(organizationId: Long, period: String): FootprintResultsResponse
+      +history(organizationId: Long): List<HistoryEntryResponse>
+      +get(id: String): FootprintCalculationResponse
+      +delete(id: String): ResponseEntity<Void>
+    }
   }
-
-  class CalculateFootprintResource {
-    +emissionSourceId: Long
-    +emissionFactorId: Long
+  package "Resources" {
+    class CalculateFootprintRequest <<Resource>> {
+      -organizationId: Long
+      -period: String
+    }
+    class CalculationItemResponse <<Resource>> {
+      -id: String
+      -activityDataId: String
+      -sourceName: String
+      -scope: FootprintScope
+      -quantity: BigDecimal
+      -unit: String
+      -emissionFactorId: String
+      -factorName: String
+      -factorValue: BigDecimal
+      -emissions: BigDecimal
+      {static} +from(item: CalculationItem): CalculationItemResponse
+    }
+    class EmissionFactorRequest <<Resource>> {
+      -name: String
+      -scope: String
+      -unit: String
+      -value: BigDecimal
+      -source: String
+    }
+    class EmissionFactorResponse <<Resource>> {
+      -id: String
+      -name: String
+      -scope: FootprintScope
+      -unit: String
+      -value: BigDecimal
+      -source: String
+      {static} +from(factor: EmissionFactor): EmissionFactorResponse
+    }
+    class FactorAssignmentRequest <<Resource>> {
+      -organizationId: Long
+      -emissionFactorId: String
+    }
+    class FactorAssignmentResponse <<Resource>> {
+      -id: String
+      -organizationId: Long
+      -activityDataId: String
+      -emissionFactorId: String
+      -assignedAt: Instant
+      {static} +from(assignment: FactorAssignment): FactorAssignmentResponse
+    }
+    class FootprintCalculationResponse <<Resource>> {
+      -id: String
+      -organizationId: String
+      -period: String
+      -calculatedAt: Instant
+      -total: BigDecimal
+      -items: List<CalculationItemResponse>
+      {static} +from(calculation: FootprintCalculation): FootprintCalculationResponse
+    }
+    class FootprintResultsResponse <<Resource>> {
+      -calculationId: String
+      -period: String
+      -calculatedAt: Instant
+      -total: BigDecimal
+      -scopes: List<ScopeResultResponse>
+      {static} +from(calculation: FootprintCalculation): FootprintResultsResponse
+    }
+    class "FootprintResultsResponse.ScopeResultResponse" as FootprintResultsResponse_ScopeResultResponse <<Resource>> {
+      -scope: FootprintScope
+      -total: BigDecimal
+      -records: int
+    }
+    class HistoryEntryResponse <<Resource>> {
+      -calculationId: String
+      -period: String
+      -calculatedAt: Instant
+      -records: int
+      -total: BigDecimal
+      {static} +from(calculation: FootprintCalculation): HistoryEntryResponse
+    }
   }
-  class EmissionFactorResource {
-    +id: Long
-    +name: String
-    +scope: String
-    +value: Double
-    +unit: String
+  package "Published Contracts (ACL)" {
+    interface CarbonFootprintContextFacade <<Published Facade>> {
+      +resultOf(organizationId: Long, period: String): Optional<FootprintResult>
+      +resultsOf(organizationId: Long): List<FootprintResult>
+    }
+    class "CarbonFootprintContextFacade.FootprintResult" as CarbonFootprintContextFacade_FootprintResult <<Published Contract>> {
+      -calculationId: String
+      -organizationId: Long
+      -period: String
+      -calculatedAt: Instant
+      -totalKgCo2e: BigDecimal
+      -scope1KgCo2e: BigDecimal
+      -scope2KgCo2e: BigDecimal
+      -scope3KgCo2e: BigDecimal
+    }
   }
-  class FootprintResultResource {
-    +id: Long
-    +scope: String
-    +period: String
-    +resultValue: Double
-    +calculatedAt: LocalDateTime
-  }
-
-  class FootprintResultResourceAssembler {
-    +{static} toResourceFrom(result: FootprintCalculation): FootprintResultResource
-  }
-
-  FootprintController ..> CalculateFootprintResource : receives
-  FootprintController ..> EmissionFactorResource : returns
-  FootprintController ..> FootprintResultResource : returns
-  FootprintResultResourceAssembler ..> FootprintResultResource : builds
 }
-
-package "Application" as Backend_footprint_Application <<layer>> {
+package "Other Layers and Bounded Contexts" #F7F9FA {
+  class EmissionFactorService <<Application>>
+  class FactorAssignmentService <<Application>>
+  class FootprintCalculationService <<Application>>
+  class FootprintScope <<Domain Model>>
 }
-package "Domain" as Backend_footprint_Domain <<layer>> {
-}
-package "Infrastructure" as Backend_footprint_Infrastructure <<layer>> {
-}
-
-FootprintController ..> Backend_footprint_Application : delegates use cases
-FootprintResultResourceAssembler ..> Backend_footprint_Domain : reads aggregates
-
+EmissionFactorController ..> EmissionFactorService : uses
+FactorAssignmentController ..> FactorAssignmentService : uses
+FootprintCalculationController ..> FootprintCalculationService : uses
+CalculationItemResponse ..> FootprintScope : uses
+EmissionFactorResponse ..> FootprintScope : uses
+FootprintCalculationResponse --> "*" CalculationItemResponse
+FootprintResultsResponse +-- FootprintResultsResponse_ScopeResultResponse
+FootprintResultsResponse_ScopeResultResponse ..> FootprintScope : uses
+CarbonFootprintContextFacade +-- CarbonFootprintContextFacade_FootprintResult
+CarbonFootprintExceptionHandler -[hidden]down- FootprintCalculationController
+CalculateFootprintRequest -[hidden]down- EmissionFactorResponse
+CalculationItemResponse -[hidden]down- FactorAssignmentRequest
+EmissionFactorRequest -[hidden]down- FactorAssignmentResponse
+EmissionFactorResponse -[hidden]down- FootprintCalculationResponse
+FactorAssignmentRequest -[hidden]down- FootprintResultsResponse
+FactorAssignmentResponse -[hidden]down- FootprintResultsResponse_ScopeResultResponse
+FootprintCalculationResponse -[hidden]down- HistoryEntryResponse
+FootprintCalculationController -[hidden]down- CalculateFootprintRequest
+HistoryEntryResponse -[hidden]down- CarbonFootprintContextFacade
 @enduml

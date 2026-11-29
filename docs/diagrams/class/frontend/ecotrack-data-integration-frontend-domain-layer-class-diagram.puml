@@ -15,47 +15,119 @@ skinparam enum {
   BorderColor #C9832B
   FontColor #5A3E12
 }
+skinparam interface {
+  BackgroundColor #EEF7EE
+  BorderColor #2E7D32
+  FontColor #17324D
+}
+skinparam package {
+  BorderColor #9DB3C4
+  FontColor #17324D
+}
 hide circle
+hide empty members
 
-package "Domain" {
+package "Domain Layer" {
   package "Models" {
-    class ImportBatchViewModel {
-      +id: number
-      +fileName: String
-      +status: ImportStatus
-      +importedAt: Date
-    }
-
-    class ApiKeyViewModel {
-      +id: number
-      +maskedKey: String
-      +createdAt: Date
-      +revokedAt: Date
-    }
-  }
-
-  package "Value Objects" {
     enum ImportStatus {
-      PENDING
-      PROCESSED
-      FAILED
+      COMPLETED
+      PARTIALLY_COMPLETED
+      REJECTED
+    }
+    enum IntegrationChannel {
+      CSV
+      API
+    }
+    interface RowIssue <<Model>> {
+      +rowNumber: number
+      +message: string
+    }
+    interface PreviewRow <<Model>> {
+      +rowNumber: number
+      +emissionSourceId: string
+      +sourceName: string
+      +facilityName: string
+      +scope: string
+      +period: string
+      +quantity: number
+      +unit: string
+    }
+    interface ImportPreview <<Model>> {
+      +fileName: string
+      +totalRows: number
+      +validRows: PreviewRow[]
+      +issues: RowIssue[]
+    }
+    interface ImportBatch <<Model>> {
+      +id: string
+      +channel: IntegrationChannel
+      +sourceName: string
+      +status: ImportStatus
+      +totalRows: number
+      +acceptedRows: number
+      +rejectedRows: number
+      +issues: RowIssue[]
+      +importedAt: string
+    }
+    interface ApiKey <<Model>> {
+      +id: string
+      +name: string
+      +keyPrefix: string
+      +active: boolean
+      +createdAt: string
+      +lastUsedAt: string | null
+      +revokedAt: string | null
+    }
+    interface IssuedApiKey <<Model>> {
+      +apiKey: ApiKey
+      +key: string
+    }
+    interface EmissionSourceOption <<Model>> {
+      +id: string
+      +name: string
+      +facilityName: string
+      +scope: string
+    }
+    interface IssueReason <<Model>> {
+      +key: string
+      +params?: Record<string, string>
     }
   }
-
-  ImportBatchViewModel "1" *-- "1" ImportStatus : currently in
+  package "Domain Rules" {
+    class "csv-template.ts" as csv_template_ts <<Functions>> {
+      {static} +buildCsvTemplate(sources: EmissionSourceOption[]): string
+      {static} +csvFileProblem(file: object): 'notCsv' | 'empty' | 'tooLarge' | null
+    }
+    class "row-issue-messages.ts" as row_issue_messages_ts <<Functions>> {
+      {static} +describeIssue(message: string): IssueReason[]
+    }
+  }
+  package "Repositories" {
+    abstract class DataIntegrationRepository <<Repository>> {
+      {abstract} +preview(organizationId: number, file: File): Observable<ImportPreview>
+      {abstract} +importFile(organizationId: number, file: File): Observable<ImportBatch>
+      {abstract} +getImports(organizationId: number): Observable<ImportBatch[]>
+      {abstract} +getApiKeys(organizationId: number): Observable<ApiKey[]>
+      {abstract} +issueApiKey(organizationId: number, name: string): Observable<IssuedApiKey>
+      {abstract} +revokeApiKey(apiKeyId: string): Observable<void>
+    }
+  }
 }
-
-package "Presentation" as Frontend_dataint_Presentation <<layer>> {
-}
-package "Application" as Frontend_dataint_Application <<layer>> {
-}
-package "Infrastructure" as Frontend_dataint_Infrastructure <<layer>> {
-}
-
-Frontend_dataint_Presentation ..> ImportBatchViewModel : renders
-Frontend_dataint_Presentation ..> ApiKeyViewModel : renders
-Frontend_dataint_Application ..> ImportBatchViewModel : updates
-Frontend_dataint_Application ..> ApiKeyViewModel : updates
-Frontend_dataint_Infrastructure ..> ImportBatchViewModel : maps responses to
-
+ImportPreview --> "*" PreviewRow
+ImportPreview --> "*" RowIssue
+ImportBatch --> IntegrationChannel
+ImportBatch --> ImportStatus
+ImportBatch --> "*" RowIssue
+IssuedApiKey --> ApiKey
+DataIntegrationRepository ..> ImportPreview : returns
+DataIntegrationRepository ..> ImportBatch : returns
+DataIntegrationRepository ..> ApiKey : returns
+DataIntegrationRepository ..> IssuedApiKey : returns
+ImportStatus -[hidden]down- PreviewRow
+IntegrationChannel -[hidden]down- ImportPreview
+RowIssue -[hidden]down- ImportBatch
+PreviewRow -[hidden]down- ApiKey
+ImportPreview -[hidden]down- IssuedApiKey
+ImportBatch -[hidden]down- EmissionSourceOption
+ApiKey -[hidden]down- IssueReason
 @enduml

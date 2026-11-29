@@ -10,59 +10,68 @@ skinparam class {
   ArrowColor #4A4A4A
   FontColor #17324D
 }
+skinparam enum {
+  BackgroundColor #FDF3E3
+  BorderColor #C9832B
+  FontColor #5A3E12
+}
+skinparam interface {
+  BackgroundColor #EEF7EE
+  BorderColor #2E7D32
+  FontColor #17324D
+}
+skinparam package {
+  BorderColor #9DB3C4
+  FontColor #17324D
+}
 hide circle
+hide empty members
 
-package "Presentation" {
-  class RegisterEmissionSourceComponent {
-    +name: String
-    +type: String
-    +scope: String
-    +onSubmit(): void
+package "Presentation Layer" {
+  package "Pages" {
+    class EmissionsPage <<Page>> {
+      #scopes: typeof EMISSION_SCOPES
+      #loadError: WritableSignal
+      #displayedColumns
+      +ngOnInit(): void
+      #reloadRecords(): void
+      #setScope(value: EmissionScope | 'ALL'): void
+      #openCreate(): void
+      #openEdit(record: EmissionRecord): void
+      #openDetail(record: EmissionRecord): void
+      #confirmDelete(record: EmissionRecord): void
+    }
   }
-
-  class EmissionSourceListComponent {
-    +sources: EmissionSourceViewModel[]
-    +onSearch(term: String): void
-    +onFilterByScope(scope: String): void
+  package "Components and Dialogs" {
+    class ConfirmDeleteDialog <<Component>> {
+      #close(confirmed: boolean): void
+    }
+    class EmissionDetailDialog <<Component>> {
+    }
+    class EmissionFormDialog <<Component>> {
+      #scopes: typeof EMISSION_SCOPES
+      #isEditing: boolean
+      #saveError: WritableSignal
+      #saving: WritableSignal
+      #form: FormGroup
+      #submit(): void
+      #cancel(): void
+    }
   }
-
-  class EditEmissionSourceComponent {
-    +sourceId: number
-    +name: String
-    +scope: String
-    +onSubmit(): void
-    +onDelete(): void
+  package "Dialog Data" {
+    interface EmissionFormDialogData <<Dialog Data>> {
+      +record?: EmissionRecord
+      +facilities: FacilityOption[]
+      +save: (input: EmissionRecordInput) => Observable<EmissionRecord>
+    }
+    class "emission-form.validators.ts" as emission_form_validators_ts <<Functions>> {
+      {static} +requiredTrimmedText(maxLength: number): ValidatorFn
+      {static} +validFacility(ids: string[]): ValidatorFn
+    }
   }
-
-  class RecordActivityDataComponent {
-    +emissionSourceId: number
-    +quantity: number
-    +unit: String
-    +period: String
-    +onSubmit(): void
-  }
-
-  class EmissionsRoutes {
-    +routes: Routes
-  }
-
-  EmissionsRoutes ..> RegisterEmissionSourceComponent : routes to
-  EmissionsRoutes ..> EmissionSourceListComponent : routes to
-  EmissionsRoutes ..> EditEmissionSourceComponent : routes to
-  EmissionsRoutes ..> RecordActivityDataComponent : routes to
 }
-
-package "Application" as Frontend_emissions_Application <<layer>> {
+package "Other Layers and Bounded Contexts" #F7F9FA {
+  class EmissionsStore <<Application>>
 }
-package "Domain" as Frontend_emissions_Domain <<layer>> {
-}
-package "Infrastructure" as Frontend_emissions_Infrastructure <<layer>> {
-}
-
-RegisterEmissionSourceComponent ..> Frontend_emissions_Application : dispatches
-EmissionSourceListComponent ..> Frontend_emissions_Application : dispatches
-EditEmissionSourceComponent ..> Frontend_emissions_Application : dispatches
-RecordActivityDataComponent ..> Frontend_emissions_Application : dispatches
-EmissionSourceListComponent ..> Frontend_emissions_Domain : reads
-
+EmissionsPage ..> EmissionsStore : inject
 @enduml

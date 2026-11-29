@@ -3252,7 +3252,6 @@ Este diagrama junta los siete bounded contexts en un solo flujo y muestra a qué
 
 ![EcoTrack - Carbon Footprint Calculation Event Storming](docs/diagrams/event-storming/ecotrack-event-storming-carbon-footprint-calculation.png)
 
-
 Es el contexto central del producto. El analista ambiental registra los factores de emisión del catálogo y asigna a cada dato de actividad un factor (`AssignEmissionFactor`, US-46). La política de compatibilidad solo permite factores con el mismo alcance y la misma unidad del dato. Los datos de actividad del periodo llegan desde Emissions Management a través de `EmissionsContextFacade`, y los que todavía no tienen factor aparecen como pendientes.
 
 Al solicitar el cálculo (`CalculateFootprint`, US-34) se aplica la política de todo o nada: si existe algún pendiente se emite `FootprintCalculationRejected` con la lista completa de lo que falta y no se guarda ningún resultado; en caso contrario se emite `CarbonFootprintCalculated` con los resultados en kgCO₂e por alcance. Cada cálculo se conserva en el historial (US-37) y el último de cada periodo se publica como resultado oficial mediante `CarbonFootprintContextFacade`, que consumen Goals and Reduction Plans y Data Integration.
@@ -3266,7 +3265,6 @@ Al solicitar el cálculo (`CalculateFootprint`, US-34) se aplica la política de
 Aquí se registran las fuentes de emisión de la organización (por ejemplo una caldera o una flota de vehículos), clasificadas por alcance (US-11, US-12), y los datos de actividad de cada una por periodo (US-45). Una política exige que la organización exista en Organization Management (`OrganizationsContextFacade`) antes de registrar una fuente, y otra impide eliminar una fuente que ya tiene datos de actividad, para no perder el historial.
 
 Los datos pueden ingresarse manualmente o llegar desde Data Integration: la política de registro de datos importados convierte las filas válidas de un CSV y los registros de sistemas externos en `RecordActivityData`, y el agregado `ActivityData` guarda su origen (`MANUAL`, `CSV` o `API`). Los registros se consultan, buscan y filtran por alcance (US-13, US-18, US-19), y los datos de cada periodo se publican para el cálculo de la huella mediante `EmissionsContextFacade`.
-
 
 #### 4.6.1.4. Goals and Reduction Plans Event Storming (Core)
 
@@ -3316,119 +3314,125 @@ Cubre la creación de cuentas, el inicio de sesión, la recuperación de contras
 
 ![Software Architecture Context Diagram](docs/diagrams/context/ecotrack-context-diagram.png)
 
-Este diagrama ubica a EcoTrack como el sistema central, rodeado del único actor
-humano del modelo (`EcoTrack User`, que agrupa los roles de administrador, analista
-ambiental y responsable de sostenibilidad) y de dos sistemas externos con los que
-realmente se integra: el `External Business System`, que envía o consulta datos
-ambientales a través de la EcoTrack API, y el `Email Provider`, que entrega los
-correos de notificación, invitación y recuperación de contraseña. Deliberadamente
-no se incluyen aquí sistemas sin evidencia en el dominio (pasarela de pagos, mapas,
-autenticación externa) ni infraestructura de despliegue (hosting), ya que ese nivel
-de detalle no corresponde al Context Diagram.
+Este diagrama ubica a EcoTrack como el sistema central y muestra a sus usuarios y a los sistemas externos con los que realmente se integra. El `Visitor` conoce el producto en la landing page y desde ahí accede a la aplicación; el `EcoTrack User` agrupa los roles de administrador, analista ambiental y responsable de sostenibilidad. El `External Business System` (un ERP o una herramienta de BI) envía datos de actividad y consulta datos de actividad y resultados de huella mediante la EcoTrack API, autenticándose con una API key. El `Email Provider` entrega los correos de invitación y recuperación de contraseña de IAM. No se incluyen sistemas sin evidencia en el dominio (pasarelas de pago, mapas o autenticación externa); la infraestructura de despliegue se muestra en el diagrama de contenedores.
 
 ### 4.6.3. Software Architecture Container Diagrams
 
 ![Software Architecture Container Diagram](docs/diagrams/container/ecotrack-container-diagram.png)
 
-Muestra los cuatro containers que conforman la solución: `Web Application` (sirve la landing page pública y entrega la SPA compilada al navegador), `EcoTrack SPA` (la aplicación Angular que corre en el navegador), `Backend API` (monolito modular en Spring Boot) y la base de datos PostgreSQL; junto con los tres sistemas externos de los que depende: `Cloud Hosting Platform` (donde corren los containers desplegables), `External Business System` y `Email Provider`. El usuario tiene dos relaciones directas con el sistema: hacia `Web Application` al conocer la plataforma, y hacia la `SPA` al interactuar con ella, donde `Web Application` entrega la SPA al navegador de por medio.
+La solución está formada por cuatro contenedores. La `Landing Page` (HTML5, CSS3 y JavaScript) está publicada en GitHub Pages y enlaza con la aplicación. La `Web Application` es la aplicación Angular organizada por bounded contexts y capas DDD, y consume únicamente los `RESTful Web Services`. Estos son un único monolito modular en Spring Boot, documentado con OpenAPI y Swagger UI, cuyos bounded contexts se integran solo mediante contratos publicados (facades) y capas anticorrupción. La Web Application y los RESTful Web Services se ejecutan en Microsoft Azure App Service (recursos `frontend-web-application` y `ecotrack-backend-av2`); el proveedor de cada contenedor se indica junto a su tecnología, y la configuración de despliegue se detalla en la sección 5.1.4. La `EcoTrack Database` es una base de datos MySQL, a la que el backend accede con Spring Data JPA; cada bounded context es dueño de sus tablas y no existen claves foráneas entre contextos. Los sistemas externos acceden por los endpoints `/api/v1/external`, protegidos con API key.
 
 ### 4.6.4. Software Architecture Components Diagrams
 
-#### 4.6.4.1. Frontend General Components Diagram
+Los diagramas se presentan primero a nivel general y luego por bounded context, en el orden core (Carbon Footprint Calculation, Emissions Management, Goals and Reduction Plans), supporting (Organization Management, Analytics and Reports, Data Integration) y generic (IAM). En todos los diagramas, las relaciones entre bounded contexts se nombran con el contrato publicado que se usa.
 
-![EcoTrack - Frontend General Components Diagram](docs/diagrams/components/frontend/ecotrack-frontend-general-components.png)
+#### 4.6.4.1. Web Application General Components Diagram
 
-En este diagrama se puede ver la SPA de Angular dividida en sus ocho bounded contexts (Shared Kernel, IAM, Organization Management, Emissions Management, Carbon Footprint Calculation, Goals and Reduction Plans, Analytics and Reports y Data Integration). Todos pasan por un `App Router` común y consumen el backend mediante una capa compartida de `API Clients`. Las conexiones entre contextos (por ejemplo, `Emissions Management` hacia `Organization Management`, o `Analytics and Reports` leyendo de los otros cuatro) siguen el orden de dependencia del negocio, lo que permite trazar la arquitectura hasta el modelo de dominio.
+![EcoTrack - Web Application General Components Diagram](docs/diagrams/components/frontend/ecotrack-frontend-general-components.png)
 
-#### 4.6.4.2. Backend General Components Diagram
+La aplicación Angular tiene un layout con la navegación lateral y el cambio de idioma, y un router que carga de forma diferida la página de cada bounded context. Cada contexto obtiene la organización activa de Organization Management mediante su propia capa anticorrupción y consume solo los endpoints de su bounded context en los RESTful Web Services. La configuración de la URL del backend y la internacionalización (inglés y español) son compartidas.
 
-![EcoTrack - Backend General Components Diagram](docs/diagrams/components/backend/ecotrack-backend-general-components.png)
+#### 4.6.4.2. RESTful Web Services General Components Diagram
 
-Este es el lado backend del diagrama anterior. Se ve el mismo mapa de ocho bounded contexts, pero ahora como módulos de Spring Boot detrás de un `REST API Surface`. Aparecen dos componentes transversales: el `Integration Event Bus`, que permite que `Analytics and Reports` se entere de lo que pasa en los demás contextos sin acoplarse directamente, y `Persistence Access`, que agrupa los repositorios JPA hacia PostgreSQL. En conjunto, esto confirma que EcoTrack está pensado como un monolito modular.
+![EcoTrack - RESTful Web Services General Components Diagram](docs/diagrams/components/backend/ecotrack-backend-general-components.png)
 
-#### 4.6.4.3. IAM Frontend Components Diagram
+El backend es un monolito modular en Spring Boot con un módulo por bounded context. Las dependencias entre contextos son explícitas y pasan por contratos publicados: Emissions Management, Carbon Footprint Calculation, Goals and Reduction Plans y Data Integration confirman la organización con `OrganizationsContextFacade`; Carbon Footprint Calculation lee los datos de actividad con `EmissionsContextFacade`; Goals and Reduction Plans y Data Integration leen los resultados oficiales con `CarbonFootprintContextFacade`, y Data Integration registra los datos importados con `EmissionsContextFacade`. Cada contexto persiste solo sus propias tablas en MySQL.
 
-![EcoTrack - IAM Frontend Components Diagram](docs/diagrams/components/frontend/ecotrack-iam-frontend-components.png)
+#### 4.6.4.3. Carbon Footprint Calculation Frontend Components Diagram
 
-Aquí se descompone el módulo Angular de IAM en sus cuatro capas (Presentation, Application, Domain e Infrastructure). IAM es el contexto del que todos dependen para la sesión, pero además coordina con Organization Management, Analytics and Reports y Data Integration para resolver la organización activa y habilitar funciones según el rol. Es decir, IAM no solo expone la sesión: también participa en decidir qué vistas o funciones se muestran.
+![EcoTrack - Carbon Footprint Calculation Frontend Components Diagram](docs/diagrams/components/frontend/ecotrack-carbon-footprint-calculation-frontend-components.png)
 
-#### 4.6.4.4. IAM Backend Components Diagram
+En la página `FootprintPage` el analista revisa los datos de actividad del periodo con su factor asignado (`ActivityFactorsTable`), asigna o cambia factores, calcula la huella y consulta los resultados por alcance (`ScopeResults`) y el historial de cálculos (`CalculationHistory`). Toda la lógica de la pantalla está en `FootprintStore`, que trabaja contra el puerto `FootprintRepository`; su implementación `FootprintBackendRepository` consume los endpoints de factores, asignaciones y cálculos del backend. La organización activa se obtiene de Organization Management mediante la capa anticorrupción `FootprintOrganizationContext`.
 
-![EcoTrack - IAM Backend Components Diagram](docs/diagrams/components/backend/ecotrack-iam-backend-components.png)
+#### 4.6.4.4. Carbon Footprint Calculation Backend Components Diagram
 
-Este diagrama muestra cómo el módulo Spring Boot de IAM procesa las peticiones REST de autenticación, registro, recuperación de contraseña e invitación de usuarios mediante comandos que maneja la Application Layer. La Domain Layer se encarga de las reglas sobre usuarios, roles y tokens, mientras que la Infrastructure Layer resuelve lo técnico: hashing BCrypt, emisión de JWT y envío de correos. Al ser el primer bounded context del backend, marca el patrón de cuatro capas que se repite en los demás.
+![EcoTrack - Carbon Footprint Calculation Backend Components Diagram](docs/diagrams/components/backend/ecotrack-carbon-footprint-calculation-backend-components.png)
 
-#### 4.6.4.5. Organization Management Frontend Components Diagram
+Los controladores `EmissionFactorController`, `FactorAssignmentController` y `FootprintCalculationController` delegan en sus servicios de aplicación. `FactorAssignmentService` y `FootprintCalculationService` leen los datos de actividad del periodo a través de `ExternalEmissionsService`, que solo usa el contrato publicado `EmissionsContextFacade`, y verifican la organización con `ExternalOrganizationService`. El cálculo es de todo o nada: si falta algún factor compatible, se rechaza con la lista de pendientes. Los resultados oficiales se publican a otros contextos mediante `CarbonFootprintContextFacade`, implementado por `CarbonFootprintContextFacadeImpl`. La persistencia se resuelve con adaptadores de Spring Data JPA sobre las tablas propias del contexto.
+
+#### 4.6.4.5. Emissions Management Frontend Components Diagram
+
+![EcoTrack - Emissions Management Frontend Components Diagram](docs/diagrams/components/frontend/ecotrack-emissions-management-frontend-components.png)
+
+La página de emisiones permite registrar, editar y eliminar fuentes y datos de actividad mediante diálogos de formulario, y buscar y filtrar los registros por alcance. `EmissionsStore` centraliza el estado y depende del puerto `EmissionsRepository`, implementado por `EmissionsBackendRepository`, que consume los endpoints de fuentes y datos de actividad. Las sedes y la organización activa se obtienen de Organization Management a través de `OrganizationContextService`.
+
+#### 4.6.4.6. Emissions Management Backend Components Diagram
+
+![EcoTrack - Emissions Management Backend Components Diagram](docs/diagrams/components/backend/ecotrack-emissions-management-backend-components.png)
+
+`EmissionSourceController` y `ActivityDataController` exponen los recursos REST y delegan en `EmissionSourceService` y `ActivityDataService`. Antes de registrar una fuente, `ExternalOrganizationService` confirma la organización mediante `OrganizationsContextFacade`. Este contexto publica `EmissionsContextFacade` (implementado por `EmissionsContextFacadeImpl`) para que Carbon Footprint Calculation lea los datos de actividad de un periodo y para que Data Integration registre los datos importados con origen `CSV` o `API`, sin acceder a sus repositorios.
+
+#### 4.6.4.7. Goals and Reduction Plans Frontend Components Diagram
+
+![EcoTrack - Goals and Reduction Plans Frontend Components Diagram](docs/diagrams/components/frontend/ecotrack-goals-and-reduction-plans-frontend-components.png)
+
+La página `GoalsPage` muestra las metas de la organización con su avance, planes e iniciativas, y abre los diálogos para crear o editar metas, planes e iniciativas y para confirmar eliminaciones. `GoalsStore` mantiene el estado, los contadores por estado y el filtro, y depende del puerto `GoalsRepository`, implementado por `GoalsBackendRepository`, que consume `/api/v1/reduction-goals`. La organización activa se obtiene mediante `GoalsOrganizationContext`.
+
+#### 4.6.4.8. Goals and Reduction Plans Backend Components Diagram
+
+![EcoTrack - Goals and Reduction Plans Backend Components Diagram](docs/diagrams/components/backend/ecotrack-goals-and-reduction-plans-backend-components.png)
+
+`ReductionGoalController` expone la meta como agregado: los planes y sus iniciativas se gestionan como recursos anidados y cada operación devuelve la meta completa. `ReductionGoalService` aplica las reglas del dominio y calcula el avance con el resultado más reciente que obtiene `ExternalCarbonFootprintService` a través de `CarbonFootprintContextFacade`. El contexto publica `GoalsContextFacade` para que Analytics and Reports pueda leer las metas y su avance.
+
+#### 4.6.4.9. Organization Management Frontend Components Diagram
+
+![EcoTrack - Organization Management Frontend Components Diagram](docs/diagrams/components/frontend/ecotrack-organization-management-frontend-components.png)
 
 ![EcoTrack - Organization Management Frontend Components Diagram](docs/diagrams/components/frontend/ecotrack-organization-management-frontend-components.png)
 
 Este módulo Angular gestiona organizaciones, sedes y unidades de negocio. Su relación con el resto es bidireccional: por un lado consume la sesión de IAM, y por otro es consumido por Emissions Management (que necesita el catálogo de sedes) y por Analytics and Reports (que agrupa métricas por organización). Esto deja a Organization Management como una especie de catálogo maestro dentro del sistema.
 
-#### 4.6.4.6. Organization Management Backend Components Diagram
+#### 4.6.4.10. Organization Management Backend Components Diagram
 
 ![EcoTrack - Organization Management Backend Components Diagram](docs/diagrams/components/backend/ecotrack-organization-management-backend-components.png)
 
-El backend de Organization Management valida contra la IAM API el acceso del usuario antes de consultar o modificar organizaciones, sedes y unidades de negocio. A diferencia de IAM, este contexto no maneja tokens ni seguridad propia, así que su Infrastructure Layer solo incluye adaptadores JPA. Es una estructura más simple.
+![EcoTrack - Organization Management Backend Components Diagram](docs/diagrams/components/backend/ecotrack-organization-management-backend-components.png)
 
-#### 4.6.4.7. Emissions Management Frontend Components Diagram
+El backend de Organization Management valida contra la IAM el acceso del usuario antes de consultar o modificar organizaciones, sedes y unidades de negocio. A diferencia de IAM, este contexto no maneja tokens ni seguridad propia, así que su Infrastructure Layer solo incluye adaptadores JPA. Es una estructura más simple.
 
-![EcoTrack - Emissions Management Frontend Components Diagram](docs/diagrams/components/frontend/ecotrack-emissions-management-frontend-components.png)
+#### 4.6.4.11. Analytics and Reports Frontend Components Diagram
 
-Este es el módulo Angular donde se registran fuentes de emisión y se cargan datos de actividad. Tiene dos formas de ingreso: la manual, desde su propia Presentation Layer, y la automatizada, que llega desde Data Integration. Por eso, Emissions Management termina siendo el punto medio entre la carga manual y la importación de datos ambientales.
-
-#### 4.6.4.8. Emissions Management Backend Components Diagram
-
-![EcoTrack - Emissions Management Backend Components Diagram](docs/diagrams/components/backend/ecotrack-emissions-management-backend-components.png)
-
-Este diagrama muestra cómo el backend de Emissions Management valida el acceso a la sede contra la Organization Management API antes de registrar cualquier fuente de emisión, y cómo recibe en paralelo los datos que procesa la Data Integration API. Es el bounded context con más entradas externas, ya que es la fuente principal de datos de actividad para el cálculo de la huella de carbono.
-
-#### 4.6.4.9. Carbon Footprint Calculation Frontend Components Diagram
-
-![EcoTrack - Carbon Footprint Calculation Frontend Components Diagram](docs/diagrams/components/frontend/ecotrack-carbon-footprint-calculation-frontend-components.png)
-
-En este módulo Angular se seleccionan factores de emisión y se solicitan cálculos de huella por alcance y periodo. Se alimenta de los datos de actividad que vienen de Emissions Management, y entrega resultados a Goals and Reduction Plans y a Analytics and Reports. En el diagrama, este contexto queda como una capa de cálculo intermedia que transforma datos de actividad en resultados de huella.
-
-#### 4.6.4.10. Carbon Footprint Calculation Backend Components Diagram
-
-![EcoTrack - Carbon Footprint Calculation Backend Components Diagram](docs/diagrams/components/backend/ecotrack-carbon-footprint-calculation-backend-components.png)
-
-Aquí se ve cómo la Application Layer de este contexto pide datos de actividad a la Emissions Management API antes de hacer los cálculos. La Domain Layer agrupa las fórmulas y reglas necesarias por alcance (Scope 1/2/3) y periodo. Es un contexto cuya responsabilidad principal es el procesamiento y cálculo de datos.
-
-#### 4.6.4.11. Goals and Reduction Plans Frontend Components Diagram
-
-![EcoTrack - Goals and Reduction Plans Frontend Components Diagram](docs/diagrams/components/frontend/ecotrack-goals-and-reduction-plans-frontend-components.png)
-
-Este módulo Angular cubre metas, planes de reducción e iniciativas. Su Application Layer coordina con Carbon Footprint Calculation para obtener los resultados de huella y calcular el avance de cada meta, y también se conecta con Analytics and Reports para reflejar ese progreso en los paneles. En general, este módulo trabaja sobre resultados ya agregados.
-
-#### 4.6.4.12. Goals and Reduction Plans Backend Components Diagram
-
-![EcoTrack - Goals and Reduction Plans Backend Components Diagram](docs/diagrams/components/backend/ecotrack-goals-and-reduction-plans-backend-components.png)
-
-En este diagrama se ve cómo la Application Layer del backend consulta la Carbon Footprint Calculation API para comparar el resultado de huella más reciente con la meta definida, y así actualizar el estado de avance de los planes e iniciativas. La Domain Layer contiene las reglas que determinan el progreso hacia un objetivo.
-
-#### 4.6.4.13. Analytics and Reports Frontend Components Diagram
+![EcoTrack - Analytics and Reports Frontend Components Diagram](docs/diagrams/components/frontend/ecotrack-analytics-and-reports-frontend-components.png)
 
 ![EcoTrack - Analytics and Reports Frontend Components Diagram](docs/diagrams/components/frontend/ecotrack-analytics-and-reports-frontend-components.png)
 
 Este es el módulo Angular que más dependencias recibe en el frontend. Su Application Layer coordina con Organization Management, Emissions Management, Carbon Footprint Calculation y Goals and Reduction Plans para armar los dashboards e indicadores. El diagrama deja claro que Analytics and Reports no genera datos propios: su rol es leer y agregar la información de los demás módulos.
 
-#### 4.6.4.14. Analytics and Reports Backend Components Diagram
+#### 4.6.4.12. Analytics and Reports Backend Components Diagram
 
 ![EcoTrack - Analytics and Reports Backend Components Diagram](docs/diagrams/components/backend/ecotrack-analytics-and-reports-backend-components.png)
 
-El backend de Analytics and Reports obtiene datos de dos formas: pide métricas directamente a las cuatro APIs de negocio (Organization Management, Emissions Management, Carbon Footprint Calculation y Goals and Reduction Plans) para consultas directas, y además escucha el `Integration Event Bus` mediante `RecordAnalyticsEventCommand` para actualizar los dashboards cuando hay actividad nueva. Por eso su Infrastructure Layer incluye la lógica de eventos y la generación de reportes en PDF o formato exportable.
+![EcoTrack - Analytics and Reports Backend Components Diagram](docs/diagrams/components/backend/ecotrack-analytics-and-reports-backend-components.png)
 
-#### 4.6.4.15. Data Integration Frontend Components Diagram
+El backend de Analytics and Reports obtiene datos de dos formas: pide métricas directamente a los cuatro bounded contexts de negocio (Organization Management, Emissions Management, Carbon Footprint Calculation y Goals and Reduction Plans) para consultas directas, y además escucha el `Integration Event Bus` mediante `RecordAnalyticsEventCommand` para actualizar los dashboards cuando hay actividad nueva. Por eso su Infrastructure Layer incluye la lógica de eventos y la generación de reportes en PDF o formato exportable.
+
+#### 4.6.4.13. Data Integration Frontend Components Diagram
 
 ![EcoTrack - Data Integration Frontend Components Diagram](docs/diagrams/components/frontend/ecotrack-data-integration-frontend-components.png)
 
-Este módulo Angular se encarga de la carga de archivos CSV y de la configuración de API Keys para integraciones externas, según el rol del usuario que valida IAM. Su Application Layer envía los datos de actividad importados a Emissions Management, cerrando así el flujo de carga manual e importada en el frontend.
+La página `DataIntegrationPage` tiene dos pestañas. `CsvImportPanel` permite subir un archivo, revisar la vista previa con filas válidas y filas con errores, importar las válidas y consultar el historial; `ApiKeysPanel` permite crear, listar y revocar API keys, mostrando la clave nueva una sola vez en `IssuedKeyDialog`. `DataIntegrationStore` usa el puerto `DataIntegrationRepository` (implementado por `DataIntegrationBackendRepository`) y dos capas anticorrupción: `DataIntegrationOrganizationContext`, para la organización activa, y `EmissionSourcesCatalog`, que lee las fuentes de emisión publicadas por Emissions Management para generar la plantilla CSV.
 
-#### 4.6.4.16. Data Integration Backend Components Diagram
+#### 4.6.4.14. Data Integration Backend Components Diagram
 
 ![EcoTrack - Data Integration Backend Components Diagram](docs/diagrams/components/backend/ecotrack-data-integration-backend-components.png)
 
-Este diagrama muestra la interacción con un actor externo (`External Business System`), ya que Data Integration es la puerta de entrada para datos de terceros. Su Application Layer valida la identidad del emisor contra la IAM API (por rol de usuario o API Key) antes de enviar la información a la Emissions Management API. Con esto se conecta el Context Diagram con el detalle de componentes del sistema.
+Además de la Web Application, este contexto recibe peticiones de un `External Business System`. `ActivityImportController` y `ApiKeyController` atienden la importación CSV y la gestión de claves; `ExternalActivityDataController` y `ExternalFootprintResultsController` forman la EcoTrack API y exigen el header `X-API-Key`, validado por `ApiKeyService`. `ActivityImportService` registra las filas válidas en Emissions Management mediante `ExternalEmissionsService` (`EmissionsContextFacade`), y `FootprintResultsQueryService` lee los resultados oficiales mediante `ExternalCarbonFootprintService` (`CarbonFootprintContextFacade`).
+
+#### 4.6.4.15. IAM Frontend Components Diagram
+
+![EcoTrack - IAM Frontend Components Diagram](docs/diagrams/components/frontend/ecotrack-iam-frontend-components.png)
+
+![EcoTrack - IAM Frontend Components Diagram](docs/diagrams/components/frontend/ecotrack-iam-frontend-components.png)
+
+Aquí se descompone el módulo Angular de IAM en sus cuatro capas (Presentation, Application, Domain e Infrastructure). IAM es el contexto del que todos dependen para la sesión, pero además coordina con Organization Management, Analytics and Reports y Data Integration para resolver la organización activa y habilitar funciones según el rol. Es decir, IAM no solo expone la sesión: también participa en decidir qué vistas o funciones se muestran.
+
+#### 4.6.4.16. IAM Backend Components Diagram
+
+![EcoTrack - IAM Backend Components Diagram](docs/diagrams/components/backend/ecotrack-iam-backend-components.png)
+
+![EcoTrack - IAM Backend Components Diagram](docs/diagrams/components/backend/ecotrack-iam-backend-components.png)
+
+Este diagrama muestra cómo el módulo Spring Boot de IAM procesa las peticiones REST de autenticación, registro, recuperación de contraseña e invitación de usuarios mediante comandos que maneja la Application Layer. La Domain Layer se encarga de las reglas sobre usuarios, roles y tokens, mientras que la Infrastructure Layer resuelve lo técnico: hashing BCrypt, emisión de JWT y envío de correos. Al ser el primer bounded context del backend, marca el patrón de cuatro capas que se repite en los demás.
 
 ---
 
@@ -3438,53 +3442,17 @@ En esta sección se presenta el diseño orientado a objetos de EcoTrack mediante
 
 ### 4.7.1. Class Diagrams
 
-Los diagramas de clases se organizan por producto de software y, dentro de cada uno, en dos grupos. El primero muestra los bounded contexts y las capas de cada uno, y el segundo detalla las clases de cada capa.
+Los diagramas de clases se organizan por producto de software (RESTful Web Services y Web Application) y, dentro de cada uno, por bounded context y por capa. Cada diagrama detalla las clases, interfaces, enumeraciones, atributos, métodos y relaciones de una capa.
 
-#### 4.7.1.1. Backend Class Diagrams
+#### 4.7.1.1. Backend Layer Class Diagrams
 
-Vista general de los bounded contexts del backend y, para cada uno de ellos, el diagrama de sus cuatro capas Interfaces REST, Application, Domain e Infrastructure.
-
-**EcoTrack Platform - Backend Bounded Contexts**
-
-![EcoTrack Platform - Backend Bounded Contexts](docs/diagrams/class/backend/ecotrack-backend-general-bounded-contexts-class-diagram.png)
-
-**EcoTrack Platform - Carbon Footprint Calculation Backend Bounded Context Layers**
-
-![EcoTrack Platform - Carbon Footprint Calculation Backend Bounded Context Layers](docs/diagrams/class/backend/ecotrack-carbon-footprint-calculation-backend-class-diagram.png)
-
-**EcoTrack Platform - Emissions Management Backend Bounded Context Layers**
-
-![EcoTrack Platform - Emissions Management Backend Bounded Context Layers](docs/diagrams/class/backend/ecotrack-emissions-management-backend-class-diagram.png)
-
-**EcoTrack Platform - Goals and Reduction Plans Backend Bounded Context Layers**
-
-![EcoTrack Platform - Goals and Reduction Plans Backend Bounded Context Layers](docs/diagrams/class/backend/ecotrack-goals-and-reduction-plans-backend-class-diagram.png)
-
-**EcoTrack Platform - Organization Management Backend Bounded Context Layers**
-
-![EcoTrack Platform - Organization Management Backend Bounded Context Layers](docs/diagrams/class/backend/ecotrack-organization-management-backend-class-diagram.png)
-
-**EcoTrack Platform - Analytics and Reports Backend Bounded Context Layers**
-
-![EcoTrack Platform - Analytics and Reports Backend Bounded Context Layers](docs/diagrams/class/backend/ecotrack-analytics-and-reports-backend-class-diagram.png)
-
-**EcoTrack Platform - Data Integration Backend Bounded Context Layers**
-
-![EcoTrack Platform - Data Integration Backend Bounded Context Layers](docs/diagrams/class/backend/ecotrack-data-integration-backend-class-diagram.png)
-
-**EcoTrack Platform - IAM Backend Bounded Context Layers**
-
-![EcoTrack Platform - IAM Backend Bounded Context Layers](docs/diagrams/class/backend/ecotrack-iam-backend-class-diagram.png)
-
-#### 4.7.1.2. Backend Layer Class Diagrams
-
-Detalle de cada capa del backend con sus clases, interfaces, atributos y métodos. En IAM la capa Domain se divide por agregado para que cada diagrama siga siendo legible; en los demás bounded contexts el Domain se muestra completo en un solo diagrama.
+Detalle de cada capa del backend con sus clases, interfaces, atributos y métodos, siguiendo las capas Interfaces REST, Application, Domain e Infrastructure. En IAM la capa Domain se divide por agregado para que cada diagrama siga siendo legible; en los demás bounded contexts el Domain se muestra completo en un solo diagrama. Los diagramas de Carbon Footprint Calculation, Emissions Management, Goals and Reduction Plans y Data Integration se obtuvieron directamente del código fuente del backend, por lo que muestran las clases, atributos y métodos implementados; en cada capa se incluyen, en un recuadro gris, los tipos de otras capas o de otros bounded contexts de los que depende (repositorios del dominio y contratos publicados).
 
 ##### Carbon Footprint Calculation (Core)
 
 **User Stories:** US-34, US-35, US-36, US-37, US-46
 
-Factores de emisión y cálculo de la huella de carbono por alcance y periodo.
+Catálogo de factores de emisión, asignación de un factor compatible a cada dato de actividad y cálculo de todo o nada de la huella de carbono por alcance y periodo, con historial de cálculos.
 
 **EcoTrack Platform - Carbon Footprint Calculation Backend Interfaces REST Layer**
 
@@ -3506,7 +3474,7 @@ Factores de emisión y cálculo de la huella de carbono por alcance y periodo.
 
 **User Stories:** US-11, US-12, US-13, US-14, US-15, US-18, US-19, US-45
 
-Fuentes de emisión y datos de actividad, registrados de forma manual o importados.
+Fuentes de emisión clasificadas por alcance y datos de actividad por periodo, con su origen (manual, CSV o API).
 
 **EcoTrack Platform - Emissions Management Backend Interfaces REST Layer**
 
@@ -3528,7 +3496,7 @@ Fuentes de emisión y datos de actividad, registrados de forma manual o importad
 
 **User Stories:** US-21, US-22, US-23, US-24, US-25, US-38, US-39, US-40
 
-Metas de reducción de emisiones, con sus planes de reducción e iniciativas ambientales.
+Metas de reducción medibles con su avance, y planes de reducción con iniciativas ambientales dentro del agregado de la meta.
 
 **EcoTrack Platform - Goals and Reduction Plans Backend Interfaces REST Layer**
 
@@ -3592,9 +3560,9 @@ Indicadores ambientales y reportes de sostenibilidad.
 
 ##### Data Integration (Supporting)
 
-**User Stories:** US-41
+**User Stories:** US-41, TS-01, TS-02, TS-03
 
-Importación de datos por CSV y acceso de sistemas externos mediante la EcoTrack API.
+Importación de datos de actividad desde archivos CSV con vista previa, historial de importaciones y API keys para la EcoTrack API de sistemas externos.
 
 **EcoTrack Platform - Data Integration Backend Interfaces REST Layer**
 
@@ -3642,51 +3610,15 @@ Creación de cuentas, inicio de sesión, recuperación de contraseña, invitaci�
 
 ![EcoTrack Platform - IAM Backend Infrastructure Layer](docs/diagrams/class/backend/ecotrack-iam-backend-infrastructure-layer-class-diagram.png)
 
-#### 4.7.1.3. Frontend Class Diagrams
+#### 4.7.1.2. Frontend Layer Class Diagrams
 
-Vista general de los bounded contexts del frontend y, para cada uno, el diagrama de sus cuatro capas Presentation, Application, Domain e Infrastructure.
-
-**EcoTrack WebApp - Frontend Bounded Contexts**
-
-![EcoTrack WebApp - Frontend Bounded Contexts](docs/diagrams/class/frontend/ecotrack-frontend-general-bounded-contexts-class-diagram.png)
-
-**EcoTrack Platform - Carbon Footprint Calculation Frontend Bounded Context Layers**
-
-![EcoTrack Platform - Carbon Footprint Calculation Frontend Bounded Context Layers](docs/diagrams/class/frontend/ecotrack-carbon-footprint-calculation-frontend-class-diagram.png)
-
-**EcoTrack Platform - Emissions Management Frontend Bounded Context Layers**
-
-![EcoTrack Platform - Emissions Management Frontend Bounded Context Layers](docs/diagrams/class/frontend/ecotrack-emissions-management-frontend-class-diagram.png)
-
-**EcoTrack Platform - Goals and Reduction Plans Frontend Bounded Context Layers**
-
-![EcoTrack Platform - Goals and Reduction Plans Frontend Bounded Context Layers](docs/diagrams/class/frontend/ecotrack-goals-and-reduction-plans-frontend-class-diagram.png)
-
-**EcoTrack Platform - Organization Management Frontend Bounded Context Layers**
-
-![EcoTrack Platform - Organization Management Frontend Bounded Context Layers](docs/diagrams/class/frontend/ecotrack-organization-management-frontend-class-diagram.png)
-
-**EcoTrack Platform - Analytics and Reports Frontend Bounded Context Layers**
-
-![EcoTrack Platform - Analytics and Reports Frontend Bounded Context Layers](docs/diagrams/class/frontend/ecotrack-analytics-and-reports-frontend-class-diagram.png)
-
-**EcoTrack Platform - Data Integration Frontend Bounded Context Layers**
-
-![EcoTrack Platform - Data Integration Frontend Bounded Context Layers](docs/diagrams/class/frontend/ecotrack-data-integration-frontend-class-diagram.png)
-
-**EcoTrack Platform - IAM Frontend Bounded Context Layers**
-
-![EcoTrack Platform - IAM Frontend Bounded Context Layers](docs/diagrams/class/frontend/ecotrack-iam-frontend-class-diagram.png)
-
-#### 4.7.1.4. Frontend Layer Class Diagrams
-
-Detalle de cada capa del frontend los componentes de Presentation, los facades y stores de Application, los view models de Domain y los servicios de acceso a la API en Infrastructure.
+Detalle de cada capa del frontend: las páginas y componentes de Presentation, los stores de Application, los modelos y puertos de repositorio de Domain, y los repositorios de backend y capas anticorrupción de Infrastructure. Los diagramas de Carbon Footprint Calculation, Emissions Management, Goals and Reduction Plans y Data Integration se obtuvieron directamente del código fuente de la Web Application.
 
 ##### Carbon Footprint Calculation (Core)
 
 **User Stories:** US-34, US-35, US-36, US-37, US-46
 
-Factores de emisión y cálculo de la huella de carbono por alcance y periodo.
+Catálogo de factores de emisión, asignación de un factor compatible a cada dato de actividad y cálculo de todo o nada de la huella de carbono por alcance y periodo, con historial de cálculos.
 
 **EcoTrack Platform - Carbon Footprint Calculation Frontend Presentation Layer**
 
@@ -3708,7 +3640,7 @@ Factores de emisión y cálculo de la huella de carbono por alcance y periodo.
 
 **User Stories:** US-11, US-12, US-13, US-14, US-15, US-18, US-19, US-45
 
-Fuentes de emisión y datos de actividad, registrados de forma manual o importados.
+Fuentes de emisión clasificadas por alcance y datos de actividad por periodo, con su origen (manual, CSV o API).
 
 **EcoTrack Platform - Emissions Management Frontend Presentation Layer**
 
@@ -3730,7 +3662,7 @@ Fuentes de emisión y datos de actividad, registrados de forma manual o importad
 
 **User Stories:** US-21, US-22, US-23, US-24, US-25, US-38, US-39, US-40
 
-Metas de reducción de emisiones, con sus planes de reducción e iniciativas ambientales.
+Metas de reducción medibles con su avance, y planes de reducción con iniciativas ambientales dentro del agregado de la meta.
 
 **EcoTrack Platform - Goals and Reduction Plans Frontend Presentation Layer**
 
@@ -3794,9 +3726,9 @@ Indicadores ambientales y reportes de sostenibilidad.
 
 ##### Data Integration (Supporting)
 
-**User Stories:** US-41
+**User Stories:** US-41, TS-01, TS-02, TS-03
 
-Importación de datos por CSV y acceso de sistemas externos mediante la EcoTrack API.
+Importación de datos de actividad desde archivos CSV con vista previa, historial de importaciones y API keys para la EcoTrack API de sistemas externos.
 
 **EcoTrack Platform - Data Integration Frontend Presentation Layer**
 
@@ -3838,13 +3770,39 @@ Creación de cuentas, inicio de sesión, recuperación de contraseña, invitaci�
 
 ## 4.8. Database Design
 
-En esta sección se presenta el diseño de la base de datos relacional de EcoTrack, que da persistencia a la información de cada bounded context. El diagrama especifica las tablas con sus columnas y tipos de dato, las restricciones de clave primaria (PK) y clave foránea (FK), y las relaciones entre tablas con su cardinalidad, usando la notación de pata de gallo. Las tablas se derivan de los agregados y entidades definidos en los diagramas de clases.
+En esta sección se presenta el diseño de la base de datos relacional de EcoTrack, implementada en MySQL. Cada bounded context es dueño de sus tablas: las claves foráneas (FK) solo se usan dentro de un mismo contexto, y las referencias a otros contextos (marcadas como REF) se guardan como identificadores, sin clave foránea, porque esa información se consulta a través de los contratos publicados (facades). Los diagramas de Carbon Footprint Calculation, Emissions Management, Goals and Reduction Plans y Data Integration se obtuvieron de las entidades JPA implementadas, con los nombres, tipos, restricciones y claves únicas reales.
 
 ### 4.8.1. Database Diagrams
 
-**EcoTrack Platform - Database Diagram**
+#### 4.8.1.1. Carbon Footprint Calculation Database Diagram
 
-![EcoTrack Platform - Database Diagram](docs/database/ecotrack-database-diagram.png)
+![EcoTrack Platform - Carbon Footprint Calculation Database Diagram](docs/database/ecotrack-carbon-footprint-calculation-database-diagram.png)
+
+`emission_factors` guarda el catálogo de factores y `factor_assignments` el factor asignado a cada dato de actividad (una sola asignación por dato, con clave única). Cada cálculo se guarda en `footprint_calculations` con sus líneas en `calculation_items`; las líneas copian el nombre de la fuente y el valor del factor usado para que el historial no cambie si después se modifica el catálogo.
+
+#### 4.8.1.2. Emissions Management Database Diagram
+
+![EcoTrack Platform - Emissions Management Database Diagram](docs/database/ecotrack-emissions-management-database-diagram.png)
+
+`emission_sources` guarda las fuentes de emisión de cada organización con su alcance y la sede a la que pertenecen, y `activity_data` los datos de actividad por periodo (`YYYY-MM`) con su origen: `MANUAL`, `CSV` o `API`.
+
+#### 4.8.1.3. Goals and Reduction Plans Database Diagram
+
+![EcoTrack Platform - Goals and Reduction Plans Database Diagram](docs/database/ecotrack-goals-and-reduction-plans-database-diagram.png)
+
+`reduction_goals` guarda cada meta con su indicador, línea base, valor objetivo, fecha objetivo y estado. Sus planes (`reduction_plans`) y las iniciativas de cada plan (`environmental_initiatives`) forman parte del agregado de la meta y se eliminan junto con ella.
+
+#### 4.8.1.4. Data Integration Database Diagram
+
+![EcoTrack Platform - Data Integration Database Diagram](docs/database/ecotrack-data-integration-database-diagram.png)
+
+`import_batches` registra cada importación (desde CSV o desde la EcoTrack API) con su estado y cantidad de filas, y `import_row_issues` las filas rechazadas con su línea y motivo. `api_keys` guarda solo el prefijo y el hash SHA-256 de cada clave, con su fecha de último uso y de revocación.
+
+#### 4.8.1.5. Organization Management, Analytics and Reports and IAM Database Diagram
+
+![EcoTrack Platform - Organization Management, Analytics and Reports and IAM Database Diagram](docs/database/ecotrack-database-diagram.png)
+
+Tablas de los bounded contexts Organization Management, Analytics and Reports e IAM.
 
 ---
 

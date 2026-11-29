@@ -15,52 +15,135 @@ skinparam enum {
   BorderColor #C9832B
   FontColor #5A3E12
 }
+skinparam interface {
+  BackgroundColor #EEF7EE
+  BorderColor #2E7D32
+  FontColor #17324D
+}
+skinparam package {
+  BorderColor #9DB3C4
+  FontColor #17324D
+}
 hide circle
+hide empty members
 
-package "Domain" {
+package "Domain Layer" {
   package "Models" {
-    class EmissionFactorViewModel {
-      +id: number
-      +name: String
-      +scope: ScopeType
+    interface ActivityDataItem <<Model>> {
+      +id: string
+      +emissionSourceId: string
+      +sourceName: string
+      +facilityName: string
+      +scope: FootprintScope
+      +period: string
+      +quantity: number
+      +unit: string
+    }
+    enum PendingReason {
+      NO_ACTIVITY_DATA
+      MISSING_INFORMATION
+      MISSING_FACTOR
+      INCOMPATIBLE_FACTOR
+    }
+    interface PendingIssue <<Model>> {
+      +reason: PendingReason
+      +activityDataId?: string
+      +sourceName?: string
+    }
+    interface CompletedCalculation <<Model>> {
+      +status: 'COMPLETED'
+      +period: string
+      +calculations: FootprintCalculation[]
+      +total: number
+    }
+    interface IncompleteCalculation <<Model>> {
+      +status: 'INCOMPLETE'
+      +period: string
+      +pending: PendingIssue[]
+    }
+    class CalculationOutcome <<Type>> {
+      CompletedCalculation | IncompleteCalculation
+    }
+    interface ScopeResult <<Model>> {
+      +scope: FootprintScope
+      +total: number | null
+      +records: number
+    }
+    interface CalculationHistoryEntry <<Model>> {
+      +period: string
+      +calculatedAt: string
+      +records: number
+      +total: number
+    }
+    class FactorAssignments <<Type>> {
+      Readonly<Record<string, string>>
+    }
+  }
+  package "Domain Rules" {
+    class EmissionFactor <<Domain Service>> {
+      +id: string
+      +name: string
+      +scope: FootprintScope
+      +unit: string
       +value: number
-      +unit: String
-      +source: String
+      +source: string
+      +isCompatibleWith(activity: Pick<ActivityDataItem, 'scope' | 'unit'>): boolean
     }
-
-    class FootprintResultViewModel {
-      +id: number
-      +scope: ScopeType
-      +period: String
+    class FootprintCalculation <<Domain Service>> {
+      +id: string
+      +activityDataId: string
+      +emissionFactorId: string
+      +sourceName: string
+      +factorName: string
+      +scope: FootprintScope
+      +period: string
+      +quantity: number
+      +unit: string
+      +factorValue: number
       +resultValue: number
-      +calculatedAt: Date
+      +calculatedAt: string
+    }
+    class "emission-factor.entity.ts" as emission_factor_entity_ts <<Functions>> {
+      {static} +normalizeUnit(unit: string): string
+    }
+    class "footprint-calculation.entity.ts" as footprint_calculation_entity_ts <<Functions>> {
+      {static} +roundCo2e(value: number): number
+    }
+    class "footprint-calculator.ts" as footprint_calculator_ts <<Functions>> {
+      {static} +assessActivity(activity: ActivityDataItem, factor: EmissionFactor | null | undefined): PendingReason | null
+    }
+    class "footprint-summary.ts" as footprint_summary_ts <<Functions>> {
+      {static} +sumOf(calculations: FootprintCalculation[]): number
+      {static} +totalOf(calculations: FootprintCalculation[]): number | null
+      {static} +summarizeByScope(calculations: FootprintCalculation[]): ScopeResult[]
+      {static} +buildHistory(calculations: FootprintCalculation[]): CalculationHistoryEntry[]
     }
   }
-
-  package "Value Objects" {
-    enum ScopeType {
-      SCOPE_1
-      SCOPE_2
-      SCOPE_3
+  package "Repositories" {
+    abstract class FootprintRepository <<Repository>> {
+      {abstract} +getActivityData(): Promise<ActivityDataItem[]>
+      {abstract} +getEmissionFactors(): Promise<EmissionFactor[]>
+      {abstract} +getAssignments(): Promise<Record<string, string>>
+      {abstract} +saveAssignment(activityDataId: string, emissionFactorId: string | null): Promise<void>
+      {abstract} +getCalculations(): Promise<FootprintCalculation[]>
+      {abstract} +calculate(period: string): Promise<CalculationOutcome>
     }
   }
-
-  EmissionFactorViewModel "1" *-- "1" ScopeType : applies to
-  FootprintResultViewModel "1" *-- "1" ScopeType : classified by
-  FootprintResultViewModel "0..*" --> "1" EmissionFactorViewModel : calculated with
 }
-
-package "Presentation" as Frontend_footprint_Presentation <<layer>> {
-}
-package "Application" as Frontend_footprint_Application <<layer>> {
-}
-package "Infrastructure" as Frontend_footprint_Infrastructure <<layer>> {
-}
-
-Frontend_footprint_Presentation ..> EmissionFactorViewModel : renders
-Frontend_footprint_Presentation ..> FootprintResultViewModel : renders
-Frontend_footprint_Application ..> EmissionFactorViewModel : updates
-Frontend_footprint_Application ..> FootprintResultViewModel : updates
-Frontend_footprint_Infrastructure ..> FootprintResultViewModel : maps responses to
-
+PendingIssue --> PendingReason
+CompletedCalculation --> "*" FootprintCalculation
+IncompleteCalculation --> "*" PendingIssue
+FootprintRepository ..> ActivityDataItem : returns
+FootprintRepository ..> EmissionFactor : returns
+FootprintRepository ..> FootprintCalculation : returns
+FootprintRepository ..> CalculationOutcome : returns
+ActivityDataItem -[hidden]down- CompletedCalculation
+PendingReason -[hidden]down- IncompleteCalculation
+PendingIssue -[hidden]down- CalculationOutcome
+CompletedCalculation -[hidden]down- ScopeResult
+IncompleteCalculation -[hidden]down- CalculationHistoryEntry
+CalculationOutcome -[hidden]down- FactorAssignments
+EmissionFactor -[hidden]down- footprint_calculation_entity_ts
+FootprintCalculation -[hidden]down- footprint_calculator_ts
+emission_factor_entity_ts -[hidden]down- footprint_summary_ts
 @enduml
