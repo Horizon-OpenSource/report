@@ -3236,7 +3236,7 @@ El video recorre los flujos del core business: autenticación, registro de emisi
 
 ### 4.6.1. Design-Level Event Storming
 
-Esta sección presenta el Event Storming a nivel de diseño para cada bounded context de EcoTrack, mostrando los comandos, agregados, eventos de dominio, políticas y read models.
+Esta sección presenta el Event Storming a nivel de diseño para cada bounded context de EcoTrack, mostrando los comandos, agregados, eventos de dominio, políticas y read models. Se usa la notación estándar de colores: actores en amarillo claro, comandos en azul, agregados en amarillo, eventos de dominio en naranja, **políticas en lila**, read models en verde y contextos o sistemas externos en gris. En cada diagrama, las relaciones con otros bounded contexts se nombran con el contrato publicado (facade) por el que se integran, que es el mismo que se implementó en el backend.
 
 #### 4.6.1.1. Bounded Contexts Overview
 
@@ -3252,7 +3252,10 @@ Este diagrama junta los siete bounded contexts en un solo flujo y muestra a qué
 
 ![EcoTrack - Carbon Footprint Calculation Event Storming](docs/diagrams/event-storming/ecotrack-event-storming-carbon-footprint-calculation.png)
 
-Es el contexto central del producto. El analista ambiental elige un factor de emisión del catálogo y solicita el cálculo para un periodo; con los datos de actividad que llegan desde Emissions Management, el sistema multiplica cada dato por su factor y obtiene las emisiones en kgCO₂e. Un factor solo se puede aplicar si coincide con el Scope y la unidad del dato de actividad, y el cálculo se hace completo o no se hace.
+
+Es el contexto central del producto. El analista ambiental registra los factores de emisión del catálogo y asigna a cada dato de actividad un factor (`AssignEmissionFactor`, US-46). La política de compatibilidad solo permite factores con el mismo alcance y la misma unidad del dato. Los datos de actividad del periodo llegan desde Emissions Management a través de `EmissionsContextFacade`, y los que todavía no tienen factor aparecen como pendientes.
+
+Al solicitar el cálculo (`CalculateFootprint`, US-34) se aplica la política de todo o nada: si existe algún pendiente se emite `FootprintCalculationRejected` con la lista completa de lo que falta y no se guarda ningún resultado; en caso contrario se emite `CarbonFootprintCalculated` con los resultados en kgCO₂e por alcance. Cada cálculo se conserva en el historial (US-37) y el último de cada periodo se publica como resultado oficial mediante `CarbonFootprintContextFacade`, que consumen Goals and Reduction Plans y Data Integration.
 
 #### 4.6.1.3. Emissions Management Event Storming (Core)
 
@@ -3260,7 +3263,10 @@ Es el contexto central del producto. El analista ambiental elige un factor de em
 
 ![EcoTrack - Emissions Management Event Storming](docs/diagrams/event-storming/ecotrack-event-storming-emissions-management.png)
 
-Aquí se registran las fuentes de emisión de la empresa (por ejemplo una caldera o una flota de vehículos), clasificadas por Scope, y los datos de actividad de cada una por periodo. Los datos pueden ingresarse manualmente o llegar desde Data Integration, y el agregado `ActivityData` guarda de dónde proviene cada uno.
+Aquí se registran las fuentes de emisión de la organización (por ejemplo una caldera o una flota de vehículos), clasificadas por alcance (US-11, US-12), y los datos de actividad de cada una por periodo (US-45). Una política exige que la organización exista en Organization Management (`OrganizationsContextFacade`) antes de registrar una fuente, y otra impide eliminar una fuente que ya tiene datos de actividad, para no perder el historial.
+
+Los datos pueden ingresarse manualmente o llegar desde Data Integration: la política de registro de datos importados convierte las filas válidas de un CSV y los registros de sistemas externos en `RecordActivityData`, y el agregado `ActivityData` guarda su origen (`MANUAL`, `CSV` o `API`). Los registros se consultan, buscan y filtran por alcance (US-13, US-18, US-19), y los datos de cada periodo se publican para el cálculo de la huella mediante `EmissionsContextFacade`.
+
 
 #### 4.6.1.4. Goals and Reduction Plans Event Storming (Core)
 
@@ -3268,7 +3274,9 @@ Aquí se registran las fuentes de emisión de la empresa (por ejemplo una calder
 
 ![EcoTrack - Goals and Reduction Plans Event Storming](docs/diagrams/event-storming/ecotrack-event-storming-goals-and-reduction-plans.png)
 
-El responsable de sostenibilidad define metas de reducción de emisiones, y a cada meta se le asocian planes de reducción con sus iniciativas ambientales. El avance de cada meta se mide con los resultados que publica Carbon Footprint Calculation al emitir `CarbonFootprintCalculated`.
+El responsable de sostenibilidad define metas de reducción (US-21 a US-25) sobre un indicador (emisiones totales o de un alcance), con línea base, valor objetivo y fecha objetivo. Los planes de reducción y sus iniciativas ambientales (US-38, US-39) pertenecen al agregado `ReductionGoal`, por lo que se crean, actualizan y eliminan a través de él; al eliminar una meta también se eliminan sus planes e iniciativas.
+
+La política de medición calcula el avance de cada meta (US-40) con el resultado más reciente que publica Carbon Footprint Calculation para su indicador: 0 % en la línea base y 100 % al alcanzar el objetivo. El avance de cada plan es el porcentaje de iniciativas completadas. Las metas y su avance se publican mediante `GoalsContextFacade` para Analytics and Reports.
 
 #### 4.6.1.5. Organization Management Event Storming (Supporting)
 
@@ -3292,7 +3300,9 @@ Este contexto no registra datos propios: escucha los eventos de los demás conte
 
 ![EcoTrack - Data Integration Event Storming](docs/diagrams/event-storming/ecotrack-event-storming-data-integration.png)
 
-Permite cargar datos de forma masiva con archivos CSV y que un sistema externo envíe o consulte información con la EcoTrack API usando una API Key. Una política entrega los datos importados a Emissions Management, donde se registran como datos de actividad.
+Permite cargar datos de actividad de forma masiva con archivos CSV (US-41) y que un sistema externo envíe o consulte información con la EcoTrack API usando una API key (TS-01 a TS-03). Antes de importar, el analista revisa una vista previa con las filas válidas y las filas con errores; la política de validación hace que un archivo sin la estructura requerida no importe nada y que las filas inválidas se rechacen con su motivo. Cada importación queda registrada como un `ImportBatch` con estado `COMPLETED`, `PARTIALLY_COMPLETED` o `REJECTED`.
+
+El administrador emite y revoca las API keys; de cada clave solo se guarda su hash, y la política de autenticación acepta únicamente claves activas y limita cada sistema externo a los datos de su organización. Finalmente, la política de entrega registra las filas válidas en Emissions Management mediante `EmissionsContextFacade`, con origen `CSV` o `API`. Las consultas externas leen los datos de actividad y los resultados oficiales de huella a través de los contratos publicados de esos contextos.
 
 #### 4.6.1.8. IAM Event Storming (Generic)
 

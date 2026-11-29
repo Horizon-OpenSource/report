@@ -19,8 +19,8 @@ skinparam rectangle<<rm>> {
   FontColor white
 }
 skinparam rectangle<<pol>> {
-  BackgroundColor #EB5757
-  FontColor white
+  BackgroundColor #C8A2C8
+  FontColor #3B1E54
 }
 skinparam rectangle<<evt>> {
   BackgroundColor #F2994A
@@ -35,48 +35,75 @@ skinparam rectangle<<cmd>> {
   FontColor white
 }
 skinparam rectangle<<actor>> {
-  BackgroundColor #9B51E0
-  FontColor white
+  BackgroundColor #FFF59D
+  FontColor #17324D
 }
 skinparam titleFontSize 20
 hide stereotype
 title EcoTrack - Carbon Footprint Calculation Event Storming (Core)
 
 rectangle "Environmental\nAnalyst" as a <<actor>>
-rectangle "Emissions Management\n(external context)" as x <<ext>>
-rectangle "CalculateFootprint" as c <<cmd>>
-rectangle "FootprintCalculation" as g <<agg>>
-rectangle "CarbonFootprintCalculated" as e <<evt>>
-rectangle "Results by Scope\nGetResultsByScopeQuery" as r1 <<rm>>
-rectangle "Results by Period\nGetResultsByPeriodQuery" as r2 <<rm>>
-rectangle "Calculation History\nGetHistoryQuery" as r3 <<rm>>
-rectangle "EmissionFactor\n(factor catalog)" as f <<agg>>
-rectangle "Emission Factors Catalog\nGetEmissionFactorsQuery" as r4 <<rm>>
+rectangle "Emissions Management\n(external context)\nEmissionsContextFacade" as x <<ext>>
+rectangle "RegisterEmissionFactor" as c0 <<cmd>>
+rectangle "AssignEmissionFactor\n(US-46)" as c1 <<cmd>>
+rectangle "RemoveFactorAssignment" as c2 <<cmd>>
+rectangle "CalculateFootprint\n(US-34)" as c3 <<cmd>>
+rectangle "EmissionFactor" as g0 <<agg>>
+rectangle "FactorAssignment" as g1 <<agg>>
+rectangle "FactorAssignment" as g2 <<agg>>
+rectangle "FootprintCalculation" as g3 <<agg>>
+rectangle "EmissionFactorRegistered" as e0 <<evt>>
+rectangle "EmissionFactorAssigned" as e1 <<evt>>
+rectangle "FactorAssignmentRemoved" as e2 <<evt>>
+rectangle "CarbonFootprintCalculated" as e3 <<evt>>
+rectangle "FootprintCalculationRejected\n(pending items)" as e4 <<evt>>
+rectangle "Only compatible factors:\nsame scope and unit\nas the activity data" as p1 <<pol>>
+rectangle "All or nothing:\nany pending record\nrejects the calculation" as p2 <<pol>>
+rectangle "Publish official result:\nlatest calculation of the period\nthrough CarbonFootprintContextFacade" as p3 <<pol>>
+rectangle "Activity Data & Factors\n(pending items)" as r1 <<rm>>
+rectangle "Results by Scope and Period\n(US-35, US-36)" as r2 <<rm>>
+rectangle "Calculation History\n(US-37)" as r3 <<rm>>
+rectangle "Goals and Reduction Plans /\nData Integration\n(external contexts)" as y <<ext>>
 
-a --> c
-x --> c : activity data
-f ..> c : compatible factor
-c --> g
-g --> e
-e --> r1
-e --> r2
-e --> r3
-f --> r4
+a --> c0
+a --> c1
+a --> c2
+a --> c3
+x --> r1 : activity data of the period
+c0 --> g0
+c1 --> p1
+p1 --> g1
+c2 --> g2
+c3 --> g3
+g0 --> e0
+g1 --> e1
+g2 --> e2
+g3 --> e3
+g3 --> p2
+p2 --> e4
+e1 --> r1
+e2 --> r1
+e4 --> r1
+e3 --> r2
+e3 --> r3
+e3 --> p3
+p3 --> y
 a -[hidden]down-> x
-g -[hidden]down-> f
+c0 -[hidden]down-> c1
+c1 -[hidden]down-> c2
+c2 -[hidden]down-> c3
+e0 -[hidden]down-> e1
+e1 -[hidden]down-> e2
+e2 -[hidden]down-> e3
+e3 -[hidden]down-> e4
 r1 -[hidden]down-> r2
 r2 -[hidden]down-> r3
-r3 -[hidden]down-> r4
-a -[hidden]right-> c
-c -[hidden]right-> g
-g -[hidden]right-> e
-e -[hidden]right-> r1
 legend right
-  |<#9B51E0><color:white> Actor </color>|
+  |<#FFF59D><color:#17324D> Actor </color>|
   |<#2D9CDB><color:white> Command </color>|
   |<#F2C94C><color:#17324D> Aggregate </color>|
   |<#F2994A><color:white> Domain Event </color>|
-  |<#EB5757><color:white> Policy </color>|
+  |<#C8A2C8><color:#3B1E54> Policy </color>|
   |<#27AE60><color:white> Read Model / Query </color>|
   |<#828282><color:white> External </color>|
 endlegend
