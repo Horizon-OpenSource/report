@@ -536,6 +536,8 @@ Sabremos que la propuesta está generando resultados cuando, durante las validac
 - Creemos que un modelo Software as a Service (SaaS) puede permitir que EcoTrack sea utilizado por organizaciones con diferentes necesidades.
 - Creemos que las empresas podrían valorar una solución que reduzca la dependencia de hojas de cálculo y procesos manuales.
 - Creemos que ofrecer diferentes planes de suscripción puede facilitar la adaptación de EcoTrack a empresas de distintos tamaños.
+- Creemos que al menos el 70 % de las organizaciones registradas podrán configurar su organización, sedes y usuarios sin asistencia técnica especializada.
+- Creemos que la importación masiva de datos y la integración mediante API pueden reducir en al menos un 30 % el tiempo requerido para registrar información ambiental, en comparación con el registro manual.
 
 ##### Business Outcome Assumptions
 
@@ -544,6 +546,7 @@ Sabremos que la propuesta está generando resultados cuando, durante las validac
 - Creemos que la automatización del cálculo de huella de carbono puede reducir en al menos un 30 % el tiempo requerido para obtener resultados de emisiones a partir de los datos de actividad registrados.
 - Creemos que los dashboards, indicadores y herramientas de seguimiento pueden lograr que al menos el 60 % de las organizaciones activas consulten nuevamente su información ambiental dentro de un periodo de 30 días.
 - Creemos que la generación de reportes desde EcoTrack puede reducir en al menos un 40 % el tiempo requerido para preparar un reporte ambiental correspondiente a un periodo determinado, en comparación con la preparación manual mediante información distribuida.
+- Creemos que al menos el 60 % de las organizaciones que registren una meta ambiental en EcoTrack consultarán o actualizarán su progreso durante el periodo de seguimiento correspondiente.
 
 ##### User Assumptions
 
@@ -561,6 +564,8 @@ Sabremos que la propuesta está generando resultados cuando, durante las validac
 - Creemos que los usuarios necesitan comparar resultados entre diferentes periodos.
 - Creemos que los usuarios desean realizar seguimiento de sus objetivos de reducción de emisiones.
 - Creemos que los usuarios necesitan generar reportes de manera más sencilla para procesos internos, auditorías o certificaciones.
+- Creemos que los usuarios necesitan administrar la información de diferentes sedes y controlar los permisos de acceso dentro de sus organizaciones.
+- Creemos que los usuarios buscan reducir el esfuerzo requerido para registrar grandes volúmenes de información ambiental.
 
 ##### Feature Assumptions
 
@@ -569,62 +574,88 @@ Sabremos que la propuesta está generando resultados cuando, durante las validac
 - Creemos que un dashboard con indicadores ambientales permitirá comprender mejor la situación de las emisiones de la organización.
 - Creemos que una funcionalidad para registrar y hacer seguimiento de metas ambientales permitirá controlar mejor los objetivos de reducción.
 - Creemos que la generación de reportes ambientales permitirá recopilar y compartir información de manera más sencilla.
+- Creemos que una funcionalidad para gestionar organizaciones, sedes, unidades de negocio, usuarios, roles y permisos facilitará la administración centralizada de la información empresarial.
+- Creemos que la importación masiva de datos mediante archivos CSV y la integración mediante API permitirán reducir el esfuerzo requerido para registrar información ambiental.
 
 #### 1.2.2.3. Lean UX Hypothesis Statements
 
-A partir de los Feature Assumptions identificados, se plantean los siguientes Hypothesis Statements siguiendo la estructura propuesta por Lean UX.
+A partir de los Feature Assumptions identificados, se plantean las siguientes hipótesis siguiendo la estructura propuesta por Lean UX, relacionando los resultados esperados del negocio, los usuarios objetivo, los beneficios y las funcionalidades de EcoTrack.
 
 ##### Hypothesis Statement 1
 
-We believe we will achieve at least a 30% reduction in the time required to organize environmental information
+**Creemos que lograremos** reducir en al menos un 30 % el tiempo requerido para organizar la información ambiental.
 
-If sustainability managers, environmental analysts, operations managers and administrative staff
+**Si** los responsables de sostenibilidad, analistas ambientales, gerentes de operaciones y personal administrativo
 
-Attain a centralized and structured way to register emission sources and activity data
+**Obtienen** una forma centralizada y estructurada de registrar las fuentes de emisión y los datos de actividad
 
-With a feature for registering and classifying emission sources and their associated activity data.
+**Mediante** una funcionalidad que permita registrar y clasificar las fuentes de emisión y sus datos de actividad asociados.
 
 ##### Hypothesis Statement 2
 
-We believe we will achieve at least a 30% reduction in the time required to obtain carbon footprint results
+**Creemos que lograremos** reducir en al menos un 30 % el tiempo requerido para obtener los resultados de la huella de carbono.
 
-If sustainability managers and environmental analysts
+**Si** los responsables de sostenibilidad y analistas ambientales
 
-Attain a more direct and structured way to calculate their organization's greenhouse gas emissions
+**Obtienen** una forma más directa y estructurada de calcular las emisiones de gases de efecto invernadero de sus organizaciones
 
-With an automatic carbon footprint calculation feature based on activity data and emission factors.
+**Mediante** una funcionalidad de cálculo automático de la huella de carbono basada en datos de actividad y factores de emisión.
 
 ##### Hypothesis Statement 3
 
-We believe at least 60% of active organizations will return to consult their environmental information within a 30-day period
+**Creemos que lograremos** que al menos el 60 % de las organizaciones activas vuelvan a consultar su información ambiental dentro de un periodo de 30 días.
 
-If sustainability managers, environmental analysts and operations managers
+**Si** los responsables de sostenibilidad, analistas ambientales y gerentes de operaciones
 
-Attain a clear and centralized understanding of the organization's emissions and environmental indicators
+**Obtienen** una visión clara y centralizada de las emisiones y los indicadores ambientales de sus organizaciones
 
-With an environmental indicators dashboard.
+**Mediante** un dashboard de indicadores ambientales.
 
 ##### Hypothesis Statement 4
 
-We believe at least 60% of organizations that register an environmental goal will consult or update its progress during its reporting period
+**Creemos que lograremos** que al menos el 60 % de las organizaciones que registren una meta ambiental consulten o actualicen su progreso durante el periodo de seguimiento correspondiente.
 
-If sustainability managers and operations managers
+**Si** los responsables de sostenibilidad y gerentes de operaciones
 
-Attain greater visibility and control over their emission reduction objectives
+**Obtienen** una mayor visibilidad y control sobre sus objetivos de reducción de emisiones
 
-With features for environmental goals, reduction plans and progress tracking.
+**Mediante** funcionalidades de registro de metas ambientales, gestión de planes de reducción y seguimiento del progreso.
 
 ##### Hypothesis Statement 5
 
-We believe we will achieve at least a 40% reduction in the time required to prepare an environmental report
+**Creemos que lograremos** reducir en al menos un 40 % el tiempo requerido para elaborar un reporte ambiental.
 
-If sustainability managers, environmental analysts and administrative staff
+**Si** los responsables de sostenibilidad, analistas ambientales y personal administrativo
 
-Attain a centralized way to compile and communicate environmental results for a selected period
+**Obtienen** una forma centralizada de consolidar y comunicar los resultados ambientales de un periodo determinado
 
-With an environmental report generation feature.
+**Mediante** una funcionalidad de generación de reportes ambientales.
+
+##### Hypothesis Statement 6
+
+**Creemos que lograremos** que al menos el 70 % de las organizaciones registradas configuren su organización, sedes y usuarios sin asistencia técnica especializada.
+
+**Si** los responsables de sostenibilidad, gerentes de operaciones y personal administrativo
+
+**Obtienen** una forma centralizada y segura de administrar la estructura de sus organizaciones y los permisos de acceso
+
+**Mediante** funcionalidades de gestión de organizaciones, sedes, unidades de negocio, usuarios, roles y permisos.
+
+##### Hypothesis Statement 7
+
+**Creemos que lograremos** reducir en al menos un 30 % el tiempo requerido para registrar grandes volúmenes de información ambiental.
+
+**Si** los responsables de sostenibilidad, analistas ambientales y personal administrativo
+
+**Obtienen** una forma eficiente de incorporar información proveniente de diferentes fuentes
+
+**Mediante** funcionalidades de importación masiva de archivos CSV e integración mediante API.
 
 #### 1.2.2.4. Lean UX Canvas
+
+El Lean UX Canvas de EcoTrack sintetiza los resultados del proceso Lean UX, estableciendo una relación entre la problemática identificada, los segmentos objetivo, los resultados esperados del negocio, los beneficios para los usuarios y las funcionalidades propuestas.
+
+Los Business Outcomes y las hipótesis presentadas mantienen correspondencia con los Assumptions y Hypothesis Statements definidos en las secciones anteriores, permitiendo orientar las actividades de validación y mejora continua del producto.
 
 ![Lean UX Canvas - EcoTrack](assets/chapter-01/lean-ux-canvas.png)
 
