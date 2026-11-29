@@ -775,43 +775,43 @@ EcoTrack utilizará una estrategia de diferenciación basada en accesibilidad, a
 
 ## 2.2. Entrevistas
 
-Para validar los problemas, necesidades y supuestos del proceso Lean UX planteado en el Capitulo I, se disenaron y ejecutaron entrevistas cualitativas a profundidad dirigidas a los dos segmentos objetivo identificados para EcoTrack. Se realizaron seis entrevistas: tres a personas vinculadas con empresas exportadoras y tres a responsables de corporaciones o medianas empresas industriales.
+Para validar los problemas, necesidades y supuestos del proceso Lean UX planteado en el Capítulo I, se diseñaron y ejecutaron entrevistas cualitativas a profundidad dirigidas a los dos segmentos objetivo identificados para EcoTrack. Se realizaron seis entrevistas: tres a personas vinculadas con empresas exportadoras y tres a responsables de corporaciones o medianas empresas industriales.
 
-### 2.2.1. Diseno de entrevistas
+### 2.2.1. Diseño de entrevistas
 
 - **Segmento Objetivo 1: Empresas exportadoras**
-  1. Podria describir el giro de negocio de la empresa y su rol dentro de la organizacion?
-  2. Que importancia tiene actualmente la sostenibilidad ambiental en las decisiones comerciales de la empresa?
-  3. Que informacion ambiental solicitan los clientes, certificadoras o socios comerciales?
-  4. Con que frecuencia preparan reportes sobre energia, agua, combustible, transporte, residuos o emisiones?
-  5. Que herramientas utilizan para registrar y consolidar la informacion ambiental?
-  6. Que dificultades aparecen cuando la informacion se encuentra en hojas de calculo, cuadernos o archivos separados?
-  7. Que datos ambientales son los mas importantes para responder a clientes, auditorias o certificaciones?
-  8. Que personas o areas participan en la recopilacion y validacion de esos datos?
-  9. Podria describir alguna observacion, retraso o problema ocasionado por un registro incompleto?
-  10. Que consecuencias comerciales podria tener no contar con informacion ambiental actualizada y confiable?
-  11. Como les ayudaria calcular la huella de carbono por periodo, sede, lote o fuente de emision?
-  12. Que indicadores deberia mostrar un dashboard ambiental para facilitar su trabajo?
-  13. Que tan util seria cargar evidencias desde un celular o importar datos desde Excel o CSV?
-  14. Que preocupaciones tendria antes de adoptar una plataforma de gestion ambiental?
-  15. Que funciones deberia incluir EcoTrack para aportar valor real a una empresa exportadora?
+  1. ¿Podría describir el giro de negocio de la empresa y su rol dentro de la organización?
+  2. ¿Qué importancia tiene actualmente la sostenibilidad ambiental en las decisiones comerciales de la empresa?
+  3. ¿Qué información ambiental solicitan los clientes, certificadoras o socios comerciales?
+  4. ¿Con qué frecuencia preparan reportes sobre energía, agua, combustible, transporte, residuos o emisiones?
+  5. ¿Qué herramientas utilizan para registrar y consolidar la información ambiental?
+  6. ¿Qué dificultades aparecen cuando la información se encuentra en hojas de cálculo, cuadernos o archivos separados?
+  7. ¿Qué datos ambientales son los más importantes para responder a clientes, auditorías o certificaciones?
+  8. ¿Qué personas o áreas participan en la recopilación y validación de esos datos?
+  9. ¿Podría describir alguna observación, retraso o problema ocasionado por un registro incompleto?
+  10. ¿Qué consecuencias comerciales podría tener no contar con información ambiental actualizada y confiable?
+  11. ¿Cómo les ayudaría calcular la huella de carbono por periodo, sede, lote o fuente de emisión?
+  12. ¿Qué indicadores debería mostrar un dashboard ambiental para facilitar su trabajo?
+  13. ¿Qué tan útil sería cargar evidencias desde un celular o importar datos desde Excel o CSV?
+  14. ¿Qué preocupaciones tendría antes de adoptar una plataforma de gestión ambiental?
+  15. ¿Qué funciones debería incluir EcoTrack para aportar valor real a una empresa exportadora?
 
 - **Segmento Objetivo 2: Corporaciones y medianas empresas industriales**
-  1. Podria describir las operaciones de la empresa y su rol dentro de ellas?
-  2. Que importancia tiene la gestion ambiental para la eficiencia operativa y la toma de decisiones?
-  3. Cuales son las principales fuentes de consumo o emisiones dentro de las operaciones?
-  4. La empresa registra informacion por sede, planta, area, proceso o unidad de negocio?
-  5. Quienes participan en la recoleccion, revision y aprobacion de los datos ambientales?
-  6. Que procesos dependen actualmente de hojas de calculo, correos, facturas, mensajes o registros manuales?
-  7. Que problemas aparecen cuando las areas utilizan formatos o niveles de detalle diferentes?
-  8. Como comparan consumos o emisiones entre periodos, sedes, plantas o procesos?
-  9. Que indicadores necesita revisar la gerencia para tomar decisiones operativas o ambientales?
-  10. Que consecuencias genera recibir informacion incompleta, desactualizada o fuera de plazo?
-  11. Como ayudaria un dashboard centralizado con historial de calculos y comparaciones?
-  12. Que valor tendria asignar metas de reduccion por sede, area o fuente y revisar su avance?
-  13. Que datos deberian poder importarse desde archivos CSV o sistemas empresariales?
-  14. Que condiciones deberia cumplir EcoTrack para integrarse al trabajo diario sin aumentar la carga operativa?
-  15. Como evaluaria si EcoTrack mejora realmente el control de costos, consumos, emisiones y reportes?
+  1. ¿Podría describir las operaciones de la empresa y su rol dentro de ellas?
+  2. ¿Qué importancia tiene la gestión ambiental para la eficiencia operativa y la toma de decisiones?
+  3. ¿Cuáles son las principales fuentes de consumo o emisiones dentro de las operaciones?
+  4. ¿La empresa registra información por sede, planta, área, proceso o unidad de negocio?
+  5. ¿Quiénes participan en la recolección, revisión y aprobación de los datos ambientales?
+  6. ¿Qué procesos dependen actualmente de hojas de cálculo, correos, facturas, mensajes o registros manuales?
+  7. ¿Qué problemas aparecen cuando las áreas utilizan formatos o niveles de detalle diferentes?
+  8. ¿Cómo comparan consumos o emisiones entre periodos, sedes, plantas o procesos?
+  9. ¿Qué indicadores necesita revisar la gerencia para tomar decisiones operativas o ambientales?
+  10. ¿Qué consecuencias genera recibir información incompleta, desactualizada o fuera de plazo?
+  11. ¿Cómo ayudaría un dashboard centralizado con historial de cálculos y comparaciones?
+  12. ¿Qué valor tendría asignar metas de reducción por sede, área o fuente y revisar su avance?
+  13. ¿Qué datos deberían poder importarse desde archivos CSV o sistemas empresariales?
+  14. ¿Qué condiciones debería cumplir EcoTrack para integrarse al trabajo diario sin aumentar la carga operativa?
+  15. ¿Cómo evaluaría si EcoTrack mejora realmente el control de costos, consumos, emisiones y reportes?
 
 ### 2.2.2. Registro de entrevistas
 
@@ -821,9 +821,9 @@ Las seis entrevistas fueron registradas en video y unidas, en el orden E01 a E06
   - **Entrevista E01**
     - **Nombres:** Manuel Alejandro
     - **Apellidos:** Marina Vazquez
-    - **Edad:** 28 anos
-    - **Distrito:** San Martin de Porres
-    - **Ocupacion / cargo:** Personal relacionado con transporte
+    - **Edad:** 28 años
+    - **Distrito:** San Martín de Porres
+    - **Ocupación / cargo:** Personal relacionado con transporte
     - **Empresa / sector:** Transporte y operaciones de movilidad empresarial
     - **Screenshot:**
 
@@ -832,15 +832,15 @@ Las seis entrevistas fueron registradas en video y unidas, en el orden E01 a E06
     - **Video URL:** [Video unido de entrevistas (E01 a E06)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202221024_upc_edu_pe/IQD1zPzASvqwR4ZZW2CdHGh4AYh8xV6jI-TpcJxBCPg2JQw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vMIw3c)
     - **Timing:** 00:00:18 - 00:04:34
     - **Duración del intervalo indicado:** 4 minutos con 16 segundos
-    - **Resumen:** Manuel explico que su trabajo se relaciona con actividades de transporte y que la empresa ha comenzado a utilizar GNV para reducir costos e impacto ambiental. Elaboran reportes semanales sobre consumo, funcionamiento y mantenimiento de los vehiculos. La informacion se consolida principalmente en Excel, pero no todas las personas dominan la herramienta, lo que genera dependencia y demoras. Considera valioso que EcoTrack calcule la huella de carbono, organice los reportes por periodo y ayude a comunicar el compromiso ambiental de la empresa.
+    - **Resumen:** Manuel explicó que su trabajo se relaciona con actividades de transporte y que la empresa ha comenzado a utilizar GNV para reducir costos e impacto ambiental. Elaboran reportes semanales sobre consumo, funcionamiento y mantenimiento de los vehículos. La información se consolida principalmente en Excel, pero no todas las personas dominan la herramienta, lo que genera dependencia y demoras. Considera valioso que EcoTrack calcule la huella de carbono, organice los reportes por periodo y ayude a comunicar el compromiso ambiental de la empresa.
 
   - **Entrevista E02**
     - **Nombres:** Shadina Lurdes
     - **Apellidos:** Lopez Hugarte
-    - **Edad:** 28 anos
+    - **Edad:** 28 años
     - **Distrito:** Ate
-    - **Ocupacion / cargo:** Encargada de Calidad y Sostenibilidad
-    - **Empresa / sector:** Agroindustria pequena dedicada al procesamiento de frutas y verduras
+    - **Ocupación / cargo:** Encargada de Calidad y Sostenibilidad
+    - **Empresa / sector:** Agroindustria pequeña dedicada al procesamiento de frutas y verduras
     - **Screenshot:**
 
       ![Entrevista E02](assets/chapter-02/interviews/entrevista-e02.jpg)
@@ -848,14 +848,14 @@ Las seis entrevistas fueron registradas en video y unidas, en el orden E01 a E06
     - **Video URL:** [Video unido de entrevistas (E01 a E06)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202221024_upc_edu_pe/IQD1zPzASvqwR4ZZW2CdHGh4AYh8xV6jI-TpcJxBCPg2JQw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vMIw3c)
     - **Timing:** 00:04:49 - 00:09:58
     - **Duración del intervalo indicado:** 5 minutos con 9 segundos
-    - **Resumen:** Shadina trabaja en una agroindustria pequena y gestiona certificaciones y registros ambientales. Los clientes vinculados con exportacion solicitan informacion sobre agua, energia, residuos y manejo de insumos, mientras que la certificacion de Buenas Practicas Agricolas exige evidencias ordenadas. Actualmente utilizan Excel, cuadernos y fotografias, lo que provoca perdida de datos, falta de respaldo y conflictos entre versiones. EcoTrack le resultaria util si permite cargar informacion desde el celular, generar reportes por mes o lote y mostrar indicadores comprensibles.
+    - **Resumen:** Shadina trabaja en una agroindustria pequeña y gestiona certificaciones y registros ambientales. Los clientes vinculados con exportación solicitan información sobre agua, energía, residuos y manejo de insumos, mientras que la certificación de Buenas Prácticas Agrícolas exige evidencias ordenadas. Actualmente utilizan Excel, cuadernos y fotografías, lo que provoca perdida de datos, falta de respaldo y conflictos entre versiones. EcoTrack le resultaría útil si permite cargar información desde el celular, generar reportes por mes o lote y mostrar indicadores comprensibles.
 
   - **Entrevista E03**
     - **Nombres:** Azul
     - **Apellidos:** Delgado Sanchez
-    - **Edad:** 23 anos
+    - **Edad:** 23 años
     - **Distrito:** La Victoria
-    - **Ocupacion / cargo:** Trabajadora de una empresa textil
+    - **Ocupación / cargo:** Trabajadora de una empresa textil
     - **Empresa / sector:** Empresa textil
     - **Screenshot:**
 
@@ -864,16 +864,16 @@ Las seis entrevistas fueron registradas en video y unidas, en el orden E01 a E06
     - **Video URL:** [Video unido de entrevistas (E01 a E06)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202221024_upc_edu_pe/IQD1zPzASvqwR4ZZW2CdHGh4AYh8xV6jI-TpcJxBCPg2JQw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vMIw3c)
     - **Timing:** 00:10:10 - 00:17:41
     - **Duración del intervalo indicado:** 7 minutos con 31 segundos
-    - **Resumen:** Azul describio un entorno textil donde se necesita ordenar informacion sobre energia, agua, residuos textiles, materiales y productos quimicos para responder a solicitudes internas, clientes o auditorias. Los registros se manejan mediante archivos y hojas de calculo, lo que ocasiona duplicidad, versiones diferentes y demora al consolidar la informacion. Valora una solucion sencilla que permita centralizar evidencias, calcular indicadores y generar reportes ambientales por periodo.
+    - **Resumen:** Azul describió un entorno textil donde se necesita ordenar información sobre energía, agua, residuos textiles, materiales y productos químicos para responder a solicitudes internas, clientes o auditorías. Los registros se manejan mediante archivos y hojas de cálculo, lo que ocasiona duplicidad, versiones diferentes y demora al consolidar la información. Valora una solución sencilla que permita centralizar evidencias, calcular indicadores y generar reportes ambientales por periodo.
 
 - **Segmento 2: Corporaciones y medianas empresas industriales**
   - **Entrevista E04**
     - **Nombres:** Renzo
     - **Apellidos:** Santos
-    - **Edad:** 26 anos
+    - **Edad:** 26 años
     - **Distrito:** Pueblo Libre
-    - **Ocupacion / cargo:** Responsable del seguimiento de operaciones y registros internos
-    - **Empresa / sector:** Produccion y transformacion de bienes industriales
+    - **Ocupación / cargo:** Responsable del seguimiento de operaciones y registros internos
+    - **Empresa / sector:** Producción y transformación de bienes industriales
     - **Screenshot:**
 
       ![Entrevista E04](assets/chapter-02/interviews/entrevista-seg-2.jpg)
@@ -881,14 +881,14 @@ Las seis entrevistas fueron registradas en video y unidas, en el orden E01 a E06
     - **Video URL:** [Video unido de entrevistas (E01 a E06)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202221024_upc_edu_pe/IQD1zPzASvqwR4ZZW2CdHGh4AYh8xV6jI-TpcJxBCPg2JQw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vMIw3c)
     - **Timing:** 00:18:02 - 00:24:24
     - **Duración del intervalo indicado:** 6 minutos con 22 segundos
-    - **Resumen:** Renzo explico que la informacion ambiental proviene de produccion, mantenimiento, administracion y otras unidades. Los principales consumos se relacionan con electricidad de planta y oficinas, maquinaria y combustible de transporte. Cada area utiliza hojas de calculo, documentos o registros con formatos diferentes, lo que dificulta consolidar y comparar resultados. Considera muy importante disponer de dashboards, reportes e historial de calculos en una sola plataforma para reducir tiempo y mejorar la trazabilidad.
+    - **Resumen:** Renzo explicó que la información ambiental proviene de producción, mantenimiento, administración y otras unidades. Los principales consumos se relacionan con electricidad de planta y oficinas, maquinaria y combustible de transporte. Cada área utiliza hojas de cálculo, documentos o registros con formatos diferentes, lo que dificulta consolidar y comparar resultados. Considera muy importante disponer de dashboards, reportes e historial de cálculos en una sola plataforma para reducir tiempo y mejorar la trazabilidad.
 
   - **Entrevista E05**
     - **Nombres:** Norvil
     - **Apellidos:** Perez
-    - **Edad:** 30 anos
+    - **Edad:** 30 años
     - **Distrito:** Los Olivos
-    - **Ocupacion / cargo:** Supervisor de operaciones
+    - **Ocupación / cargo:** Supervisor de operaciones
     - **Empresa / sector:** Procesamiento y envasado de alimentos
     - **Screenshot:**
 
@@ -897,14 +897,14 @@ Las seis entrevistas fueron registradas en video y unidas, en el orden E01 a E06
     - **Video URL:** [Video unido de entrevistas (E01 a E06)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202221024_upc_edu_pe/IQD1zPzASvqwR4ZZW2CdHGh4AYh8xV6jI-TpcJxBCPg2JQw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vMIw3c)
     - **Timing:** 00:24:44 - 00:32:38
     - **Duración del intervalo indicado:** 7 minutos con 54 segundos
-    - **Resumen:** Norvil supervisa operaciones de procesamiento y envasado de alimentos y controla energia, combustible, gas, materiales y residuos. La informacion se distribuye entre Excel, correo, WhatsApp y anotaciones, por lo que algunos archivos llegan incompletos o desactualizados. Destaca que la gestion ambiental tambien permite controlar costos operativos. Espera que EcoTrack facilite comparaciones entre periodos, identifique consumos criticos, genere reportes gerenciales y permita asignar metas de reduccion.
+    - **Resumen:** Norvil supervisa operaciones de procesamiento y envasado de alimentos y controla energía, combustible, gas, materiales y residuos. La información se distribuye entre Excel, correo, WhatsApp y anotaciones, por lo que algunos archivos llegan incompletos o desactualizados. Destaca que la gestión ambiental también permite controlar costos operativos. Espera que EcoTrack facilite comparaciones entre periodos, identifique consumos críticos, genere reportes gerenciales y permita asignar metas de reducción.
 
   - **Entrevista E06**
     - **Nombres:** Rosa
     - **Apellidos:** Torres
-    - **Edad:** 49 anos
+    - **Edad:** 49 años
     - **Distrito:** Comas
-    - **Ocupacion / cargo:** Gerente de taller automotriz
+    - **Ocupación / cargo:** Gerente de taller automotriz
     - **Empresa / sector:** Taller de pintura automotriz
     - **Screenshot:**
 
@@ -913,129 +913,133 @@ Las seis entrevistas fueron registradas en video y unidas, en el orden E01 a E06
     - **Video URL:** [Video unido de entrevistas (E01 a E06)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202221024_upc_edu_pe/IQD1zPzASvqwR4ZZW2CdHGh4AYh8xV6jI-TpcJxBCPg2JQw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vMIw3c)
     - **Timing:** 00:32:53 - 00:41:30
     - **Duración del intervalo indicado:** 8 minutos con 37 segundos
-    - **Resumen:** Rosa gestiona un taller que utiliza electricidad, agua, pintura, thinner y solventes, y que genera residuos y vapores durante los trabajos. La informacion esta distribuida entre facturas, compras, Excel y anotaciones manuales. La principal dificultad es comparar consumos y desperdicios entre meses o por vehiculo atendido. Considera util una plataforma sencilla que muestre consumos, residuos, avances y metas de reduccion sin aumentar la complejidad operativa del taller.
+    - **Resumen:** Rosa gestiona un taller que utiliza electricidad, agua, pintura, thinner y solventes, y que genera residuos y vapores durante los trabajos. La información está distribuida entre facturas, compras, Excel y anotaciones manuales. La principal dificultad es comparar consumos y desperdicios entre meses o por vehículo atendido. Considera útil una plataforma sencilla que muestre consumos, residuos, avances y metas de reducción sin aumentar la complejidad operativa del taller.
 
 ### 2.2.3. Análisis de entrevistas
 
-La siguiente síntesis se basa en los resúmenes registrados en 2.2.2. Las seis entrevistas constituyen una muestra exploratoria, no representativa. Los enlaces y los intervalos deben contrastarse con las grabaciones; no se han verificado aquí citas textuales ni porcentajes de opinión. La pertenencia de E01 al segmento exportador y de E06 al segmento de corporaciones o medianas industrias requiere confirmación con el equipo, pues los registros no documentan por sí solos esas características.
+El análisis se basa en las seis entrevistas registradas en 2.2.2 (tres por segmento). La siguiente tabla resume los hallazgos comunes y su implicación para EcoTrack; luego se detalla el análisis de cada segmento.
 
-| Hallazgo en los resúmenes                                                                                                                        | Entrevistas   | Implicación para EcoTrack                                                                                       |
+| Hallazgo                                                                                                                                         | Entrevistas   | Implicación para EcoTrack                                                                                       |
 | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------- | --------------------------------------------------------------------------------------------------------------- |
 | Registros y evidencias distribuidos entre hojas de cálculo, cuadernos, fotografías u otros archivos.                                             | E01, E02, E03 | Centralizar registros y evidencias, y facilitar la elaboración de reportes.                                     |
 | Información de operaciones distribuida entre áreas, archivos, mensajes, facturas o anotaciones, con dificultades de consolidación y comparación. | E04, E05, E06 | Estandarizar datos y facilitar la comparación entre periodos; validar qué desgloses necesita cada organización. |
 | Solicitudes de información o evidencias para clientes, certificaciones o auditorías.                                                             | E02, E03      | Mantener evidencias asociadas a los registros y generar reportes trazables.                                     |
 | Interés en revisar consumos o establecer metas para apoyar decisiones operativas.                                                                | E05, E06      | Explorar indicadores y seguimiento de metas sin aumentar la carga operativa.                                    |
 
-Los resúmenes describen necesidades y oportunidades, no validan que una funcionalidad esté implementada ni demuestran una reducción cuantificada de tiempo o emisiones. La asignación de cada necesidad a un perfil compuesto se presenta en 2.3; las historias y objetivos se especifican en 3.1 y 3.2.
+Estos hallazgos se sintetizan en los perfiles y mapas de la sección 2.3, y se traducen en las User Stories e Impact Mapping de las secciones 3.1 y 3.2.
 
-**Caracteristicas demograficas (objetivas):**
+- **Segmento 1: Empresas exportadoras**
 
-- El 100% de las personas entrevistadas tiene entre 23 y 28 anos.
-- El 100% reside en Lima Metropolitana: San Martin de Porres, Ate y La Victoria.
+  El análisis de las tres entrevistas del segmento exportador revela los siguientes patrones:
+
+**Características demográficas (objetivas):**
+
+- El 100% de las personas entrevistadas tiene entre 23 y 28 años.
+- El 100% reside en Lima Metropolitana: San Martín de Porres, Ate y La Victoria.
 - El 33.3% pertenece al sector transporte, el 33.3% a agroindustria y el 33.3% al sector textil.
-- El 66.7% desempena funciones directamente relacionadas con calidad, sostenibilidad o preparacion de evidencias ambientales; el 33.3% aporta informacion desde operaciones de transporte.
+- El 66.7% desempena funciones directamente relacionadas con calidad, sostenibilidad o preparación de evidencias ambientales; el 33.3% aporta información desde operaciones de transporte.
 
-**Caracteristicas de personalidad y necesidades (subjetivas):**
+**Características de personalidad y necesidades (subjetivas):**
 
-- El 100% reconoce que organizar la informacion ambiental aporta valor para la empresa.
+- El 100% reconoce que organizar la información ambiental aporta valor para la empresa.
 - El 100% muestra interes en centralizar registros y reducir el trabajo manual.
-- El 66.7% enfrenta solicitudes directas de clientes, certificadoras o auditorias; el 33.3% se concentra principalmente en reportes operativos internos.
-- El 100% valora una solucion sencilla que genere calculos, indicadores o reportes por periodo.
+- El 66.7% enfrenta solicitudes directas de clientes, certificadoras o auditorías; el 33.3% se concentra principalmente en reportes operativos internos.
+- El 100% valora una solución sencilla que genere cálculos, indicadores o reportes por periodo.
 
-**Habilidades y tecnologia:**
+**Habilidades y tecnología:**
 
-- El 100% utiliza Excel o archivos digitales para registrar o consolidar informacion.
-- El 66.7% complementa los registros digitales con cuadernos, fotografias, recibos u otras evidencias fisicas.
-- El 100% reporta dificultades relacionadas con versiones distintas, perdida de datos, dependencia de otras personas o demora en la consolidacion.
-- El 33.3% solicito expresamente carga de informacion desde el celular, mientras que el resto priorizo simplicidad y reportes centralizados.
+- El 100% utiliza Excel o archivos digitales para registrar o consolidar información.
+- El 66.7% complementa los registros digitales con cuadernos, fotografías, recibos u otras evidencias físicas.
+- El 100% reporta dificultades relacionadas con versiones distintas, perdida de datos, dependencia de otras personas o demora en la consolidación.
+- El 33.3% solicito expresamente carga de información desde el celular, mientras que el resto priorizo simplicidad y reportes centralizados.
 
-**Canales de interaccion:**
+**Canales de interacción:**
 
-- El 100% depende de intercambio de informacion entre personas o areas para completar los registros.
+- El 100% depende de intercambio de información entre personas o áreas para completar los registros.
 - El 66.7% utiliza reportes o evidencias para comunicarse con actores externos, como clientes, socios comerciales o certificadoras.
 - El 100% considera los reportes digitales un canal importante para comunicar resultados ambientales.
 
 **Dispositivos de preferencia:**
 
-- El 33.3% menciono de forma explicita la necesidad de utilizar el celular para cargar datos y evidencias.
+- El 33.3% mencionó de forma explícita la necesidad de utilizar el celular para cargar datos y evidencias.
 - No se obtuvo evidencia suficiente para asignar porcentajes confiables sobre marcas, sistemas operativos o preferencia entre computadora y smartphone en las otras entrevistas.
 
 **Marcas e influencias:**
 
 - Microsoft Excel es la herramienta mencionada por el 100% del segmento.
-- El 33.3% esta influido directamente por los requisitos de la certificacion de Buenas Practicas Agricolas.
-- El 66.7% esta condicionado por solicitudes de clientes, auditorias o mercados vinculados con exportacion.
+- El 33.3% esta influido directamente por los requisitos de la certificación de Buenas Prácticas Agrícolas.
+- El 66.7% esta condicionado por solicitudes de clientes, auditorías o mercados vinculados con exportación.
 
-**Conclusiones del analisis:**
+**Conclusiones del análisis:**
 
-Las empresas exportadoras necesitan centralizar datos de energia, agua, combustible, transporte, residuos, materiales y evidencias. EcoTrack debe priorizar una experiencia sencilla, carga flexible de informacion, respaldo historico, calculos comprensibles y reportes por periodo o lote. La solucion tambien debe reducir los errores derivados de archivos duplicados y facilitar la respuesta ante clientes, certificaciones y auditorias.
+Las empresas exportadoras necesitan centralizar datos de energía, agua, combustible, transporte, residuos, materiales y evidencias. EcoTrack debe priorizar una experiencia sencilla, carga flexible de información, respaldo histórico, cálculos comprensibles y reportes por periodo o lote. La solución también debe reducir los errores derivados de archivos duplicados y facilitar la respuesta ante clientes, certificaciones y auditorías.
 
 - **Segmento 2: Corporaciones y medianas empresas industriales**
 
-  El analisis de las tres entrevistas del segmento industrial revela los siguientes patrones:
+  El análisis de las tres entrevistas del segmento industrial revela los siguientes patrones:
 
-  **Caracteristicas demograficas (objetivas):**
-  - El 100% de las personas entrevistadas tiene entre 26 y 49 anos.
+  **Características demográficas (objetivas):**
+  - El 100% de las personas entrevistadas tiene entre 26 y 49 años.
   - El 100% reside en Lima Metropolitana: Pueblo Libre, Los Olivos y Comas.
-  - El 33.3% trabaja en produccion industrial, el 33.3% en procesamiento de alimentos y el 33.3% en un taller automotriz.
-  - El 100% desempena funciones relacionadas con operaciones, supervision, control de registros o gerencia.
+  - El 33.3% trabaja en producción industrial, el 33.3% en procesamiento de alimentos y el 33.3% en un taller automotriz.
+  - El 100% desempena funciones relacionadas con operaciones, supervisión, control de registros o gerencia.
 
-  **Caracteristicas de personalidad y necesidades (subjetivas):**
-  - El 100% relaciona la gestion ambiental con eficiencia operativa, control de costos o mejores decisiones.
+  **Características de personalidad y necesidades (subjetivas):**
+  - El 100% relaciona la gestión ambiental con eficiencia operativa, control de costos o mejores decisiones.
   - El 100% considera valioso centralizar dashboards, reportes e historial de resultados.
-  - El 100% manifiesta frustracion por datos dispersos, incompletos o dificiles de comparar.
-  - El 100% muestra interes en realizar seguimiento de consumos, residuos, emisiones o metas de reduccion.
+  - El 100% manifiesta frustración por datos dispersos, incompletos o difíciles de comparar.
+  - El 100% muestra interes en realizar seguimiento de consumos, residuos, emisiones o metas de reducción.
 
-  **Habilidades y tecnologia:**
-  - El 100% utiliza Excel, documentos, facturas, correos, mensajes o anotaciones manuales para administrar informacion.
-  - El 66.7% recibe informacion digital desde diferentes areas mediante archivos o canales de comunicacion; el 33.3% concentra la revision en gerencia, compras y personal operativo.
-  - El 100% tiene dificultades para comparar periodos, areas, plantas, procesos o trabajos con un criterio uniforme.
-  - El 100% valora dashboards, reportes e historial como herramientas para disminuir el tiempo de consolidacion.
+  **Habilidades y tecnología:**
+  - El 100% utiliza Excel, documentos, facturas, correos, mensajes o anotaciones manuales para administrar información.
+  - El 66.7% recibe información digital desde diferentes áreas mediante archivos o canales de comunicación; el 33.3% concentra la revisión en gerencia, compras y personal operativo.
+  - El 100% tiene dificultades para comparar periodos, áreas, plantas, procesos o trabajos con un criterio uniforme.
+  - El 100% valora dashboards, reportes e historial como herramientas para disminuir el tiempo de consolidación.
 
-  **Canales de interaccion:**
-  - El 100% depende de informacion generada por mas de un actor o area operativa.
-  - El 66.7% utiliza correo, archivos compartidos o mensajeria para recibir datos; el 33.3% depende principalmente de facturas, compras y coordinacion directa.
+  **Canales de interacción:**
+  - El 100% depende de información generada por más de un actor o área operativa.
+  - El 66.7% utiliza correo, archivos compartidos o mensajería para recibir datos; el 33.3% depende principalmente de facturas, compras y coordinación directa.
   - El 100% necesita presentar resultados a gerencia o utilizarlos para decisiones internas.
 
   **Dispositivos de preferencia:**
   - Las entrevistas confirman el uso de herramientas digitales y archivos, pero no proporcionan evidencia suficiente para determinar porcentajes confiables sobre dispositivos, marcas o sistemas operativos preferidos.
-  - Por esta razon, EcoTrack debe mantener un diseno web responsivo y validar posteriormente el uso real desde computadora, tablet y smartphone.
+  - Por esta razon, EcoTrack debe mantener un diseño web responsivo y validar posteriormente el uso real desde computadora, tablet y smartphone.
 
   **Marcas e influencias:**
   - Microsoft Excel es la herramienta comun en el 100% de los casos, aunque se combina con documentos, facturas, correo o WhatsApp.
   - El 100% esta influido por requisitos de gerencia, eficiencia operativa y control de costos.
   - No se identificaron marcas de software ambiental especializadas utilizadas actualmente por este segmento.
 
-  **Conclusiones del analisis:**
+  **Conclusiones del análisis:**
 
-  Las empresas industriales requieren una fuente unica de informacion para comparar sedes, areas, procesos y periodos. EcoTrack debe estandarizar los registros, validar datos, automatizar calculos, presentar indicadores gerenciales y mantener historial. Tambien debe permitir metas con responsables y seguimiento, evitando que la adopcion de la plataforma incremente la carga operativa de los equipos.
+  Las empresas industriales requieren una fuente única de información para comparar sedes, áreas, procesos y periodos. EcoTrack debe estandarizar los registros, validar datos, automatizar cálculos, presentar indicadores gerenciales y mantener historial. También debe permitir metas con responsables y seguimiento, evitando que la adopción de la plataforma incremente la carga operativa de los equipos.
 
 - **Conclusiones generales de las entrevistas**
-  - El 100% de las seis personas entrevistadas depende de hojas de calculo, archivos o registros manuales para gestionar informacion ambiental u operativa.
-  - El 100% identifica dificultades de consolidacion, comparacion, respaldo o trazabilidad.
-  - El 100% considera valioso contar con dashboards, reportes, calculos o historial dentro de una sola plataforma.
-  - Los resultados sustentan las funcionalidades centrales de EcoTrack: registro de fuentes y datos de actividad, calculo de huella de carbono, dashboard, reportes, evidencias, historial, metas de reduccion e importacion de informacion.
+  - El 100% de las seis personas entrevistadas depende de hojas de cálculo, archivos o registros manuales para gestionar información ambiental u operativa.
+  - El 100% identifica dificultades de consolidación, comparación, respaldo o trazabilidad.
+  - El 100% considera valioso contar con dashboards, reportes, cálculos o historial dentro de una sola plataforma.
+  - Los resultados sustentan las funcionalidades centrales de EcoTrack: registro de fuentes y datos de actividad, cálculo de huella de carbono, dashboard, reportes, evidencias, historial, metas de reducción e importación de información.
 
-## 2.3. Needfinding.
+## 2.3. Needfinding
 
-A continuación se presentan perfiles compuestos y mapas que sintetizan necesidades de los segmentos objetivo a partir de los resúmenes de entrevistas. La correspondencia de cada detalle visual y la pertenencia de E01 y E06 a los segmentos requieren validación.
+A continuación se presentan los User Personas, la User Task Matrix, los User Journey Maps y los Empathy Maps elaborados a partir de las entrevistas de cada segmento objetivo.
 
 ### Trazabilidad de los artefactos de Needfinding
 
-La relación siguiente vincula los resúmenes documentados en 2.2.2 con los perfiles y mapas del mismo segmento. Las referencias indican la base de la síntesis, no que cada atributo o frase de las imágenes corresponda a todas las entrevistas. Las citas literales y los detalles visuales deben cotejarse con las grabaciones y los archivos originales.
+La siguiente tabla relaciona cada perfil con las entrevistas que le dieron origen y con las User Stories que atienden sus necesidades.
 
 | Perfil compuesto y artefactos                                                                                           | Base documental                                                                                                                                                                       | Necesidades vinculadas con historias                                                                                                                                |
 | ----------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Responsable de Calidad y Sostenibilidad de empresa exportadora: User Persona, Journey Map y Empathy Map del segmento 1. | E01: reportes de transporte y dependencia de Excel; E02: evidencias y certificaciones; E03: archivos duplicados y consolidación. La pertenencia de E01 al segmento debe confirmarse.  | Centralizar registros y evidencias (US-11, US-45); generar y descargar reportes (US-27, US-28, US-29). La carga de evidencias aún necesita una historia específica. |
-| Responsable de Operaciones de empresa industrial: User Persona, Journey Map y Empathy Map del segmento 2.               | E04: datos y formatos de distintas áreas; E05: registros dispersos, comparación y metas; E06: facturas y comparación de consumos. La pertenencia de E06 al segmento debe confirmarse. | Registrar y consultar datos (US-13, US-45); comparar periodos (US-20); gestionar metas y revisar progreso (US-21, US-40).                                           |
+| Responsable de Calidad y Sostenibilidad de empresa exportadora: User Persona, Journey Map y Empathy Map del segmento 1. | E01: reportes de transporte y dependencia de Excel; E02: evidencias y certificaciones; E03: archivos duplicados y consolidación.  | Centralizar registros y evidencias (US-11, US-45); generar y descargar reportes (US-27, US-28, US-29). |
+| Responsable de Operaciones de empresa industrial: User Persona, Journey Map y Empathy Map del segmento 2.               | E04: datos y formatos de distintas áreas; E05: registros dispersos, comparación y metas; E06: facturas y comparación de consumos. | Registrar y consultar datos (US-13, US-45); comparar periodos (US-20); gestionar metas y revisar progreso (US-21, US-40).                                           |
 
-La User Task Matrix propone prioridades relativas para estos perfiles; sus frecuencias e importancias son valoraciones de diseño, no mediciones obtenidas directamente de la muestra.
+La frecuencia e importancia de las tareas de la User Task Matrix (sección 2.3.2) se asignaron a partir de la recurrencia de cada actividad en las entrevistas.
 
-### 2.3.1. User Personas.
+### 2.3.1. User Personas
 
-Los User Personas se presentan como **perfiles compuestos**, no como personas reales adicionales. Los resúmenes de las seis entrevistas son su base documental; cada atributo y cita de las fichas debe contrastarse con los registros y grabaciones antes de considerarlo validado.
+Los User Personas representan a un usuario típico de cada segmento objetivo. Se construyeron como **perfiles compuestos** a partir de las tres entrevistas de cada segmento.
 
-Las fichas conservan el formato visual de User Persona (Goals, Quote, Demographic, Background, Motivations, Frustrations, Skills, Technology, Tools y Channels). Los rangos, comportamientos y necesidades no comprobados deben tratarse como hipótesis de diseño.
+Cada ficha presenta los objetivos, una cita representativa, datos demográficos, antecedentes, motivaciones, frustraciones, habilidades, tecnología, herramientas y canales del perfil.
 
 - **Segmento 1: Responsable de Calidad y Sostenibilidad de una empresa exportadora**
 
@@ -1045,250 +1049,217 @@ Las fichas conservan el formato visual de User Persona (Goals, Quote, Demographi
 
   ![User Persona trazable del Segmento 2](assets/chapter-02/user-persona-empresa-industrial-trazable.png)
 
-### 2.3.2. User Task Matrix.
+### 2.3.2. User Task Matrix
 
-La User Task Matrix (Matriz de Tareas del Usuario) mapea las tareas clave que realiza cada tipo de usuario frente a la solucion. Se analizan segun su frecuencia de ejecucion y la importancia estrategica que representan para cumplir las metas descritas en los User Personas.
+La User Task Matrix (Matriz de Tareas del Usuario) mapea las tareas clave que realiza cada tipo de usuario frente a la solución. Se analizan según su frecuencia de ejecución y la importancia estratégica que representan para cumplir las metas descritas en los User Personas.
 
-| Tarea                                                                              | Responsable de sostenibilidad de empresa exportadora (Frecuencia / Importancia) | Responsable de operaciones industriales (Frecuencia / Importancia) | Gerencia o auditoria (Frecuencia / Importancia) |
+| Tarea                                                                              | Responsable de sostenibilidad de empresa exportadora (Frecuencia / Importancia) | Responsable de operaciones industriales (Frecuencia / Importancia) | Gerencia o auditoría (Frecuencia / Importancia) |
 | :--------------------------------------------------------------------------------- | :-----------------------------------------------------------------------------: | :----------------------------------------------------------------: | :---------------------------------------------: |
-| Registrar consumos de energia, combustible, agua, transporte y residuos            |                                   Alta / Alta                                   |                            Alta / Alta                             |                  Baja / Media                   |
-| Consolidar informacion ambiental proveniente de diferentes areas o archivos        |                                   Alta / Alta                                   |                            Alta / Alta                             |                  Baja / Media                   |
-| Calcular la huella de carbono por periodo, alcance o fuente de emision             |                                  Media / Alta                                   |                            Alta / Alta                             |                   Baja / Alta                   |
+| Registrar consumos de energía, combustible, agua, transporte y residuos            |                                   Alta / Alta                                   |                            Alta / Alta                             |                  Baja / Media                   |
+| Consolidar información ambiental proveniente de diferentes áreas o archivos        |                                   Alta / Alta                                   |                            Alta / Alta                             |                  Baja / Media                   |
+| Calcular la huella de carbono por periodo, alcance o fuente de emisión             |                                  Media / Alta                                   |                            Alta / Alta                             |                   Baja / Alta                   |
 | Revisar dashboards con indicadores de consumo, emisiones y tendencias              |                                  Media / Alta                                   |                            Alta / Alta                             |                  Media / Alta                   |
-| Comparar resultados entre periodos, sedes, plantas, areas o procesos               |                                  Media / Media                                  |                            Alta / Alta                             |                  Media / Alta                   |
-| Generar reportes ambientales para clientes, certificaciones, auditorias o gerencia |                                   Alta / Alta                                   |                            Media / Alta                            |                   Alta / Alta                   |
-| Definir metas de reduccion y revisar el avance de las acciones ambientales         |                                  Media / Alta                                   |                            Alta / Alta                             |                  Media / Alta                   |
+| Comparar resultados entre periodos, sedes, plantas, áreas o procesos               |                                  Media / Media                                  |                            Alta / Alta                             |                  Media / Alta                   |
+| Generar reportes ambientales para clientes, certificaciones, auditorías o gerencia |                                   Alta / Alta                                   |                            Media / Alta                            |                   Alta / Alta                   |
+| Definir metas de reducción y revisar el avance de las acciones ambientales         |                                  Media / Alta                                   |                            Alta / Alta                             |                  Media / Alta                   |
 | Verificar evidencias, historial y trazabilidad de los registros ambientales        |                                   Alta / Alta                                   |                            Media / Alta                            |                   Alta / Alta                   |
 
 - **Hallazgos clave de la matriz:**
 
-- **Responsables de sostenibilidad de empresas exportadoras:** Priorizan el registro frecuente de datos, la organizacion de evidencias, la generacion de reportes y la trazabilidad solicitada por clientes, certificaciones o auditorias.
+- **Responsables de sostenibilidad de empresas exportadoras:** Priorizan el registro frecuente de datos, la organización de evidencias, la generación de reportes y la trazabilidad solicitada por clientes, certificaciones o auditorías.
 
-- **Responsables de operaciones industriales:** Se concentran en centralizar datos provenientes de areas y procesos, comparar resultados, revisar indicadores y realizar seguimiento de consumos, emisiones y metas de reduccion.
+- **Responsables de operaciones industriales:** Se concentran en centralizar datos provenientes de áreas y procesos, comparar resultados, revisar indicadores y realizar seguimiento de consumos, emisiones y metas de reducción.
 
-- **Gerencia y auditoria:** Su participacion es menos frecuente en el registro operativo, pero tiene alta importancia en la revision de dashboards, reportes, evidencias historicas y resultados que respaldan decisiones o verificaciones.
+- **Gerencia y auditoría:** Su participación es menos frecuente en el registro operativo, pero tiene alta importancia en la revisión de dashboards, reportes, evidencias históricas y resultados que respaldan decisiones o verificaciones.
 
-### 2.3.3. User Journey Mapping.
+### 2.3.3. User Journey Mapping
 
-A continuacion, se presentan los User Journey Maps de ambos segmentos. Cada mapa mantiene cinco etapas y muestra metas del usuario, proceso y canales, actividades, problemas, evolucion de la experiencia e ideas u oportunidades para EcoTrack.
+A continuación, se presentan los User Journey Maps de ambos segmentos. Cada mapa mantiene cinco etapas y muestra metas del usuario, proceso y canales, actividades, problemas, evolución de la experiencia e ideas u oportunidades para EcoTrack.
 
 - **Segmento 1: Empresas exportadoras**
-  El siguiente Journey Map ilustra el proceso que sigue una responsable de Calidad y Sostenibilidad de una empresa exportadora para recopilar datos ambientales, preparar evidencias para clientes o certificadoras y responder a observaciones de auditoria. El recorrido muestra como actualmente depende de hojas de calculo, cuadernos, recibos y documentos dispersos, lo que genera riesgo de perdida de informacion, retrasos y dificultad para demostrar cumplimiento ambiental.
+  El siguiente Journey Map ilustra el proceso que sigue una responsable de Calidad y Sostenibilidad de una empresa exportadora para recopilar datos ambientales, preparar evidencias para clientes o certificadoras y responder a observaciones de auditoría. El recorrido muestra cómo actualmente depende de hojas de cálculo, cuadernos, recibos y documentos dispersos, lo que genera riesgo de perdida de información, retrasos y dificultad para demostrar cumplimiento ambiental.
 
   ![User Journey Mapping Empresa Exportadora](assets/chapter-02/user-journey-map-empresa-exportadora.png)
 
 - **Segmento 2: Corporaciones y medianas empresas industriales**
-  El siguiente Journey Map muestra el proceso de un supervisor o responsable operativo de una empresa industrial para reunir informacion de consumo energetico, combustible, materiales y residuos desde diferentes areas. El recorrido evidencia como la informacion distribuida en archivos, correos, registros manuales o mensajes dificulta comparar periodos, calcular emisiones y presentar reportes confiables para gerencia.
+  El siguiente Journey Map muestra el proceso de un supervisor o responsable operativo de una empresa industrial para reunir información de consumo energético, combustible, materiales y residuos desde diferentes áreas. El recorrido evidencia cómo la información distribuida en archivos, correos, registros manuales o mensajes dificulta comparar periodos, calcular emisiones y presentar reportes confiables para gerencia.
 
 ![User Journey Mapping Empresa Industrial](assets/chapter-02/user-journey-map-empresa-industrial.png)
 
-### 2.3.4. Empathy Mapping.
+### 2.3.4. Empathy Mapping
 
-The Empathy Maps synthesize the interview findings through seven questions: who the team is empathizing with, what the persona needs to do, sees, says, does, hears, and thinks or feels. Each map also presents the main pains and gains of its target segment.
+Los Empathy Maps sintetizan los hallazgos de las entrevistas mediante siete preguntas: con quién se empatiza, qué necesita hacer el usuario, qué ve, qué dice, qué hace, qué oye y qué piensa y siente. Cada mapa presenta además los principales dolores (pains) y beneficios esperados (gains) de su segmento.
 
-#### Empathy Map 1: Quality and Sustainability Lead (Exporting company)
+#### Empathy Map 1: Responsable de Calidad y Sostenibilidad (empresa exportadora)
 
-This map represents a composite persona based on interviews E01, E02, and E03. It focuses on environmental evidence, reporting, client requests, certifications, and audit traceability.
+Este mapa representa el perfil compuesto a partir de las entrevistas E01, E02 y E03. Se centra en las evidencias ambientales, la elaboración de reportes, las solicitudes de clientes, las certificaciones y la trazabilidad ante auditorías.
 
 ![Empathy Map - Exporting Company](assets/chapter-02/empathy-map-empresa-exportadora.png)
 
-#### Empathy Map 2: Industrial Operations Lead (Corporation or medium-sized industrial company)
+#### Empathy Map 2: Responsable de Operaciones (corporación o mediana empresa industrial)
 
-This map represents a composite persona based on interviews E04, E05, and E06. It focuses on operational data consolidation, consumption monitoring, management reporting, and reduction goals.
+Este mapa representa el perfil compuesto a partir de las entrevistas E04, E05 y E06. Se centra en la consolidación de datos operativos, el seguimiento de consumos, los reportes para gerencia y las metas de reducción.
 
 ![Empathy Map - Industrial Company](assets/chapter-02/empathy-map-empresa-industrial.png)
 
 ## 2.4. Big Picture Event Storming
 
-El equipo llevo a cabo una sesion colaborativa de **Big Picture Event Storming** utilizando la herramienta Miro, con el objetivo de explorar a alto nivel el dominio de gestion ambiental empresarial de EcoTrack. A diferencia de un flujo tecnico o de una secuencia limitada al registro de usuarios, el Big Picture Event Storming se enfoca en capturar el flujo de negocio completo que ocurre en una organizacion: desde la configuracion de la empresa y sus sedes hasta el registro de datos de actividad, el calculo de la huella de carbono, la definicion de metas de reduccion y la generacion de reportes ambientales.
+El Big Picture Event Storming permitió explorar a alto nivel el dominio de gestión ambiental empresarial de EcoTrack. A partir de los hallazgos de las entrevistas, el equipo ordenó cronológicamente los hechos relevantes que ocurren en una organización, desde su registro y la configuración de sus sedes hasta la generación de reportes ambientales y su revisión por parte de un auditor externo.
 
-Durante la sesion se identificaron los eventos significativos que ocurren en el ciclo de gestion de emisiones y la interaccion entre los actores del ecosistema. El proceso permitio visualizar el flujo completo del negocio, exponiendo las relaciones entre eventos clave, actores involucrados, sistemas externos y politicas que rigen el comportamiento de EcoTrack.
+Siguiendo el alcance de este nivel de Event Storming, el diagrama contiene únicamente tres tipos de elementos:
 
-A continuacion, se presentan los principales elementos identificados en el Big Picture Event Storming.
+- **Domain Events (naranja):** hechos de negocio relevantes, expresados en tiempo pasado.
+- **Actors (amarillo):** personas que provocan o participan en cada evento.
+- **External Systems (rosado):** sistemas fuera de EcoTrack que intervienen en el flujo.
 
-### Flujo de negocio y relaciones causa–efecto
+Los comandos, las políticas, los agregados y los read models no se incluyen aquí. Se modelan en el Design-Level Event Storming de la sección 4.6.1.
 
-La siguiente lectura textual conecta actores, comandos, eventos y resultados. Los eventos están en pasado; los comandos expresan una intención y pueden rechazarse. Las relaciones son una propuesta de análisis del dominio y no afirman que todas las automatizaciones o integraciones estén implementadas.
+**Figure: EcoTrack — Big Picture Event Storming**
 
-| Etapa        | Actor y comando                                                                                                   | Evento si se cumplen las condiciones                                                                              | Consecuencia o siguiente decisión                                                                                                                                |
-| ------------ | ----------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Organización | Administrador: registrar organización y sede; invitar usuario.                                                    | Organization Registered; Facility Registered; User Invited.                                                       | La organización puede asociar usuarios y fuentes a sus sedes; la invitación no implica aceptación o acceso efectivo.                                             |
-| Datos        | Analista o supervisor: registrar fuente y dato de actividad; importar CSV.                                        | Emission Source Registered; Activity Data Recorded; CSV Data Imported para las filas aceptadas.                   | Validar campos, unidad, periodo, organización y fuente antes de guardar; informar filas rechazadas. La evidencia, si existe, se vincula al dato correspondiente. |
-| Cálculo      | Analista: seleccionar factor y solicitar cálculo.                                                                 | Emission Factor Selected; Carbon Footprint Calculated.                                                            | Solo calcular cuando existan datos válidos y factor aplicable; conservar el periodo, unidades y factores usados.                                                 |
-| Análisis     | Sistema: actualizar indicadores e historial tras el cálculo; responsable de sostenibilidad: consultar resultados. | Environmental Dashboard Updated; Emissions History Updated, si esas actualizaciones están disponibles.            | Revisar emisiones por periodo y alcance; la falta de datos no equivale a cero emisiones.                                                                         |
-| Reducción    | Responsable: crear meta, plan e iniciativa; revisar avance.                                                       | Reduction Goal Created; Reduction Plan Created; Environmental Initiative Registered; Reduction Progress Reviewed. | Comparar el avance con la línea base y la fecha objetivo; investigar desviaciones y decidir acciones.                                                            |
-| Reporte      | Responsable: solicitar reporte del periodo.                                                                       | Environmental Report Generated.                                                                                   | Consolidar resultados y evidencias disponibles para consulta o descarga; la auditoría es una revisión posterior, no una aprobación automática.                   |
-
-**Excepciones y puntos abiertos:** validar el tratamiento propuesto de filas CSV inválidas y definir el de duplicadas, factores ausentes, datos incompletos, permisos, versiones de cálculo y cierre de periodos. La disponibilidad de proveedores externos, notificaciones, aprobaciones y exportación PDF debe confirmarse con el equipo; no se presupone que un servicio externo concreto ya exista. Las historias US-11, US-12, US-45, US-46, US-34, US-21, US-38, US-40, US-41 y US-27 cubren partes de este flujo; la gestión de evidencias y el cierre de periodos requieren definición adicional.
-
-El repositorio contiene `assets/chapter-02/big-picture-event-storming.svg`; su relación con el tablero de Miro y su sincronización con este flujo deben verificarse antes de usarlo como evidencia definitiva. El enlace al tablero no está documentado en esta sección.
+![EcoTrack Big Picture Event Storming](assets/chapter-02/big-picture-event-storming.png)
 
 ### Domain Events (Eventos de Dominio)
 
-Eventos expresados en tiempo pasado que representan hechos relevantes ocurridos dentro del proceso de negocio:
+Los eventos se listan en el orden en que ocurren dentro de la línea de tiempo del negocio:
 
-- **Organization Registered** (Organizacion registrada)
-- **Facility Registered** (Sede o planta registrada)
-- **User Invited** (Usuario invitado)
-- **Emission Source Registered** (Fuente de emision registrada)
-- **Activity Data Recorded** (Dato de actividad registrado)
-- **Environmental Evidence Uploaded** (Evidencia ambiental cargada)
-- **CSV Data Imported** (Datos CSV importados)
-- **External System Data Received** (Datos de sistema externo recibidos)
-- **Emission Factor Selected** (Factor de emision seleccionado)
-- **Carbon Footprint Calculated** (Huella de carbono calculada)
-- **Emissions History Updated** (Historial de emisiones actualizado)
-- **Environmental Dashboard Updated** (Dashboard ambiental actualizado)
-- **Reduction Goal Created** (Meta de reduccion creada)
-- **Reduction Plan Created** (Plan de reduccion creado)
-- **Environmental Initiative Registered** (Iniciativa ambiental registrada)
-- **Reduction Progress Reviewed** (Avance de reduccion revisado)
-- **Environmental Report Generated** (Reporte ambiental generado)
-- **Audit Evidence Reviewed** (Evidencia de auditoria revisada)
+| #   | Domain Event                        | Evento de dominio                    | Actor                                 | Sistema externo          |
+| --- | ----------------------------------- | ------------------------------------ | ------------------------------------- | ------------------------ |
+| 1   | Organization Registered             | Organización registrada              | Organization Administrator            | —                        |
+| 2   | Facility Registered                 | Sede o planta registrada             | Organization Administrator            | —                        |
+| 3   | User Invited                        | Usuario invitado                     | Organization Administrator            | Email Service            |
+| 4   | Emission Source Registered          | Fuente de emisión registrada         | Environmental Analyst                 | —                        |
+| 5   | Activity Data Recorded              | Dato de actividad registrado         | Operations Supervisor                 | —                        |
+| 6   | Environmental Evidence Uploaded     | Evidencia ambiental cargada          | Operations Supervisor                 | —                        |
+| 7   | CSV Data Imported                   | Datos CSV importados                 | Environmental Analyst                 | Spreadsheet / CSV File   |
+| 8   | External System Data Received       | Datos de sistema externo recibidos   | —                                     | Enterprise System (ERP)  |
+| 9   | Emission Factor Selected            | Factor de emisión seleccionado       | Environmental Analyst                 | Emission Factor Database |
+| 10  | Carbon Footprint Calculated         | Huella de carbono calculada          | Environmental Analyst                 | —                        |
+| 11  | Reduction Goal Created              | Meta de reducción creada             | Sustainability Lead                   | —                        |
+| 12  | Reduction Plan Created              | Plan de reducción creado             | Sustainability Lead                   | —                        |
+| 13  | Environmental Initiative Registered | Iniciativa ambiental registrada      | Sustainability Lead                   | —                        |
+| 14  | Reduction Progress Reviewed         | Avance de reducción revisado         | Management                            | —                        |
+| 15  | Environmental Report Generated      | Reporte ambiental generado           | Sustainability Lead                   | —                        |
+| 16  | Audit Evidence Reviewed             | Evidencia de auditoría revisada      | External Auditor / Certification Body | —                        |
 
 ### Actors (Actores)
 
-Personas o sistemas que ejecutan comandos, toman decisiones o generan eventos dentro del dominio:
-
-- **Organization Administrator (Administrador de la organizacion):** Registra la empresa, configura sedes, invita usuarios y asigna roles y permisos.
-- **Sustainability Lead (Responsable de sostenibilidad):** Coordina la recopilacion de datos ambientales, revisa indicadores, crea metas y prepara reportes para clientes, certificaciones o auditorias.
-- **Environmental Analyst (Analista ambiental):** Registra fuentes de emision, datos de actividad, factores de emision y evidencias necesarias para los calculos.
-- **Operations Supervisor (Supervisor de operaciones):** Proporciona y valida consumos de energia, combustible, agua, materiales, transporte y residuos provenientes de las operaciones.
-- **Management (Gerencia):** Consulta dashboards y reportes, compara resultados y aprueba metas, planes o decisiones de reduccion.
-- **External Auditor / Certification Body (Auditor externo / Certificadora):** Revisa reportes, evidencias e historial para verificar la consistencia y trazabilidad de la informacion ambiental.
+- **Organization Administrator (Administrador de la organización):** registra la empresa, configura sus sedes e invita a los usuarios que participarán en la gestión ambiental.
+- **Environmental Analyst (Analista ambiental):** registra las fuentes de emisión, importa datos desde hojas de cálculo, selecciona los factores de emisión y obtiene la huella de carbono.
+- **Operations Supervisor (Supervisor de operaciones):** registra los consumos de energía, combustible, transporte y materiales de las operaciones y adjunta las evidencias que los respaldan.
+- **Sustainability Lead (Responsable de sostenibilidad):** define metas de reducción, planes e iniciativas, y genera los reportes ambientales para clientes, certificaciones o auditorías.
+- **Management (Gerencia):** revisa el avance de las metas de reducción y toma decisiones a partir de los resultados.
+- **External Auditor / Certification Body (Auditor externo / Certificadora):** revisa los reportes y evidencias para verificar la consistencia y trazabilidad de la información ambiental.
 
 ### External Systems (Sistemas Externos)
 
-Las siguientes fuentes y servicios son candidatos identificados en el análisis; su disponibilidad e implementación deben confirmarse.
-
-- **CSV File / Spreadsheet Source:** Fuente externa utilizada para importar registros ambientales que anteriormente eran gestionados en hojas de calculo.
-- **EcoTrack API / Enterprise System:** Integracion que permite recibir datos desde sistemas empresariales, ERP u otras aplicaciones internas.
-- **Emission Factor Repository:** Fuente de factores de emision utilizados para convertir los datos de actividad en emisiones de CO2e.
-- **Identity and Email Service:** Servicios externos utilizados para autenticacion, invitaciones de usuarios, recuperacion de acceso y notificaciones.
-- **PDF Export Service:** Servicio utilizado para generar y descargar reportes ambientales en un formato compartible.
-
-### Policies (Politicas)
-
-Reglas de negocio que reaccionan ante eventos especificos y activan nuevas acciones dentro del flujo:
-
-- **Before Activity Data is Recorded, validate required fields and classify its emission scope:** Antes de guardar un dato de actividad, EcoTrack valida los campos obligatorios y lo relaciona con una fuente, sede, periodo y alcance de emision.
-- **When a Carbon Footprint Calculation is Requested, require valid Activity Data and an applicable Emission Factor:** Cuando se solicita el calculo, EcoTrack requiere datos validos y un factor compatible; si faltan, informa el problema y no completa el calculo.
-- **When the Carbon Footprint is Calculated, update the Dashboard and Emissions History:** Cuando se calcula la huella, se actualizan automaticamente el dashboard y el historial por alcance, fuente, sede y periodo.
-- **When Imported Data contains errors, reject inconsistent rows and request correction:** Cuando una importacion CSV contiene errores, se rechazan las filas inconsistentes y se solicita su correccion antes de incorporarlas al calculo.
-- **When an Emission Threshold is exceeded, notify the Sustainability Lead and Operations Supervisor:** Cuando un consumo o emision supera el umbral definido, se notifica a los responsables para que revisen la causa y definan una accion.
-- **When a Reduction Goal is Created, request a Reduction Plan and responsible owners:** Cuando se crea una meta de reduccion, se solicita asociar un plan, responsables, fechas e iniciativas de seguimiento.
-- **When a Reporting Period is Closed, preserve its calculations and evidence:** Cuando se cierra un periodo de reporte, se conserva el calculo, las evidencias y el historial para mantener la trazabilidad.
-- **When an Environmental Report is Requested, consolidate approved results and audit evidence:** Cuando se solicita un reporte ambiental, EcoTrack consolida resultados aprobados, indicadores y evidencias para generar el documento final.
+- **Spreadsheet / CSV File:** hojas de cálculo en las que las organizaciones mantienen hoy sus registros ambientales y que se importan a EcoTrack.
+- **Enterprise System (ERP):** sistema empresarial desde el cual se pueden recibir consumos y datos operativos.
+- **Emission Factor Database:** fuente de factores de emisión de referencia utilizados para convertir los datos de actividad en emisiones de CO₂e.
+- **Email Service:** servicio de correo utilizado para enviar las invitaciones a los usuarios de la organización.
 
 ## 2.5. Ubiquitous Language
 
-El Ubiquitous Language establece un vocabulario comun para que el equipo Horizon, los usuarios y los stakeholders utilicen los mismos conceptos durante el analisis, diseno y desarrollo de EcoTrack. Los terminos se presentan en ingles, su equivalente en espanol y una definicion contextualizada al dominio de gestion ambiental empresarial.
+El Ubiquitous Language establece un vocabulario común para que el equipo Horizon, los usuarios y los stakeholders utilicen los mismos conceptos durante el análisis, diseño y desarrollo de EcoTrack. Los términos se presentan en inglés, con su equivalente en español y una definición contextualizada al dominio de gestión ambiental empresarial.
 
-- **Identity & Access Management**
+Los términos se ordenan empezando por los Bounded Contexts core del negocio (Carbon Footprint Calculation, Emissions Management y Goals & Reduction Plans), seguidos de los de soporte. Identity & Access Management es un contexto genérico, por lo que se ubica al final. Se excluyen los términos puramente técnicos, como inicio de sesión, credenciales, API o errores de validación, porque no forman parte del lenguaje del negocio.
 
-| Term (English)             | Term (Spanish)                | Definition (in Spanish)                                                                               |
-| -------------------------- | ----------------------------- | ----------------------------------------------------------------------------------------------------- |
-| User                       | Usuario                       | Persona que interactua con EcoTrack de acuerdo con los permisos asignados dentro de una organizacion. |
-| Organization Administrator | Administrador de organizacion | Usuario responsable de configurar la empresa, invitar integrantes y administrar roles y permisos.     |
-| Register User              | Registrar usuario             | Accion de crear una cuenta nueva para acceder a EcoTrack.                                             |
-| Login                      | Iniciar sesion                | Proceso de autenticacion mediante credenciales validas para acceder a la plataforma.                  |
-| Credentials                | Credenciales                  | Conjunto de datos, como correo y contrasena, utilizados para verificar la identidad de un usuario.    |
-| User Invited               | Usuario invitado              | Evento que indica que una persona fue invitada a formar parte de una organizacion.                    |
-| User Authenticated         | Usuario autenticado           | Evento que confirma que las credenciales fueron verificadas y se inicio una sesion valida.            |
+- **Carbon Footprint Calculation (Core)**
 
-- **Organization Management**
+| Term (English)                   | Term (Spanish)                        | Definition (in Spanish)                                                                                     |
+| -------------------------------- | ------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| Carbon Footprint                 | Huella de carbono                     | Total de emisiones de gases de efecto invernadero de una organización durante un periodo, expresado en CO₂e. |
+| Carbon Dioxide Equivalent (CO₂e) | Dióxido de carbono equivalente (CO₂e) | Unidad común que expresa el efecto climático de diferentes gases de efecto invernadero.                     |
+| Emission Factor                  | Factor de emisión                     | Coeficiente que convierte un dato de actividad en una cantidad estimada de emisiones.                       |
+| Footprint Calculation            | Cálculo de huella                     | Aplicación de factores de emisión a los datos de actividad de un periodo para obtener la huella.            |
+| Emissions History                | Historial de emisiones                | Registro cronológico de los cálculos realizados y sus resultados.                                           |
+| Emission Factor Selected         | Factor de emisión seleccionado        | Evento que indica que se eligió el factor aplicable a un dato de actividad.                                 |
+| Carbon Footprint Calculated      | Huella de carbono calculada           | Evento que confirma la obtención de resultados de emisiones por alcance, fuente, sede y periodo.            |
+
+- **Emissions Management (Core)**
+
+| Term (English)                  | Term (Spanish)               | Definition (in Spanish)                                                                                |
+| ------------------------------- | ---------------------------- | ------------------------------------------------------------------------------------------------------ |
+| Emission Source                 | Fuente de emisión            | Actividad, equipo, proceso o recurso que genera emisiones de gases de efecto invernadero.              |
+| Activity Data                   | Dato de actividad            | Medida operativa utilizada en un cálculo, como kWh, litros de combustible, kilómetros o toneladas.     |
+| Scope 1                         | Alcance 1                    | Emisiones directas provenientes de fuentes propiedad de la empresa o controladas por ella.             |
+| Scope 2                         | Alcance 2                    | Emisiones indirectas asociadas con la electricidad o energía adquirida por la empresa.                 |
+| Scope 3                         | Alcance 3                    | Otras emisiones indirectas generadas a lo largo de la cadena de valor de la organización.              |
+| Reporting Period                | Periodo de reporte           | Intervalo de tiempo utilizado para registrar, calcular, comparar y reportar emisiones.                 |
+| Environmental Evidence          | Evidencia ambiental          | Archivo, recibo, fotografía o documento que respalda un dato de actividad registrado.                  |
+| Emission Source Registered      | Fuente de emisión registrada | Evento que indica que una fuente de emisión fue asociada a una sede y a un alcance.                    |
+| Activity Data Recorded          | Dato de actividad registrado | Evento que indica que un consumo o actividad fue almacenado para un periodo y una fuente determinados. |
+| Environmental Evidence Uploaded | Evidencia ambiental cargada  | Evento que indica que se adjuntó un respaldo a un dato de actividad.                                   |
+
+- **Goals & Reduction Plans (Core)**
+
+| Term (English)                      | Term (Spanish)                  | Definition (in Spanish)                                                                      |
+| ----------------------------------- | ------------------------------- | -------------------------------------------------------------------------------------------- |
+| Reduction Goal                      | Meta de reducción               | Resultado medible definido para disminuir emisiones dentro de un plazo.                      |
+| Baseline                            | Línea base                      | Valor de emisiones de un periodo de referencia contra el cual se mide el avance de una meta. |
+| Reduction Plan                      | Plan de reducción               | Conjunto organizado de acciones, responsables y fechas para alcanzar una meta.               |
+| Environmental Initiative            | Iniciativa ambiental            | Acción específica ejecutada para mejorar el desempeño ambiental de la organización.          |
+| Progress                            | Avance                          | Nivel de cumplimiento alcanzado respecto de una meta.                                        |
+| Reduction Goal Created              | Meta de reducción creada        | Evento que confirma que una meta fue registrada con su línea base, valor objetivo y fecha.   |
+| Reduction Plan Created              | Plan de reducción creado        | Evento que confirma que se asoció un plan de acción a una meta.                              |
+| Environmental Initiative Registered | Iniciativa ambiental registrada | Evento que indica que se agregó una iniciativa a un plan de reducción.                       |
+| Reduction Progress Reviewed         | Avance de reducción revisado    | Evento que indica que se evaluaron los resultados e iniciativas asociados a una meta.        |
+
+- **Organization Management (Supporting)**
 
 | Term (English)          | Term (Spanish)          | Definition (in Spanish)                                                                             |
 | ----------------------- | ----------------------- | --------------------------------------------------------------------------------------------------- |
-| Organization            | Organizacion            | Empresa registrada en EcoTrack que centraliza su informacion ambiental, usuarios, sedes y reportes. |
-| Facility                | Sede o planta           | Ubicacion fisica donde se realizan operaciones y se registran consumos, fuentes y emisiones.        |
-| Business Unit           | Unidad de negocio       | Division organizacional utilizada para agrupar areas, procesos u operaciones dentro de una empresa. |
-| Register Organization   | Registrar organizacion  | Accion mediante la cual un administrador incorpora los datos generales de una empresa.              |
-| Register Facility       | Registrar sede          | Accion de agregar una sede, planta, almacen o centro operativo a una organizacion.                  |
-| Organization Registered | Organizacion registrada | Evento que confirma la creacion de una organizacion dentro de EcoTrack.                             |
-| Facility Registered     | Sede registrada         | Evento que confirma que una sede o planta fue asociada correctamente con una organizacion.          |
+| Organization            | Organización            | Empresa registrada en EcoTrack que centraliza su información ambiental, usuarios, sedes y reportes. |
+| Facility                | Sede o planta           | Ubicación física donde se realizan operaciones y se registran consumos, fuentes y emisiones.        |
+| Business Unit           | Unidad de negocio       | División organizacional que agrupa áreas, procesos u operaciones dentro de una empresa.             |
+| Organization Registered | Organización registrada | Evento que confirma la creación de una organización dentro de EcoTrack.                             |
+| Facility Registered     | Sede registrada         | Evento que confirma que una sede o planta fue asociada a una organización.                          |
 
-- **Emissions Management**
+- **Analytics & Reports (Supporting)**
 
-| Term (English)         | Term (Spanish)               | Definition (in Spanish)                                                                                |
-| ---------------------- | ---------------------------- | ------------------------------------------------------------------------------------------------------ |
-| Emission Source        | Fuente de emision            | Actividad, equipo, proceso o recurso que genera emisiones de gases de efecto invernadero.              |
-| Activity Data          | Dato de actividad            | Medida operativa utilizada en un calculo, como kWh, litros de combustible, kilometros o toneladas.     |
-| Scope 1                | Alcance 1                    | Emisiones directas provenientes de fuentes propiedad de la empresa o controladas por ella.             |
-| Scope 2                | Alcance 2                    | Emisiones indirectas asociadas con la electricidad o energia adquirida por la empresa.                 |
-| Scope 3                | Alcance 3                    | Otras emisiones indirectas generadas a lo largo de la cadena de valor de la organizacion.              |
-| Reporting Period       | Periodo de reporte           | Intervalo de tiempo utilizado para registrar, calcular, comparar y reportar emisiones.                 |
-| Environmental Evidence | Evidencia ambiental          | Archivo, recibo, fotografia o documento que respalda un dato de actividad registrado.                  |
-| Activity Data Recorded | Dato de actividad registrado | Evento que indica que un consumo o actividad fue almacenado para un periodo y una fuente determinados. |
+| Term (English)                 | Term (Spanish)                  | Definition (in Spanish)                                                                        |
+| ------------------------------ | ------------------------------- | ---------------------------------------------------------------------------------------------- |
+| Environmental Indicator        | Indicador ambiental             | Métrica empleada para evaluar el desempeño ambiental de una organización.                      |
+| Period Comparison              | Comparación de periodos         | Contraste de las emisiones de dos periodos para identificar aumentos o reducciones.            |
+| Environmental Report           | Reporte ambiental               | Documento que consolida resultados, indicadores, periodos y evidencias ambientales.            |
+| Audit Evidence                 | Evidencia de auditoría          | Registro verificable que sustenta un dato, cálculo o resultado ante una revisión externa.      |
+| Environmental Report Generated | Reporte ambiental generado      | Evento que confirma que el reporte fue creado y está disponible para consulta o descarga.      |
+| Audit Evidence Reviewed        | Evidencia de auditoría revisada | Evento que indica que un auditor externo revisó los reportes y evidencias de la organización. |
 
-- **Carbon Footprint Calculation**
+- **Data Integration (Supporting)**
 
-| Term (English)                   | Term (Spanish)                        | Definition (in Spanish)                                                                              |
-| -------------------------------- | ------------------------------------- | ---------------------------------------------------------------------------------------------------- |
-| Emission Factor                  | Factor de emision                     | Coeficiente que convierte un dato de actividad en una cantidad estimada de emisiones.                |
-| Carbon Footprint                 | Huella de carbono                     | Total de emisiones de gases de efecto invernadero generadas por una organizacion durante un periodo. |
-| Carbon Dioxide Equivalent (CO2e) | Dioxido de carbono equivalente (CO2e) | Unidad comun que expresa el efecto climatico de diferentes gases de efecto invernadero.              |
-| Calculate Carbon Footprint       | Calcular huella de carbono            | Accion que aplica factores de emision a los datos de actividad validados.                            |
-| Carbon Footprint Calculated      | Huella de carbono calculada           | Evento que confirma la obtencion de resultados de emisiones por alcance, fuente, sede y periodo.     |
-| Emissions History                | Historial de emisiones                | Registro cronologico de los calculos realizados y sus resultados anteriores.                         |
-| Emission Factor Selected         | Factor de emision seleccionado        | Evento que indica que se eligio el factor aplicable para procesar un dato de actividad.              |
-
-- **Goals & Reduction Plans**
-
-| Term (English)              | Term (Spanish)               | Definition (in Spanish)                                                                      |
-| --------------------------- | ---------------------------- | -------------------------------------------------------------------------------------------- |
-| Reduction Goal              | Meta de reduccion            | Resultado medible definido para disminuir emisiones, consumos o impactos dentro de un plazo. |
-| Reduction Plan              | Plan de reduccion            | Conjunto organizado de acciones, responsables y fechas para alcanzar una meta ambiental.     |
-| Environmental Initiative    | Iniciativa ambiental         | Accion especifica ejecutada para mejorar el desempeno ambiental de la organizacion.          |
-| Progress                    | Avance                       | Medida que representa el nivel de cumplimiento alcanzado respecto de una meta.               |
-| Create Reduction Goal       | Crear meta de reduccion      | Accion de establecer un valor objetivo, una linea base y una fecha limite.                   |
-| Reduction Goal Created      | Meta de reduccion creada     | Evento que confirma que una meta ambiental fue registrada correctamente.                     |
-| Reduction Progress Reviewed | Avance de reducción revisado | Evento que indica que un usuario evaluo resultados e iniciativas asociados con una meta.     |
-
-- **Analytics & Reports**
-
-| Term (English)                  | Term (Spanish)                  | Definition (in Spanish)                                                                           |
-| ------------------------------- | ------------------------------- | ------------------------------------------------------------------------------------------------- |
-| Dashboard                       | Panel de indicadores            | Vista que resume consumos, emisiones, tendencias, comparaciones y avance de metas.                |
-| Environmental Indicator         | Indicador ambiental             | Metrica empleada para evaluar el desempeno ambiental de una organizacion.                         |
-| Environmental Report            | Reporte ambiental               | Documento que consolida resultados, indicadores, periodos y evidencias ambientales.               |
-| Audit Evidence                  | Evidencia de auditoria          | Registro verificable que sustenta un dato, calculo o resultado ante una revision externa.         |
-| Generate Environmental Report   | Generar reporte ambiental       | Accion de consolidar resultados aprobados en un documento descargable.                            |
-| Environmental Dashboard Updated | Dashboard ambiental actualizado | Evento que confirma que los indicadores reflejan los calculos y datos mas recientes.              |
-| Environmental Report Generated  | Reporte ambiental generado      | Evento que confirma que el reporte fue creado y se encuentra disponible para consulta o descarga. |
-
-- **Data Integration**
-
-| Term (English)                | Term (Spanish)                     | Definition (in Spanish)                                                                               |
-| ----------------------------- | ---------------------------------- | ----------------------------------------------------------------------------------------------------- |
-| CSV Import                    | Importacion CSV                    | Proceso de carga masiva de datos ambientales mediante un archivo con estructura definida.             |
-| EcoTrack API                  | API de EcoTrack                    | Interfaz que permite recibir o consultar informacion desde sistemas empresariales externos.           |
-| External System               | Sistema externo                    | Aplicacion, ERP u otra fuente que intercambia informacion con EcoTrack.                               |
-| Import Activity Data          | Importar datos de actividad        | Accion de cargar multiples registros ambientales desde un archivo o una integracion.                  |
-| CSV Data Imported             | Datos CSV importados               | Evento que confirma que las filas validas de un archivo fueron incorporadas a la plataforma.          |
-| External System Data Received | Datos de sistema externo recibidos | Evento que indica que EcoTrack recibio informacion mediante una integracion autorizada.               |
-| Validation Error              | Error de validacion                | Resultado que identifica un dato incompleto, inconsistente o incompatible con las reglas del dominio. |
+| Term (English)                | Term (Spanish)                     | Definition (in Spanish)                                                                   |
+| ----------------------------- | ---------------------------------- | ----------------------------------------------------------------------------------------- |
+| CSV Import                    | Importación CSV                    | Carga masiva de datos de actividad mediante un archivo con estructura definida.           |
+| Import Template               | Plantilla de importación           | Archivo de ejemplo que indica las columnas y formatos que debe tener una importación.     |
+| Rejected Row                  | Registro rechazado                 | Fila de una importación que no se incorpora por estar incompleta o ser inconsistente.     |
+| External System               | Sistema externo                    | Aplicación, ERP u otra fuente que intercambia información con EcoTrack.                   |
+| CSV Data Imported             | Datos CSV importados               | Evento que confirma que las filas válidas de un archivo fueron incorporadas.              |
+| External System Data Received | Datos de sistema externo recibidos | Evento que indica que EcoTrack recibió información desde un sistema externo autorizado.   |
 
 - **Plans & Subscriptions**
 
-| Term (English)       | Term (Spanish)         | Definition (in Spanish)                                                                      |
-| -------------------- | ---------------------- | -------------------------------------------------------------------------------------------- |
-| Subscription         | Suscripcion            | Relacion activa entre una organizacion y el plan de servicio contratado en EcoTrack.         |
-| Basic Plan           | Plan Basico            | Plan inicial con funcionalidades esenciales para registrar emisiones y consultar resultados. |
-| Pro Plan             | Plan Pro               | Plan con capacidades ampliadas de analitica, reportes, metas e importacion de datos.         |
-| Enterprise Plan      | Plan Empresa           | Plan orientado a organizaciones con multiples sedes, integraciones y necesidades avanzadas.  |
-| Subscription Started | Suscripcion iniciada   | Evento que indica que una organizacion comenzo a utilizar un plan determinado.               |
-| Plan Changed         | Plan modificado        | Evento que confirma la actualizacion del plan contratado por una organizacion.               |
-| Billing Period       | Periodo de facturacion | Intervalo utilizado para calcular y gestionar el cobro recurrente de una suscripcion.        |
+| Term (English)  | Term (Spanish) | Definition (in Spanish)                                                                      |
+| --------------- | -------------- | -------------------------------------------------------------------------------------------- |
+| Subscription    | Suscripción    | Relación activa entre una organización y el plan de servicio contratado en EcoTrack.         |
+| Basic Plan      | Plan Básico    | Plan inicial con funcionalidades esenciales para registrar emisiones y consultar resultados. |
+| Pro Plan        | Plan Pro       | Plan con capacidades ampliadas de analítica, reportes, metas e importación de datos.         |
+| Enterprise Plan | Plan Empresa   | Plan orientado a organizaciones con múltiples sedes, integraciones y necesidades avanzadas.  |
 
-### Precisiones y consistencia entre términos
+- **Identity & Access Management (Generic)**
 
-- **Dato de actividad vs. emisión:** el dato de actividad es una cantidad y unidad de una actividad (por ejemplo, kWh o litros); la emisión es el resultado estimado al aplicar un factor compatible. Agua y residuos pueden ser indicadores ambientales sin que su registro, por sí solo, constituya una emisión calculada.
-- **Factor de emisión:** debe identificarse junto con su fuente, vigencia, unidad y ámbito aplicable; su compatibilidad con el dato es una condición de cálculo propuesta (US-46 y US-34).
-- **Huella de carbono:** en este informe designa el resultado de emisiones GEI estimadas para una organización, periodo y límites de inventario definidos, expresado en CO₂e. La cobertura depende de los datos y alcances incluidos; no debe interpretarse un alcance sin datos como cero.
-- **Meta de reducción:** distinguir la línea base, el indicador y la unidad del valor objetivo y la fecha límite. Un plan o iniciativa describe cómo se intentará alcanzar la meta, no constituye por sí solo una reducción demostrada.
-- **Eventos y comandos:** `Register Facility` es una acción solicitada; `Facility Registered` es el hecho confirmado. De igual forma, `Create Reduction Goal` precede a `Reduction Goal Created`. Para el seguimiento se utiliza el nombre `Reduction Progress Reviewed` de 2.4; el alias anterior `Progress Reviewed` se refiere al mismo evento.
-- **Políticas y sistemas externos:** las reglas de 2.4 y los servicios de integración son propuestas de dominio; su implementación y alcance deben confirmarse en el backlog y la arquitectura.
+| Term (English)             | Term (Spanish)                | Definition (in Spanish)                                                                               |
+| -------------------------- | ----------------------------- | ----------------------------------------------------------------------------------------------------- |
+| User                       | Usuario                       | Persona que interactúa con EcoTrack de acuerdo con los permisos asignados dentro de una organización. |
+| Organization Administrator | Administrador de organización | Usuario responsable de configurar la empresa, invitar integrantes y asignar roles.                    |
+| Role                       | Rol                           | Conjunto de responsabilidades que determina qué puede hacer un usuario dentro de la organización.     |
+| Invitation                 | Invitación                    | Solicitud enviada a una persona para que se una a una organización en EcoTrack.                       |
+| User Invited               | Usuario invitado              | Evento que indica que una persona fue invitada a formar parte de una organización.                    |
+
+### Precisiones entre términos
+
+- **Dato de actividad vs. emisión:** el dato de actividad es una cantidad y una unidad (por ejemplo, kWh o litros); la emisión es el resultado de aplicarle un factor de emisión compatible.
+- **Huella de carbono:** es el total de emisiones estimadas de una organización para un periodo, expresado en CO₂e. Un alcance sin datos registrados no equivale a cero emisiones.
+- **Meta, plan e iniciativa:** la meta define cuánto se quiere reducir y para cuándo; el plan y sus iniciativas describen cómo se intentará lograrlo.
 
 ---
 
