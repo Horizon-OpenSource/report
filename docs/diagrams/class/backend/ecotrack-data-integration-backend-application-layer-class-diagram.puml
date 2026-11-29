@@ -10,63 +10,151 @@ skinparam class {
   ArrowColor #4A4A4A
   FontColor #17324D
 }
+skinparam enum {
+  BackgroundColor #FDF3E3
+  BorderColor #C9832B
+  FontColor #5A3E12
+}
+skinparam interface {
+  BackgroundColor #EEF7EE
+  BorderColor #2E7D32
+  FontColor #17324D
+}
+skinparam package {
+  BorderColor #9DB3C4
+  FontColor #17324D
+}
 hide circle
+hide empty members
 
-package "Application" {
-  class ImportCommandService {
-    +handle(command: ImportCsvFileCommand): ImportBatch
+package "Application Layer" {
+  package "Application Services" {
+    class ActivityImportService <<Application Service>> {
+      -batches: ImportBatchRepository
+      -emissions: ExternalEmissionsService
+      -organizations: ExternalOrganizationService
+      -clock: Clock
+      +preview(organizationId: Long, fileName: String, content: String): ImportPreview
+      +importCsv(organizationId: Long, fileName: String, content: String): ImportBatch
+      +importFromExternalSystem(apiKey: ApiKey, records: List<ActivityRow>): ImportBatch
+      +history(organizationId: Long): List<ImportBatch>
+      +activityDataOf(apiKey: ApiKey, period: String): List<ActivityRecord>
+    }
+    class ApiKeyService <<Application Service>> {
+      -apiKeys: ApiKeyRepository
+      -organizations: ExternalOrganizationService
+      -clock: Clock
+      +issue(organizationId: Long, name: String): IssuedApiKey
+      +list(organizationId: Long): List<ApiKey>
+      +revoke(apiKeyId: String): ApiKey
+      +authenticate(key: String): ApiKey
+    }
+    class FootprintResultsQueryService <<Application Service>> {
+      -carbonFootprint: ExternalCarbonFootprintService
+      +resultsOf(apiKey: ApiKey): List<FootprintResultRecord>
+      +resultOf(apiKey: ApiKey, period: String): FootprintResultRecord
+    }
   }
-
-  class ApiKeyCommandService {
-    +handle(command: GenerateApiKeyCommand): ApiKey
-    +handle(command: RevokeApiKeyCommand): void
+  package "Commands and Results" {
+    class ImportPreview <<Record>> {
+      -fileName: String
+      -totalRows: int
+      -validRows: List<ValidRow>
+      -issues: List<RowIssue>
+    }
+    class "ImportPreview.ValidRow" as ImportPreview_ValidRow <<Record>> {
+      -rowNumber: int
+      -emissionSourceId: String
+      -sourceName: String
+      -facilityName: String
+      -scope: String
+      -period: String
+      -quantity: BigDecimal
+      -unit: String
+    }
+    class IssuedApiKey <<Record>> {
+      -apiKey: ApiKey
+      -key: String
+    }
   }
-
-  class ExternalDataCommandService {
-    +handle(command: RegisterEmissionViaApiCommand): void
+  package "Anti-Corruption Layer" {
+    class ExternalCarbonFootprintService <<ACL>> {
+      -carbonFootprintContextFacade: CarbonFootprintContextFacade
+      +resultOf(organizationId: Long, period: String): Optional<FootprintResultRecord>
+      +resultsOf(organizationId: Long): List<FootprintResultRecord>
+    }
+    class "ExternalCarbonFootprintService.FootprintResultRecord" as ExternalCarbonFootprintService_FootprintResultRecord <<ACL Contract>> {
+      -calculationId: String
+      -period: String
+      -calculatedAt: Instant
+      -totalKgCo2e: BigDecimal
+      -scope1KgCo2e: BigDecimal
+      -scope2KgCo2e: BigDecimal
+      -scope3KgCo2e: BigDecimal
+    }
+    class ExternalEmissionsService <<ACL>> {
+      -emissionsContextFacade: EmissionsContextFacade
+      +source(emissionSourceId: String): Optional<SourceReference>
+      +register(row: ActivityRow, channel: IntegrationChannel): String
+      +activityDataOf(organizationId: Long, period: String): List<ActivityRecord>
+    }
+    class "ExternalEmissionsService.SourceReference" as ExternalEmissionsService_SourceReference <<ACL Contract>> {
+      -emissionSourceId: String
+      -organizationId: Long
+      -name: String
+      -facilityName: String
+      -scope: String
+    }
+    class "ExternalEmissionsService.ActivityRecord" as ExternalEmissionsService_ActivityRecord <<ACL Contract>> {
+      -activityDataId: String
+      -emissionSourceId: String
+      -sourceName: String
+      -facilityName: String
+      -scope: String
+      -period: String
+      -quantity: BigDecimal
+      -unit: String
+    }
+    class ExternalOrganizationService <<ACL>> {
+      -organizationsContextFacade: OrganizationsContextFacade
+      +ensureOrganizationExists(organizationId: Long): void
+    }
   }
-
-  class DataIntegrationQueryService {
-    +handle(query: GetImportHistoryQuery): List<ImportBatch>
-    +handle(query: QueryEmissionsViaApiQuery): List<EmissionDataDto>
-    +handle(query: QueryFootprintResultsViaApiQuery): List<FootprintResultDto>
+  package "Exceptions" {
+    class InvalidApiKeyException <<Exception>> {
+    }
+    class ResourceNotFoundException <<Exception>> {
+    }
   }
-
-  interface IamApiPort {
-    +validateUserRole(userId: Long): boolean
-    +validateApiKey(key: String): boolean
-  }
-  interface EmissionsApiPort {
-    +deliverActivityData(data: ActivityDataDto): void
-    +queryEmissions(organizationId: Long): List<EmissionDataDto>
-  }
-  interface FootprintApiPort {
-    +queryFootprintResults(organizationId: Long): List<FootprintResultDto>
-  }
-
-  ExternalDataCommandService ..> IamApiPort : uses
-  ExternalDataCommandService ..> EmissionsApiPort : uses
-  ImportCommandService ..> EmissionsApiPort : uses
-  DataIntegrationQueryService ..> EmissionsApiPort : uses
-  DataIntegrationQueryService ..> FootprintApiPort : uses
 }
-
-package "Interfaces REST" as Backend_dataint_Interfaces_REST <<layer>> {
+package "Other Layers and Bounded Contexts" #F7F9FA {
+  class ApiKey <<Domain Model>>
+  interface ApiKeyRepository <<Domain Repository>>
+  interface CarbonFootprintContextFacade <<Published Facade>>
+  interface EmissionsContextFacade <<Published Facade>>
+  interface ImportBatchRepository <<Domain Repository>>
+  interface OrganizationsContextFacade <<Published Facade>>
+  class RowIssue <<Domain Model>>
 }
-package "Domain" as Backend_dataint_Domain <<layer>> {
-}
-package "Infrastructure" as Backend_dataint_Infrastructure <<layer>> {
-}
-
-Backend_dataint_Interfaces_REST ..> ImportCommandService : delegates
-Backend_dataint_Interfaces_REST ..> ApiKeyCommandService : delegates
-Backend_dataint_Interfaces_REST ..> ExternalDataCommandService : delegates
-Backend_dataint_Interfaces_REST ..> DataIntegrationQueryService : delegates
-ImportCommandService ..> Backend_dataint_Domain : applies rules
-ApiKeyCommandService ..> Backend_dataint_Domain : applies rules
-ExternalDataCommandService ..> Backend_dataint_Domain : applies rules
-IamApiPort ..> Backend_dataint_Infrastructure : implemented by
-EmissionsApiPort ..> Backend_dataint_Infrastructure : implemented by
-FootprintApiPort ..> Backend_dataint_Infrastructure : implemented by
-
+ActivityImportService ..> ImportBatchRepository : uses
+ActivityImportService --> ExternalEmissionsService
+ActivityImportService --> ExternalOrganizationService
+ApiKeyService ..> ApiKeyRepository : uses
+ApiKeyService --> ExternalOrganizationService
+FootprintResultsQueryService --> ExternalCarbonFootprintService
+ImportPreview ..> RowIssue : uses
+ImportPreview +-- ImportPreview_ValidRow
+IssuedApiKey ..> ApiKey : uses
+ExternalCarbonFootprintService ..> CarbonFootprintContextFacade : uses
+ExternalCarbonFootprintService +-- ExternalCarbonFootprintService_FootprintResultRecord
+ExternalEmissionsService ..> EmissionsContextFacade : uses
+ExternalEmissionsService +-- ExternalEmissionsService_SourceReference
+ExternalEmissionsService +-- ExternalEmissionsService_ActivityRecord
+ExternalOrganizationService ..> OrganizationsContextFacade : uses
+FootprintResultsQueryService -[hidden]down- ImportPreview
+ExternalCarbonFootprintService -[hidden]down- ExternalEmissionsService_SourceReference
+ExternalCarbonFootprintService_FootprintResultRecord -[hidden]down- ExternalEmissionsService_ActivityRecord
+ExternalEmissionsService -[hidden]down- ExternalOrganizationService
+IssuedApiKey -[hidden]down- ExternalCarbonFootprintService
+ExternalOrganizationService -[hidden]down- InvalidApiKeyException
 @enduml

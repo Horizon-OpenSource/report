@@ -10,71 +10,175 @@ skinparam class {
   ArrowColor #4A4A4A
   FontColor #17324D
 }
+skinparam enum {
+  BackgroundColor #FDF3E3
+  BorderColor #C9832B
+  FontColor #5A3E12
+}
+skinparam interface {
+  BackgroundColor #EEF7EE
+  BorderColor #2E7D32
+  FontColor #17324D
+}
+skinparam package {
+  BorderColor #9DB3C4
+  FontColor #17324D
+}
 hide circle
+hide empty members
 
-package "Interfaces REST" {
-  class DataIntegrationController {
-    +importCsv(file: MultipartFile): ImportBatchResource
-    +getImportHistory(organizationId: Long): List<ImportBatchResource>
-    +generateApiKey(organizationId: Long): ApiKeyResource
-    +revokeApiKey(keyId: Long): void
-    +registerEmissionViaApi(resource: RegisterEmissionViaApiResource): void
-    +queryEmissionsViaApi(organizationId: Long): List<EmissionDataResource>
-    +queryFootprintResultsViaApi(organizationId: Long): List<FootprintResultResource>
+package "Interfaces Layer" {
+  package "REST" {
+    class ActivityImportController <<REST Controller>> {
+      -service: ActivityImportService
+      +template(): ResponseEntity<String>
+      +preview(organizationId: Long, file: MultipartFile): ImportPreviewResource
+      +importFile(organizationId: Long, file: MultipartFile): ResponseEntity<ImportBatchResource>
+      +history(organizationId: Long): List<ImportBatchResource>
+    }
+    class ApiKeyController <<REST Controller>> {
+      -service: ApiKeyService
+      +list(organizationId: Long): List<ApiKeyResource>
+      +issue(request: CreateApiKeyResource): ResponseEntity<IssuedApiKeyResource>
+      +revoke(apiKeyId: String): ResponseEntity<Void>
+    }
+    class DataIntegrationExceptionHandler <<Exception Handler>> {
+      +notFound(ex: ResourceNotFoundException): ResponseEntity<Map<String,String>>
+      +unauthorized(ex: InvalidApiKeyException): ResponseEntity<Map<String,String>>
+      +invalidStructure(ex: InvalidFileStructureException): ResponseEntity<Map<String,String>>
+      +invalidFields(ex: MethodArgumentNotValidException): ResponseEntity<Map<String,String>>
+      +invalidDomain(ex: IllegalArgumentException): ResponseEntity<Map<String,String>>
+      +invalidRequest(): ResponseEntity<Map<String,String>>
+    }
+    class ExternalActivityDataController <<REST Controller>> {
+      -apiKeys: ApiKeyService
+      -imports: ActivityImportService
+      +send(apiKey: String, request: ExternalActivityDataResource): ResponseEntity<ImportBatchResource>
+      +consult(apiKey: String, period: String): List<ActivityDataRecordResource>
+    }
+    class ExternalFootprintResultsController <<REST Controller>> {
+      -apiKeys: ApiKeyService
+      -results: FootprintResultsQueryService
+      +list(apiKey: String): List<FootprintResultResource>
+      +get(apiKey: String, period: String): FootprintResultResource
+    }
   }
-
-  class RegisterEmissionViaApiResource {
-    +facilityId: Long
-    +name: String
-    +type: String
-    +scope: String
-    +quantity: Double
-    +unit: String
-    +period: String
+  package "Resources" {
+    class ActivityDataRecordResource <<Resource>> {
+      -activityDataId: String
+      -emissionSourceId: String
+      -sourceName: String
+      -facilityName: String
+      -scope: String
+      -period: String
+      -quantity: BigDecimal
+      -unit: String
+      {static} +from(r: ActivityRecord): ActivityDataRecordResource
+    }
+    class ApiKeyResource <<Resource>> {
+      -id: String
+      -organizationId: Long
+      -name: String
+      -keyPrefix: String
+      -active: boolean
+      -createdAt: Instant
+      -lastUsedAt: Instant
+      -revokedAt: Instant
+      {static} +from(apiKey: ApiKey): ApiKeyResource
+    }
+    class CreateApiKeyResource <<Resource>> {
+      -organizationId: Long
+      -name: String
+    }
+    class ExternalActivityDataResource <<Resource>> {
+      -records: List<Item>
+    }
+    class "ExternalActivityDataResource.Item" as ExternalActivityDataResource_Item <<Resource>> {
+      -emissionSourceId: String
+      -period: String
+      -quantity: BigDecimal
+      -unit: String
+    }
+    class FootprintResultResource <<Resource>> {
+      -calculationId: String
+      -period: String
+      -calculatedAt: Instant
+      -unit: String
+      -totalEmissions: BigDecimal
+      -scope1Emissions: BigDecimal
+      -scope2Emissions: BigDecimal
+      -scope3Emissions: BigDecimal
+      {static} +from(r: FootprintResultRecord): FootprintResultResource
+    }
+    class ImportBatchResource <<Resource>> {
+      -id: String
+      -organizationId: Long
+      -channel: String
+      -sourceName: String
+      -status: String
+      -totalRows: int
+      -acceptedRows: int
+      -rejectedRows: int
+      -issues: List<RowIssueResource>
+      -importedAt: Instant
+      {static} +from(batch: ImportBatch): ImportBatchResource
+    }
+    class ImportPreviewResource <<Resource>> {
+      -fileName: String
+      -totalRows: int
+      -validCount: int
+      -invalidCount: int
+      -validRows: List<ValidRowResource>
+      -issues: List<RowIssueResource>
+      {static} +from(preview: ImportPreview): ImportPreviewResource
+    }
+    class "ImportPreviewResource.ValidRowResource" as ImportPreviewResource_ValidRowResource <<Resource>> {
+      -rowNumber: int
+      -emissionSourceId: String
+      -sourceName: String
+      -facilityName: String
+      -scope: String
+      -period: String
+      -quantity: BigDecimal
+      -unit: String
+    }
+    class IssuedApiKeyResource <<Resource>> {
+      -apiKey: ApiKeyResource
+      -key: String
+      {static} +from(issued: IssuedApiKey): IssuedApiKeyResource
+    }
+    class RowIssueResource <<Resource>> {
+      -rowNumber: int
+      -message: String
+      {static} +from(issue: RowIssue): RowIssueResource
+    }
   }
-  class ImportBatchResource {
-    +id: Long
-    +fileName: String
-    +status: String
-    +importedAt: LocalDateTime
-  }
-  class ApiKeyResource {
-    +id: Long
-    +maskedKey: String
-    +createdAt: LocalDateTime
-  }
-  class EmissionDataResource {
-    +id: Long
-    +name: String
-    +scope: String
-  }
-  class FootprintResultResource {
-    +id: Long
-    +scope: String
-    +period: String
-    +resultValue: Double
-  }
-
-  class ImportBatchResourceAssembler {
-    +{static} toResourceFrom(batch: ImportBatch): ImportBatchResource
-  }
-
-  DataIntegrationController ..> RegisterEmissionViaApiResource : receives
-  DataIntegrationController ..> ImportBatchResource : returns
-  DataIntegrationController ..> ApiKeyResource : returns
-  DataIntegrationController ..> EmissionDataResource : returns
-  DataIntegrationController ..> FootprintResultResource : returns
-  ImportBatchResourceAssembler ..> ImportBatchResource : builds
 }
-
-package "Application" as Backend_dataint_Application <<layer>> {
+package "Other Layers and Bounded Contexts" #F7F9FA {
+  class ActivityImportService <<Application>>
+  class ApiKeyService <<Application>>
+  class FootprintResultsQueryService <<Application>>
 }
-package "Domain" as Backend_dataint_Domain <<layer>> {
-}
-package "Infrastructure" as Backend_dataint_Infrastructure <<layer>> {
-}
-
-DataIntegrationController ..> Backend_dataint_Application : delegates use cases
-ImportBatchResourceAssembler ..> Backend_dataint_Domain : reads aggregates
-
+ActivityImportController ..> ActivityImportService : uses
+ApiKeyController ..> ApiKeyService : uses
+ExternalActivityDataController ..> ApiKeyService : uses
+ExternalActivityDataController ..> ActivityImportService : uses
+ExternalFootprintResultsController ..> ApiKeyService : uses
+ExternalFootprintResultsController ..> FootprintResultsQueryService : uses
+ExternalActivityDataResource +-- ExternalActivityDataResource_Item
+ImportBatchResource --> "*" RowIssueResource
+ImportPreviewResource --> "*" RowIssueResource
+ImportPreviewResource +-- ImportPreviewResource_ValidRowResource
+IssuedApiKeyResource --> ApiKeyResource
+ActivityImportController -[hidden]down- ExternalActivityDataController
+ApiKeyController -[hidden]down- ExternalFootprintResultsController
+ActivityDataRecordResource -[hidden]down- ExternalActivityDataResource
+ApiKeyResource -[hidden]down- ExternalActivityDataResource_Item
+CreateApiKeyResource -[hidden]down- FootprintResultResource
+ExternalActivityDataResource -[hidden]down- ImportBatchResource
+ExternalActivityDataResource_Item -[hidden]down- ImportPreviewResource
+FootprintResultResource -[hidden]down- ImportPreviewResource_ValidRowResource
+ImportBatchResource -[hidden]down- IssuedApiKeyResource
+ImportPreviewResource -[hidden]down- RowIssueResource
+ExternalFootprintResultsController -[hidden]down- ActivityDataRecordResource
 @enduml

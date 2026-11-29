@@ -10,92 +10,146 @@ skinparam class {
   ArrowColor #4A4A4A
   FontColor #17324D
 }
+skinparam enum {
+  BackgroundColor #FDF3E3
+  BorderColor #C9832B
+  FontColor #5A3E12
+}
+skinparam interface {
+  BackgroundColor #EEF7EE
+  BorderColor #2E7D32
+  FontColor #17324D
+}
+skinparam package {
+  BorderColor #9DB3C4
+  FontColor #17324D
+}
 hide circle
+hide empty members
 
-package "Interfaces REST" {
-  class GoalController {
-    +registerGoal(resource: RegisterReductionGoalResource): ReductionGoalResource
-    +editGoal(id: Long, resource: EditReductionGoalResource): ReductionGoalResource
-    +updateStatus(id: Long, resource: UpdateGoalStatusResource): ReductionGoalResource
-    +deleteGoal(id: Long): void
-    +createReductionPlan(resource: CreateReductionPlanResource): ReductionPlanResource
-    +registerInitiative(resource: RegisterInitiativeResource): EnvironmentalInitiativeResource
-    +getProgress(organizationId: Long): List<ProgressResource>
+package "Interfaces Layer" {
+  package "REST" {
+    class GoalsExceptionHandler <<Exception Handler>> {
+      +notFound(ex: ResourceNotFoundException): ResponseEntity<Map<String,String>>
+      +integrityConflict(): ResponseEntity<Map<String,String>>
+      +invalidFields(ex: MethodArgumentNotValidException): ResponseEntity<Map<String,String>>
+      +invalidDomain(ex: IllegalArgumentException): ResponseEntity<Map<String,String>>
+      +invalidRequest(): ResponseEntity<Map<String,String>>
+    }
+    class ReductionGoalController <<REST Controller>> {
+      -service: ReductionGoalService
+      +list(organizationId: Long): List<ReductionGoalResource>
+      +get(goalId: String): ReductionGoalResource
+      +register(request: RegisterReductionGoalResource): ResponseEntity<ReductionGoalResource>
+      +edit(goalId: String, request: EditReductionGoalResource): ReductionGoalResource
+      +updateStatus(goalId: String, request: UpdateGoalStatusResource): ReductionGoalResource
+      +delete(goalId: String): ResponseEntity<Void>
+      +createPlan(goalId: String, request: CreateReductionPlanResource): ResponseEntity<ReductionGoalResource>
+      +deletePlan(goalId: String, planId: String): ReductionGoalResource
+      +registerInitiative(goalId: String, planId: String, request: RegisterInitiativeResource): ResponseEntity<ReductionGoalResource>
+      +updateInitiativeStatus(goalId: String, planId: String, initiativeId: String, request: UpdateInitiativeStatusResource): ReductionGoalResource
+      +deleteInitiative(goalId: String, planId: String, initiativeId: String): ReductionGoalResource
+    }
   }
-
-  class RegisterReductionGoalResource {
-    +name: String
-    +targetValue: Double
-    +targetDate: LocalDate
+  package "Resources" {
+    class CreateReductionPlanResource <<Resource>> {
+      -name: String
+      -description: String
+      -responsible: String
+    }
+    class EditReductionGoalResource <<Resource>> {
+      -name: String
+      -indicator: String
+      -baselineValue: BigDecimal
+      -targetValue: BigDecimal
+      -targetDate: LocalDate
+    }
+    class EnvironmentalInitiativeResource <<Resource>> {
+      -id: String
+      -name: String
+      -description: String
+      -expectedReduction: BigDecimal
+      -status: String
+    }
+    class ProgressResource <<Resource>> {
+      -period: String
+      -currentValue: BigDecimal
+      -percentage: BigDecimal
+    }
+    class ReductionGoalResource <<Resource>> {
+      -id: String
+      -organizationId: Long
+      -name: String
+      -indicator: String
+      -baselineValue: BigDecimal
+      -targetValue: BigDecimal
+      -unit: String
+      -targetDate: LocalDate
+      -status: String
+      -progress: ProgressResource
+      -plans: List<ReductionPlanResource>
+      -createdAt: Instant
+      {static} +from(item: GoalWithProgress): ReductionGoalResource
+    }
+    class ReductionPlanResource <<Resource>> {
+      -id: String
+      -name: String
+      -description: String
+      -responsible: String
+      -completionPercentage: BigDecimal
+      -initiatives: List<EnvironmentalInitiativeResource>
+    }
+    class RegisterInitiativeResource <<Resource>> {
+      -name: String
+      -description: String
+      -expectedReduction: BigDecimal
+    }
+    class RegisterReductionGoalResource <<Resource>> {
+      -organizationId: Long
+      -name: String
+      -indicator: String
+      -baselineValue: BigDecimal
+      -targetValue: BigDecimal
+      -targetDate: LocalDate
+    }
+    class UpdateGoalStatusResource <<Resource>> {
+      -status: String
+    }
+    class UpdateInitiativeStatusResource <<Resource>> {
+      -status: String
+    }
   }
-  class EditReductionGoalResource {
-    +name: String
-    +targetValue: Double
-    +targetDate: LocalDate
+  package "Published Contracts (ACL)" {
+    interface GoalsContextFacade <<Published Facade>> {
+      +goalsOf(organizationId: Long): List<GoalSummary>
+    }
+    class "GoalsContextFacade.GoalSummary" as GoalsContextFacade_GoalSummary <<Published Contract>> {
+      -goalId: String
+      -name: String
+      -indicator: String
+      -status: String
+      -baselineKgCo2e: BigDecimal
+      -targetKgCo2e: BigDecimal
+      -targetDate: LocalDate
+      -progressPercentage: BigDecimal
+    }
   }
-  class UpdateGoalStatusResource {
-    +status: String
-  }
-  class CreateReductionPlanResource {
-    +reductionGoalId: Long
-    +name: String
-    +description: String
-  }
-  class RegisterInitiativeResource {
-    +reductionPlanId: Long
-    +name: String
-    +description: String
-  }
-  class ReductionGoalResource {
-    +id: Long
-    +name: String
-    +targetValue: Double
-    +targetDate: LocalDate
-    +status: String
-  }
-  class ReductionPlanResource {
-    +id: Long
-    +reductionGoalId: Long
-    +name: String
-    +description: String
-  }
-  class EnvironmentalInitiativeResource {
-    +id: Long
-    +reductionPlanId: Long
-    +name: String
-    +description: String
-  }
-  class ProgressResource {
-    +reductionGoalId: Long
-    +currentValue: Double
-    +targetValue: Double
-    +percentage: Double
-  }
-
-  class ReductionGoalResourceAssembler {
-    +{static} toResourceFrom(goal: ReductionGoal): ReductionGoalResource
-  }
-
-  GoalController ..> RegisterReductionGoalResource : receives
-  GoalController ..> EditReductionGoalResource : receives
-  GoalController ..> UpdateGoalStatusResource : receives
-  GoalController ..> CreateReductionPlanResource : receives
-  GoalController ..> RegisterInitiativeResource : receives
-  GoalController ..> ReductionGoalResource : returns
-  GoalController ..> ReductionPlanResource : returns
-  GoalController ..> EnvironmentalInitiativeResource : returns
-  GoalController ..> ProgressResource : returns
-  ReductionGoalResourceAssembler ..> ReductionGoalResource : builds
 }
-
-package "Application" as Backend_goals_Application <<layer>> {
+package "Other Layers and Bounded Contexts" #F7F9FA {
+  class ReductionGoalService <<Application>>
 }
-package "Domain" as Backend_goals_Domain <<layer>> {
-}
-package "Infrastructure" as Backend_goals_Infrastructure <<layer>> {
-}
-
-GoalController ..> Backend_goals_Application : delegates use cases
-ReductionGoalResourceAssembler ..> Backend_goals_Domain : reads aggregates
-
+ReductionGoalController ..> ReductionGoalService : uses
+ReductionGoalResource --> ProgressResource
+ReductionGoalResource --> "*" ReductionPlanResource
+ReductionPlanResource --> "*" EnvironmentalInitiativeResource
+GoalsContextFacade +-- GoalsContextFacade_GoalSummary
+CreateReductionPlanResource -[hidden]down- ProgressResource
+EditReductionGoalResource -[hidden]down- ReductionGoalResource
+EnvironmentalInitiativeResource -[hidden]down- ReductionPlanResource
+ProgressResource -[hidden]down- RegisterInitiativeResource
+ReductionGoalResource -[hidden]down- RegisterReductionGoalResource
+ReductionPlanResource -[hidden]down- UpdateGoalStatusResource
+RegisterInitiativeResource -[hidden]down- UpdateInitiativeStatusResource
+ReductionGoalController -[hidden]down- CreateReductionPlanResource
+UpdateInitiativeStatusResource -[hidden]down- GoalsContextFacade
 @enduml

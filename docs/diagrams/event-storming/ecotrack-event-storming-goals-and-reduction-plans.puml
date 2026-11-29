@@ -19,8 +19,8 @@ skinparam rectangle<<rm>> {
   FontColor white
 }
 skinparam rectangle<<pol>> {
-  BackgroundColor #EB5757
-  FontColor white
+  BackgroundColor #C8A2C8
+  FontColor #3B1E54
 }
 skinparam rectangle<<evt>> {
   BackgroundColor #F2994A
@@ -35,35 +35,34 @@ skinparam rectangle<<cmd>> {
   FontColor white
 }
 skinparam rectangle<<actor>> {
-  BackgroundColor #9B51E0
-  FontColor white
+  BackgroundColor #FFF59D
+  FontColor #17324D
 }
 skinparam titleFontSize 20
 hide stereotype
 title EcoTrack - Goals and Reduction Plans Event Storming (Core)
 
 rectangle "Sustainability\nManager" as a <<actor>>
-rectangle "Carbon Footprint Calculation\n(external context)" as x <<ext>>
-rectangle "RegisterReductionGoal" as c1 <<cmd>>
-rectangle "EditReductionGoal" as c2 <<cmd>>
-rectangle "UpdateGoalStatus" as c3 <<cmd>>
-rectangle "DeleteReductionGoal" as c4 <<cmd>>
-rectangle "CreateReductionPlan" as c5 <<cmd>>
-rectangle "RegisterInitiative" as c6 <<cmd>>
-rectangle "ReductionGoal" as g1 <<agg>>
-rectangle "ReductionGoal" as g2 <<agg>>
-rectangle "ReductionGoal" as g3 <<agg>>
-rectangle "ReductionGoal" as g4 <<agg>>
-rectangle "ReductionPlan" as g5 <<agg>>
-rectangle "EnvironmentalInitiative" as g6 <<agg>>
+rectangle "Carbon Footprint Calculation\n(external context)\nCarbonFootprintContextFacade" as x <<ext>>
+rectangle "RegisterReductionGoal\n(US-21)" as c1 <<cmd>>
+rectangle "EditReductionGoal\n(US-23)" as c2 <<cmd>>
+rectangle "UpdateGoalStatus\n(US-24)" as c3 <<cmd>>
+rectangle "DeleteReductionGoal\n(US-25)" as c4 <<cmd>>
+rectangle "CreateReductionPlan /\nDeleteReductionPlan\n(US-38)" as c5 <<cmd>>
+rectangle "RegisterInitiative /\nUpdateInitiativeStatus /\nDeleteInitiative (US-39)" as c6 <<cmd>>
+rectangle "ReductionGoal\n(plans and initiatives\ninside the aggregate)" as g <<agg>>
 rectangle "ReductionGoalRegistered" as e1 <<evt>>
 rectangle "ReductionGoalEdited" as e2 <<evt>>
-rectangle "GoalStatusUpdated" as e3 <<evt>>
+rectangle "GoalStatusUpdated\n(ACTIVE, AT_RISK, ACHIEVED)" as e3 <<evt>>
 rectangle "ReductionGoalDeleted" as e4 <<evt>>
-rectangle "ReductionPlanCreated" as e5 <<evt>>
-rectangle "EnvironmentalInitiativeRegistered" as e6 <<evt>>
-rectangle "Reduction Goals List\nGetReductionGoalsQuery" as r1 <<rm>>
-rectangle "Progress View\nGetProgressQuery" as r2 <<rm>>
+rectangle "ReductionPlanCreated /\nReductionPlanDeleted" as e5 <<evt>>
+rectangle "EnvironmentalInitiativeRegistered /\nInitiativeStatusUpdated /\nInitiativeDeleted" as e6 <<evt>>
+rectangle "Measurable goal:\ntarget lower than baseline,\nfuture target date" as p1 <<pol>>
+rectangle "Measure progress with the\nlatest footprint of the indicator\n(0% baseline, 100% target)" as p2 <<pol>>
+rectangle "Delete goal:\nits plans and initiatives\nare deleted too" as p3 <<pol>>
+rectangle "Reduction Goals List\n(US-22) counts by status" as r1 <<rm>>
+rectangle "Goal Progress and\nPlan Completion (US-40)" as r2 <<rm>>
+rectangle "Analytics and Reports\n(external context)\nGoalsContextFacade" as y <<ext>>
 
 a --> c1
 a --> c2
@@ -71,52 +70,47 @@ a --> c3
 a --> c4
 a --> c5
 a --> c6
-c1 --> g1
-c2 --> g2
-c3 --> g3
-c4 --> g4
-c5 --> g5
-c6 --> g6
-g1 --> e1
-g2 --> e2
-g3 --> e3
-g4 --> e4
-g5 --> e5
-g6 --> e6
+c1 --> p1
+c2 --> p1
+p1 --> g
+c3 --> g
+c4 --> p3
+p3 --> g
+c5 --> g
+c6 --> g
+g --> e1
+g --> e2
+g --> e3
+g --> e4
+g --> e5
+g --> e6
 e1 --> r1
 e2 --> r1
 e3 --> r1
 e4 --> r1
-e3 --> r2
+x --> p2 : CarbonFootprintCalculated
+p2 --> r2
+e5 --> r2
 e6 --> r2
-x --> r2 : footprint results
+r2 --> y
 a -[hidden]down-> x
 c1 -[hidden]down-> c2
 c2 -[hidden]down-> c3
 c3 -[hidden]down-> c4
 c4 -[hidden]down-> c5
 c5 -[hidden]down-> c6
-g1 -[hidden]down-> g2
-g2 -[hidden]down-> g3
-g3 -[hidden]down-> g4
-g4 -[hidden]down-> g5
-g5 -[hidden]down-> g6
 e1 -[hidden]down-> e2
 e2 -[hidden]down-> e3
 e3 -[hidden]down-> e4
 e4 -[hidden]down-> e5
 e5 -[hidden]down-> e6
 r1 -[hidden]down-> r2
-a -[hidden]right-> c1
-c1 -[hidden]right-> g1
-g1 -[hidden]right-> e1
-e1 -[hidden]right-> r1
 legend right
-  |<#9B51E0><color:white> Actor </color>|
+  |<#FFF59D><color:#17324D> Actor </color>|
   |<#2D9CDB><color:white> Command </color>|
   |<#F2C94C><color:#17324D> Aggregate </color>|
   |<#F2994A><color:white> Domain Event </color>|
-  |<#EB5757><color:white> Policy </color>|
+  |<#C8A2C8><color:#3B1E54> Policy </color>|
   |<#27AE60><color:white> Read Model / Query </color>|
   |<#828282><color:white> External </color>|
 endlegend

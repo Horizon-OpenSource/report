@@ -1,18 +1,19 @@
 @startuml
-!includeurl https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Context.puml
+!include <C4/C4_Context>
 
 title EcoTrack - C4 Context Diagram
 
-Person(user, "EcoTrack User", "Administrator, environmental analyst or sustainability manager who manages their company's environmental information.")
+Person(visitor, "Visitor", "Company representative who discovers EcoTrack, its plans and its benefits on the landing page.")
+Person(user, "EcoTrack User", "Administrator, environmental analyst or sustainability manager who manages the environmental information of the company.")
 
-System(ecotrack, "EcoTrack", "Platform for recording emissions, calculating carbon footprint, setting reduction goals and generating environmental reports.")
+System(ecotrack, "EcoTrack", "SaaS platform to register emission sources and activity data, calculate the carbon footprint by GHG Protocol scope, define reduction goals and plans, and analyze environmental indicators.")
 
-System_Ext(externalBusiness, "External Business System", "External business system (ERP or other) that sends or queries environmental information through the EcoTrack API.")
-System_Ext(emailProvider, "Email Provider", "Delivers account invitation and password recovery emails.")
+System_Ext(externalBusiness, "External Business System", "ERP, BI tool or other company system that holds an EcoTrack API key.")
+System_Ext(emailProvider, "Email Provider", "Delivers account invitation and password recovery emails for IAM.")
 
-Rel(user, ecotrack, "Uses", "HTTPS")
-Rel(ecotrack, externalBusiness, "Sends results to", "HTTPS / REST API")
-Rel(externalBusiness, ecotrack, "Imports emission data into", "EcoTrack API")
+Rel(visitor, ecotrack, "Learns about the product and opens the web application", "HTTPS")
+Rel(user, ecotrack, "Registers emissions, calculates the footprint, defines goals and reviews indicators", "HTTPS")
+Rel(externalBusiness, ecotrack, "Sends activity data and consults activity data and footprint results", "REST / JSON, X-API-Key")
 Rel(ecotrack, emailProvider, "Sends invitation and recovery emails using", "SMTP / HTTPS")
 
 SHOW_LEGEND()

@@ -1,9 +1,9 @@
 @startuml
-!includeurl https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Component.puml
+!include <C4/C4_Component>
 
 title EcoTrack - Analytics and Reports Backend Components Diagram
 
-Container(spa, "EcoTrack SPA", "Angular", "Browser runtime that consumes this bounded context over HTTPS.")
+Container(spa, "Web Application", "Angular", "Browser runtime that consumes this bounded context over HTTPS.")
 
 Container_Boundary(analytics, "Analytics and Reports Backend Bounded Context") {
   Component(interfaces, "Interfaces REST Layer", "REST / Resources", "The AnalyticsController translates dashboard, indicator and report resources into commands and queries.")
@@ -13,11 +13,11 @@ Container_Boundary(analytics, "Analytics and Reports Backend Bounded Context") {
 }
 
 Component_Ext(eventBus, "Integration Event Bus", "External Infrastructure", "Delivers domain events used to keep dashboards up to date.")
-Component_Ext(orgMgmtApi, "Organization Management API", "External Bounded Context", "Provides organization metrics.")
-Component_Ext(emissionsApi, "Emissions Management API", "External Bounded Context", "Provides emissions metrics.")
-Component_Ext(footprintApi, "Carbon Footprint Calculation API", "External Bounded Context", "Provides footprint metrics.")
-Component_Ext(goalsApi, "Goals and Reduction Plans API", "External Bounded Context", "Provides goals metrics.")
-ContainerDb(db, "EcoTrack Database", "PostgreSQL", "Stores indicators and report definitions.")
+Component_Ext(orgMgmtApi, "Organization Management", "External Bounded Context", "Provides organization metrics.")
+Component_Ext(emissionsApi, "Emissions Management", "External Bounded Context", "Provides emissions metrics.")
+Component_Ext(footprintApi, "Carbon Footprint Calculation", "External Bounded Context", "Provides footprint metrics.")
+Component_Ext(goalsApi, "Goals and Reduction Plans", "External Bounded Context", "Provides goals metrics.")
+ContainerDb(db, "EcoTrack Database", "MySQL", "Stores indicators and report definitions.")
 
 Rel(spa, interfaces, "Calls REST endpoints", "JSON / HTTPS")
 Rel(interfaces, application, "Delegates use cases")

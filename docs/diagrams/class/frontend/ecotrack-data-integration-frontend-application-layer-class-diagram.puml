@@ -10,34 +10,57 @@ skinparam class {
   ArrowColor #4A4A4A
   FontColor #17324D
 }
+skinparam enum {
+  BackgroundColor #FDF3E3
+  BorderColor #C9832B
+  FontColor #5A3E12
+}
+skinparam interface {
+  BackgroundColor #EEF7EE
+  BorderColor #2E7D32
+  FontColor #17324D
+}
+skinparam package {
+  BorderColor #9DB3C4
+  FontColor #17324D
+}
 hide circle
+hide empty members
 
-package "Application" {
-  class ImportStore {
-    +batches: ImportBatchViewModel[]
-    +loading: boolean
-    +importCsv(file: File): void
+package "Application Layer" {
+  package "Stores" {
+    class DataIntegrationStore <<Store>> {
+      -importsSignal: WritableSignal<ImportBatch[]>
+      -apiKeysSignal: WritableSignal<ApiKey[]>
+      -selectedFileSignal: WritableSignal<File | null>
+      -previewSignal: WritableSignal<ImportPreview | null>
+      -lastImportSignal: WritableSignal<ImportBatch | null>
+      +imports: Signal
+      +apiKeys: Signal
+      +selectedFile: Signal
+      +preview: Signal
+      +lastImport: Signal
+      +validRowCount: Signal
+      +invalidRowCount: Signal
+      +activeApiKeys: Signal
+      +loadImports(): Observable<ImportBatch[]>
+      +loadApiKeys(): Observable<ApiKey[]>
+      +previewFile(file: File): Observable<ImportPreview>
+      +importSelectedFile(): Observable<ImportBatch>
+      +discardFile(): void
+      +startNewImport(): void
+      +template(): Observable<string>
+      +issueApiKey(name: string): Observable<IssuedApiKey>
+      +revokeApiKey(apiKeyId: string): Observable<void>
+    }
   }
-
-  class ApiKeyFacade {
-    +apiKeys: ApiKeyViewModel[]
-    +generateKey(): void
-    +revokeKey(keyId: number): void
-  }
 }
-
-package "Presentation" as Frontend_dataint_Presentation <<layer>> {
+package "Other Layers and Bounded Contexts" #F7F9FA {
+  class DataIntegrationOrganizationContext <<Infrastructure>>
+  class DataIntegrationRepository <<Domain>>
+  class EmissionSourcesCatalog <<Infrastructure>>
 }
-package "Domain" as Frontend_dataint_Domain <<layer>> {
-}
-package "Infrastructure" as Frontend_dataint_Infrastructure <<layer>> {
-}
-
-Frontend_dataint_Presentation ..> ImportStore : dispatches
-Frontend_dataint_Presentation ..> ApiKeyFacade : dispatches
-ImportStore ..> Frontend_dataint_Domain : updates
-ApiKeyFacade ..> Frontend_dataint_Domain : updates
-ImportStore ..> Frontend_dataint_Infrastructure : requests
-ApiKeyFacade ..> Frontend_dataint_Infrastructure : requests
-
+DataIntegrationStore ..> DataIntegrationRepository : inject
+DataIntegrationStore ..> DataIntegrationOrganizationContext : inject
+DataIntegrationStore ..> EmissionSourcesCatalog : inject
 @enduml

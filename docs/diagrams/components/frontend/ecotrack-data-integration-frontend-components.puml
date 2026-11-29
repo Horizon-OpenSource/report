@@ -1,28 +1,41 @@
 @startuml
-!includeurl https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Component.puml
+!include <C4/C4_Component>
 
 title EcoTrack - Data Integration Frontend Components Diagram
 
-Container_Boundary(dataIntegration, "Data Integration Frontend Bounded Context") {
-  Component(presentation, "Presentation Layer", "Pages / Components / Routes", "Renders the CSV import wizard, API key management and external data status views.")
-  Component(application, "Application Layer", "Facade / Store", "Coordinates CSV upload and validation, API key generation and import status tracking.")
-  Component(domain, "Domain Layer", "Models / Rules", "Defines import batches, external data records and API key policies at the view level.")
-  Component(infrastructure, "Infrastructure Layer", "API Clients / Resources / Assemblers", "Consumes the CSV import and API key resources, and maps responses to frontend models.")
+Person(user, "EcoTrack User", "Uses this module from the browser.")
+
+Container_Boundary(bc, "Data Integration (Web Application)") {
+  Component(DataIntegrationPage, "DataIntegrationPage", "Angular routed page", "Data Integration page: CSV import (US-41) and API keys for external business systems.")
+  Component(ApiKeysPanel, "ApiKeysPanel", "Angular standalone component", "API keys that external business systems use to send or consult activity data.")
+  Component(CsvImportPanel, "CsvImportPanel", "Angular standalone component", "CSV import of activity data with preview, result and history (US-41).")
+  Component(IssuedKeyDialog, "IssuedKeyDialog", "Angular standalone component", "Shows the value of a new API key.")
+  Component(RevokeKeyDialog, "RevokeKeyDialog", "Angular standalone component", "Confirmation before revoking an API key.")
+  Component(DataIntegrationStore, "DataIntegrationStore", "Signal store (application)", "Application state of Data Integration: CSV import (US-41) and API keys for external systems.")
+  Component(DataIntegrationRepository, "DataIntegrationRepository", "Repository port (domain)", "Repository contract of Data Integration.")
+  Component(DataIntegrationBackendRepository, "DataIntegrationBackendRepository", "Backend repository (infrastructure)", "Data Integration repository backed by the Spring Boot RESTful Web Services.")
+  Component(EmissionSourcesCatalog, "EmissionSourcesCatalog", "Anti-corruption layer (infrastructure)", "Anti-corruption layer between Data Integration and Emissions Management.")
+  Component(DataIntegrationOrganizationContext, "DataIntegrationOrganizationContext", "Anti-corruption layer (infrastructure)", "Anti-corruption layer between Data Integration and Organization Management.")
 }
 
-System_Ext(backend, "EcoTrack Backend API", "REST API consumed by this frontend context.")
-Component_Ext(shared, "Shared Kernel Frontend", "Shared UI / Session", "Provides layout, session, preferences and UI primitives.")
-Component_Ext(iam, "IAM", "Frontend Context", "Provides the user's role used to enable CSV import and API key management.")
-Component_Ext(emissions, "Emissions Management", "Frontend Context", "Receives the activity data imported through this context.")
+Component_Ext(orgStore, "OrganizationStore", "Organization Management", "Keeps the active organization of the user.")
+Container(api, "RESTful Web Services", "Spring Boot", "/api/v1/activity-imports, /api-keys, /emission-sources")
 
-Rel(presentation, application, "Dispatches UI actions")
-Rel(application, domain, "Applies feature rules")
-Rel(application, infrastructure, "Requests data")
-Rel(infrastructure, backend, "Consumes REST endpoints")
-Rel(presentation, shared, "Uses layout / UI primitives")
-Rel(application, shared, "Uses session / preferences")
-Rel(iam, application, "Coordinates with")
-Rel(application, emissions, "Coordinates with")
+Rel(DataIntegrationStore, DataIntegrationRepository, "Injects")
+Rel(DataIntegrationStore, DataIntegrationOrganizationContext, "Injects")
+Rel(DataIntegrationStore, EmissionSourcesCatalog, "Injects")
+Rel(EmissionSourcesCatalog, api, "Calls", "JSON / HTTPS")
+Rel(DataIntegrationOrganizationContext, orgStore, "Reads the active organization")
+Rel(DataIntegrationBackendRepository, api, "Calls", "JSON / HTTPS")
+Rel(DataIntegrationBackendRepository, DataIntegrationRepository, "Implements")
+Rel(ApiKeysPanel, DataIntegrationStore, "Injects")
+Rel(CsvImportPanel, DataIntegrationStore, "Injects")
+Rel(user, DataIntegrationPage, "Uses")
+Rel(DataIntegrationPage, DataIntegrationStore, "Injects")
+Rel(ApiKeysPanel, IssuedKeyDialog, "Opens")
+Rel(ApiKeysPanel, RevokeKeyDialog, "Opens")
+Rel(DataIntegrationPage, ApiKeysPanel, "Contains")
+Rel(DataIntegrationPage, CsvImportPanel, "Contains")
 
 SHOW_LEGEND()
 @enduml

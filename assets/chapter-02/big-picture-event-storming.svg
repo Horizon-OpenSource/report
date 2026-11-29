@@ -1,20 +1,147 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1080" viewBox="0 0 1800 1080">
-<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#475569"/></marker></defs>
-<rect width="1800" height="1080" fill="#f8fafc"/><text x="60" y="65" font-family="Arial" font-size="38" font-weight="700" fill="#0f172a">EcoTrack - Big Picture Event Storming</text>
-<text x="60" y="100" font-family="Arial" font-size="20" fill="#475569">End-to-end business flow and preliminary bounded contexts</text>
-<rect x="40" y="130" width="1720" height="150" rx="18" fill="#ecfeff"/><text x="65" y="170" font-family="Arial" font-size="23" font-weight="700" fill="#155e75">Organization Management + IAM</text>
-<rect x="80" y="195" width="170" height="55" rx="10" fill="#fde68a"/><text x="115" y="230" font-family="Arial" font-size="18" fill="#1f2937">Administrator</text><rect x="320" y="195" width="230" height="55" rx="10" fill="#bfdbfe"/><text x="350" y="230" font-family="Arial" font-size="18" fill="#1f2937">Register organization</text><rect x="620" y="195" width="250" height="55" rx="10" fill="#fdba74"/><text x="645" y="230" font-family="Arial" font-size="18" fill="#1f2937">Organization Registered</text><rect x="940" y="195" width="210" height="55" rx="10" fill="#bfdbfe"/><text x="970" y="230" font-family="Arial" font-size="18" fill="#1f2937">Register facility</text><rect x="1220" y="195" width="210" height="55" rx="10" fill="#fdba74"/><text x="1245" y="230" font-family="Arial" font-size="18" fill="#1f2937">Facility Registered</text><rect x="1490" y="195" width="200" height="55" rx="10" fill="#fdba74"/><text x="1525" y="230" font-family="Arial" font-size="18" fill="#1f2937">User Invited</text>
-<path d="M250 222 H315 M550 222 H615 M870 222 H935 M1150 222 H1215 M1430 222 H1485" stroke="#475569" stroke-width="3" marker-end="url(#arrow)"/>
-<rect x="40" y="310" width="1720" height="210" rx="18" fill="#fff7ed"/><text x="65" y="350" font-family="Arial" font-size="23" font-weight="700" fill="#9a3412">Emissions Management + Data Integration</text>
-<rect x="80" y="390" width="220" height="55" rx="10" fill="#fde68a"/><text x="105" y="425" font-family="Arial" font-size="18" fill="#1f2937">Environmental analyst</text><rect x="365" y="390" width="250" height="55" rx="10" fill="#bfdbfe"/><text x="390" y="425" font-family="Arial" font-size="18" fill="#1f2937">Register emission source</text><rect x="680" y="390" width="270" height="55" rx="10" fill="#fdba74"/><text x="705" y="425" font-family="Arial" font-size="18" fill="#1f2937">Emission Source Registered</text><rect x="1015" y="390" width="240" height="55" rx="10" fill="#bfdbfe"/><text x="1045" y="425" font-family="Arial" font-size="18" fill="#1f2937">Record activity data</text><rect x="1320" y="390" width="260" height="55" rx="10" fill="#fdba74"/><text x="1345" y="425" font-family="Arial" font-size="18" fill="#1f2937">Activity Data Recorded</text>
-<path d="M300 417 H360 M615 417 H675 M950 417 H1010 M1255 417 H1315" stroke="#475569" stroke-width="3" marker-end="url(#arrow)"/>
-<rect x="1030" y="465" width="220" height="38" rx="8" fill="#ddd6fe"/><text x="1060" y="490" font-family="Arial" font-size="15" fill="#4c1d95">CSV/API data policy</text>
-<rect x="40" y="550" width="1720" height="200" rx="18" fill="#eef2ff"/><text x="65" y="590" font-family="Arial" font-size="23" font-weight="700" fill="#3730a3">Carbon Footprint Calculation</text>
-<rect x="100" y="635" width="240" height="55" rx="10" fill="#bfdbfe"/><text x="125" y="670" font-family="Arial" font-size="18" fill="#1f2937">Select emission factor</text><rect x="405" y="635" width="250" height="55" rx="10" fill="#fdba74"/><text x="430" y="670" font-family="Arial" font-size="18" fill="#1f2937">Emission Factor Selected</text><rect x="720" y="635" width="240" height="55" rx="10" fill="#bfdbfe"/><text x="745" y="670" font-family="Arial" font-size="18" fill="#1f2937">Calculate footprint</text><rect x="1025" y="635" width="280" height="55" rx="10" fill="#fdba74"/><text x="1050" y="670" font-family="Arial" font-size="18" fill="#1f2937">Carbon Footprint Calculated</text><rect x="1370" y="635" width="280" height="55" rx="10" fill="#bbf7d0"/><text x="1400" y="670" font-family="Arial" font-size="18" fill="#1f2937">Results by scope and period</text>
-<path d="M340 662 H400 M655 662 H715 M960 662 H1020 M1305 662 H1365" stroke="#475569" stroke-width="3" marker-end="url(#arrow)"/>
-<rect x="40" y="780" width="1720" height="230" rx="18" fill="#f0fdf4"/><text x="65" y="820" font-family="Arial" font-size="23" font-weight="700" fill="#166534">Goals, Analytics and Reports</text>
-<rect x="80" y="865" width="190" height="55" rx="10" fill="#fde68a"/><text x="115" y="900" font-family="Arial" font-size="18" fill="#1f2937">Sustainability lead</text><rect x="330" y="865" width="200" height="55" rx="10" fill="#bfdbfe"/><text x="365" y="900" font-family="Arial" font-size="18" fill="#1f2937">Create goal</text><rect x="590" y="865" width="220" height="55" rx="10" fill="#fdba74"/><text x="620" y="900" font-family="Arial" font-size="18" fill="#1f2937">Reduction Goal Created</text><rect x="870" y="865" width="210" height="55" rx="10" fill="#bfdbfe"/><text x="900" y="900" font-family="Arial" font-size="18" fill="#1f2937">Review progress</text><rect x="1140" y="865" width="200" height="55" rx="10" fill="#fdba74"/><text x="1175" y="900" font-family="Arial" font-size="18" fill="#1f2937">Progress Reviewed</text><rect x="1400" y="865" width="260" height="55" rx="10" fill="#bbf7d0"/><text x="1430" y="900" font-family="Arial" font-size="18" fill="#1f2937">Dashboard and history</text>
-<path d="M270 892 H325 M530 892 H585 M810 892 H865 M1080 892 H1135 M1340 892 H1395" stroke="#475569" stroke-width="3" marker-end="url(#arrow)"/>
-<rect x="870" y="945" width="210" height="38" rx="8" fill="#ddd6fe"/><text x="895" y="970" font-family="Arial" font-size="15" fill="#4c1d95">Reporting policy</text><rect x="1140" y="945" width="250" height="38" rx="8" fill="#fdba74"/><text x="1165" y="970" font-family="Arial" font-size="15" fill="#1f2937">Report Generated</text>
-<text x="60" y="1050" font-family="Arial" font-size="16" fill="#475569">Legend: Actor = yellow | Command = blue | Domain Event = orange | Policy = purple | Read Model = green</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="2676" height="680" viewBox="0 0 2676 680">
+<defs><filter id="shadow" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="2" dy="3" stdDeviation="2" flood-opacity="0.18"/></filter><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="4" orient="auto"><path d="M0,0 L0,8 L11,4 z" fill="#64748b"/></marker></defs>
+<rect width="2676" height="680" fill="#f8fafc"/>
+<text x="70" y="62" font-family="Roboto, Arial, sans-serif" font-size="34" font-weight="700" fill="#0f172a">EcoTrack — Big Picture Event Storming</text>
+<text x="70" y="96" font-family="Roboto, Arial, sans-serif" font-size="18" fill="#475569">End-to-end business timeline: domain events, actors and external systems</text>
+<rect x="2116" y="44" width="28" height="28" rx="4" fill="#fdba74" stroke="#00000022"/>
+<text x="2154" y="64" font-family="Roboto, Arial, sans-serif" font-size="17" fill="#1f2937">Domain Event</text>
+<rect x="2296" y="44" width="28" height="28" rx="4" fill="#fde68a" stroke="#00000022"/>
+<text x="2334" y="64" font-family="Roboto, Arial, sans-serif" font-size="17" fill="#1f2937">Actor</text>
+<rect x="2476" y="44" width="28" height="28" rx="4" fill="#f9a8d4" stroke="#00000022"/>
+<text x="2514" y="64" font-family="Roboto, Arial, sans-serif" font-size="17" fill="#1f2937">External System</text>
+<line x1="138.0" y1="260" x2="138.0" y2="330" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="78" y="150" width="120" height="110" rx="6" fill="#fde68a" stroke="#00000022" filter="url(#shadow)"/>
+<text x="138.0" y="200.9" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="15" fill="#1f2937">Organization</text>
+<text x="138.0" y="219.6" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="15" fill="#1f2937">Administrator</text>
+<rect x="70" y="330" width="136" height="125" rx="6" fill="#fdba74" stroke="#00000022" filter="url(#shadow)"/>
+<text x="138.0" y="387.8" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">Organization</text>
+<text x="138.0" y="409.1" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">Registered</text>
+<line x1="298.0" y1="260" x2="298.0" y2="330" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="238" y="150" width="120" height="110" rx="6" fill="#fde68a" stroke="#00000022" filter="url(#shadow)"/>
+<text x="298.0" y="200.9" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="15" fill="#1f2937">Organization</text>
+<text x="298.0" y="219.6" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="15" fill="#1f2937">Administrator</text>
+<rect x="230" y="330" width="136" height="125" rx="6" fill="#fdba74" stroke="#00000022" filter="url(#shadow)"/>
+<text x="298.0" y="387.8" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">Facility</text>
+<text x="298.0" y="409.1" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">Registered</text>
+<line x1="458.0" y1="260" x2="458.0" y2="330" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="398" y="150" width="120" height="110" rx="6" fill="#fde68a" stroke="#00000022" filter="url(#shadow)"/>
+<text x="458.0" y="200.9" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="15" fill="#1f2937">Organization</text>
+<text x="458.0" y="219.6" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="15" fill="#1f2937">Administrator</text>
+<rect x="390" y="330" width="136" height="125" rx="6" fill="#fdba74" stroke="#00000022" filter="url(#shadow)"/>
+<text x="458.0" y="398.4" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">User Invited</text>
+<line x1="458.0" y1="455" x2="458.0" y2="560" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="398" y="560" width="120" height="105" rx="6" fill="#f9a8d4" stroke="#00000022" filter="url(#shadow)"/>
+<text x="458.0" y="617.8" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="15" fill="#1f2937">Email Service</text>
+<line x1="618.0" y1="260" x2="618.0" y2="330" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="558" y="150" width="120" height="110" rx="6" fill="#fde68a" stroke="#00000022" filter="url(#shadow)"/>
+<text x="618.0" y="200.9" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="15" fill="#1f2937">Environmental</text>
+<text x="618.0" y="219.6" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="15" fill="#1f2937">Analyst</text>
+<rect x="550" y="330" width="136" height="125" rx="6" fill="#fdba74" stroke="#00000022" filter="url(#shadow)"/>
+<text x="618.0" y="377.2" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">Emission</text>
+<text x="618.0" y="398.4" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">Source</text>
+<text x="618.0" y="419.7" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">Registered</text>
+<line x1="778.0" y1="260" x2="778.0" y2="330" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="718" y="150" width="120" height="110" rx="6" fill="#fde68a" stroke="#00000022" filter="url(#shadow)"/>
+<text x="778.0" y="200.9" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="15" fill="#1f2937">Operations</text>
+<text x="778.0" y="219.6" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="15" fill="#1f2937">Supervisor</text>
+<rect x="710" y="330" width="136" height="125" rx="6" fill="#fdba74" stroke="#00000022" filter="url(#shadow)"/>
+<text x="778.0" y="387.8" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">Activity Data</text>
+<text x="778.0" y="409.1" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">Recorded</text>
+<line x1="938.0" y1="260" x2="938.0" y2="330" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="878" y="150" width="120" height="110" rx="6" fill="#fde68a" stroke="#00000022" filter="url(#shadow)"/>
+<text x="938.0" y="200.9" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="15" fill="#1f2937">Operations</text>
+<text x="938.0" y="219.6" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="15" fill="#1f2937">Supervisor</text>
+<rect x="870" y="330" width="136" height="125" rx="6" fill="#fdba74" stroke="#00000022" filter="url(#shadow)"/>
+<text x="938.0" y="377.2" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">Environmental</text>
+<text x="938.0" y="398.4" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">Evidence</text>
+<text x="938.0" y="419.7" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">Uploaded</text>
+<line x1="1098.0" y1="260" x2="1098.0" y2="330" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="1038" y="150" width="120" height="110" rx="6" fill="#fde68a" stroke="#00000022" filter="url(#shadow)"/>
+<text x="1098.0" y="200.9" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="15" fill="#1f2937">Environmental</text>
+<text x="1098.0" y="219.6" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="15" fill="#1f2937">Analyst</text>
+<rect x="1030" y="330" width="136" height="125" rx="6" fill="#fdba74" stroke="#00000022" filter="url(#shadow)"/>
+<text x="1098.0" y="387.8" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">CSV Data</text>
+<text x="1098.0" y="409.1" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">Imported</text>
+<line x1="1098.0" y1="455" x2="1098.0" y2="560" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="1038" y="560" width="120" height="105" rx="6" fill="#f9a8d4" stroke="#00000022" filter="url(#shadow)"/>
+<text x="1098.0" y="608.4" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="15" fill="#1f2937">Spreadsheet /</text>
+<text x="1098.0" y="627.1" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="15" fill="#1f2937">CSV File</text>
+<rect x="1190" y="330" width="136" height="125" rx="6" fill="#fdba74" stroke="#00000022" filter="url(#shadow)"/>
+<text x="1258.0" y="377.2" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">External</text>
+<text x="1258.0" y="398.4" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">System Data</text>
+<text x="1258.0" y="419.7" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">Received</text>
+<line x1="1258.0" y1="455" x2="1258.0" y2="560" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="1198" y="560" width="120" height="105" rx="6" fill="#f9a8d4" stroke="#00000022" filter="url(#shadow)"/>
+<text x="1258.0" y="608.4" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="15" fill="#1f2937">Enterprise</text>
+<text x="1258.0" y="627.1" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="15" fill="#1f2937">System (ERP)</text>
+<line x1="1418.0" y1="260" x2="1418.0" y2="330" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="1358" y="150" width="120" height="110" rx="6" fill="#fde68a" stroke="#00000022" filter="url(#shadow)"/>
+<text x="1418.0" y="200.9" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="15" fill="#1f2937">Environmental</text>
+<text x="1418.0" y="219.6" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="15" fill="#1f2937">Analyst</text>
+<rect x="1350" y="330" width="136" height="125" rx="6" fill="#fdba74" stroke="#00000022" filter="url(#shadow)"/>
+<text x="1418.0" y="377.2" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">Emission</text>
+<text x="1418.0" y="398.4" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">Factor</text>
+<text x="1418.0" y="419.7" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">Selected</text>
+<line x1="1418.0" y1="455" x2="1418.0" y2="560" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="1358" y="560" width="120" height="105" rx="6" fill="#f9a8d4" stroke="#00000022" filter="url(#shadow)"/>
+<text x="1418.0" y="599.0" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="15" fill="#1f2937">Emission</text>
+<text x="1418.0" y="617.8" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="15" fill="#1f2937">Factor</text>
+<text x="1418.0" y="636.5" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="15" fill="#1f2937">Database</text>
+<line x1="1578.0" y1="260" x2="1578.0" y2="330" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="1518" y="150" width="120" height="110" rx="6" fill="#fde68a" stroke="#00000022" filter="url(#shadow)"/>
+<text x="1578.0" y="200.9" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="15" fill="#1f2937">Environmental</text>
+<text x="1578.0" y="219.6" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="15" fill="#1f2937">Analyst</text>
+<rect x="1510" y="330" width="136" height="125" rx="6" fill="#fdba74" stroke="#00000022" filter="url(#shadow)"/>
+<text x="1578.0" y="377.2" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">Carbon</text>
+<text x="1578.0" y="398.4" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">Footprint</text>
+<text x="1578.0" y="419.7" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">Calculated</text>
+<line x1="1738.0" y1="260" x2="1738.0" y2="330" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="1678" y="150" width="120" height="110" rx="6" fill="#fde68a" stroke="#00000022" filter="url(#shadow)"/>
+<text x="1738.0" y="200.9" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="15" fill="#1f2937">Sustainability</text>
+<text x="1738.0" y="219.6" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="15" fill="#1f2937">Lead</text>
+<rect x="1670" y="330" width="136" height="125" rx="6" fill="#fdba74" stroke="#00000022" filter="url(#shadow)"/>
+<text x="1738.0" y="387.8" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">Reduction</text>
+<text x="1738.0" y="409.1" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">Goal Created</text>
+<line x1="1898.0" y1="260" x2="1898.0" y2="330" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="1838" y="150" width="120" height="110" rx="6" fill="#fde68a" stroke="#00000022" filter="url(#shadow)"/>
+<text x="1898.0" y="200.9" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="15" fill="#1f2937">Sustainability</text>
+<text x="1898.0" y="219.6" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="15" fill="#1f2937">Lead</text>
+<rect x="1830" y="330" width="136" height="125" rx="6" fill="#fdba74" stroke="#00000022" filter="url(#shadow)"/>
+<text x="1898.0" y="387.8" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">Reduction</text>
+<text x="1898.0" y="409.1" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">Plan Created</text>
+<line x1="2058.0" y1="260" x2="2058.0" y2="330" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="1998" y="150" width="120" height="110" rx="6" fill="#fde68a" stroke="#00000022" filter="url(#shadow)"/>
+<text x="2058.0" y="200.9" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="15" fill="#1f2937">Sustainability</text>
+<text x="2058.0" y="219.6" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="15" fill="#1f2937">Lead</text>
+<rect x="1990" y="330" width="136" height="125" rx="6" fill="#fdba74" stroke="#00000022" filter="url(#shadow)"/>
+<text x="2058.0" y="377.2" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">Environmental</text>
+<text x="2058.0" y="398.4" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">Initiative</text>
+<text x="2058.0" y="419.7" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">Registered</text>
+<line x1="2218.0" y1="260" x2="2218.0" y2="330" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="2158" y="150" width="120" height="110" rx="6" fill="#fde68a" stroke="#00000022" filter="url(#shadow)"/>
+<text x="2218.0" y="210.2" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="15" fill="#1f2937">Management</text>
+<rect x="2150" y="330" width="136" height="125" rx="6" fill="#fdba74" stroke="#00000022" filter="url(#shadow)"/>
+<text x="2218.0" y="377.2" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">Reduction</text>
+<text x="2218.0" y="398.4" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">Progress</text>
+<text x="2218.0" y="419.7" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">Reviewed</text>
+<line x1="2378.0" y1="260" x2="2378.0" y2="330" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="2318" y="150" width="120" height="110" rx="6" fill="#fde68a" stroke="#00000022" filter="url(#shadow)"/>
+<text x="2378.0" y="200.9" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="15" fill="#1f2937">Sustainability</text>
+<text x="2378.0" y="219.6" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="15" fill="#1f2937">Lead</text>
+<rect x="2310" y="330" width="136" height="125" rx="6" fill="#fdba74" stroke="#00000022" filter="url(#shadow)"/>
+<text x="2378.0" y="377.2" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">Environmental</text>
+<text x="2378.0" y="398.4" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">Report</text>
+<text x="2378.0" y="419.7" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">Generated</text>
+<line x1="2538.0" y1="260" x2="2538.0" y2="330" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="2478" y="150" width="120" height="110" rx="6" fill="#fde68a" stroke="#00000022" filter="url(#shadow)"/>
+<text x="2538.0" y="182.1" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="15" fill="#1f2937">External</text>
+<text x="2538.0" y="200.9" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="15" fill="#1f2937">Auditor /</text>
+<text x="2538.0" y="219.6" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="15" fill="#1f2937">Certification</text>
+<text x="2538.0" y="238.4" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="15" fill="#1f2937">Body</text>
+<rect x="2470" y="330" width="136" height="125" rx="6" fill="#fdba74" stroke="#00000022" filter="url(#shadow)"/>
+<text x="2538.0" y="377.2" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">Audit</text>
+<text x="2538.0" y="398.4" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">Evidence</text>
+<text x="2538.0" y="419.7" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">Reviewed</text>
+<line x1="70" y1="495" x2="2616" y2="495" stroke="#64748b" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="2606" y="483" text-anchor="end" font-family="Roboto, Arial, sans-serif" font-size="16" fill="#475569">Time</text>
 </svg>

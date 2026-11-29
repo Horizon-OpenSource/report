@@ -10,63 +10,103 @@ skinparam class {
   ArrowColor #4A4A4A
   FontColor #17324D
 }
+skinparam enum {
+  BackgroundColor #FDF3E3
+  BorderColor #C9832B
+  FontColor #5A3E12
+}
+skinparam interface {
+  BackgroundColor #EEF7EE
+  BorderColor #2E7D32
+  FontColor #17324D
+}
+skinparam package {
+  BorderColor #9DB3C4
+  FontColor #17324D
+}
 hide circle
+hide empty members
 
-package "Infrastructure" {
-  class FootprintApiService {
-    +getEmissionFactors(): Observable<EmissionFactorResponse[]>
-    +calculateFootprint(request: CalculateFootprintRequest): Observable<FootprintResultResponse>
-    +getResultsByScope(): Observable<FootprintResultResponse[]>
-    +getResultsByPeriod(period: String): Observable<FootprintResultResponse[]>
-    +getHistory(): Observable<FootprintResultResponse[]>
+package "Infrastructure Layer" {
+  package "Backend Repositories" {
+    class FootprintBackendRepository <<Repository Adapter>> {
+      -baseUrl: typeof BACKEND_API_BASE_URL
+      +getActivityData(): Promise<ActivityDataItem[]>
+      +getEmissionFactors(): Promise<EmissionFactor[]>
+      +getAssignments(): Promise<Record<string, string>>
+      +saveAssignment(activityDataId: string, emissionFactorId: string | null): Promise<void>
+      +getCalculations(): Promise<FootprintCalculation[]>
+      +calculate(period: string): Promise<CalculationOutcome>
+    }
+    class "footprint-backend.repository.ts" as footprint_backend_repository_ts <<Functions>> {
+      {static} +toCalculationItems(calculation: FootprintCalculationResource): FootprintCalculation[]
+    }
   }
-
-  interface CalculateFootprintRequest {
-    +emissionSourceId: number
-    +emissionFactorId: number
+  package "Resources" {
+    interface ActivityDataResource <<Resource>> {
+      +id: string
+      +emissionSourceId: string
+      +sourceName: string
+      +facilityName: string
+      +scope: FootprintScope
+      +period: string
+      +quantity: number
+      +unit: string
+    }
+    interface EmissionFactorResource <<Resource>> {
+      +id: string
+      +name: string
+      +scope: FootprintScope
+      +unit: string
+      +value: number
+      +source: string
+    }
+    interface FactorAssignmentResource <<Resource>> {
+      +id: string
+      +organizationId: number
+      +activityDataId: string
+      +emissionFactorId: string
+    }
+    interface CalculationItemResource <<Resource>> {
+      +id: string
+      +activityDataId: string
+      +sourceName: string
+      +scope: FootprintScope
+      +quantity: number
+      +unit: string
+      +emissionFactorId: string
+      +factorName: string
+      +factorValue: number
+      +emissions: number
+    }
+    interface FootprintCalculationResource <<Resource>> {
+      +id: string
+      +organizationId: string
+      +period: string
+      +calculatedAt: string
+      +total: number
+      +items: CalculationItemResource[]
+    }
+    interface IncompleteCalculationResource <<Resource>> {
+      +period: string
+      +pending: PendingIssue[]
+    }
   }
-  interface EmissionFactorResponse {
-    +id: number
-    +name: String
-    +scope: String
-    +value: number
-    +unit: String
-    +source: String
+  package "Anti-Corruption Layer" {
+    class FootprintOrganizationContext <<ACL>> {
+      +currentOrganizationId(): number
+    }
   }
-  interface FootprintResultResponse {
-    +id: number
-    +scope: String
-    +period: String
-    +resultValue: number
-    +calculatedAt: String
-  }
-
-  class EmissionFactorAssembler {
-    +{static} toViewModel(response: EmissionFactorResponse): EmissionFactorViewModel
-  }
-  class FootprintResultAssembler {
-    +{static} toViewModel(response: FootprintResultResponse): FootprintResultViewModel
-  }
-
-  FootprintApiService ..> CalculateFootprintRequest : sends
-  FootprintApiService ..> EmissionFactorResponse : receives
-  FootprintApiService ..> FootprintResultResponse : receives
-  EmissionFactorAssembler ..> EmissionFactorResponse : converts
-  FootprintResultAssembler ..> FootprintResultResponse : converts
 }
-
-package "Presentation" as Frontend_footprint_Presentation <<layer>> {
+package "Other Layers and Bounded Contexts" #F7F9FA {
+  class FootprintRepository <<Domain>>
+  class OrganizationStore <<Organization Management>>
 }
-package "Application" as Frontend_footprint_Application <<layer>> {
-}
-package "Domain" as Frontend_footprint_Domain <<layer>> {
-}
-package "EcoTrack Backend API" as Backend <<external>> {
-}
-
-Frontend_footprint_Application ..> FootprintApiService : requests
-FootprintApiService ..> Backend : HTTPS / JSON
-EmissionFactorAssembler ..> Frontend_footprint_Domain : produces
-FootprintResultAssembler ..> Frontend_footprint_Domain : produces
-
+FootprintOrganizationContext ..> OrganizationStore : inject
+FootprintCalculationResource --> "*" CalculationItemResource
+FootprintBackendRepository ..> FootprintOrganizationContext : inject
+FootprintBackendRepository --|> FootprintRepository
+ActivityDataResource -[hidden]down- CalculationItemResource
+EmissionFactorResource -[hidden]down- FootprintCalculationResource
+FactorAssignmentResource -[hidden]down- IncompleteCalculationResource
 @enduml

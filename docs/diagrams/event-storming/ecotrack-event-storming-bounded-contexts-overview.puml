@@ -23,18 +23,18 @@ legend top left
   |<#2D9CDB> Command |
   |<#F2C94C> Aggregate |
   |<#F2994A> Domain Event |
-  |<#EB5757> Policy |
-  |<#9B51E0> Actor |
+  |<#C8A2C8> Policy |
+  |<#FFF59D> Actor |
   |<#828282> External System / Infrastructure |
   | Yellow box | Bounded Context (Core / Supporting / Generic) |
 endlegend
 
-actor "Business\nRepresentative" as Rep #9B51E0
-actor "Administrator" as Admin #9B51E0
-actor "Invited User" as InvitedUser #9B51E0
-actor "Environmental\nAnalyst" as Analyst #9B51E0
-actor "Sustainability\nManager" as Manager #9B51E0
-actor "External\nBusiness System" as External #9B51E0
+actor "Business\nRepresentative" as Rep #FFF59D
+actor "Administrator" as Admin #FFF59D
+actor "Invited User" as InvitedUser #FFF59D
+actor "Environmental\nAnalyst" as Analyst #FFF59D
+actor "Sustainability\nManager" as Manager #FFF59D
+actor "External\nBusiness System" as External #FFF59D
 
 package "<color:#17324D>IAM</color>\n<color:#17324D><size:11><b>Generic</b></size></color>" {
   rectangle "CreateUserAccount" as CmdCreate #2D9CDB
@@ -82,7 +82,7 @@ package "<color:#17324D>Goals and</color>\n<color:#17324D>Reduction Plans</color
 }
 
 package "<color:#17324D>Analytics and</color>\n<color:#17324D>Reports</color>\n<color:#17324D><size:11><b>Supporting</b></size></color>" {
-  rectangle "Update Indicators\n(Policy)" as PolicyUpdate #EB5757
+  rectangle "Update Indicators\n(Policy)" as PolicyUpdate #C8A2C8;text:3B1E54
   rectangle "GenerateConsolidatedReport" as CmdReport #2D9CDB
   rectangle "EnvironmentalIndicator" as AggIndicator #F2C94C
   rectangle "SustainabilityReport" as AggReport #F2C94C
@@ -94,7 +94,7 @@ package "<color:#17324D>Data</color>\n<color:#17324D>Integration</color>\n<color
   rectangle "RegisterEmissionViaApi" as CmdApiReg #2D9CDB
   rectangle "ImportBatch" as AggBatch #F2C94C
   rectangle "CsvDataImported" as EvtCsv #F2994A
-  rectangle "Deliver imported data\n(Policy)" as PolicyDeliver #EB5757
+  rectangle "Deliver imported data\n(Policy)" as PolicyDeliver #C8A2C8;text:3B1E54
 }
 
 rectangle "Email Provider\n<i>External System</i>" as EmailProvider #828282
