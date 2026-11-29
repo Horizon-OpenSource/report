@@ -4110,17 +4110,17 @@ La coordinación iniciada durante la reunión presencial continuó el mismo día
 
 #### Sprint Goal & User Stories
 
-El objetivo del Sprint 1 se orienta a proporcionar a los potenciales clientes de EcoTrack un primer punto de contacto digital que permita comprender la propuesta de valor de la solución y acceder a información relevante sobre el producto.
+El Sprint 1 tiene como propósito generar un primer acercamiento entre EcoTrack y sus potenciales clientes, facilitando el conocimiento de la propuesta de valor del producto.
 
 **Objetivo del Sprint 1**
 
-> **Nuestro enfoque** es proporcionar a los potenciales clientes de EcoTrack un Landing Page responsivo y de acceso público que comunique claramente el propósito del producto, sus beneficios, principales funcionalidades, planes de suscripción y opciones de contacto.
+> **Nuestro enfoque** es lograr que las empresas exportadoras, corporaciones y medianas empresas industriales conozcan EcoTrack e identifiquen cómo la solución puede contribuir a mejorar su gestión ambiental.
 >
-> **Consideramos que** esta primera versión permitirá a las empresas exportadoras, corporaciones y medianas empresas industriales comprender la propuesta de valor de EcoTrack y cómo puede contribuir a mejorar la gestión de su información ambiental.
+> **Consideramos que** esto permitirá generar interés en el producto, facilitar la evaluación de sus beneficios y ofrecer a los potenciales clientes información para seleccionar un plan acorde con sus necesidades.
 >
-> **Confirmaremos el cumplimiento del objetivo cuando** los visitantes puedan acceder al Landing Page desplegado, navegar por sus principales secciones e identificar la propuesta de valor de EcoTrack, sus funcionalidades principales, los planes disponibles y la información de contacto.
+> **Confirmaremos el cumplimiento del objetivo cuando** los visitantes puedan identificar la propuesta de valor de EcoTrack, reconocer sus principales beneficios y funcionalidades, consultar los planes disponibles y localizar los canales de contacto.
 
-Las User Stories consideradas para el alcance de Sprint 1 corresponden a las historias de mayor prioridad relacionadas con el Landing Page:
+Las User Stories consideradas para el alcance del Sprint 1 corresponden a las historias de mayor prioridad relacionadas con la presentación comercial de EcoTrack:
 
 | User Story Id | User Story Title                        | Story Points |
 | ------------- | --------------------------------------- | -----------: |
@@ -4202,6 +4202,20 @@ Las User Stories fueron descompuestas en Work Items considerando las actividades
 | Sprint 1 | US-01 / US-02 / US-03 / US-04 / US-05 | Landing Page delivery                   | T-11    | Validate Sprint 1 implementation          | Revisar navegación, contenido, responsividad, idiomas y versión desplegada antes de consolidar la release inicial.                                                          |                  2 | JavierTello20                    | Done   |
 
 Al cierre del Sprint 1, las User Stories seleccionadas fueron completadas y la primera versión estable del Landing Page quedó publicada mediante GitHub Pages. Las actividades transversales de responsividad, internacionalización, accesibilidad, revisión y despliegue permitieron complementar las funcionalidades asociadas directamente con cada historia.
+
+#### Trazabilidad de Work Items por User Story
+
+La siguiente tabla presenta la relación entre cada User Story y las tareas específicas y transversales correspondientes al Sprint 1.
+
+| User Story | Work Items relacionados                  |
+| ---------- | ---------------------------------------- |
+| US-01      | T-01, T-02, T-07, T-08, T-09, T-10, T-11 |
+| US-02      | T-03, T-07, T-08, T-09, T-10, T-11       |
+| US-03      | T-04, T-07, T-08, T-09, T-10, T-11       |
+| US-04      | T-07, T-08, T-09, T-10, T-11             |
+| US-05      | T-07, T-08, T-09, T-10, T-11             |
+
+Las tareas transversales contribuyen al cumplimiento de varias User Stories. Sus estimaciones se contabilizan una sola vez dentro del esfuerzo total del Sprint, evitando duplicar las horas de trabajo.
 
 ### 5.2.1.4. Development Evidence for Sprint Review
 
@@ -4493,17 +4507,17 @@ La planificación también considera actividades de integración entre los compo
 
 ### Sprint Goal & User Stories
 
-El objetivo de Sprint 2 se orienta a implementar y desplegar la primera versión funcional de la Frontend Web Application de EcoTrack, complementada con una nueva versión del Landing Page.
+El Sprint 2 tiene como propósito proporcionar a las organizaciones una primera experiencia de gestión ambiental centralizada, permitiéndoles organizar su información y conocer los principales resultados de sus emisiones.
 
 **Objetivo del Sprint 2**
 
-> **Nuestro enfoque** es desarrollar y desplegar la primera versión funcional de la Frontend Web Application de EcoTrack, junto con una versión actualizada del Landing Page, permitiendo que los usuarios pasen de conocer la propuesta de valor del producto a interactuar con sus principales funcionalidades de gestión ambiental.
+> **Nuestro enfoque** es permitir que los responsables de sostenibilidad, analistas ambientales y administradores de las organizaciones registren su información empresarial, gestionen sus fuentes de emisión y datos de actividad, calculen su huella de carbono y consulten sus resultados ambientales.
 >
-> **Consideramos que** esta iteración permitirá ofrecer una primera experiencia integrada para las organizaciones, incorporando funcionalidades de gestión organizacional, registro de emisiones, cálculo de huella de carbono y visualización de indicadores y reportes ambientales.
+> **Consideramos que** esto contribuirá a reducir la dependencia de registros dispersos, facilitar la organización de la información ambiental y mejorar la comprensión de las emisiones generadas por sus actividades.
 >
-> **Confirmaremos el cumplimiento del objetivo cuando** los usuarios puedan acceder a las versiones desplegadas del Landing Page y de la Frontend Web Application, navegar por los principales flujos funcionales seleccionados para Sprint 2 y utilizar interfaces web responsivas y consistentes.
+> **Confirmaremos el cumplimiento del objetivo cuando** los usuarios puedan completar los flujos de registro de organizaciones, gestión de emisiones, cálculo de huella de carbono y consulta de indicadores y reportes ambientales correspondientes al alcance de esta iteración.
 
-Las User Stories seleccionadas para Sprint 2 corresponden a los cuatro aspectos funcionales priorizados para esta iteración:
+Las User Stories seleccionadas para el Sprint 2 corresponden a las cuatro áreas funcionales priorizadas:
 
 | User Story Id | User Story Title                             | Story Points | Main Aspect                  |
 | ------------- | -------------------------------------------- | -----------: | ---------------------------- |
@@ -5104,15 +5118,15 @@ Asimismo, se consideraron actividades complementarias relacionadas con la evoluc
 
 ### Sprint Goal & User Stories
 
-El objetivo de Sprint 3 se centra en evolucionar EcoTrack hacia una aplicación que disponga de servicios backend propios, manteniendo la continuidad funcional de los cuatro Bounded Contexts desarrollados en el Sprint anterior.
+El Sprint 3 tiene como propósito fortalecer la disponibilidad, consistencia y trazabilidad de la información ambiental gestionada por las organizaciones mediante EcoTrack.
 
 **Objetivo del Sprint 3**
 
-> **Nuestro enfoque** es implementar los Web Services de EcoTrack y mejorar las funcionalidades de la aplicación Angular para que las organizaciones puedan gestionar su información ambiental mediante una solución con servicios backend propios.
+> **Nuestro enfoque** es permitir que las organizaciones registren y conserven su información empresarial y ambiental, obtengan resultados de huella de carbono y consulten indicadores y reportes basados en los datos de sus actividades.
 >
-> **Consideramos que** esta evolución permitirá mejorar la persistencia, consistencia y disponibilidad de la información ambiental, facilitando el registro de actividades, el cálculo de emisiones y la consulta de resultados para apoyar la toma de decisiones.
+> **Consideramos que** esto permitirá mejorar la confiabilidad de la información ambiental, facilitar el seguimiento de las emisiones y proporcionar información organizada para apoyar la toma de decisiones de los responsables de sostenibilidad y gerentes de operaciones.
 >
-> **Confirmaremos el cumplimiento del objetivo cuando** los servicios correspondientes a los cuatro Bounded Contexts estén implementados, se encuentren disponibles en el entorno desplegado y puedan someterse a pruebas funcionales, mientras la aplicación Angular avance en su integración con dichos servicios.
+> **Confirmaremos el cumplimiento del objetivo cuando** los usuarios puedan registrar y recuperar su información organizacional, gestionar sus datos de actividad, obtener resultados de huella de carbono y consultar información ambiental consistente entre los diferentes procesos de gestión.
 
 ### Distribución del trabajo planificado
 
