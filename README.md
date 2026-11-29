@@ -6323,8 +6323,25 @@ La integración se realizó mediante merges que preservan el
 historial de ambos integrantes. Los Pull Requests redundantes fueron
 cerrados una vez incorporados sus commits.
 
-Las capturas finales de GitHub Collaboration Insights deben
-incorporarse como complemento de los enlaces anteriores.
+##### Sprint 4 Collaboration Graphs
+
+**Landing Page Collaboration Insights**
+
+![Landing Page](./assets/collaboration-insights/tb2-landing-contributors.png)
+
+**Frontend Web Application Collaboration Insights**
+
+![Frontend Web Application](./assets/collaboration-insights/tb2-frontend-contributors.png)
+
+**Backend Web Services Collaboration Insights**
+
+![Backend Web Services](./assets/collaboration-insights/tb2-backend-contributors.png)
+
+**Project Report Collaboration Insights**
+
+![Project Report](./assets/collaboration-insights/tb2-report-contributors.png)
+
+
 
 
 
