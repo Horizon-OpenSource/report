@@ -393,7 +393,7 @@ Además, la plataforma busca facilitar el trabajo relacionado con estándares co
 
 ### 1.1.2. Perfiles de integrantes del equipo
 
-A continuación, se presentan los perfiles de los integrantes del equipo Horizon, destacando su formación académica, conocimientos y participación dentro del desarrollo del proyecto.
+A continuación, se presentan los perfiles de los integrantes activos del equipo Horizon durante la etapa final del proyecto EcoTrack, destacando su formación académica, conocimientos y responsabilidades.
 
 ---
 
@@ -404,35 +404,12 @@ A continuación, se presentan los perfiles de los integrantes del equipo Horizon
 </p>
 
 **Código UPC:** U20241G396  
-**Carrera:** Ingeniería de Software
+**Carrera:** Ingeniería de Software  
+**Rol:** Software Developer
 
-Soy estudiante de Ingeniería de Software de la Universidad Peruana de Ciencias Aplicadas (UPC), en proceso de formación en el análisis, diseño y desarrollo de soluciones de software. Busco fortalecer mis conocimientos mediante la participación en proyectos académicos, aplicando buenas prácticas de desarrollo, trabajo colaborativo y metodologías orientadas a la construcción de productos digitales.
+Estudiante de Ingeniería de Software de la Universidad Peruana de Ciencias Aplicadas (UPC), con interés en el análisis, diseño y desarrollo de soluciones de software, aplicando buenas prácticas de programación, arquitectura de software y metodologías ágiles.
 
----
-
-#### Espinoza Flores, Aaron André
-
-<p align="center">
-  <img src="assets/chapter-01/team/aaron_team.jpg" alt="Aaron André Espinoza Flores" width="180"/>
-</p>
-
-**Código UPC:** U202222859
-**Carrera:** Ingeniería de Software
-
-Soy estudiante de la carrera de Ingeniería de Software en la Universidad Peruana de Ciencias Aplicadas. Me considero una persona responsable, perseverante y orientada al aprendizaje continuo. Tengo interés en el desarrollo de soluciones tecnológicas que permitan resolver problemas reales mediante el uso de software, metodologías ágiles y buenas prácticas de programación.
-
----
-
-#### Payesa Torres, Harrison Hubert
-
-<p align="center">
-  <img src="assets/chapter-01/team/harrison-payesa.png" alt="Harrison Hubert Payesa Torres" width="180"/>
-</p>
-
-**Código UPC:** U202221024  
-**Carrera:** Ingeniería de Software
-
-Estudiante de Ingeniería de Software de la Universidad Peruana de Ciencias Aplicadas (UPC). Cuenta con conocimientos en desarrollo de software y desarrollo web, así como experiencia en el uso de Git y GitHub, Visual Studio Code, HTML, CSS y JavaScript a nivel intermedio. También posee conocimientos intermedios en Python y experiencia trabajando con SQL y C++. Durante el desarrollo del proyecto participará en actividades de diseño, documentación, desarrollo e integración de la Web Application y demás productos digitales del equipo.
+Durante el TB2, sus responsabilidades comprenden el desarrollo de los Bounded Contexts Emissions Management, Carbon Footprint Calculation, Goals and Reduction Plans y Data Integration, así como la actualización de los artefactos de arquitectura y diseño del producto.
 
 ---
 
@@ -443,9 +420,18 @@ Estudiante de Ingeniería de Software de la Universidad Peruana de Ciencias Apli
 </p>
 
 **Código UPC:** U202218387  
-**Carrera:** Ingeniería de Software
+**Carrera:** Ingeniería de Software  
+**Rol:** Team Leader y Software Developer
 
-Estudiante de Ingeniería de Software de la Universidad Peruana de Ciencias Aplicadas (UPC). Cuenta con conocimientos en desarrollo de software, desarrollo web, Git y GitHub, así como experiencia académica trabajando con diferentes tecnologías y herramientas. Durante el desarrollo del proyecto participará en actividades de documentación, diseño, desarrollo e integración de los productos digitales del equipo.
+Estudiante de Ingeniería de Software de la Universidad Peruana de Ciencias Aplicadas (UPC), con conocimientos en desarrollo frontend y backend, diseño de software, bases de datos, control de versiones mediante Git y GitHub, y metodologías ágiles.
+
+Durante el TB2, sus responsabilidades comprenden el desarrollo de los Bounded Contexts Organization Management, Analytics & Reports e Identity and Access Management, además de la implementación del Landing Page, la coordinación del equipo, la integración de los productos de software, los despliegues y la consolidación del Project Report.
+
+---
+
+**Nota sobre la conformación del equipo:**
+
+Durante las entregas anteriores, el equipo Horizon contó con la participación de otros integrantes. Sus contribuciones se mantienen registradas en el historial de versiones, Student Outcome, evidencias de colaboración y documentación de los sprints correspondientes.
 
 ---
 
