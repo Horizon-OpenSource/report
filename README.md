@@ -5597,7 +5597,183 @@ Los líderes y colaboradores identificados en esta matriz mantienen corresponden
 
 ## 5.2.4.3. Sprint Backlog 4
 
-<!-- Completar -->
+El Sprint Backlog 4 reúne las User Stories, Technical Stories y Work Items considerados para completar la entrega final de EcoTrack.
+
+El alcance de esta iteración se orienta a proporcionar una experiencia integral de gestión ambiental, incorporando funcionalidades de autenticación, gestión de metas y planes de reducción, importación de datos e integración con sistemas externos.
+
+Asimismo, se consideran las actividades de continuidad correspondientes a los Bounded Contexts desarrollados durante los sprints anteriores, las correcciones identificadas durante la evaluación del AV2 y las tareas transversales necesarias para la integración, validación y despliegue final de los productos de software.
+
+Las nuevas historias seleccionadas representan un total de **82 Story Points**, distribuidos en 16 User Stories y 4 Technical Stories.
+
+Para organizar y realizar seguimiento al trabajo del Sprint 4, el equipo Horizon utiliza el tablero público de Trello.
+
+**Sprint Board:**
+
+https://trello.com/b/Hp12BlSW/horizon-ecotrack
+
+<!-- Incorporar captura actualizada del Sprint Backlog 4. -->
+
+### Sprint 4 Work Items
+
+Las historias seleccionadas fueron descompuestas en tareas de implementación, integración, documentación y verificación, considerando las responsabilidades establecidas en la Leadership-and-Collaboration Matrix.
+
+#### Landing Page
+
+| Sprint # | Story Id | Story Title                                        | Task Id | Task Title                            | Task Description                                                                                                           | Estimation (Hours) | Assigned To   | Status |
+| -------- | -------- | -------------------------------------------------- | ------- | ------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- | -----------------: | ------------- | ------ |
+| Sprint 4 | US-42    | Seleccionar un plan de EcoTrack                    | T-108   | Implement plan selection              | Implementar la selección del plan comercial desde el Landing Page.                                                         |                  2 | JavierTello20 | To-do  |
+| Sprint 4 | US-42    | Seleccionar un plan de EcoTrack                    | T-109   | Integrate plan registration flow      | Transferir la información del plan seleccionado al proceso de registro de la organización.                                 |                  2 | JavierTello20 | To-do  |
+| Sprint 4 | US-43    | Acceder a la Web Application desde el Landing Page | T-110   | Update application access links       | Actualizar los enlaces de acceso hacia la versión correspondiente de EcoTrack.                                             |                  1 | JavierTello20 | To-do  |
+| Sprint 4 | US-43    | Acceder a la Web Application desde el Landing Page | T-111   | Validate segment-based CTA navigation | Verificar la navegación desde los CTA de ambos segmentos objetivo hacia los flujos correspondientes de la Web Application. |                  2 | JavierTello20 | To-do  |
+
+#### Identity and Access Management
+
+| Sprint # | Story Id | Story Title                                     | Task Id | Task Title                                | Task Description                                                                                                  | Estimation (Hours) | Assigned To   | Status |
+| -------- | -------- | ----------------------------------------------- | ------- | ----------------------------------------- | ----------------------------------------------------------------------------------------------------------------- | -----------------: | ------------- | ------ |
+| Sprint 4 | US-47    | Crear cuenta de usuario                         | T-112   | Implement user registration service       | Implementar el registro de usuarios, validación de datos y almacenamiento seguro de contraseñas.                  |                  4 | JavierTello20 | To-do  |
+| Sprint 4 | US-47    | Crear cuenta de usuario                         | T-113   | Implement registration interface          | Desarrollar e integrar el formulario de registro con el backend.                                                  |                  3 | JavierTello20 | To-do  |
+| Sprint 4 | US-07    | Iniciar sesión                                  | T-114   | Implement authentication service          | Implementar la autenticación de usuarios y emisión de credenciales de acceso.                                     |                  4 | JavierTello20 | To-do  |
+| Sprint 4 | US-07    | Iniciar sesión                                  | T-115   | Integrate authentication interface        | Implementar el formulario de inicio de sesión y su integración con los servicios de autenticación.                |                  3 | JavierTello20 | To-do  |
+| Sprint 4 | US-07    | Iniciar sesión                                  | T-116   | Implement protected navigation            | Implementar protección de rutas, gestión de sesión e interceptor HTTP.                                            |                  3 | JavierTello20 | To-do  |
+| Sprint 4 | US-08    | Recuperar contraseña                            | T-117   | Implement password recovery service       | Implementar la solicitud de recuperación y validación de tokens de uso limitado.                                  |                  3 | JavierTello20 | To-do  |
+| Sprint 4 | US-08    | Recuperar contraseña                            | T-118   | Implement password recovery interface     | Desarrollar los formularios de recuperación y restablecimiento de contraseña.                                     |                  3 | JavierTello20 | To-do  |
+| Sprint 4 | US-31    | Invitar usuario a la organización               | T-119   | Implement organization invitation service | Implementar la creación y gestión de invitaciones asociadas a una organización.                                   |                  4 | JavierTello20 | To-do  |
+| Sprint 4 | US-31    | Invitar usuario a la organización               | T-120   | Implement invitation interface            | Desarrollar la interfaz para invitar usuarios y consultar las invitaciones correspondientes.                      |                  3 | JavierTello20 | To-do  |
+| Sprint 4 | US-33    | Gestionar roles y permisos                      | T-121   | Implement roles and permissions           | Implementar roles, permisos y restricciones de acceso por organización.                                           |                  4 | JavierTello20 | To-do  |
+| Sprint 4 | US-33    | Gestionar roles y permisos                      | T-122   | Implement user management interface       | Desarrollar las interfaces de gestión de usuarios y asignación de roles.                                          |                  3 | JavierTello20 | To-do  |
+| Sprint 4 | US-33    | Gestionar roles y permisos                      | T-123   | Validate authorization rules              | Verificar las restricciones de acceso a funcionalidades y datos de las organizaciones.                            |                  3 | JavierTello20 | To-do  |
+| Sprint 4 | TS-04    | Integrar servicio externo de correo electrónico | T-124   | Configure external email provider         | Configurar el proveedor externo de correo electrónico mediante variables de entorno.                              |                  3 | JavierTello20 | To-do  |
+| Sprint 4 | TS-04    | Integrar servicio externo de correo electrónico | T-125   | Integrate email delivery service          | Integrar el envío de correos de invitación y recuperación de contraseña y verificar las respuestas del proveedor. |                  3 | JavierTello20 | To-do  |
+
+#### Goals and Reduction Plans
+
+| Sprint # | Story Id | Story Title                        | Task Id | Task Title                                  | Task Description                                                                                   | Estimation (Hours) | Assigned To   | Status |
+| -------- | -------- | ---------------------------------- | ------- | ------------------------------------------- | -------------------------------------------------------------------------------------------------- | -----------------: | ------------- | ------ |
+| Sprint 4 | US-21    | Registrar una meta ambiental       | T-126   | Implement environmental goal creation       | Implementar el modelo de dominio, persistencia y servicio de creación de metas ambientales.        |                  4 | alexrodrigoll | To-do  |
+| Sprint 4 | US-21    | Registrar una meta ambiental       | T-127   | Implement goal creation form                | Desarrollar e integrar el formulario de registro de metas ambientales.                             |                  3 | alexrodrigoll | To-do  |
+| Sprint 4 | US-22    | Consultar metas ambientales        | T-128   | Implement environmental goal queries        | Implementar las consultas de metas asociadas a una organización.                                   |                  2 | alexrodrigoll | To-do  |
+| Sprint 4 | US-22    | Consultar metas ambientales        | T-129   | Implement environmental goals listing       | Desarrollar la vista de listado y consulta de metas ambientales.                                   |                  2 | alexrodrigoll | To-do  |
+| Sprint 4 | US-23    | Editar una meta ambiental          | T-130   | Implement goal update service               | Implementar la modificación de datos y validación de metas ambientales.                            |                  2 | alexrodrigoll | To-do  |
+| Sprint 4 | US-23    | Editar una meta ambiental          | T-131   | Implement goal update interface             | Integrar la edición de metas desde la aplicación web.                                              |                  2 | alexrodrigoll | To-do  |
+| Sprint 4 | US-24    | Actualizar estado de una meta      | T-132   | Implement goal status transitions           | Implementar las reglas de transición de estados de las metas ambientales.                          |                  2 | alexrodrigoll | To-do  |
+| Sprint 4 | US-24    | Actualizar estado de una meta      | T-133   | Integrate goal status management            | Implementar las acciones de actualización de estado desde la interfaz.                             |                  2 | alexrodrigoll | To-do  |
+| Sprint 4 | US-25    | Eliminar una meta                  | T-134   | Implement goal deletion service             | Implementar la eliminación de metas considerando sus relaciones y restricciones.                   |                  2 | alexrodrigoll | To-do  |
+| Sprint 4 | US-25    | Eliminar una meta                  | T-135   | Implement goal deletion interaction         | Incorporar confirmación de eliminación y actualización del listado de metas.                       |                  1 | alexrodrigoll | To-do  |
+| Sprint 4 | US-38    | Crear un plan de reducción         | T-136   | Implement reduction plan domain             | Implementar el modelo y servicios de planes de reducción vinculados a metas ambientales.           |                  4 | alexrodrigoll | To-do  |
+| Sprint 4 | US-38    | Crear un plan de reducción         | T-137   | Implement reduction plan interface          | Desarrollar las interfaces de registro y consulta de planes de reducción.                          |                  3 | alexrodrigoll | To-do  |
+| Sprint 4 | US-39    | Registrar una iniciativa ambiental | T-138   | Implement environmental initiative service  | Implementar el registro y persistencia de iniciativas asociadas a planes de reducción.             |                  3 | alexrodrigoll | To-do  |
+| Sprint 4 | US-39    | Registrar una iniciativa ambiental | T-139   | Implement initiative registration interface | Desarrollar el formulario de registro y consulta de iniciativas ambientales.                       |                  2 | alexrodrigoll | To-do  |
+| Sprint 4 | US-40    | Consultar progreso de objetivos    | T-140   | Implement goal progress calculation         | Integrar resultados de huella de carbono para determinar el progreso de los objetivos ambientales. |                  4 | alexrodrigoll | To-do  |
+| Sprint 4 | US-40    | Consultar progreso de objetivos    | T-141   | Implement goal progress visualization       | Presentar el progreso de las metas y planes de reducción mediante indicadores.                     |                  3 | alexrodrigoll | To-do  |
+
+#### Data Integration
+
+| Sprint # | Story Id | Story Title                               | Task Id | Task Title                               | Task Description                                                                                      | Estimation (Hours) | Assigned To   | Status |
+| -------- | -------- | ----------------------------------------- | ------- | ---------------------------------------- | ----------------------------------------------------------------------------------------------------- | -----------------: | ------------- | ------ |
+| Sprint 4 | US-41    | Importar emisiones mediante CSV           | T-142   | Implement CSV parsing and validation     | Procesar archivos CSV y validar columnas, cantidades, unidades y periodos.                            |                  4 | alexrodrigoll | To-do  |
+| Sprint 4 | US-41    | Importar emisiones mediante CSV           | T-143   | Integrate imported activity data         | Registrar datos válidos mediante los servicios de Emissions Management.                               |                  3 | alexrodrigoll | To-do  |
+| Sprint 4 | US-41    | Importar emisiones mediante CSV           | T-144   | Implement CSV import interface           | Desarrollar la interfaz de carga de archivos, plantilla CSV y presentación de resultados.             |                  3 | alexrodrigoll | To-do  |
+| Sprint 4 | TS-01    | Registrar emisión mediante EcoTrack API   | T-145   | Implement external emission registration | Exponer o adaptar los servicios para registrar datos ambientales desde sistemas externos.             |                  4 | alexrodrigoll | To-do  |
+| Sprint 4 | TS-01    | Registrar emisión mediante EcoTrack API   | T-146   | Validate external data registration      | Verificar los contratos de integración, autorización y validación de datos recibidos.                 |                  3 | alexrodrigoll | To-do  |
+| Sprint 4 | TS-02    | Consultar emisiones mediante EcoTrack API | T-147   | Implement external emission queries      | Exponer o adaptar los servicios de consulta de registros ambientales.                                 |                  3 | alexrodrigoll | To-do  |
+| Sprint 4 | TS-02    | Consultar emisiones mediante EcoTrack API | T-148   | Document external integration API        | Documentar y verificar las solicitudes y respuestas de los servicios de integración mediante OpenAPI. |                  2 | alexrodrigoll | To-do  |
+
+#### Carbon Footprint Calculation
+
+| Sprint # | Story Id | Story Title                                            | Task Id | Task Title                                      | Task Description                                                                                           | Estimation (Hours) | Assigned To   | Status |
+| -------- | -------- | ------------------------------------------------------ | ------- | ----------------------------------------------- | ---------------------------------------------------------------------------------------------------------- | -----------------: | ------------- | ------ |
+| Sprint 4 | TS-03    | Consultar resultados de huella de carbono mediante API | T-149   | Implement footprint result integration contract | Exponer o adaptar las consultas de resultados por organización, alcance y periodo para su consumo externo. |                  3 | alexrodrigoll | To-do  |
+| Sprint 4 | TS-03    | Consultar resultados de huella de carbono mediante API | T-150   | Document and validate footprint queries         | Documentar los contratos de consulta y verificar las respuestas de los servicios.                          |                  2 | alexrodrigoll | To-do  |
+
+### Continuity Work Items
+
+Las siguientes tareas corresponden a la continuación de funcionalidades desarrolladas durante los sprints anteriores, incluyendo la sustitución de dependencias de la Mock API y la integración definitiva de los servicios backend.
+
+| Sprint # | Story Id                          | Story Title                       | Task Id | Task Title                                   | Task Description                                                                                              | Estimation (Hours) | Assigned To   | Status |
+| -------- | --------------------------------- | --------------------------------- | ------- | -------------------------------------------- | ------------------------------------------------------------------------------------------------------------- | -----------------: | ------------- | ------ |
+| Sprint 4 | US-06, US-09, US-10               | Organization Management           | T-151   | Complete organization management integration | Verificar los servicios existentes de organizaciones y completar su integración con Angular.                  |                  3 | JavierTello20 | To-do  |
+| Sprint 4 | US-32                             | Gestionar sedes                   | T-152   | Implement site management backend            | Implementar servicios REST, dominio y persistencia de sedes.                                                  |                  4 | JavierTello20 | To-do  |
+| Sprint 4 | US-32                             | Gestionar sedes                   | T-153   | Integrate site management frontend           | Reemplazar el consumo de Mock API por servicios reales de gestión de sedes.                                   |                  3 | JavierTello20 | To-do  |
+| Sprint 4 | US-44                             | Gestionar unidades de negocio     | T-154   | Implement business unit management backend   | Implementar servicios REST y persistencia de unidades de negocio.                                             |                  4 | JavierTello20 | To-do  |
+| Sprint 4 | US-44                             | Gestionar unidades de negocio     | T-155   | Integrate business unit management frontend  | Integrar la gestión de unidades de negocio con Spring Boot.                                                   |                  3 | JavierTello20 | To-do  |
+| Sprint 4 | US-09, US-10                      | Organization Management           | T-156   | Implement organization activity history      | Completar los servicios y consultas correspondientes al historial de actividades de la organización.          |                  3 | JavierTello20 | To-do  |
+| Sprint 4 | US-11, US-12, US-45               | Emissions Management              | T-157   | Complete emission management backend         | Completar las validaciones y relaciones entre organizaciones, sedes, fuentes de emisión y datos de actividad. |                  4 | alexrodrigoll | To-do  |
+| Sprint 4 | US-11, US-45                      | Emissions Management              | T-158   | Integrate emission management frontend       | Migrar los repositorios HTTP de emisiones desde Mock API hacia Spring Boot.                                   |                  4 | alexrodrigoll | To-do  |
+| Sprint 4 | US-13, US-14, US-15, US-18, US-19 | Emissions Management              | T-159   | Validate emission management operations      | Verificar las operaciones de consulta, edición, eliminación, búsqueda y filtrado de registros.                |                  3 | alexrodrigoll | To-do  |
+| Sprint 4 | US-34, US-46                      | Carbon Footprint Calculation      | T-160   | Integrate footprint calculation backend      | Integrar los datos de actividad y factores de emisión con los servicios de cálculo de huella de carbono.      |                  4 | alexrodrigoll | To-do  |
+| Sprint 4 | US-34, US-46                      | Carbon Footprint Calculation      | T-161   | Integrate footprint calculation frontend     | Migrar el consumo de los servicios de cálculo y factores de emisión al backend real.                          |                  4 | alexrodrigoll | To-do  |
+| Sprint 4 | US-35, US-36, US-37               | Carbon Footprint Calculation      | T-162   | Complete footprint result and history views  | Integrar las consultas de resultados por alcance, periodo e historial de cálculos.                            |                  3 | alexrodrigoll | To-do  |
+| Sprint 4 | US-16, US-17, US-26               | Analytics & Reports               | T-163   | Integrate environmental indicators           | Integrar los resultados reales de Carbon Footprint Calculation con los indicadores ambientales.               |                  4 | JavierTello20 | To-do  |
+| Sprint 4 | US-20                             | Comparar emisiones entre periodos | T-164   | Complete period comparison                   | Verificar las consultas y visualizaciones comparativas de periodos ambientales.                               |                  3 | JavierTello20 | To-do  |
+| Sprint 4 | US-27, US-29, US-30               | Analytics & Reports               | T-165   | Complete environmental reporting             | Integrar la generación y consulta de reportes ambientales con datos reales de las organizaciones.             |                  4 | JavierTello20 | To-do  |
+| Sprint 4 | US-28                             | Descargar reporte ambiental       | T-166   | Integrate backend report download            | Conectar la descarga de reportes con el servicio correspondiente de Spring Boot.                              |                  2 | JavierTello20 | To-do  |
+| Sprint 4 | US-16, US-26                      | Analytics & Reports               | T-167   | Remove remaining mock dependencies           | Reemplazar las consultas simuladas de organizaciones, periodos y metas por información del backend.           |                  3 | JavierTello20 | To-do  |
+
+### Traceability of Pending Work Items
+
+Las actividades de continuidad permiten dar seguimiento a las tareas pendientes identificadas durante los sprints anteriores.
+
+| Previous Sprint | Previous Task Id             | Sprint 4 Work Items                          |
+| --------------- | ---------------------------- | -------------------------------------------- |
+| Sprint 2        | T-26, T-27, T-28, T-29, T-30 | T-160, T-161, T-162                          |
+| Sprint 2        | T-56, T-57, T-58             | T-160, T-161, T-162                          |
+| Sprint 2        | T-39                         | Mejoras del Landing Page                     |
+| Sprint 3        | T-77                         | T-152, T-153, T-154, T-155                   |
+| Sprint 3        | T-84                         | T-157, T-158, T-159                          |
+| Sprint 3        | T-90                         | T-160, T-161, T-162                          |
+| Sprint 3        | T-100                        | T-166                                        |
+| Sprint 3        | T-104                        | Despliegue final de Frontend Web Application |
+| Sprint 3        | T-107                        | Integración y pruebas funcionales finales    |
+
+El seguimiento de estas actividades conserva los estados documentados al cierre de los sprints anteriores y permite identificar su resolución durante el Sprint 4.
+
+### Cross-functional Work Items
+
+| Sprint # | Story Id | Story Title                     | Task Id | Task Title                                      | Task Description                                                                                             | Estimation (Hours) | Assigned To                   | Status     |
+| -------- | -------- | ------------------------------- | ------- | ----------------------------------------------- | ------------------------------------------------------------------------------------------------------------ | -----------------: | ----------------------------- | ---------- |
+| Sprint 4 | —        | Landing Page improvements       | T-168   | Update Landing Page content                     | Actualizar integrantes, beneficios, funcionalidades, redes sociales y contenido comercial.                   |                  2 | JavierTello20                 | To-do      |
+| Sprint 4 | —        | Legal information               | T-169   | Implement terms and privacy pages               | Incorporar términos y condiciones y política de privacidad en los productos correspondientes.                |                  3 | JavierTello20                 | To-do      |
+| Sprint 4 | US-05    | Contactar al equipo de EcoTrack | T-170   | Complete contact form integration               | Completar y verificar el funcionamiento del formulario de contacto.                                          |                  3 | JavierTello20                 | To-do      |
+| Sprint 4 | —        | AV2 feedback                    | T-171   | Correct report cover and team profiles          | Corregir la carátula y actualizar los perfiles de los integrantes activos.                                   |                  2 | JavierTello20                 | Done       |
+| Sprint 4 | —        | AV2 feedback                    | T-172   | Align Lean UX artifacts                         | Corregir los Assumptions, Hypothesis Statements y Lean UX Canvas.                                            |                  3 | JavierTello20                 | Done       |
+| Sprint 4 | —        | AV2 feedback                    | T-173   | Update historical collaboration insights        | Incorporar gráficos de colaboración de las entregas anteriores y documentar la release del AV2.              |                  2 | JavierTello20                 | Done       |
+| Sprint 4 | —        | Project Report                  | T-174   | Update requirements and student outcome         | Actualizar Student Outcome y trazabilidad entre los artefactos de requisitos.                                |                  3 | JavierTello20                 | Done       |
+| Sprint 4 | —        | AV2 feedback                    | T-175   | Correct previous sprint goals                   | Reformular los objetivos de los sprints anteriores con enfoque en el negocio.                                |                  2 | JavierTello20                 | Done       |
+| Sprint 4 | —        | AV2 feedback                    | T-176   | Improve sprint backlog traceability             | Revisar la descomposición de historias y el seguimiento de las tareas pendientes.                            |                  3 | JavierTello20                 | In-Process |
+| Sprint 4 | —        | AV2 feedback                    | T-177   | Correct Big Picture Event Storming              | Actualizar el diagrama considerando eventos, actores y sistemas externos.                                    |                  3 | alexrodrigoll                 | To-do      |
+| Sprint 4 | —        | AV2 feedback                    | T-178   | Correct Ubiquitous Language                     | Priorizar términos del dominio core y reorganizar IAM.                                                       |                  2 | alexrodrigoll                 | To-do      |
+| Sprint 4 | —        | AV2 feedback                    | T-179   | Correct Design-Level Event Storming             | Actualizar las políticas y la coherencia de los diagramas de los Bounded Contexts.                           |                  3 | alexrodrigoll                 | To-do      |
+| Sprint 4 | —        | AV2 feedback                    | T-180   | Update C4 architecture diagrams                 | Corregir los proveedores, nombres de contextos, dependencias y orden de los diagramas.                       |                  4 | alexrodrigoll                 | To-do      |
+| Sprint 4 | —        | AV2 feedback                    | T-181   | Update core class and database diagrams         | Elaborar los diagramas de clases y base de datos de los Bounded Contexts asignados.                          |                  5 | alexrodrigoll                 | To-do      |
+| Sprint 4 | —        | AV2 feedback                    | T-182   | Update supporting class and database diagrams   | Elaborar los diagramas de los contextos Organization Management, Analytics & Reports e IAM.                  |                  5 | JavierTello20                 | To-do      |
+| Sprint 4 | —        | Integration                     | T-183   | Configure production API and database           | Configurar los servicios, persistencia y variables de entorno de producción.                                 |                  3 | JavierTello20                 | To-do      |
+| Sprint 4 | —        | Integration                     | T-184   | Validate cross-context integration              | Verificar el flujo completo de datos entre los Bounded Contexts.                                             |                  4 | JavierTello20 / alexrodrigoll | To-do      |
+| Sprint 4 | —        | Software quality                | T-185   | Execute functional and automated tests          | Ejecutar pruebas de servicios, componentes y flujos principales del producto.                                |                  4 | JavierTello20 / alexrodrigoll | To-do      |
+| Sprint 4 | —        | Services documentation          | T-186   | Update OpenAPI documentation                    | Consolidar la documentación y evidencias de los servicios REST desarrollados.                                |                  3 | JavierTello20 / alexrodrigoll | To-do      |
+| Sprint 4 | —        | Software quality                | T-187   | Validate internationalization and accessibility | Verificar traducciones, navegación, responsividad y accesibilidad de los productos.                          |                  3 | JavierTello20 / alexrodrigoll | To-do      |
+| Sprint 4 | —        | Product validation              | T-188   | Complete validation interviews                  | Completar las sesiones de validación y documentar sus evidencias.                                            |                  5 | alexrodrigoll / JavierTello20 | To-do      |
+| Sprint 4 | —        | Product validation              | T-189   | Document heuristic evaluation                   | Consolidar los hallazgos, severidad, recomendaciones y mejoras identificadas.                                |                  3 | alexrodrigoll                 | To-do      |
+| Sprint 4 | —        | About the Product               | T-190   | Update product video                            | Elaborar y publicar la versión final del video About-the-Product.                                            |                  3 | JavierTello20                 | To-do      |
+| Sprint 4 | —        | About the Team                  | T-191   | Update team video                               | Elaborar y publicar el video final incluyendo evidencias reales de colaboración presencial.                  |                  3 | alexrodrigoll                 | To-do      |
+| Sprint 4 | —        | Deployment                      | T-192   | Deploy Backend Web Services                     | Configurar y publicar la versión final de los servicios backend en Azure.                                    |                  3 | JavierTello20                 | To-do      |
+| Sprint 4 | —        | Deployment                      | T-193   | Deploy Frontend Web Application                 | Configurar y publicar la versión final de la aplicación web.                                                 |                  3 | JavierTello20                 | To-do      |
+| Sprint 4 | —        | Deployment                      | T-194   | Deploy Landing Page                             | Publicar la versión final del Landing Page mediante GitHub Pages.                                            |                  2 | JavierTello20                 | To-do      |
+| Sprint 4 | —        | Source Code Management          | T-195   | Publish final GitHub releases                   | Revisar la nomenclatura de los repositorios, integrar las ramas principales y publicar las releases finales. |                  3 | JavierTello20                 | To-do      |
+| Sprint 4 | —        | Project Report                  | T-196   | Complete Sprint 4 documentation                 | Consolidar las evidencias de desarrollo, ejecución, servicios, despliegue y colaboración.                    |                  5 | JavierTello20                 | In-Process |
+| Sprint 4 | —        | Project Report                  | T-197   | Complete final report sections                  | Actualizar registro de versiones, conclusiones, bibliografía y anexos.                                       |                  3 | JavierTello20                 | To-do      |
+| Sprint 4 | —        | Project Report                  | T-198   | Update final collaboration insights             | Incorporar los gráficos y evidencias de colaboración correspondientes al TB2.                                |                  2 | JavierTello20                 | To-do      |
+| Sprint 4 | —        | Final deliverables              | T-199   | Prepare final keynote                           | Elaborar la presentación correspondiente a la entrega final.                                                 |                  3 | JavierTello20                 | To-do      |
+| Sprint 4 | —        | Final deliverables              | T-200   | Prepare individual performance report           | Elaborar la evaluación individual de los integrantes del equipo.                                             |                  2 | JavierTello20                 | To-do      |
+| Sprint 4 | —        | Final deliverables              | T-201   | Record final project presentation               | Preparar y grabar la exposición final del proyecto EcoTrack.                                                 |                  3 | JavierTello20 / alexrodrigoll | To-do      |
+| Sprint 4 | —        | Final deliverables              | T-202   | Review and submit final deliverables            | Verificar los archivos, enlaces y evidencias requeridas para la entrega final.                               |                  2 | JavierTello20                 | To-do      |
+
+### Sprint Backlog Tracking
+
+Los estados de los Work Items se actualizan considerando las evidencias de implementación, pruebas, commits y Pull Requests disponibles.
+
+Las actividades pendientes se mantienen identificadas hasta verificar el cumplimiento de sus criterios de aceptación y las condiciones correspondientes de finalización.
+
+---
 
 ## 5.2.4.4. Development Evidence for Sprint Review
 
