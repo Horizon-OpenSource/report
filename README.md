@@ -1733,15 +1733,19 @@ En la Web Application se utilizarán mecanismos de búsqueda y filtrado de acuer
 
 #### Emissions
 
-El módulo Emissions permitirá localizar registros relacionados con las fuentes de emisión de la organización. Los usuarios podrán utilizar una búsqueda textual para encontrar registros a partir del nombre o información asociada a la fuente de emisión.
+El módulo Emissions permite localizar los registros de las fuentes de emisión de la organización con una búsqueda textual por el nombre, el tipo o la sede de la fuente.
 
-Asimismo, se considerarán filtros como:
+Además, ofrece los filtros:
 
 - Scope de emisión: Scope 1, Scope 2 o Scope 3.
-- Periodo de registro.
+- Periodo de registro (AAAA-MM).
 - Fuente de emisión.
 
-Los resultados serán presentados de manera estructurada en una tabla, permitiendo visualizar la información principal de cada registro y acceder a sus respectivos detalles.
+Los resultados se presentan en una tabla con la fuente, el alcance, el dato de actividad, el periodo y el origen (manual, CSV o API), y desde cada fila se accede al detalle, la edición o la eliminación del registro. La opción **Clear filters** restablece la búsqueda.
+
+#### Carbon Footprint
+
+El módulo Carbon Footprint no usa búsqueda textual: el usuario selecciona el **periodo de reporte** y la aplicación muestra los datos de actividad de ese periodo con su factor de emisión y su estado (listo o pendiente), los resultados por alcance y el historial de cálculos.
 
 #### Dashboard
 
@@ -1756,9 +1760,11 @@ Esto permitirá que el usuario consulte los indicadores correspondientes a difer
 
 #### Goals
 
-En el módulo Goals, los usuarios podrán localizar las metas ambientales registradas mediante su nombre y aplicar filtros relacionados con su estado o periodo.
+En el módulo Goals, el usuario filtra las metas de reducción por su **estado** (activa, en riesgo o cumplida) y ve la cantidad de metas encontradas. Cada meta se presenta como una tarjeta con su indicador, línea base, valor objetivo, fecha objetivo, avance y planes de reducción, y los contadores por estado resumen la situación de la organización.
 
-Los resultados se mostrarán mediante una lista estructurada de metas, incluyendo información relevante para facilitar el seguimiento de los objetivos de reducción establecidos por la organización.
+#### Data Integration
+
+En el módulo Data Integration, el historial de importaciones muestra cada carga con su fecha, el archivo o sistema de origen, el canal (archivo CSV o sistema externo), el estado y las filas importadas, ordenado de la más reciente a la más antigua. Las API keys se listan con su prefijo, fecha de último uso y estado.
 
 #### Reports
 
@@ -1812,16 +1818,17 @@ En dispositivos Mobile, la navegación se adaptará al espacio disponible median
 
 #### Web Application Navigation
 
-La Web Application utilizará una navegación jerárquica basada en sus principales módulos funcionales.
-
-Los usuarios podrán acceder a secciones como:
+La Web Application utiliza una navegación jerárquica basada en sus módulos funcionales, que corresponden a los bounded contexts del producto. El menú lateral muestra, en este orden:
 
 - Dashboard
-- Emissions
-- Goals
-- Reports
 - Organization
-- Profile
+- Emissions
+- Carbon Footprint
+- Goals
+- Data Integration
+- Reports
+
+El menú lateral incluye además el cambio de idioma (inglés y español) en la barra superior y la opción para cerrar sesión.
 
 El Dashboard funcionará como punto principal de entrada a la aplicación y permitirá visualizar un resumen de la información ambiental de la organización.
 
@@ -2138,101 +2145,92 @@ _Figura 4.21. Wireframe del registro de una unidad de negocio._
 
 ##### Emission Registration
 
-El grupo representa el registro y mantenimiento de las emisiones, el proceso central de EcoTrack. Incluye el listado, el formulario en sus distintos estados, la selección del factor de emisión con la estimación del resultado, y las acciones de edición y eliminación desde el menú de cada registro.
+El grupo representa el registro y mantenimiento de las fuentes de emisión y sus datos de actividad. Incluye el listado con el resumen por alcance, la búsqueda y los filtros por alcance, periodo y fuente; el formulario de registro con sus validaciones; y el detalle, la edición y la eliminación de cada registro. La asignación del factor de emisión se realiza en Carbon Footprint Calculation.
 
-**User Stories:** US-11 a US-15, US-45, US-46
+**User Stories:** US-11 a US-15, US-18, US-19, US-45
 
 ![Emissions](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/emission-registration/emissions.png)
 
-_Figura 4.22. Wireframe del listado de emisiones registradas._
+_Figura 4.22. Wireframe de listado de registros de emisión con resumen por alcance, búsqueda y filtros._
 
 ![Add Emission Empty](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/emission-registration/add-emission-empty.png)
 
-_Figura 4.23. Wireframe del formulario vacío para registrar una emisión._
-
-![Add Emission Completed](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/emission-registration/add-emission-completed.png)
-
-_Figura 4.24. Wireframe del formulario de emisión con los datos de actividad ingresados._
-
-![Add Emission Factor Selector](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/emission-registration/add-emission-factor-selector.png)
-
-_Figura 4.25. Wireframe del selector de factores de emisión._
-
-![Add Emission Factor Selected](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/emission-registration/add-emission-factor-selected.png)
-
-_Figura 4.26. Wireframe del formulario con el factor de emisión seleccionado y la estimación calculada._
+_Figura 4.23. Wireframe de formulario para registrar una fuente de emisión y su dato de actividad._
 
 ![Emission Validation Error](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/emission-registration/emission-validation-error.png)
 
-_Figura 4.27. Wireframe de los errores de validación del registro de emisión._
+_Figura 4.24. Wireframe de validación de campos obligatorios del formulario._
 
-![Emissions Success](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/emission-registration/emissions-success.png)
+![Add Emission Completed](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/emission-registration/add-emission-completed.png)
 
-_Figura 4.28. Wireframe de la confirmación del registro de una emisión._
+_Figura 4.25. Wireframe de formulario completo antes de guardar._
 
-![Emissions Row Actions](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/emission-registration/emissions-row-actions.png)
+![Emission Details](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/emission-registration/emission-details.png)
 
-_Figura 4.29. Wireframe del menú de acciones de un registro de emisión._
+_Figura 4.26. Wireframe de detalle de un registro de emisión._
 
 ![Edit Emission](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/emission-registration/edit-emission.png)
 
-_Figura 4.30. Wireframe de la edición de un registro de emisión._
-
-![Emission Update Success](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/emission-registration/emission-update-success.png)
-
-_Figura 4.31. Wireframe de la confirmación de actualización de un registro._
+_Figura 4.27. Wireframe de edición de un registro de emisión._
 
 ![Delete Emission Confirm](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/emission-registration/delete-emission-confirm.png)
 
-_Figura 4.32. Wireframe de la confirmación de eliminación de un registro._
+_Figura 4.28. Wireframe de confirmación para eliminar un registro de emisión._
+
 
 ##### Data Integration
 
-El grupo representa la importación masiva de registros desde un archivo CSV. Antes de importar, la vista previa marca las filas con errores para que el usuario decida si importa solo las válidas o corrige el archivo.
+Cubre la importación masiva de datos de actividad desde un archivo CSV y la gestión de las API keys con las que un sistema externo usa la EcoTrack API. Antes de importar se muestra una revisión con las filas válidas y las filas con errores y su motivo; solo se importan las filas válidas y el resultado queda en el historial.
 
-**User Stories:** US-41
+**User Stories:** US-41, TS-01, TS-02, TS-03
 
 ![Import Csv Upload](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/data-integration/import-csv-upload.png)
 
-_Figura 4.33. Wireframe de la carga de un archivo CSV._
+_Figura 4.29. Wireframe de carga de un archivo CSV con plantilla y columnas requeridas._
 
 ![Import Csv Preview](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/data-integration/import-csv-preview.png)
 
-_Figura 4.34. Wireframe de la vista previa con la validación de filas._
+_Figura 4.30. Wireframe de revisión de la importación con filas válidas y filas con errores._
 
 ![Import Csv Success](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/data-integration/import-csv-success.png)
 
-_Figura 4.35. Wireframe de la confirmación de la importación._
+_Figura 4.31. Wireframe de resultado de la importación e historial._
+
+![Api Keys](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/data-integration/api-keys.png)
+
+_Figura 4.32. Wireframe de gestión de API keys para sistemas externos._
+
+![Api Key Issued](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/data-integration/api-key-issued.png)
+
+_Figura 4.33. Wireframe de API key creada, mostrada una sola vez._
+
 
 ##### Carbon Footprint Calculation
 
-El grupo representa el cálculo de la huella de carbono. La información se presenta de forma progresiva: primero los parámetros, luego los datos considerados y finalmente los resultados por alcance y por periodo, junto con el historial. También se contempla el estado en que faltan datos de actividad para completar el cálculo.
+Muestra los datos de actividad del periodo con el factor de emisión asignado a cada uno y su estado. El cálculo es de todo o nada: si falta algún factor compatible se muestra la lista de pendientes y no se guarda ningún resultado. Con el cálculo completo se presentan los resultados por alcance y el historial de cálculos.
 
-**User Stories:** US-34 a US-37
+**User Stories:** US-34, US-35, US-36, US-37, US-46
 
-![Carbon Footprint Initial](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/carbon-footprint-calculation/carbon-footprint-initial.png)
+![Carbon Footprint Factors](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/carbon-footprint-calculation/carbon-footprint-factors.png)
 
-_Figura 4.36. Wireframe del estado inicial del cálculo de la huella de carbono._
+_Figura 4.34. Wireframe de datos de actividad del periodo con su factor de emisión y estado._
 
-![Carbon Footprint Calculate](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/carbon-footprint-calculation/carbon-footprint-calculate.png)
+![Factor Selector](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/carbon-footprint-calculation/factor-selector.png)
 
-_Figura 4.37. Wireframe de la revisión de datos y ejecución del cálculo._
-
-![Carbon Footprint Results Scope](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/carbon-footprint-calculation/carbon-footprint-results-scope.png)
-
-_Figura 4.38. Wireframe de los resultados de la huella de carbono por alcance._
-
-![Carbon Footprint Results Period](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/carbon-footprint-calculation/carbon-footprint-results-period.png)
-
-_Figura 4.39. Wireframe de los resultados de la huella de carbono por periodo._
-
-![Carbon Footprint History](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/carbon-footprint-calculation/carbon-footprint-history.png)
-
-_Figura 4.40. Wireframe del historial de cálculos._
+_Figura 4.35. Wireframe de selección de un factor de emisión compatible._
 
 ![Carbon Footprint Insufficient Data](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/carbon-footprint-calculation/carbon-footprint-insufficient-data.png)
 
-_Figura 4.41. Wireframe del estado de datos de actividad insuficientes._
+_Figura 4.36. Wireframe de cálculo rechazado con la lista de pendientes._
+
+![Carbon Footprint Results Scope](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/carbon-footprint-calculation/carbon-footprint-results-scope.png)
+
+_Figura 4.37. Wireframe de resultados de la huella por alcance._
+
+![Carbon Footprint History](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/carbon-footprint-calculation/carbon-footprint-history.png)
+
+_Figura 4.38. Wireframe de historial de cálculos de huella._
+
 
 ##### Analytics
 
@@ -2242,23 +2240,23 @@ El grupo representa el análisis de indicadores: el resumen ambiental, las emisi
 
 ![Dashboard Environmental Summary](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/analytics/dashboard-environmental-summary.png)
 
-_Figura 4.42. Wireframe del resumen ambiental del Dashboard._
+_Figura 4.39. Wireframe del resumen ambiental del Dashboard._
 
 ![Dashboard Emissions By Scope](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/analytics/dashboard-emissions-by-scope.png)
 
-_Figura 4.43. Wireframe de las emisiones por alcance._
+_Figura 4.40. Wireframe de las emisiones por alcance._
 
 ![Dashboard Period Comparison](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/analytics/dashboard-period-comparison.png)
 
-_Figura 4.44. Wireframe de la comparación de emisiones entre periodos._
+_Figura 4.41. Wireframe de la comparación de emisiones entre periodos._
 
 ![Dashboard Updated Results](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/analytics/dashboard-updated-results.png)
 
-_Figura 4.45. Wireframe de los resultados actualizados tras registrar datos nuevos._
+_Figura 4.42. Wireframe de los resultados actualizados tras registrar datos nuevos._
 
 ![Reporting Period Comparison](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/analytics/reporting-period-comparison.png)
 
-_Figura 4.46. Wireframe de la comparación de periodos en el módulo de reportes._
+_Figura 4.43. Wireframe de la comparación de periodos en el módulo de reportes._
 
 ##### Report Generation
 
@@ -2268,87 +2266,81 @@ El grupo representa la generación y descarga de reportes ambientales. Se contem
 
 ![Reports Empty](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/report-generation/reports-empty.png)
 
-_Figura 4.47. Wireframe del estado inicial del módulo de reportes._
+_Figura 4.44. Wireframe del estado inicial del módulo de reportes._
 
 ![Generate Report Empty](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/report-generation/generate-report-empty.png)
 
-_Figura 4.48. Wireframe del formulario inicial para generar un reporte._
+_Figura 4.45. Wireframe del formulario inicial para generar un reporte._
 
 ![Generate Report Period Selected](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/report-generation/generate-report-period-selected.png)
 
-_Figura 4.49. Wireframe de la configuración del reporte con el periodo seleccionado._
+_Figura 4.46. Wireframe de la configuración del reporte con el periodo seleccionado._
 
 ![Generate Report No Data Error](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/report-generation/generate-report-no-data-error.png)
 
-_Figura 4.50. Wireframe del estado informativo de periodo sin datos._
+_Figura 4.47. Wireframe del estado informativo de periodo sin datos._
 
 ![Generate Report Success](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/report-generation/generate-report-success.png)
 
-_Figura 4.51. Wireframe de la confirmación de generación del reporte._
+_Figura 4.48. Wireframe de la confirmación de generación del reporte._
 
 ![Reports Previous Reports](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/report-generation/reports-previous-reports.png)
 
-_Figura 4.52. Wireframe de la consulta de reportes generados anteriormente._
+_Figura 4.49. Wireframe de la consulta de reportes generados anteriormente._
 
 ![Report Download Available](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/report-generation/report-download-available.png)
 
-_Figura 4.53. Wireframe del reporte con la descarga disponible._
+_Figura 4.50. Wireframe del reporte con la descarga disponible._
 
 ##### Goal Creation
 
-El grupo representa la creación y gestión de metas de reducción. Incluye el listado, el formulario en sus distintos estados y el menú de acciones de cada meta (View Plan, Edit, Update Status y Delete), con la eliminación diferenciada mediante un botón de acción destructiva.
+Representa la creación y gestión de metas de reducción medibles: el listado con los contadores por estado y el avance de cada meta, el formulario con la validación de que el objetivo sea menor que la línea base y la fecha sea futura, y las acciones para editar, cambiar el estado o eliminar una meta.
 
-**User Stories:** US-21 a US-25
+**User Stories:** US-21, US-22, US-23, US-24, US-25
 
 ![Goals List](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/goal-creation/goals-list.png)
 
-_Figura 4.54. Wireframe del listado de metas de reducción._
+_Figura 4.51. Wireframe de listado de metas con avance, planes e iniciativas._
 
 ![Create Goal Empty](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/goal-creation/create-goal-empty.png)
 
-_Figura 4.55. Wireframe del formulario vacío para crear una meta._
-
-![Create Goal Completed](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/goal-creation/create-goal-completed.png)
-
-_Figura 4.56. Wireframe del formulario de meta con los datos completados._
+_Figura 4.52. Wireframe de formulario para crear una meta de reducción._
 
 ![Create Goal Validation Error](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/goal-creation/create-goal-validation-error.png)
 
-_Figura 4.57. Wireframe de los errores de validación al crear una meta._
+_Figura 4.53. Wireframe de validación del valor objetivo frente a la línea base._
 
-![Goals Creation Success](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/goal-creation/goals-creation-success.png)
+![Create Goal Completed](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/goal-creation/create-goal-completed.png)
 
-_Figura 4.58. Wireframe de la confirmación de creación de una meta._
+_Figura 4.54. Wireframe de formulario de meta completo._
 
 ![Goals Row Actions](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/goal-creation/goals-row-actions.png)
 
-_Figura 4.59. Wireframe del menú de acciones de una meta._
-
-![Edit Goal](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/goal-creation/edit-goal.png)
-
-_Figura 4.60. Wireframe de la edición de una meta._
+_Figura 4.55. Wireframe de acciones de una meta: editar, cambiar estado y eliminar._
 
 ![Delete Goal Confirm](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/goal-creation/delete-goal-confirm.png)
 
-_Figura 4.61. Wireframe de la confirmación de eliminación de una meta._
+_Figura 4.56. Wireframe de confirmación para eliminar una meta._
+
 
 ##### Goal Tracking and Reduction Plans
 
-El grupo representa el seguimiento de las metas: la actualización de su estado, el plan de reducción con sus iniciativas y el avance registrado de cada una.
+Cubre los planes de reducción de cada meta y sus iniciativas ambientales, con el porcentaje completado de cada plan y el avance de la meta medido con la huella de carbono más reciente.
 
-**User Stories:** US-38 a US-40
+**User Stories:** US-38, US-39, US-40
 
-![Goal Status Updated](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/goal-tracking-and-reduction-plans/goal-status-updated.png)
+![Create Reduction Plan](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/goal-tracking-and-reduction-plans/create-reduction-plan.png)
 
-_Figura 4.62. Wireframe de la actualización del estado de una meta._
+_Figura 4.57. Wireframe de creación de un plan de reducción._
 
-![Reduction Plan Details](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/goal-tracking-and-reduction-plans/reduction-plan-details.png)
+![Register Initiative](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/goal-tracking-and-reduction-plans/register-initiative.png)
 
-_Figura 4.63. Wireframe del detalle del plan de reducción._
+_Figura 4.58. Wireframe de registro de una iniciativa ambiental._
 
 ![Reduction Plan Progress](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/goal-tracking-and-reduction-plans/reduction-plan-progress.png)
 
-_Figura 4.64. Wireframe del avance de las iniciativas del plan._
+_Figura 4.59. Wireframe de avance de la meta y porcentaje completado del plan._
+
 
 #### Mobile Web Browser
 
@@ -2360,11 +2352,11 @@ La versión mobile prioriza los procesos del core business: autenticación, regi
 
 ![Mobile login](./assets/chapter-04/web-applications-ui-ux/wireframes/mobile/authentication/m-login.png)
 
-_Figura 4.65. Wireframe del inicio de sesión en mobile._
+_Figura 4.60. Wireframe del inicio de sesión en mobile._
 
 ![Mobile login Validation Error](./assets/chapter-04/web-applications-ui-ux/wireframes/mobile/authentication/m-login-validation-error.png)
 
-_Figura 4.66. Wireframe del error por credenciales incorrectas en mobile._
+_Figura 4.61. Wireframe del error por credenciales incorrectas en mobile._
 
 ##### Analytics (Mobile)
 
@@ -2372,7 +2364,7 @@ _Figura 4.66. Wireframe del error por credenciales incorrectas en mobile._
 
 ![Mobile dashboard](./assets/chapter-04/web-applications-ui-ux/wireframes/mobile/analytics/m-dashboard.png)
 
-_Figura 4.67. Wireframe del Dashboard en mobile._
+_Figura 4.62. Wireframe del Dashboard en mobile._
 
 ##### Emission Registration (Mobile)
 
@@ -2380,23 +2372,23 @@ _Figura 4.67. Wireframe del Dashboard en mobile._
 
 ![Mobile emissions](./assets/chapter-04/web-applications-ui-ux/wireframes/mobile/emission-registration/m-emissions.png)
 
-_Figura 4.68. Wireframe del listado de emisiones en tarjetas (mobile)._
+_Figura 4.63. Wireframe del listado de emisiones en tarjetas (mobile)._
 
 ![Mobile add Emission Empty](./assets/chapter-04/web-applications-ui-ux/wireframes/mobile/emission-registration/m-add-emission-empty.png)
 
-_Figura 4.69. Wireframe del formulario vacío de emisión en mobile._
+_Figura 4.64. Wireframe del formulario vacío de emisión en mobile._
 
 ![Mobile emission Validation Error](./assets/chapter-04/web-applications-ui-ux/wireframes/mobile/emission-registration/m-emission-validation-error.png)
 
-_Figura 4.70. Wireframe de los errores de validación de emisión en mobile._
+_Figura 4.65. Wireframe de los errores de validación de emisión en mobile._
 
 ![Mobile add Emission Completed](./assets/chapter-04/web-applications-ui-ux/wireframes/mobile/emission-registration/m-add-emission-completed.png)
 
-_Figura 4.71. Wireframe del formulario de emisión completado con factor y estimación en mobile._
+_Figura 4.66. Wireframe del formulario de emisión completado con factor y estimación en mobile._
 
 ![Mobile emissions Success](./assets/chapter-04/web-applications-ui-ux/wireframes/mobile/emission-registration/m-emissions-success.png)
 
-_Figura 4.72. Wireframe de la confirmación del registro de emisión en mobile._
+_Figura 4.67. Wireframe de la confirmación del registro de emisión en mobile._
 
 ##### Report Generation (Mobile)
 
@@ -2404,23 +2396,23 @@ _Figura 4.72. Wireframe de la confirmación del registro de emisión en mobile._
 
 ![Mobile reports Empty](./assets/chapter-04/web-applications-ui-ux/wireframes/mobile/report-generation/m-reports-empty.png)
 
-_Figura 4.73. Wireframe del estado inicial de reportes en mobile._
+_Figura 4.68. Wireframe del estado inicial de reportes en mobile._
 
 ![Mobile generate Report Period Selected](./assets/chapter-04/web-applications-ui-ux/wireframes/mobile/report-generation/m-generate-report-period-selected.png)
 
-_Figura 4.74. Wireframe de la configuración del reporte en mobile._
+_Figura 4.69. Wireframe de la configuración del reporte en mobile._
 
 ![Mobile generate Report No Data Error](./assets/chapter-04/web-applications-ui-ux/wireframes/mobile/report-generation/m-generate-report-no-data-error.png)
 
-_Figura 4.75. Wireframe del estado de periodo sin datos en mobile._
+_Figura 4.70. Wireframe del estado de periodo sin datos en mobile._
 
 ![Mobile reports Success](./assets/chapter-04/web-applications-ui-ux/wireframes/mobile/report-generation/m-reports-success.png)
 
-_Figura 4.76. Wireframe del reporte generado en mobile._
+_Figura 4.71. Wireframe del reporte generado en mobile._
 
 ![Mobile report Download Available](./assets/chapter-04/web-applications-ui-ux/wireframes/mobile/report-generation/m-report-download-available.png)
 
-_Figura 4.77. Wireframe del resumen y descarga del reporte en mobile._
+_Figura 4.72. Wireframe del resumen y descarga del reporte en mobile._
 
 ##### Carbon Footprint Calculation (Mobile)
 
@@ -2428,11 +2420,11 @@ _Figura 4.77. Wireframe del resumen y descarga del reporte en mobile._
 
 ![Mobile carbon Footprint Initial](./assets/chapter-04/web-applications-ui-ux/wireframes/mobile/carbon-footprint-calculation/m-carbon-footprint-initial.png)
 
-_Figura 4.78. Wireframe de los parámetros del cálculo de huella en mobile._
+_Figura 4.73. Wireframe de los parámetros del cálculo de huella en mobile._
 
 ![Mobile carbon Footprint Results Scope](./assets/chapter-04/web-applications-ui-ux/wireframes/mobile/carbon-footprint-calculation/m-carbon-footprint-results-scope.png)
 
-_Figura 4.79. Wireframe de los resultados por alcance en mobile._
+_Figura 4.74. Wireframe de los resultados por alcance en mobile._
 
 ##### Goal Creation (Mobile)
 
@@ -2440,7 +2432,7 @@ _Figura 4.79. Wireframe de los resultados por alcance en mobile._
 
 ![Mobile goals List](./assets/chapter-04/web-applications-ui-ux/wireframes/mobile/goal-creation/m-goals-list.png)
 
-_Figura 4.80. Wireframe del listado de metas en mobile._
+_Figura 4.75. Wireframe del listado de metas en mobile._
 
 #### Consideraciones de UX/UI
 
@@ -2464,7 +2456,7 @@ El usuario ingresa su correo y contraseña y selecciona **Sign In**. El sistema 
 
 ![WF01 - Authentication](./assets/chapter-04/web-applications-ui-ux/wireflows/wf01-authentication.png)
 
-_Figura 4.81. Wireflow WF01 — Authentication._
+_Figura 4.76. Wireflow WF01 — Authentication._
 
 #### WF02 — Organization Registration
 
@@ -2476,7 +2468,7 @@ Desde el inicio de sesión, el usuario selecciona **Create an organization**, co
 
 ![WF02 - Organization Registration](./assets/chapter-04/web-applications-ui-ux/wireflows/wf02-organization-registration.png)
 
-_Figura 4.82. Wireflow WF02 — Organization Registration._
+_Figura 4.77. Wireflow WF02 — Organization Registration._
 
 #### WF03 — Organization Management
 
@@ -2488,19 +2480,19 @@ El usuario consulta la información de la organización, selecciona **Edit Organ
 
 ![WF03 - Organization Management](./assets/chapter-04/web-applications-ui-ux/wireflows/wf03-organization-management.png)
 
-_Figura 4.83. Wireflow WF03 — Organization Management._
+_Figura 4.78. Wireflow WF03 — Organization Management._
 
 #### WF04 — Emission Registration
 
-**User Goal:** Como responsable de sostenibilidad, quiero registrar, editar y eliminar los registros de emisión de cada fuente, para mantener actualizado el inventario de emisiones de mi empresa.
+**User Goal:** Como responsable de sostenibilidad, quiero registrar, consultar, editar y eliminar las fuentes de emisión y sus datos de actividad, para mantener actualizado el inventario de emisiones de mi empresa.
 
-**User Persona:** Claudia Ramírez · **User Stories:** US-11 a US-15, US-45, US-46
+**User Persona:** Claudia Ramírez · **User Stories:** US-11 a US-15, US-18, US-19, US-45
 
-Desde **Emissions**, el usuario selecciona **Add Emission**, ingresa la fuente, la categoría, la cantidad, la unidad y el periodo, y elige el factor de emisión; el formulario muestra la estimación antes de guardar (por ejemplo, 2,200 kWh × 0.2490 kg CO₂e/kWh = 547.8 kg CO₂e). Al seleccionar **Save Entry**, si los datos son válidos el registro se agrega al listado; si no, se muestran los errores. Desde el menú ⋯ de cada registro puede editarlo o eliminarlo; la eliminación pide confirmación y **Cancel** regresa al menú.
+Desde **Emissions**, el usuario selecciona **Add emission** e ingresa la fuente, su tipo, la sede, el alcance, la cantidad, la unidad y el periodo. Si guarda con datos faltantes o inválidos, el formulario marca los campos que debe corregir; con los datos completos el registro se agrega al listado con origen manual. Desde cada fila puede ver el detalle, editar el registro o eliminarlo previa confirmación.
 
 ![WF04 - Emission Registration](./assets/chapter-04/web-applications-ui-ux/wireflows/wf04-emission-registration.png)
 
-_Figura 4.84. Wireflow WF04 — Emission Registration._
+_Figura 4.79. Wireflow WF04 — Emission Registration._
 
 #### WF05 — Report Generation
 
@@ -2512,43 +2504,43 @@ Desde **Reports**, el usuario selecciona **Generate Report**, elige el periodo y
 
 ![WF05 - Report Generation](./assets/chapter-04/web-applications-ui-ux/wireflows/wf05-report-generation.png)
 
-_Figura 4.85. Wireflow WF05 — Report Generation._
+_Figura 4.80. Wireflow WF05 — Report Generation._
 
 #### WF06 — Goal Creation and Reduction Plan
 
-**User Goal:** Como responsable de operaciones, quiero crear metas de reducción con su plan de acción y hacer seguimiento a su avance, para cumplir los objetivos ambientales de la empresa.
+**User Goal:** Como responsable de operaciones, quiero crear metas de reducción medibles con su plan de acción y hacer seguimiento a su avance, para cumplir los objetivos ambientales de la empresa.
 
 **User Persona:** Carlos Mendoza · **User Stories:** US-21 a US-25, US-38 a US-40
 
-Desde **Goals**, el usuario selecciona **Create Goal**, completa la meta y la guarda. Si los datos son válidos, la meta se crea y puede abrir su plan de reducción para revisar las iniciativas y su avance. Desde el menú ⋯ de cada meta puede editarla, actualizar su estado o eliminarla con confirmación.
+Desde **Goals**, el usuario selecciona **Create goal** e ingresa el nombre, el indicador, la línea base, el valor objetivo y la fecha objetivo; si el objetivo no es menor que la línea base, el formulario lo indica. Desde cada meta puede agregar un plan de reducción, registrar iniciativas y actualizar su estado, mientras la tarjeta muestra el avance de la meta y el porcentaje completado del plan. El menú de cada meta permite editarla, cambiar su estado o eliminarla con confirmación.
 
 ![WF06 - Goal Creation and Reduction Plan](./assets/chapter-04/web-applications-ui-ux/wireflows/wf06-goal-creation-and-reduction-plan.png)
 
-_Figura 4.86. Wireflow WF06 — Goal Creation and Reduction Plan._
+_Figura 4.81. Wireflow WF06 — Goal Creation and Reduction Plan._
 
 #### WF07 — Carbon Footprint Calculation
 
-**User Goal:** Como responsable de operaciones, quiero calcular la huella de carbono por alcance y periodo, para conocer el impacto ambiental de la empresa y su evolución.
+**User Goal:** Como responsable de operaciones, quiero asignar un factor de emisión compatible a cada dato de actividad y calcular la huella de carbono por alcance y periodo, para conocer el impacto ambiental de la empresa con resultados confiables.
 
-**User Persona:** Carlos Mendoza · **User Stories:** US-34 a US-37
+**User Persona:** Carlos Mendoza · **User Stories:** US-34 a US-37, US-46
 
-El usuario define el periodo y el alcance y selecciona **Calculate Footprint**. Si los datos de actividad están completos, obtiene el total (25,470 t CO₂e en Q2 2026), el detalle por alcance, la evolución por periodo y el historial. Si faltan datos, el sistema lo indica y ofrece ir a Emissions para completarlos.
+Desde **Carbon Footprint**, el usuario elige el periodo y revisa los datos de actividad con su factor y estado. Si calcula con registros sin factor, el sistema rechaza el cálculo y muestra la lista de pendientes; después de asignar los factores faltantes, el cálculo se completa y se muestran los resultados por alcance y el historial de cálculos.
 
 ![WF07 - Carbon Footprint Calculation](./assets/chapter-04/web-applications-ui-ux/wireflows/wf07-carbon-footprint-calculation.png)
 
-_Figura 4.87. Wireflow WF07 — Carbon Footprint Calculation._
+_Figura 4.82. Wireflow WF07 — Carbon Footprint Calculation._
 
-#### WF08 — CSV Data Import
+#### WF08 — CSV Data Import and API Keys
 
-**User Goal:** Como responsable de sostenibilidad, quiero importar registros de emisión desde un archivo CSV, para no ingresar manualmente grandes volúmenes de datos.
+**User Goal:** Como responsable de sostenibilidad, quiero importar datos de actividad desde un archivo CSV y conectar sistemas externos con una API key, para no ingresar manualmente grandes volúmenes de información.
 
-**User Persona:** Claudia Ramírez · **User Stories:** US-41
+**User Persona:** Claudia Ramírez · **User Stories:** US-41, TS-01 a TS-03
 
-Desde **Emissions**, el usuario selecciona **Import CSV**, carga el archivo y revisa la vista previa. Si todas las filas son válidas, importa el archivo completo. Si hay filas con error (por ejemplo, 4 válidas y 1 sin unidad), decide entre importar solo las válidas o corregir el archivo y cargarlo de nuevo.
+Desde **Data Integration**, el usuario descarga la plantilla, sube o arrastra el archivo y revisa la vista previa con las filas válidas y las filas con errores y su motivo. Al importar, solo se registran las filas válidas y el resultado se agrega al historial. En la pestaña **API keys** puede crear una clave, que se muestra una sola vez, y revocarla cuando ya no se use.
 
-![WF08 - CSV Data Import](./assets/chapter-04/web-applications-ui-ux/wireflows/wf08-csv-data-import.png)
+![WF08 - CSV Data Import and API Keys](./assets/chapter-04/web-applications-ui-ux/wireflows/wf08-csv-data-import.png)
 
-_Figura 4.88. Wireflow WF08 — CSV Data Import._
+_Figura 4.83. Wireflow WF08 — CSV Data Import and API Keys._
 
 #### WF09 — Period Comparison and Indicators
 
@@ -2560,7 +2552,7 @@ Desde el Dashboard, el usuario abre la comparación de periodos (por ejemplo, Q1
 
 ![WF09 - Period Comparison and Indicators](./assets/chapter-04/web-applications-ui-ux/wireflows/wf09-period-comparison-and-indicators.png)
 
-_Figura 4.89. Wireflow WF09 — Period Comparison and Indicators._
+_Figura 4.84. Wireflow WF09 — Period Comparison and Indicators._
 
 #### WF10 — Organization Structure and Users
 
@@ -2572,7 +2564,7 @@ Desde Organization, la administradora abre **Business Units**, registra una nuev
 
 ![WF10 - Organization Structure and Users](./assets/chapter-04/web-applications-ui-ux/wireflows/wf10-organization-structure-and-users.png)
 
-_Figura 4.90. Wireflow WF10 — Organization Structure and Users._
+_Figura 4.85. Wireflow WF10 — Organization Structure and Users._
 
 ### 4.4.3. Web Applications Mock-ups
 
@@ -2605,35 +2597,35 @@ Los campos tienen labels visibles e indicadores de obligatoriedad, los errores s
 
 ![Login Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/authentication/login.png)
 
-_Figura 4.91. Mock-up de la pantalla de inicio de sesión._
+_Figura 4.86. Mock-up de la pantalla de inicio de sesión._
 
 ![Login Validation Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/authentication/login-validation.png)
 
-_Figura 4.92. Mock-up del estado de validación del formulario de inicio de sesión._
+_Figura 4.87. Mock-up del estado de validación del formulario de inicio de sesión._
 
 ![Login Validation Error Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/authentication/login-validation-error.png)
 
-_Figura 4.93. Mock-up del error por credenciales incorrectas._
+_Figura 4.88. Mock-up del error por credenciales incorrectas._
 
 ![Login Success Dashboard Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/authentication/login-success-dashboard.png)
 
-_Figura 4.94. Mock-up del acceso exitoso al Dashboard._
+_Figura 4.89. Mock-up del acceso exitoso al Dashboard._
 
 ![Forgot Password Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/authentication/forgot-password.png)
 
-_Figura 4.95. Mock-up de la solicitud de recuperación de contraseña._
+_Figura 4.90. Mock-up de la solicitud de recuperación de contraseña._
 
 ![Reset Link Sent Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/authentication/reset-link-sent.png)
 
-_Figura 4.96. Mock-up de la confirmación de envío del enlace de recuperación._
+_Figura 4.91. Mock-up de la confirmación de envío del enlace de recuperación._
 
 ![Reset Password Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/authentication/reset-password.png)
 
-_Figura 4.97. Mock-up de la definición de una nueva contraseña._
+_Figura 4.92. Mock-up de la definición de una nueva contraseña._
 
 ![Password Reset Success Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/authentication/password-reset-success.png)
 
-_Figura 4.98. Mock-up de la confirmación de contraseña restablecida._
+_Figura 4.93. Mock-up de la confirmación de contraseña restablecida._
 
 ##### Organization Registration
 
@@ -2641,19 +2633,19 @@ _Figura 4.98. Mock-up de la confirmación de contraseña restablecida._
 
 ![Register Org Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/organization-registration/register-org.png)
 
-_Figura 4.99. Mock-up del formulario inicial de registro de una organización._
+_Figura 4.94. Mock-up del formulario inicial de registro de una organización._
 
 ![Register Org Validation Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/organization-registration/register-org-validation.png)
 
-_Figura 4.100. Mock-up del formulario de registro con la información ingresada._
+_Figura 4.95. Mock-up del formulario de registro con la información ingresada._
 
 ![Register Org Validation Error Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/organization-registration/register-org-validation-error.png)
 
-_Figura 4.101. Mock-up de los errores de validación del registro._
+_Figura 4.96. Mock-up de los errores de validación del registro._
 
 ![Register Org Success Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/organization-registration/register-org-success.png)
 
-_Figura 4.102. Mock-up de la confirmación del registro de la organización._
+_Figura 4.97. Mock-up de la confirmación del registro de la organización._
 
 ##### Organization Management
 
@@ -2661,19 +2653,19 @@ _Figura 4.102. Mock-up de la confirmación del registro de la organización._
 
 ![Org Overview Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/organization-management/org-overview.png)
 
-_Figura 4.103. Mock-up de la información general de la organización._
+_Figura 4.98. Mock-up de la información general de la organización._
 
 ![Org Edit Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/organization-management/org-edit.png)
 
-_Figura 4.104. Mock-up de la edición de los datos de la organización._
+_Figura 4.99. Mock-up de la edición de los datos de la organización._
 
 ![Org Edit Validation Error Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/organization-management/org-edit-validation-error.png)
 
-_Figura 4.105. Mock-up de los errores de validación durante la edición._
+_Figura 4.100. Mock-up de los errores de validación durante la edición._
 
 ![Org Update Success Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/organization-management/org-update-success.png)
 
-_Figura 4.106. Mock-up de la confirmación de actualización de la organización._
+_Figura 4.101. Mock-up de la confirmación de actualización de la organización._
 
 ##### Users, Sites and Business Units
 
@@ -2681,115 +2673,112 @@ _Figura 4.106. Mock-up de la confirmación de actualización de la organización
 
 ![Users List Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/users-sites-and-business-units/users-list.png)
 
-_Figura 4.107. Mock-up del listado de usuarios de la organización._
+_Figura 4.102. Mock-up del listado de usuarios de la organización._
 
 ![Add User Assign Role Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/users-sites-and-business-units/add-user-assign-role.png)
 
-_Figura 4.108. Mock-up de la invitación de un usuario con asignación de rol y sede._
+_Figura 4.103. Mock-up de la invitación de un usuario con asignación de rol y sede._
 
 ![Sites Permissions Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/users-sites-and-business-units/sites-permissions.png)
 
-_Figura 4.109. Mock-up de las sedes y sus permisos._
+_Figura 4.104. Mock-up de las sedes y sus permisos._
 
 ![Business Units Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/users-sites-and-business-units/business-units.png)
 
-_Figura 4.110. Mock-up del listado de unidades de negocio._
+_Figura 4.105. Mock-up del listado de unidades de negocio._
 
 ![Add Business Unit Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/users-sites-and-business-units/add-business-unit.png)
 
-_Figura 4.111. Mock-up del registro de una unidad de negocio._
+_Figura 4.106. Mock-up del registro de una unidad de negocio._
 
 ##### Emission Registration
 
-**User Stories:** US-11 a US-15, US-45, US-46
+El grupo representa el registro y mantenimiento de las fuentes de emisión y sus datos de actividad. Incluye el listado con el resumen por alcance, la búsqueda y los filtros por alcance, periodo y fuente; el formulario de registro con sus validaciones; y el detalle, la edición y la eliminación de cada registro. La asignación del factor de emisión se realiza en Carbon Footprint Calculation.
+
+**User Stories:** US-11 a US-15, US-18, US-19, US-45
 
 ![Emissions Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/emission-registration/emissions.png)
 
-_Figura 4.112. Mock-up del listado de emisiones registradas._
+_Figura 4.107. Mock-up de listado de registros de emisión con resumen por alcance, búsqueda y filtros._
 
 ![Add Emission Empty Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/emission-registration/add-emission-empty.png)
 
-_Figura 4.113. Mock-up del formulario vacío para registrar una emisión._
-
-![Add Emission Completed Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/emission-registration/add-emission-completed.png)
-
-_Figura 4.114. Mock-up del formulario de emisión con los datos de actividad ingresados._
-
-![Add Emission Factor Selector Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/emission-registration/add-emission-factor-selector.png)
-
-_Figura 4.115. Mock-up del selector de factores de emisión._
-
-![Add Emission Factor Selected Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/emission-registration/add-emission-factor-selected.png)
-
-_Figura 4.116. Mock-up del formulario con el factor de emisión seleccionado y la estimación calculada._
+_Figura 4.108. Mock-up de formulario para registrar una fuente de emisión y su dato de actividad._
 
 ![Emission Validation Error Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/emission-registration/emission-validation-error.png)
 
-_Figura 4.117. Mock-up de los errores de validación del registro de emisión._
+_Figura 4.109. Mock-up de validación de campos obligatorios del formulario._
 
-![Emissions Success Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/emission-registration/emissions-success.png)
+![Add Emission Completed Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/emission-registration/add-emission-completed.png)
 
-_Figura 4.118. Mock-up de la confirmación del registro de una emisión._
+_Figura 4.110. Mock-up de formulario completo antes de guardar._
 
-![Emissions Row Actions Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/emission-registration/emissions-row-actions.png)
+![Emission Details Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/emission-registration/emission-details.png)
 
-_Figura 4.119. Mock-up del menú de acciones de un registro de emisión._
+_Figura 4.111. Mock-up de detalle de un registro de emisión._
 
 ![Edit Emission Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/emission-registration/edit-emission.png)
 
-_Figura 4.120. Mock-up de la edición de un registro de emisión._
-
-![Emission Update Success Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/emission-registration/emission-update-success.png)
-
-_Figura 4.121. Mock-up de la confirmación de actualización de un registro._
+_Figura 4.112. Mock-up de edición de un registro de emisión._
 
 ![Delete Emission Confirm Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/emission-registration/delete-emission-confirm.png)
 
-_Figura 4.122. Mock-up de la confirmación de eliminación de un registro._
+_Figura 4.113. Mock-up de confirmación para eliminar un registro de emisión._
+
 
 ##### Data Integration
 
-**User Stories:** US-41
+Cubre la importación masiva de datos de actividad desde un archivo CSV y la gestión de las API keys con las que un sistema externo usa la EcoTrack API. Antes de importar se muestra una revisión con las filas válidas y las filas con errores y su motivo; solo se importan las filas válidas y el resultado queda en el historial.
+
+**User Stories:** US-41, TS-01, TS-02, TS-03
 
 ![Import Csv Upload Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/data-integration/import-csv-upload.png)
 
-_Figura 4.123. Mock-up de la carga de un archivo CSV._
+_Figura 4.114. Mock-up de carga de un archivo CSV con plantilla y columnas requeridas._
 
 ![Import Csv Preview Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/data-integration/import-csv-preview.png)
 
-_Figura 4.124. Mock-up de la vista previa con la validación de filas._
+_Figura 4.115. Mock-up de revisión de la importación con filas válidas y filas con errores._
 
 ![Import Csv Success Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/data-integration/import-csv-success.png)
 
-_Figura 4.125. Mock-up de la confirmación de la importación._
+_Figura 4.116. Mock-up de resultado de la importación e historial._
+
+![Api Keys Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/data-integration/api-keys.png)
+
+_Figura 4.117. Mock-up de gestión de API keys para sistemas externos._
+
+![Api Key Issued Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/data-integration/api-key-issued.png)
+
+_Figura 4.118. Mock-up de API key creada, mostrada una sola vez._
+
 
 ##### Carbon Footprint Calculation
 
-**User Stories:** US-34 a US-37
+Muestra los datos de actividad del periodo con el factor de emisión asignado a cada uno y su estado. El cálculo es de todo o nada: si falta algún factor compatible se muestra la lista de pendientes y no se guarda ningún resultado. Con el cálculo completo se presentan los resultados por alcance y el historial de cálculos.
 
-![Carbon Footprint Initial Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/carbon-footprint-calculation/carbon-footprint-initial.png)
+**User Stories:** US-34, US-35, US-36, US-37, US-46
 
-_Figura 4.126. Mock-up del estado inicial del cálculo de la huella de carbono._
+![Carbon Footprint Factors Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/carbon-footprint-calculation/carbon-footprint-factors.png)
 
-![Carbon Footprint Calculate Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/carbon-footprint-calculation/carbon-footprint-calculate.png)
+_Figura 4.119. Mock-up de datos de actividad del periodo con su factor de emisión y estado._
 
-_Figura 4.127. Mock-up de la revisión de datos y ejecución del cálculo._
+![Factor Selector Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/carbon-footprint-calculation/factor-selector.png)
 
-![Carbon Footprint Results Scope Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/carbon-footprint-calculation/carbon-footprint-results-scope.png)
-
-_Figura 4.128. Mock-up de los resultados de la huella de carbono por alcance._
-
-![Carbon Footprint Results Period Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/carbon-footprint-calculation/carbon-footprint-results-period.png)
-
-_Figura 4.129. Mock-up de los resultados de la huella de carbono por periodo._
-
-![Carbon Footprint History Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/carbon-footprint-calculation/carbon-footprint-history.png)
-
-_Figura 4.130. Mock-up del historial de cálculos._
+_Figura 4.120. Mock-up de selección de un factor de emisión compatible._
 
 ![Carbon Footprint Insufficient Data Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/carbon-footprint-calculation/carbon-footprint-insufficient-data.png)
 
-_Figura 4.131. Mock-up del estado de datos de actividad insuficientes._
+_Figura 4.121. Mock-up de cálculo rechazado con la lista de pendientes._
+
+![Carbon Footprint Results Scope Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/carbon-footprint-calculation/carbon-footprint-results-scope.png)
+
+_Figura 4.122. Mock-up de resultados de la huella por alcance._
+
+![Carbon Footprint History Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/carbon-footprint-calculation/carbon-footprint-history.png)
+
+_Figura 4.123. Mock-up de historial de cálculos de huella._
+
 
 ##### Analytics
 
@@ -2797,23 +2786,23 @@ _Figura 4.131. Mock-up del estado de datos de actividad insuficientes._
 
 ![Dashboard Environmental Summary Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/analytics/dashboard-environmental-summary.png)
 
-_Figura 4.132. Mock-up del resumen ambiental del Dashboard._
+_Figura 4.124. Mock-up del resumen ambiental del Dashboard._
 
 ![Dashboard Emissions By Scope Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/analytics/dashboard-emissions-by-scope.png)
 
-_Figura 4.133. Mock-up de las emisiones por alcance._
+_Figura 4.125. Mock-up de las emisiones por alcance._
 
 ![Dashboard Period Comparison Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/analytics/dashboard-period-comparison.png)
 
-_Figura 4.134. Mock-up de la comparación de emisiones entre periodos._
+_Figura 4.126. Mock-up de la comparación de emisiones entre periodos._
 
 ![Dashboard Updated Results Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/analytics/dashboard-updated-results.png)
 
-_Figura 4.135. Mock-up de los resultados actualizados tras registrar datos nuevos._
+_Figura 4.127. Mock-up de los resultados actualizados tras registrar datos nuevos._
 
 ![Reporting Period Comparison Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/analytics/reporting-period-comparison.png)
 
-_Figura 4.136. Mock-up de la comparación de periodos en el módulo de reportes._
+_Figura 4.128. Mock-up de la comparación de periodos en el módulo de reportes._
 
 ##### Report Generation
 
@@ -2821,83 +2810,81 @@ _Figura 4.136. Mock-up de la comparación de periodos en el módulo de reportes.
 
 ![Reports Empty Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/report-generation/reports-empty.png)
 
-_Figura 4.137. Mock-up del estado inicial del módulo de reportes._
+_Figura 4.129. Mock-up del estado inicial del módulo de reportes._
 
 ![Generate Report Empty Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/report-generation/generate-report-empty.png)
 
-_Figura 4.138. Mock-up del formulario inicial para generar un reporte._
+_Figura 4.130. Mock-up del formulario inicial para generar un reporte._
 
 ![Generate Report Period Selected Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/report-generation/generate-report-period-selected.png)
 
-_Figura 4.139. Mock-up de la configuración del reporte con el periodo seleccionado._
+_Figura 4.131. Mock-up de la configuración del reporte con el periodo seleccionado._
 
 ![Generate Report No Data Error Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/report-generation/generate-report-no-data-error.png)
 
-_Figura 4.140. Mock-up del estado informativo de periodo sin datos._
+_Figura 4.132. Mock-up del estado informativo de periodo sin datos._
 
 ![Generate Report Success Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/report-generation/generate-report-success.png)
 
-_Figura 4.141. Mock-up de la confirmación de generación del reporte._
+_Figura 4.133. Mock-up de la confirmación de generación del reporte._
 
 ![Reports Previous Reports Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/report-generation/reports-previous-reports.png)
 
-_Figura 4.142. Mock-up de la consulta de reportes generados anteriormente._
+_Figura 4.134. Mock-up de la consulta de reportes generados anteriormente._
 
 ![Report Download Available Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/report-generation/report-download-available.png)
 
-_Figura 4.143. Mock-up del reporte con la descarga disponible._
+_Figura 4.135. Mock-up del reporte con la descarga disponible._
 
 ##### Goal Creation
 
-**User Stories:** US-21 a US-25
+Representa la creación y gestión de metas de reducción medibles: el listado con los contadores por estado y el avance de cada meta, el formulario con la validación de que el objetivo sea menor que la línea base y la fecha sea futura, y las acciones para editar, cambiar el estado o eliminar una meta.
+
+**User Stories:** US-21, US-22, US-23, US-24, US-25
 
 ![Goals List Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/goal-creation/goals-list.png)
 
-_Figura 4.144. Mock-up del listado de metas de reducción._
+_Figura 4.136. Mock-up de listado de metas con avance, planes e iniciativas._
 
 ![Create Goal Empty Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/goal-creation/create-goal-empty.png)
 
-_Figura 4.145. Mock-up del formulario vacío para crear una meta._
-
-![Create Goal Completed Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/goal-creation/create-goal-completed.png)
-
-_Figura 4.146. Mock-up del formulario de meta con los datos completados._
+_Figura 4.137. Mock-up de formulario para crear una meta de reducción._
 
 ![Create Goal Validation Error Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/goal-creation/create-goal-validation-error.png)
 
-_Figura 4.147. Mock-up de los errores de validación al crear una meta._
+_Figura 4.138. Mock-up de validación del valor objetivo frente a la línea base._
 
-![Goals Creation Success Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/goal-creation/goals-creation-success.png)
+![Create Goal Completed Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/goal-creation/create-goal-completed.png)
 
-_Figura 4.148. Mock-up de la confirmación de creación de una meta._
+_Figura 4.139. Mock-up de formulario de meta completo._
 
 ![Goals Row Actions Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/goal-creation/goals-row-actions.png)
 
-_Figura 4.149. Mock-up del menú de acciones de una meta._
-
-![Edit Goal Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/goal-creation/edit-goal.png)
-
-_Figura 4.150. Mock-up de la edición de una meta._
+_Figura 4.140. Mock-up de acciones de una meta: editar, cambiar estado y eliminar._
 
 ![Delete Goal Confirm Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/goal-creation/delete-goal-confirm.png)
 
-_Figura 4.151. Mock-up de la confirmación de eliminación de una meta._
+_Figura 4.141. Mock-up de confirmación para eliminar una meta._
+
 
 ##### Goal Tracking and Reduction Plans
 
-**User Stories:** US-38 a US-40
+Cubre los planes de reducción de cada meta y sus iniciativas ambientales, con el porcentaje completado de cada plan y el avance de la meta medido con la huella de carbono más reciente.
 
-![Goal Status Updated Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/goal-tracking-and-reduction-plans/goal-status-updated.png)
+**User Stories:** US-38, US-39, US-40
 
-_Figura 4.152. Mock-up de la actualización del estado de una meta._
+![Create Reduction Plan Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/goal-tracking-and-reduction-plans/create-reduction-plan.png)
 
-![Reduction Plan Details Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/goal-tracking-and-reduction-plans/reduction-plan-details.png)
+_Figura 4.142. Mock-up de creación de un plan de reducción._
 
-_Figura 4.153. Mock-up del detalle del plan de reducción._
+![Register Initiative Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/goal-tracking-and-reduction-plans/register-initiative.png)
+
+_Figura 4.143. Mock-up de registro de una iniciativa ambiental._
 
 ![Reduction Plan Progress Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/goal-tracking-and-reduction-plans/reduction-plan-progress.png)
 
-_Figura 4.154. Mock-up del avance de las iniciativas del plan._
+_Figura 4.144. Mock-up de avance de la meta y porcentaje completado del plan._
+
 
 #### Mobile Web Browser
 
@@ -2905,7 +2892,7 @@ La versión mobile aplica el mismo Design System mediante componentes reutilizab
 
 ![Mobile Components](./assets/chapter-04/web-applications-ui-ux/mock-ups/mobile/mobile-components.png)
 
-_Figura 4.155. Componentes reutilizables de la versión mobile._
+_Figura 4.145. Componentes reutilizables de la versión mobile._
 
 ##### Authentication (Mobile)
 
@@ -2913,11 +2900,11 @@ _Figura 4.155. Componentes reutilizables de la versión mobile._
 
 ![Mobile login Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/mobile/authentication/m-login.png)
 
-_Figura 4.156. Mock-up del inicio de sesión en mobile._
+_Figura 4.146. Mock-up del inicio de sesión en mobile._
 
 ![Mobile login Validation Error Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/mobile/authentication/m-login-validation-error.png)
 
-_Figura 4.157. Mock-up del error por credenciales incorrectas en mobile._
+_Figura 4.147. Mock-up del error por credenciales incorrectas en mobile._
 
 ##### Analytics (Mobile)
 
@@ -2925,7 +2912,7 @@ _Figura 4.157. Mock-up del error por credenciales incorrectas en mobile._
 
 ![Mobile dashboard Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/mobile/analytics/m-dashboard.png)
 
-_Figura 4.158. Mock-up del Dashboard en mobile._
+_Figura 4.148. Mock-up del Dashboard en mobile._
 
 ##### Emission Registration (Mobile)
 
@@ -2933,23 +2920,23 @@ _Figura 4.158. Mock-up del Dashboard en mobile._
 
 ![Mobile emissions Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/mobile/emission-registration/m-emissions.png)
 
-_Figura 4.159. Mock-up del listado de emisiones en tarjetas (mobile)._
+_Figura 4.149. Mock-up del listado de emisiones en tarjetas (mobile)._
 
 ![Mobile add Emission Empty Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/mobile/emission-registration/m-add-emission-empty.png)
 
-_Figura 4.160. Mock-up del formulario vacío de emisión en mobile._
+_Figura 4.150. Mock-up del formulario vacío de emisión en mobile._
 
 ![Mobile emission Validation Error Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/mobile/emission-registration/m-emission-validation-error.png)
 
-_Figura 4.161. Mock-up de los errores de validación de emisión en mobile._
+_Figura 4.151. Mock-up de los errores de validación de emisión en mobile._
 
 ![Mobile add Emission Completed Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/mobile/emission-registration/m-add-emission-completed.png)
 
-_Figura 4.162. Mock-up del formulario de emisión completado con factor y estimación en mobile._
+_Figura 4.152. Mock-up del formulario de emisión completado con factor y estimación en mobile._
 
 ![Mobile emissions Success Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/mobile/emission-registration/m-emissions-success.png)
 
-_Figura 4.163. Mock-up de la confirmación del registro de emisión en mobile._
+_Figura 4.153. Mock-up de la confirmación del registro de emisión en mobile._
 
 ##### Report Generation (Mobile)
 
@@ -2957,23 +2944,23 @@ _Figura 4.163. Mock-up de la confirmación del registro de emisión en mobile._
 
 ![Mobile reports Empty Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/mobile/report-generation/m-reports-empty.png)
 
-_Figura 4.164. Mock-up del estado inicial de reportes en mobile._
+_Figura 4.154. Mock-up del estado inicial de reportes en mobile._
 
 ![Mobile generate Report Period Selected Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/mobile/report-generation/m-generate-report-period-selected.png)
 
-_Figura 4.165. Mock-up de la configuración del reporte en mobile._
+_Figura 4.155. Mock-up de la configuración del reporte en mobile._
 
 ![Mobile generate Report No Data Error Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/mobile/report-generation/m-generate-report-no-data-error.png)
 
-_Figura 4.166. Mock-up del estado de periodo sin datos en mobile._
+_Figura 4.156. Mock-up del estado de periodo sin datos en mobile._
 
 ![Mobile reports Success Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/mobile/report-generation/m-reports-success.png)
 
-_Figura 4.167. Mock-up del reporte generado en mobile._
+_Figura 4.157. Mock-up del reporte generado en mobile._
 
 ![Mobile report Download Available Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/mobile/report-generation/m-report-download-available.png)
 
-_Figura 4.168. Mock-up del resumen y descarga del reporte en mobile._
+_Figura 4.158. Mock-up del resumen y descarga del reporte en mobile._
 
 ##### Carbon Footprint Calculation (Mobile)
 
@@ -2981,11 +2968,11 @@ _Figura 4.168. Mock-up del resumen y descarga del reporte en mobile._
 
 ![Mobile carbon Footprint Initial Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/mobile/carbon-footprint-calculation/m-carbon-footprint-initial.png)
 
-_Figura 4.169. Mock-up de los parámetros del cálculo de huella en mobile._
+_Figura 4.159. Mock-up de los parámetros del cálculo de huella en mobile._
 
 ![Mobile carbon Footprint Results Scope Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/mobile/carbon-footprint-calculation/m-carbon-footprint-results-scope.png)
 
-_Figura 4.170. Mock-up de los resultados por alcance en mobile._
+_Figura 4.160. Mock-up de los resultados por alcance en mobile._
 
 ##### Goal Creation (Mobile)
 
@@ -2993,7 +2980,7 @@ _Figura 4.170. Mock-up de los resultados por alcance en mobile._
 
 ![Mobile goals List Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/mobile/goal-creation/m-goals-list.png)
 
-_Figura 4.171. Mock-up del listado de metas en mobile._
+_Figura 4.161. Mock-up del listado de metas en mobile._
 
 ### 4.4.4. Web Applications User Flow Diagrams
 
@@ -3020,7 +3007,7 @@ El usuario ingresa su correo y contraseña y selecciona **Sign In**. El sistema 
 
 ![UF01 - Authentication](./assets/chapter-04/web-applications-ui-ux/user-flows/uf01-authentication.png)
 
-_Figura 4.172. User Flow Diagram UF01 — Authentication._
+_Figura 4.162. User Flow Diagram UF01 — Authentication._
 
 #### UF02 — Organization Registration
 
@@ -3038,7 +3025,7 @@ Desde el inicio de sesión, el usuario selecciona **Create an organization**, co
 
 ![UF02 - Organization Registration](./assets/chapter-04/web-applications-ui-ux/user-flows/uf02-organization-registration.png)
 
-_Figura 4.173. User Flow Diagram UF02 — Organization Registration._
+_Figura 4.163. User Flow Diagram UF02 — Organization Registration._
 
 #### UF03 — Organization Management
 
@@ -3058,27 +3045,28 @@ El usuario consulta la información de la organización, selecciona **Edit Organ
 
 ![UF03 - Organization Management](./assets/chapter-04/web-applications-ui-ux/user-flows/uf03-organization-management.png)
 
-_Figura 4.174. User Flow Diagram UF03 — Organization Management._
+_Figura 4.164. User Flow Diagram UF03 — Organization Management._
 
 #### UF04 — Emission Registration
 
-**User Goal:** Como responsable de sostenibilidad, quiero registrar, editar y eliminar los registros de emisión de cada fuente, para mantener actualizado el inventario de emisiones de mi empresa.
+**User Goal:** Como responsable de sostenibilidad, quiero registrar, consultar, editar y eliminar las fuentes de emisión y sus datos de actividad, para mantener actualizado el inventario de emisiones de mi empresa.
 
-**User Persona:** Claudia Ramírez · **User Stories:** US-11 a US-15, US-45, US-46
+**User Persona:** Claudia Ramírez · **User Stories:** US-11 a US-15, US-18, US-19, US-45
 
-Desde **Emissions**, el usuario selecciona **Add Emission**, ingresa la fuente, la categoría, la cantidad, la unidad y el periodo, y elige el factor de emisión; el formulario muestra la estimación antes de guardar (por ejemplo, 2,200 kWh × 0.2490 kg CO₂e/kWh = 547.8 kg CO₂e). Al seleccionar **Save Entry**, si los datos son válidos el registro se agrega al listado; si no, se muestran los errores. Desde el menú ⋯ de cada registro puede editarlo o eliminarlo; la eliminación pide confirmación y **Cancel** regresa al menú.
+Desde **Emissions**, el usuario selecciona **Add emission** e ingresa la fuente, su tipo, la sede, el alcance, la cantidad, la unidad y el periodo. Si guarda con datos faltantes o inválidos, el formulario marca los campos que debe corregir; con los datos completos el registro se agrega al listado con origen manual. Desde cada fila puede ver el detalle, editar el registro o eliminarlo previa confirmación.
 
 **Condiciones evaluadas:**
 
-- **Valid data?** Se cumple cuando la fuente, el periodo, la cantidad (mayor que 0) y la unidad están completos y hay un factor de emisión seleccionado.
+- **Valid data?** Se cumple cuando la fuente, su tipo, la sede, el alcance, la unidad, el periodo (AAAA-MM) y una cantidad mayor que cero están completos.
+- **Change it?** El usuario decide si edita o elimina un registro existente.
 
-**Unhappy paths:** campo obligatorio vacío o cantidad no válida (regresa al formulario).
+**Unhappy paths:** campo obligatorio vacío, cantidad no positiva o periodo inválido (regresa al formulario).
 
-**Rutas alternativas:** editar un registro; eliminar un registro con confirmación.
+**Rutas alternativas:** ver el detalle de un registro; editarlo; eliminarlo con confirmación; buscar y filtrar por alcance, periodo y fuente.
 
 ![UF04 - Emission Registration](./assets/chapter-04/web-applications-ui-ux/user-flows/uf04-emission-registration.png)
 
-_Figura 4.175. User Flow Diagram UF04 — Emission Registration._
+_Figura 4.165. User Flow Diagram UF04 — Emission Registration._
 
 #### UF05 — Report Generation
 
@@ -3096,64 +3084,70 @@ Desde **Reports**, el usuario selecciona **Generate Report**, elige el periodo y
 
 ![UF05 - Report Generation](./assets/chapter-04/web-applications-ui-ux/user-flows/uf05-report-generation.png)
 
-_Figura 4.176. User Flow Diagram UF05 — Report Generation._
+_Figura 4.166. User Flow Diagram UF05 — Report Generation._
 
 #### UF06 — Goal Creation and Reduction Plan
 
-**User Goal:** Como responsable de operaciones, quiero crear metas de reducción con su plan de acción y hacer seguimiento a su avance, para cumplir los objetivos ambientales de la empresa.
+**User Goal:** Como responsable de operaciones, quiero crear metas de reducción medibles con su plan de acción y hacer seguimiento a su avance, para cumplir los objetivos ambientales de la empresa.
 
 **User Persona:** Carlos Mendoza · **User Stories:** US-21 a US-25, US-38 a US-40
 
-Desde **Goals**, el usuario selecciona **Create Goal**, completa la meta y la guarda. Si los datos son válidos, la meta se crea y puede abrir su plan de reducción para revisar las iniciativas y su avance. Desde el menú ⋯ de cada meta puede editarla, actualizar su estado o eliminarla con confirmación.
+Desde **Goals**, el usuario selecciona **Create goal** e ingresa el nombre, el indicador, la línea base, el valor objetivo y la fecha objetivo; si el objetivo no es menor que la línea base, el formulario lo indica. Desde cada meta puede agregar un plan de reducción, registrar iniciativas y actualizar su estado, mientras la tarjeta muestra el avance de la meta y el porcentaje completado del plan. El menú de cada meta permite editarla, cambiar su estado o eliminarla con confirmación.
 
 **Condiciones evaluadas:**
 
-- **Valid data?** Se cumple cuando el nombre, el alcance, el año base, el año meta y el porcentaje de reducción están completos, y el año meta es posterior al año base.
+- **Target lower than baseline and future date?** El valor objetivo debe ser menor que la línea base y la fecha objetivo debe ser futura.
+- **Goal status changes?** El usuario marca la meta como activa, en riesgo o cumplida según su avance.
 
-**Unhappy paths:** datos faltantes o año meta no válido (regresa al formulario).
+**Unhappy paths:** objetivo mayor o igual que la línea base, o fecha pasada (regresa al formulario).
 
-**Rutas alternativas:** editar meta, actualizar estado y eliminar meta.
+**Rutas alternativas:** editar la meta; eliminarla con sus planes e iniciativas; eliminar un plan o una iniciativa.
 
 ![UF06 - Goal Creation and Reduction Plan](./assets/chapter-04/web-applications-ui-ux/user-flows/uf06-goal-creation-and-reduction-plan.png)
 
-_Figura 4.177. User Flow Diagram UF06 — Goal Creation and Reduction Plan._
+_Figura 4.167. User Flow Diagram UF06 — Goal Creation and Reduction Plan._
 
 #### UF07 — Carbon Footprint Calculation
 
-**User Goal:** Como responsable de operaciones, quiero calcular la huella de carbono por alcance y periodo, para conocer el impacto ambiental de la empresa y su evolución.
+**User Goal:** Como responsable de operaciones, quiero asignar un factor de emisión compatible a cada dato de actividad y calcular la huella de carbono por alcance y periodo, para conocer el impacto ambiental de la empresa con resultados confiables.
 
-**User Persona:** Carlos Mendoza · **User Stories:** US-34 a US-37
+**User Persona:** Carlos Mendoza · **User Stories:** US-34 a US-37, US-46
 
-El usuario define el periodo y el alcance y selecciona **Calculate Footprint**. Si los datos de actividad están completos, obtiene el total (25,470 t CO₂e en Q2 2026), el detalle por alcance, la evolución por periodo y el historial. Si faltan datos, el sistema lo indica y ofrece ir a Emissions para completarlos.
+Desde **Carbon Footprint**, el usuario elige el periodo y revisa los datos de actividad con su factor y estado. Si calcula con registros sin factor, el sistema rechaza el cálculo y muestra la lista de pendientes; después de asignar los factores faltantes, el cálculo se completa y se muestran los resultados por alcance y el historial de cálculos.
 
 **Condiciones evaluadas:**
 
-- **Activity data complete?** Se cumple cuando todas las fuentes del periodo tienen datos de actividad y un factor de emisión asignado.
+- **Every record has a compatible factor?** Cada dato de actividad del periodo debe tener asignado un factor con su mismo alcance y unidad.
 
-**Unhappy paths:** datos de actividad insuficientes (redirige al registro de emisiones).
+**Unhappy paths:** cálculo rechazado por datos sin factor; el sistema lista los pendientes y no guarda resultados.
+
+**Rutas alternativas:** cambiar el factor de un registro; consultar otro periodo; revisar el historial de cálculos.
 
 ![UF07 - Carbon Footprint Calculation](./assets/chapter-04/web-applications-ui-ux/user-flows/uf07-carbon-footprint-calculation.png)
 
-_Figura 4.178. User Flow Diagram UF07 — Carbon Footprint Calculation._
+_Figura 4.168. User Flow Diagram UF07 — Carbon Footprint Calculation._
 
-#### UF08 — CSV Data Import
+#### UF08 — CSV Data Import and API Keys
 
-**User Goal:** Como responsable de sostenibilidad, quiero importar registros de emisión desde un archivo CSV, para no ingresar manualmente grandes volúmenes de datos.
+**User Goal:** Como responsable de sostenibilidad, quiero importar datos de actividad desde un archivo CSV y conectar sistemas externos con una API key, para no ingresar manualmente grandes volúmenes de información.
 
-**User Persona:** Claudia Ramírez · **User Stories:** US-41
+**User Persona:** Claudia Ramírez · **User Stories:** US-41, TS-01 a TS-03
 
-Desde **Emissions**, el usuario selecciona **Import CSV**, carga el archivo y revisa la vista previa. Si todas las filas son válidas, importa el archivo completo. Si hay filas con error (por ejemplo, 4 válidas y 1 sin unidad), decide entre importar solo las válidas o corregir el archivo y cargarlo de nuevo.
+Desde **Data Integration**, el usuario descarga la plantilla, sube o arrastra el archivo y revisa la vista previa con las filas válidas y las filas con errores y su motivo. Al importar, solo se registran las filas válidas y el resultado se agrega al historial. En la pestaña **API keys** puede crear una clave, que se muestra una sola vez, y revocarla cuando ya no se use.
 
 **Condiciones evaluadas:**
 
-- **Rows with errors?** Se cumple cuando cada fila tiene fuente, periodo, cantidad y unidad válidos.
-- **Import valid rows only?** Se cumple cuando el usuario decide omitir las filas con error.
+- **.csv, not empty, up to 1 MB?** Se valida en la aplicación antes de enviar el archivo.
+- **Required structure?** La primera fila debe ser `emissionSourceId, period, quantity, unit`; si no, no se importa nada.
+- **Import?** El usuario confirma la importación de las filas válidas o cancela.
 
-**Unhappy paths:** archivo con filas inválidas (importa solo las válidas o corrige y vuelve a cargar).
+**Unhappy paths:** archivo que no es CSV, vacío o demasiado grande; estructura incorrecta; filas con errores, que se omiten indicando su motivo.
 
-![UF08 - CSV Data Import](./assets/chapter-04/web-applications-ui-ux/user-flows/uf08-csv-data-import.png)
+**Rutas alternativas:** descargar la plantilla con las fuentes de la organización; crear o revocar una API key para un sistema externo.
 
-_Figura 4.179. User Flow Diagram UF08 — CSV Data Import._
+![UF08 - CSV Data Import and API Keys](./assets/chapter-04/web-applications-ui-ux/user-flows/uf08-csv-data-import.png)
+
+_Figura 4.169. User Flow Diagram UF08 — CSV Data Import and API Keys._
 
 #### UF09 — Period Comparison and Indicators
 
@@ -3173,7 +3167,7 @@ Desde el Dashboard, el usuario abre la comparación de periodos (por ejemplo, Q1
 
 ![UF09 - Period Comparison and Indicators](./assets/chapter-04/web-applications-ui-ux/user-flows/uf09-period-comparison-and-indicators.png)
 
-_Figura 4.180. User Flow Diagram UF09 — Period Comparison and Indicators._
+_Figura 4.170. User Flow Diagram UF09 — Period Comparison and Indicators._
 
 #### UF10 — Organization Structure and Users
 
@@ -3194,7 +3188,7 @@ Desde Organization, la administradora abre **Business Units**, registra una nuev
 
 ![UF10 - Organization Structure and Users](./assets/chapter-04/web-applications-ui-ux/user-flows/uf10-organization-structure-and-users.png)
 
-_Figura 4.181. User Flow Diagram UF10 — Organization Structure and Users._
+_Figura 4.171. User Flow Diagram UF10 — Organization Structure and Users._
 
 ## 4.5. Web Applications Prototyping
 
@@ -3211,11 +3205,11 @@ Los prototipos interactivos de EcoTrack se construyeron en Figma sobre los Mock-
 
 ![Desktop Prototype](./assets/chapter-04/web-applications-ui-ux/prototype/desktop-prototype.png)
 
-_Figura 4.182. Conexiones del prototipo interactivo para Desktop Web Browser._
+_Figura 4.172. Conexiones del prototipo interactivo para Desktop Web Browser._
 
 ![Mobile Prototype](./assets/chapter-04/web-applications-ui-ux/prototype/mobile-prototype.png)
 
-_Figura 4.183. Conexiones del prototipo interactivo para Mobile Web Browser._
+_Figura 4.173. Conexiones del prototipo interactivo para Mobile Web Browser._
 
 **Prototipos en Figma:**
 
@@ -3226,7 +3220,7 @@ _Figura 4.183. Conexiones del prototipo interactivo para Mobile Web Browser._
 
 ![Prototype Navigation Video](./assets/chapter-04/web-applications-ui-ux/prototype/prototype-video.png)
 
-_Figura 4.184. Captura del video de navegación del prototipo de la Web Application._
+_Figura 4.174. Captura del video de navegación del prototipo de la Web Application._
 
 [upc-pre-202620-1asi0729-7753-horizon-prototypenavigation-sprint-2](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202221024_upc_edu_pe/IQB6SMU-w3OHTrLAFR1U8tFHAWK1YURcbl3oQtnIVgughPE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=HSNyaC)
 
@@ -3821,8 +3815,9 @@ La selección de estas herramientas busca mantener un entorno de trabajo colabor
 | Project Management                  | Trello                                 | Gestionar el Product Backlog y los Sprint Backlogs, organizar las actividades del equipo y realizar seguimiento del estado de los User Stories y Work Items durante cada Sprint.                                                                        | https://trello.com/                         |
 | Requirements Management             | GitHub / Markdown                      | Mantener bajo control de versiones los User Stories, Technical Stories, Product Backlog, documentación de requisitos y demás artefactos incluidos en el Project Report.                                                                                 | https://github.com/                         |
 | UX Research & Lean UX               | UXPressia                              | Elaborar artefactos relacionados con el análisis de usuarios y Lean UX, como User Personas, Empathy Maps y Lean UX Canvas utilizados durante la definición de EcoTrack.                                                                                 | https://uxpressia.com/                      |
-| UX/UI Design                        | Figma                                  | Diseñar los Wireframes y Mock-ups del Landing Page y de la futura Web Application de EcoTrack, así como mantener los principales lineamientos visuales del producto.                                                                                    | https://www.figma.com/                      |
-| Software Development                | JetBrains WebStorm                     | Entorno de desarrollo utilizado para implementar, editar y mantener el código fuente del Landing Page de EcoTrack.                                                                                                                                      | https://www.jetbrains.com/webstorm/         |
+| UX/UI Design                        | Figma                                  | Diseñar los Wireframes y Mock-ups del Landing Page y de la Web Application de EcoTrack, así como mantener los principales lineamientos visuales del producto.                                                                                           | https://www.figma.com/                      |
+| Software Development                | JetBrains WebStorm                     | Entorno de desarrollo utilizado para implementar el Landing Page y la Frontend Web Application de EcoTrack.                                                                                                                                             | https://www.jetbrains.com/webstorm/         |
+| Software Development                | JetBrains IntelliJ IDEA                | Entorno de desarrollo utilizado para implementar los RESTful Web Services con Java y Spring Boot.                                                                                                                                                       | https://www.jetbrains.com/idea/             |
 | Landing Page Development            | HTML5, CSS3 & JavaScript               | Tecnologías utilizadas para desarrollar la estructura, presentación, responsividad, internacionalización e interacciones del Landing Page.                                                                                                              | https://developer.mozilla.org/              |
 | Version Control                     | Git                                    | Gestionar localmente los cambios realizados en el código fuente y la documentación, permitiendo el trabajo mediante ramas y el seguimiento del historial de modificaciones.                                                                             | https://git-scm.com/                        |
 | Source Code Hosting & Collaboration | GitHub                                 | Alojar los repositorios de Horizon y gestionar branches, commits, Pull Requests, merges, releases y colaboración entre los integrantes del equipo.                                                                                                      | https://github.com/                         |
@@ -3830,9 +3825,16 @@ La selección de estas herramientas busca mantener un entorno de trabajo colabor
 | Software Deployment                 | GitHub Pages                           | Publicar la primera versión del Landing Page de EcoTrack a partir del repositorio alojado en GitHub y permitir su acceso mediante una URL pública.                                                                                                      | https://pages.github.com/                   |
 | Team Communication & Meetings       | Discord                                | Realizar reuniones virtuales de coordinación, planificación y seguimiento del trabajo desarrollado por los integrantes de Horizon.                                                                                                                      | https://discord.com/                        |
 | Team Communication                  | WhatsApp                               | Mantener comunicación rápida entre los miembros del equipo para coordinaciones, avisos y seguimiento de actividades del proyecto.                                                                                                                       | https://www.whatsapp.com/                   |
-| Frontend Web Application            | Angular, TypeScript & Angular Material | Tecnologías establecidas para el desarrollo de la Web Application de EcoTrack en los siguientes Sprints. Angular será utilizado como framework frontend, TypeScript como lenguaje de programación y Angular Material como biblioteca de componentes UI. | https://angular.dev/                        |
-| Backend Web Services                | Java, Spring Boot & Spring Data JPA    | Tecnologías establecidas para implementar los RESTful Web Services de EcoTrack en las siguientes iteraciones del proyecto.                                                                                                                              | https://spring.io/projects/spring-boot      |
-| API Documentation                   | OpenAPI / Swagger                      | Documentar los endpoints REST que se implementarán para los Web Services de EcoTrack, especificando operaciones, parámetros, requests y responses.                                                                                                      | https://swagger.io/specification/           |
+| Frontend Web Application            | Angular, TypeScript & Angular Material | Angular es el framework de la Frontend Web Application, TypeScript su lenguaje de programación y Angular Material la biblioteca de componentes UI.                                                                                                     | https://angular.dev/                        |
+| Internationalization                | ngx-translate                          | Mostrar la Frontend Web Application en inglés (idioma por defecto) y en español a partir de archivos de traducción.                                                                                                                                    | https://github.com/ngx-translate/core       |
+| Frontend Testing                    | Vitest                                 | Ejecutar las pruebas unitarias de la Frontend Web Application con `ng test`.                                                                                                                                                                           | https://vitest.dev/                         |
+| Backend Web Services                | Java, Spring Boot & Spring Data JPA    | Implementar los RESTful Web Services de EcoTrack como un monolito modular organizado por bounded contexts, con persistencia mediante Spring Data JPA.                                                                                                  | https://spring.io/projects/spring-boot      |
+| Build Automation                    | Apache Maven (Maven Wrapper)           | Gestionar las dependencias, compilar, ejecutar las pruebas (`mvnw test`) y empaquetar los RESTful Web Services.                                                                                                                                         | https://maven.apache.org/                   |
+| Database                            | MySQL                                  | Almacenar la información de los bounded contexts. Las pruebas automatizadas del backend usan una base de datos H2 en memoria.                                                                                                                          | https://www.mysql.com/                      |
+| Backend Testing                     | JUnit 5, Spring Boot Test & MockMvc    | Ejecutar pruebas de dominio, de servicios de aplicación y de controladores REST.                                                                                                                                                                       | https://junit.org/junit5/                   |
+| API Documentation                   | OpenAPI / Swagger UI (springdoc)       | Documentar y probar los endpoints REST de EcoTrack, con sus operaciones, parámetros, requests y responses.                                                                                                                                              | https://springdoc.org/                      |
+| Software Architecture Diagrams      | PlantUML (C4-PlantUML)                 | Elaborar los diagramas C4, de clases y de base de datos del Capítulo IV a partir del código implementado.                                                                                                                                              | https://plantuml.com/                       |
+| Cloud Deployment                    | Microsoft Azure App Service            | Publicar la Frontend Web Application y los RESTful Web Services.                                                                                                                                                                                         | https://azure.microsoft.com/                |
 
 Durante el Sprint 1, el esfuerzo de implementación se concentra principalmente en el Landing Page de EcoTrack. Este producto es desarrollado utilizando HTML5, CSS3 y JavaScript y se encuentra publicado mediante GitHub Pages.
 
@@ -3846,7 +3848,7 @@ El código fuente correspondiente se encuentra alojado en el repositorio oficial
 **Landing Page Repository:**  
 https://github.com/Horizon-OpenSource/landing-page
 
-Las tecnologías Angular, TypeScript y Angular Material forman parte de la implementación de la Frontend Web Application de EcoTrack durante el Sprint 2. Por su parte, Java, Spring Boot, Spring Data JPA y OpenAPI/Swagger forman parte del stack definido para los RESTful Web Services, cuya implementación será incorporada progresivamente en los siguientes Sprints.
+La Frontend Web Application se implementa con Angular, TypeScript y Angular Material desde el Sprint 2, y los RESTful Web Services con Java, Spring Boot, Spring Data JPA y OpenAPI/Swagger desde el Sprint 3. En el Sprint 4 ambos productos se integran: la Frontend Web Application consume los RESTful Web Services en lugar del Mock API.
 
 ### 5.1.2. Source Code Management
 
@@ -3861,7 +3863,7 @@ Actualmente, Horizon mantiene los siguientes repositorios:
 | Project Report             | https://github.com/Horizon-OpenSource/report                   |
 | Landing Page               | https://github.com/Horizon-OpenSource/landing-page             |
 | Frontend Web Application   | https://github.com/Horizon-OpenSource/frontend-web-application |
-| EcoTrack Platform Mock API | https://github.com/Horizon-OpenSource/ecotrack-platform-mock   |
+| EcoTrack Platform Mock API (histórico, Sprint 2) | https://github.com/Horizon-OpenSource/ecotrack-platform-mock |
 | Backend Web Services       | https://github.com/Horizon-OpenSource/backend-web-services     |
 
 La organización de GitHub utilizada por el equipo se encuentra disponible en:
@@ -3903,9 +3905,21 @@ feature/chapter-03-product-backlog
 feature/chapter-05-software-configuration-management
 ```
 
+En los repositorios de código, cada feature branch corresponde a un bounded context o a una funcionalidad concreta, por ejemplo:
+
+```text
+feature/emissions-management-tf
+feature/carbon-footprint-tf
+feature/goals-reduction-plans-tf
+feature/data-integration-tf
+feature/external-footprint-results-tf
+```
+
+El repositorio `ecotrack-platform-mock` se conserva como registro histórico del Sprint 2, cuando la Frontend Web Application consumía un Mock API. En la versión final, los módulos de la Web Application consumen los RESTful Web Services implementados con Spring Boot.
+
 ### 5.1.3. Source Code Style Guide & Conventions
 
-El equipo Horizon define convenciones de código para mantener consistencia, legibilidad y mantenibilidad en los diferentes productos de EcoTrack. Estas reglas se aplican tanto al Landing Page implementado durante Sprint 1 como a la futura Frontend Web Application y a los RESTful Web Services.
+El equipo Horizon define convenciones de código para mantener consistencia, legibilidad y mantenibilidad en los diferentes productos de EcoTrack. Estas reglas se aplican al Landing Page, a la Frontend Web Application y a los RESTful Web Services.
 
 Como regla general, los nombres utilizados en el código fuente se redactan en inglés. Asimismo, se adoptan convenciones reconocidas para HTML, CSS, JavaScript, TypeScript, Angular, Java y Spring Boot.
 
@@ -3935,13 +3949,63 @@ Ejemplo:
 </section>
 ```
 
+#### TypeScript and Angular Conventions
+
+La Frontend Web Application sigue la [Angular Style Guide](https://angular.dev/style-guide) y las recomendaciones de TypeScript:
+
+- Una carpeta por bounded context (`emissions-management`, `carbon-footprint-calculation`, `goals-reduction-plans`, `data-integration`, etc.), dividida en `domain`, `application`, `infrastructure` y `presentation`.
+- Nombres de archivos en `kebab-case` con el tipo como sufijo (`goals.store.ts`, `goals.repository.ts`, `goals-page.ts`); clases, interfaces y tipos en `PascalCase`; variables, métodos y propiedades en `camelCase`; constantes en `UPPER_SNAKE_CASE`.
+- Componentes standalone; el estado de cada módulo se mantiene en un store con signals.
+- La capa de presentación no conoce los endpoints: usa un repositorio abstracto (puerto) del dominio, implementado en `infrastructure`. Los datos de otros bounded contexts se obtienen mediante servicios anti-corruption layer (ACL).
+- Ningún texto visible se escribe directamente en las plantillas: se usan claves de traducción de ngx-translate, con inglés como idioma por defecto y español como alternativo.
+- Componentes visuales de Angular Material.
+
+Ejemplo:
+
+```typescript
+export abstract class GoalsRepository {
+  abstract getAll(organizationId: number): Observable<ReductionGoal[]>;
+  abstract create(organizationId: number, input: GoalInput): Observable<ReductionGoal>;
+  abstract updateStatus(goalId: string, status: GoalStatus): Observable<ReductionGoal>;
+}
+```
+
+#### Java and Spring Boot Conventions
+
+Los RESTful Web Services siguen la [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html) y las convenciones de Spring Boot:
+
+- Un paquete por bounded context (`emissions`, `carbonfootprint`, `goals`, `dataintegration`, etc.), dividido en `domain`, `application`, `infrastructure` e `interfaces`.
+- Clases en `PascalCase`, métodos y atributos en `camelCase`, constantes en `UPPER_SNAKE_CASE` y paquetes en minúsculas.
+- Los agregados validan sus propias reglas de negocio; los servicios de aplicación coordinan los casos de uso.
+- Cada bounded context es dueño de sus tablas. La comunicación con otros contextos se realiza solo mediante su facade publicada (`EmissionsContextFacade`, `CarbonFootprintContextFacade`, etc.) y servicios ACL.
+- Los controladores REST usan rutas en plural y `kebab-case` bajo `/api/v1` (por ejemplo, `/api/v1/reduction-goals`), recursos (`*Resource`) para las respuestas y anotaciones OpenAPI para documentarlos.
+
+Ejemplo:
+
+```java
+@RestController
+@RequestMapping("/api/v1/reduction-goals")
+@Tag(name = "Reduction goals", description = "Goals and Reduction Plans: goals, reduction plans, environmental initiatives and progress")
+public class ReductionGoalController { ... }
+```
+
+#### Conventional Commits
+
+Los mensajes de commit siguen la especificación [Conventional Commits](https://www.conventionalcommits.org/): `type(scope): description`, en inglés y en modo imperativo. Los tipos utilizados son `feat`, `fix`, `docs`, `test`, `build`, `refactor` y `chore`, y el scope indica el bounded context o el área afectada.
+
+```text
+feat(goals): add reduction goal aggregate with plans and initiatives
+test(data-integration): add domain, service and controller tests
+docs(report): update C4, component, class and per-context database diagrams from the implemented code
+```
+
 ---
 
 ### 5.1.4. Software Deployment Configuration
 
 El equipo Horizon define una estrategia de despliegue para los diferentes productos digitales que conforman EcoTrack. El objetivo es que las versiones estables del software puedan ser publicadas a partir del código fuente almacenado en GitHub y queden disponibles mediante URLs accesibles para usuarios y miembros del equipo.
 
-Durante Sprint 1, el producto desplegado corresponde al Landing Page de EcoTrack. La Frontend Web Application y los RESTful Web Services serán desplegados en posteriores Sprints, cuando formen parte del alcance de implementación correspondiente.
+El Landing Page se publica en GitHub Pages desde el Sprint 1. La Frontend Web Application y los RESTful Web Services se publican en Microsoft Azure App Service.
 
 #### Landing Page Deployment
 
@@ -3985,6 +4049,50 @@ La release correspondiente se identifica como:
 ```text
 v1.0.0
 ```
+
+#### Frontend Web Application Deployment
+
+| Deployment Property    | Configuration                                                                        |
+| ---------------------- | ------------------------------------------------------------------------------------ |
+| Product                | EcoTrack Frontend Web Application                                                    |
+| Source Code Repository | https://github.com/Horizon-OpenSource/frontend-web-application                       |
+| Deployment Platform    | Microsoft Azure App Service                                                          |
+| Build                  | `ng build` (Angular production build)                                               |
+| Backend URL            | `BACKEND_API_BASE_URL` in `src/app/shared/infrastructure/api/api.config.ts`          |
+| Public URL             | https://frontend-web-application-hsguchejhuepgybe.northcentralus-01.azurewebsites.net |
+
+#### Backend Web Services Deployment
+
+| Deployment Property    | Configuration                                                                          |
+| ---------------------- | -------------------------------------------------------------------------------------- |
+| Product                | EcoTrack RESTful Web Services                                                          |
+| Source Code Repository | https://github.com/Horizon-OpenSource/backend-web-services                             |
+| Deployment Platform    | Microsoft Azure App Service (Java)                                                     |
+| Build                  | `mvnw clean package` (executable Spring Boot JAR)                                      |
+| Database               | MySQL                                                                                  |
+| Swagger UI             | https://ecotrack-backend-av2-a2cdbrbab9f0hfax.northcentralus-01.azurewebsites.net/swagger-ui/index.html |
+
+El backend no guarda credenciales en el repositorio. Su configuración se lee de variables de entorno definidas en la configuración de la aplicación de Azure App Service:
+
+| Environment Variable   | Purpose                                                                                   |
+| ---------------------- | ----------------------------------------------------------------------------------------- |
+| `DB_URL`               | URL JDBC de la base de datos MySQL.                                                       |
+| `DB_USER`              | Usuario de la base de datos.                                                              |
+| `DB_PASSWORD`          | Contraseña de la base de datos.                                                           |
+| `CORS_ALLOWED_ORIGINS` | Orígenes autorizados para llamar a la API, separados por comas (URL de la Frontend Web Application). |
+
+Si una variable no está definida, se usa el valor local de `application.properties` (MySQL en `localhost:3306` y los orígenes `http://localhost:4200` y la URL de la Frontend Web Application).
+
+<!-- Pendiente de confirmar con el equipo antes de la entrega: proveedor de la base de datos MySQL de producción (la demostración AV2 usó el perfil H2 en memoria `av2-demo` de la rama chore/av2-azure-deployment) y versión de Java del App Service (esa rama usa Java 25; develop usa Java 27). -->
+
+El proceso de despliegue de la versión final es:
+
+1. Se integran las feature branches en `develop` mediante Pull Requests revisados y se verifica que pasen las pruebas (`mvnw test` y `ng test`).
+2. Se integra `develop` en `main` a través de una rama `release/*`.
+3. Se compila el backend con `mvnw clean package` y se publica el JAR en Azure App Service con las variables de entorno anteriores.
+4. Se compila la Frontend Web Application con `ng build` y se publica en Azure App Service.
+5. Se verifica la documentación en Swagger UI y el funcionamiento de la Web Application contra el backend desplegado.
+6. Se crea la release correspondiente con Semantic Versioning.
 
 ---
 
@@ -5377,19 +5485,130 @@ En conclusión, Sprint 3 permitió avanzar en el desarrollo colaborativo de los 
 
 ## 5.2.4.3. Sprint Backlog 4
 
-<!-- Completar -->
+En el Sprint 4 se completa la integración de la Web Application con los RESTful Web Services y se implementan los bounded contexts Goals & Reduction Plans y Data Integration. Cada bounded context es dueño de sus datos y se comunica con los demás solo mediante facades publicadas y servicios anti-corruption layer.
+
+**Sprint Board:** https://trello.com/b/Hp12BlSW/horizon-ecotrack
+
+### Sprint 4 Work Items — Emissions Management, Carbon Footprint Calculation, Goals & Reduction Plans y Data Integration
+
+| Task ID | Related User Stories         | Task Title                                                                                           | Estimation (Hours) | Assigned To    | Status |
+| ------- | ---------------------------- | ---------------------------------------------------------------------------------------------------- | -----------------: | -------------- | ------ |
+| T-108 | US-11, US-12, US-45          | Aislar fuentes y datos de actividad por organización con la facade de Organization Management        |                  5 | alexrodrigoll  | Done   |
+| T-109 | US-13, US-18, US-19          | Implementar filtros por alcance, periodo y fuente en el backend de Emissions Management              |                  3 | alexrodrigoll  | Done   |
+| T-110 | US-11 a US-15, US-45         | Conectar el módulo Emissions de la Web Application al backend Spring Boot                            |                  6 | alexrodrigoll  | Done   |
+| T-111 | US-34, US-46                 | Calcular la huella en el backend con datos de actividad reales y asignaciones de factores            |                  6 | alexrodrigoll  | Done   |
+| T-112 | US-35, US-36, US-37          | Publicar resultados por alcance, periodo e historial y conectarlos a la Web Application              |                  5 | alexrodrigoll  | Done   |
+| T-113 | US-21 a US-25                | Implementar el agregado ReductionGoal y su API REST documentada con OpenAPI                          |                  6 | alexrodrigoll  | Done   |
+| T-114 | US-38, US-39, US-40          | Implementar planes de reducción, iniciativas y avance con la huella más reciente                     |                  5 | alexrodrigoll  | Done   |
+| T-115 | US-21 a US-25, US-38 a US-40 | Implementar el módulo Goals de la Web Application con su store y diálogos                            |                  6 | alexrodrigoll  | Done   |
+| T-116 | US-41                        | Implementar la importación CSV con vista previa, validación por fila e historial                     |                  6 | alexrodrigoll  | Done   |
+| T-117 | TS-01, TS-02                 | Implementar API keys y la recepción y consulta de datos de actividad desde sistemas externos         |                  5 | alexrodrigoll  | Done   |
+| T-118 | TS-03                        | Permitir que sistemas externos consulten los resultados de huella con una API key                    |                  3 | alexrodrigoll  | Done   |
+| T-119 | US-41, TS-01, TS-02          | Implementar el módulo Data Integration de la Web Application (CSV y API keys)                        |                  6 | alexrodrigoll  | Done   |
+| T-120 | —                            | Pruebas de dominio, servicios y controladores de los cuatro bounded contexts                         |                  6 | alexrodrigoll  | Done   |
+| T-121 | —                            | Actualizar diagramas C4, de clases y de base de datos, mock-ups y flujos del Capítulo IV             |                  6 | alexrodrigoll  | Done   |
+
+<!-- Completar con los work items de los demás bounded contexts (Organization Management, Analytics & Reports, IAM). -->
 
 ## 5.2.4.4. Development Evidence for Sprint Review
 
-<!-- Completar -->
+### Backend Web Services Development Evidence
+
+Los commits de las feature branches `feature/emissions-management-tf`, `feature/carbon-footprint-tf`, `feature/goals-reduction-plans-tf`, `feature/data-integration-tf` y `feature/external-footprint-results-tf` del repositorio `backend-web-services` evidencian la implementación de los bounded contexts con Java, Spring Boot y Spring Data JPA, sus facades publicadas y sus pruebas.
+
+| Bounded Context | GitHub User | Commit ID | Commit Message | Date |
+| --- | --- | --- | --- | --- |
+| Emissions Management | alexrodrigoll | `00f3f1c` | feat(organization): expose organizations context facade for other bounded contexts | 2026-11-28 |
+| Emissions Management | alexrodrigoll | `1a0f7f4` | feat(emissions): isolate emission data by organization with scope, period and facility filters | 2026-11-28 |
+| Emissions Management | alexrodrigoll | `4743fe1` | feat(shared): configure global CORS for the web application | 2026-11-28 |
+| Emissions Management | alexrodrigoll | `6898778` | test(emissions): add domain, service and controller tests | 2026-11-28 |
+| Carbon Footprint Calculation | alexrodrigoll | `7ba27d0` | feat(emissions): publish emissions context facade for other bounded contexts | 2026-11-28 |
+| Carbon Footprint Calculation | alexrodrigoll | `dabcabb` | feat(carbon-footprint): calculate the footprint in the backend with real activity data and factor assignments | 2026-11-28 |
+| Carbon Footprint Calculation | alexrodrigoll | `6b794cb` | feat(carbon-footprint): publish footprint results for analytics and goals | 2026-11-28 |
+| Carbon Footprint Calculation | alexrodrigoll | `b85e891` | test(carbon-footprint): cover factor assignments, official calculation and history | 2026-11-28 |
+| Goals & Reduction Plans | alexrodrigoll | `7bb6165` | feat(goals): add reduction goal aggregate with plans and initiatives | 2026-11-28 |
+| Goals & Reduction Plans | alexrodrigoll | `a52ab28` | feat(goals): add reduction goal use cases with organization and footprint ACLs | 2026-11-28 |
+| Goals & Reduction Plans | alexrodrigoll | `115ae34` | feat(goals): expose reduction goals REST API documented with OpenAPI | 2026-11-28 |
+| Goals & Reduction Plans | alexrodrigoll | `cfcd7b2` | feat(goals): publish goals context facade for analytics | 2026-11-28 |
+| Goals & Reduction Plans | alexrodrigoll | `a0e1020` | test(goals): cover goals, plans, initiatives and progress | 2026-11-28 |
+| Data Integration | alexrodrigoll | `1c25e58` | feat(data-integration): add import batch and api key domain model with CSV reader | 2026-11-28 |
+| Data Integration | alexrodrigoll | `351dc31` | feat(data-integration): add CSV import and api key services with anti-corruption layers | 2026-11-28 |
+| Data Integration | alexrodrigoll | `b4ffc02` | feat(data-integration): expose import, api key and external activity data endpoints | 2026-11-28 |
+| Data Integration | alexrodrigoll | `971fbc2` | test(data-integration): add domain, service and controller tests | 2026-11-28 |
+| Data Integration | alexrodrigoll | `d0b6547` | feat(data-integration): let external systems consult carbon footprint results with an API key | 2026-11-28 |
+| Data Integration | alexrodrigoll | `a3fbc21` | test(data-integration): cover external footprint results queries | 2026-11-28 |
+
+### Frontend Web Application Development Evidence
+
+Los commits de las feature branches `feature/emissions-management-tf`, `feature/carbon-footprint-tf`, `feature/goals-reduction-plans-tf` y `feature/data-integration-tf` del repositorio `frontend-web-application` evidencian la conexión de los módulos con los RESTful Web Services, sin datos fijos ni Mock API.
+
+| Bounded Context | GitHub User | Commit ID | Commit Message | Date |
+| --- | --- | --- | --- | --- |
+| Emissions Management | alexrodrigoll | `00810dc` | feat(emissions): add emissions repository contract and organization context ACL | 2026-11-28 |
+| Emissions Management | alexrodrigoll | `9a16e5d` | feat(emissions): connect emissions management to the Spring Boot backend | 2026-11-28 |
+| Emissions Management | alexrodrigoll | `182a6e8` | feat(emissions): show a notice when the organization has no active sites | 2026-11-28 |
+| Carbon Footprint Calculation | alexrodrigoll | `f2b816f` | feat(carbon-footprint): calculate the footprint through the Spring Boot backend | 2026-11-28 |
+| Carbon Footprint Calculation | alexrodrigoll | `4dc79a7` | feat(carbon-footprint): show error notices when the backend request fails | 2026-11-28 |
+| Goals & Reduction Plans | alexrodrigoll | `78d6be2` | feat(goals): add domain model and backend repository for reduction goals | 2026-11-28 |
+| Goals & Reduction Plans | alexrodrigoll | `17521ab` | feat(goals): add goals store with reduction plan use cases | 2026-11-28 |
+| Goals & Reduction Plans | alexrodrigoll | `72a55df` | feat(goals): add goals page with plan and initiative dialogs | 2026-11-28 |
+| Data Integration | alexrodrigoll | `64f21b1` | feat(data-integration): add domain model and backend repository for CSV import and API keys | 2026-11-28 |
+| Data Integration | alexrodrigoll | `3c048e7` | feat(data-integration): add data integration store | 2026-11-28 |
+| Data Integration | alexrodrigoll | `dcbbc06` | feat(data-integration): add CSV import and API key pages | 2026-11-28 |
+
+### Pull Requests
+
+| Repository | Pull Request | Feature Branch | Base Branch |
+| --- | --- | --- | --- |
+| backend-web-services | #6 | `feature/emissions-management-tf` | `develop` |
+| backend-web-services | #7 | `feature/carbon-footprint-tf` | `feature/emissions-management-tf` |
+| backend-web-services | #8 | `feature/goals-reduction-plans-tf` | `feature/carbon-footprint-tf` |
+| backend-web-services | #9 | `feature/data-integration-tf` | `feature/goals-reduction-plans-tf` |
+| backend-web-services | #10 | `feature/external-footprint-results-tf` | `feature/data-integration-tf` |
+| frontend-web-application | #11 | `feature/emissions-management-tf` | `develop` |
+| frontend-web-application | #12 | `feature/carbon-footprint-tf` | `feature/emissions-management-tf` |
+| frontend-web-application | #13 | `feature/goals-reduction-plans-tf` | `feature/carbon-footprint-tf` |
+| frontend-web-application | #14 | `feature/data-integration-tf` | `feature/goals-reduction-plans-tf` |
+
+Las Pull Requests se integran en ese orden, porque cada rama parte de la anterior.
+
+<!-- Completar con los commits de Organization Management, Analytics & Reports e IAM, y agregar las capturas del historial de commits. -->
 
 ## 5.2.4.5. Execution Evidence for Sprint Review
 
-<!-- Completar -->
+<!-- Agregar capturas de la Web Application funcionando contra el backend real: Emissions (listado y registro), Carbon Footprint (cálculo rechazado por datos pendientes y resultados por alcance), Goals (meta con plan e iniciativas) y Data Integration (vista previa de importación CSV y API key creada). -->
 
 ## 5.2.4.6. Services Documentation Evidence for Sprint Review
 
-<!-- Completar -->
+Los endpoints de Emissions Management, Carbon Footprint Calculation, Goals & Reduction Plans y Data Integration están documentados con OpenAPI mediante springdoc y pueden probarse desde Swagger UI (`/swagger-ui/index.html`). La especificación se publica en `/v3/api-docs`.
+
+| Bounded Context | HTTP Methods | Endpoint | Description |
+| --- | --- | --- | --- |
+| Emissions Management | GET, POST | `/api/v1/emission-sources` | Listar y registrar fuentes de emisión de la organización. |
+| Emissions Management | GET, PUT, DELETE | `/api/v1/emission-sources/{id}` | Consultar, actualizar y eliminar una fuente de emisión. |
+| Emissions Management | GET, POST | `/api/v1/activity-data` | Listar (con filtros por alcance, periodo y sede) y registrar datos de actividad. |
+| Emissions Management | GET, PUT, DELETE | `/api/v1/activity-data/{id}` | Consultar, actualizar y eliminar un dato de actividad. |
+| Carbon Footprint Calculation | GET, POST | `/api/v1/emission-factors` | Listar y registrar factores de emisión. |
+| Carbon Footprint Calculation | GET, PUT, DELETE | `/api/v1/emission-factors/{id}` | Consultar, actualizar y eliminar un factor de emisión. |
+| Carbon Footprint Calculation | GET | `/api/v1/factor-assignments` | Consultar los factores asignados a los datos de actividad. |
+| Carbon Footprint Calculation | PUT, DELETE | `/api/v1/factor-assignments/{activityDataId}` | Asignar o quitar el factor de un dato de actividad. |
+| Carbon Footprint Calculation | POST, GET | `/api/v1/footprint-calculations` | Calcular la huella de un periodo (todo o nada) y listar los cálculos. |
+| Carbon Footprint Calculation | GET | `/api/v1/footprint-calculations/latest, /results, /history` | Consultar el último cálculo, los resultados por alcance y periodo, y el historial. |
+| Carbon Footprint Calculation | GET, DELETE | `/api/v1/footprint-calculations/{id}` | Consultar o eliminar un cálculo. |
+| Goals & Reduction Plans | GET, POST | `/api/v1/reduction-goals` | Listar y crear metas de reducción. |
+| Goals & Reduction Plans | GET, PUT, DELETE | `/api/v1/reduction-goals/{goalId}` | Consultar, editar y eliminar una meta. |
+| Goals & Reduction Plans | PATCH | `/api/v1/reduction-goals/{goalId}/status` | Cambiar el estado de una meta. |
+| Goals & Reduction Plans | POST, DELETE | `/api/v1/reduction-goals/{goalId}/plans[/{planId}]` | Crear y eliminar planes de reducción. |
+| Goals & Reduction Plans | POST, PATCH, DELETE | `/api/v1/reduction-goals/{goalId}/plans/{planId}/initiatives[/{initiativeId}[/status]]` | Registrar, actualizar el estado y eliminar iniciativas. |
+| Data Integration | GET | `/api/v1/activity-imports/template` | Descargar la plantilla CSV. |
+| Data Integration | POST | `/api/v1/activity-imports/preview` | Validar un archivo CSV sin importar (filas válidas y errores por fila). |
+| Data Integration | POST, GET | `/api/v1/activity-imports` | Importar las filas válidas y consultar el historial de importaciones. |
+| Data Integration | GET, POST | `/api/v1/api-keys` | Listar y crear API keys (la clave se muestra una sola vez). |
+| Data Integration | DELETE | `/api/v1/api-keys/{apiKeyId}` | Revocar una API key. |
+| Data Integration | POST, GET | `/api/v1/external/activity-data` | Enviar y consultar datos de actividad desde un sistema externo (header `X-API-Key`). |
+| Data Integration | GET | `/api/v1/external/footprint-results[/{period}]` | Consultar resultados de huella desde un sistema externo (header `X-API-Key`). |
+
+<!-- Agregar capturas de Swagger UI de cada bounded context ejecutándose contra el backend real. -->
 
 ## 5.2.4.7. Software Deployment Evidence for Sprint Review
 
