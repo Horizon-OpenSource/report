@@ -5712,9 +5712,9 @@ Las historias seleccionadas fueron descompuestas en tareas de implementación, i
 | Sprint 4 | US-07    | Iniciar sesión                                  | T-114   | Implement authentication service          | Implementar la autenticación de usuarios y emisión de credenciales de acceso.                                     |                  4 | JavierTello20 | Done |
 | Sprint 4 | US-07    | Iniciar sesión                                  | T-115   | Integrate authentication interface        | Implementar el formulario de inicio de sesión y su integración con los servicios de autenticación.                |                  3 | JavierTello20 | Done |
 | Sprint 4 | US-07    | Iniciar sesión                                  | T-116   | Implement protected navigation            | Implementar protección de rutas, gestión de sesión e interceptor HTTP.                                            |                  3 | JavierTello20 | Done |
-| Sprint 4 | US-08    | Recuperar contraseña                            | T-117   | Implement password recovery service       | Implementar la solicitud de recuperación y validación de tokens de uso limitado.                                  |                  3 | JavierTello20 | In-Process |
+| Sprint 4 | US-08    | Recuperar contraseña                            | T-117   | Implement password recovery service       | Implementar la solicitud de recuperación y validación de tokens de uso limitado.                                  |                  3 | JavierTello20 | Done |
 | Sprint 4 | US-08    | Recuperar contraseña                            | T-118   | Implement password recovery interface     | Desarrollar los formularios de recuperación y restablecimiento de contraseña.                                     |                  3 | JavierTello20 | Done |
-| Sprint 4 | US-31    | Invitar usuario a la organización               | T-119   | Implement organization invitation service | Implementar la creación y gestión de invitaciones asociadas a una organización.                                   |                  4 | JavierTello20 | In-Process |
+| Sprint 4 | US-31    | Invitar usuario a la organización               | T-119   | Implement organization invitation service | Implementar la creación y gestión de invitaciones asociadas a una organización.                                   |                  4 | JavierTello20 | Done |
 | Sprint 4 | US-31    | Invitar usuario a la organización               | T-120   | Implement invitation interface            | Desarrollar la interfaz para invitar usuarios y consultar las invitaciones correspondientes.                      |                  3 | JavierTello20 | In-Process |
 | Sprint 4 | US-33    | Gestionar roles y permisos                      | T-121   | Implement roles and permissions           | Implementar roles, permisos y restricciones de acceso por organización.                                           |                  4 | JavierTello20 | Done |
 | Sprint 4 | US-33    | Gestionar roles y permisos                      | T-122   | Implement user management interface       | Desarrollar las interfaces de gestión de usuarios y asignación de roles.                                          |                  3 | JavierTello20 | Done |
@@ -5829,7 +5829,7 @@ El seguimiento de estas actividades conserva los estados documentados al cierre 
 | Sprint 4 | —        | Services documentation          | T-186   | Update OpenAPI documentation                    | Consolidar la documentación y evidencias de los servicios REST desarrollados.                                |                  3 | JavierTello20 / alexrodrigoll | In-Process |
 | Sprint 4 | —        | Software quality                | T-187   | Validate internationalization and accessibility | Verificar traducciones, navegación, responsividad y accesibilidad de los productos.                          |                  3 | JavierTello20 / alexrodrigoll | In-Process |
 | Sprint 4 | —        | Product validation              | T-188   | Complete validation interviews                  | Completar las sesiones de validación y documentar sus evidencias.                                            |                  5 | alexrodrigoll / JavierTello20 | To-do |
-| Sprint 4 | —        | Product validation              | T-189   | Document heuristic evaluation                   | Consolidar los hallazgos, severidad, recomendaciones y mejoras identificadas.                                |                  3 | alexrodrigoll                 | To-do |
+| Sprint 4 | —        | Product validation              | T-189   | Document heuristic evaluation                   | Consolidar los hallazgos, severidad, recomendaciones y mejoras identificadas.                                |                  3 | alexrodrigoll                 | Done |
 | Sprint 4 | —        | About the Product               | T-190   | Update product video                            | Elaborar y publicar la versión final del video About-the-Product.                                            |                  3 | JavierTello20                 | To-do |
 | Sprint 4 | —        | About the Team                  | T-191   | Update team video                               | Elaborar y publicar el video final incluyendo evidencias reales de colaboración presencial.                  |                  3 | alexrodrigoll                 | To-do |
 | Sprint 4 | —        | Deployment                      | T-192   | Deploy Backend Web Services                     | Configurar y publicar la versión final de los servicios backend en Azure.                                    |                  3 | JavierTello20                 | Done |
@@ -5838,7 +5838,7 @@ El seguimiento de estas actividades conserva los estados documentados al cierre 
 | Sprint 4 | —        | Source Code Management          | T-195   | Publish final GitHub releases                   | Revisar la nomenclatura de los repositorios, integrar las ramas principales y publicar las releases finales. |                  3 | JavierTello20                 | In-Process |
 | Sprint 4 | —        | Project Report                  | T-196   | Complete Sprint 4 documentation                 | Consolidar las evidencias de desarrollo, ejecución, servicios, despliegue y colaboración.                    |                  5 | JavierTello20                 | In-Process |
 | Sprint 4 | —        | Project Report                  | T-197   | Complete final report sections                  | Actualizar registro de versiones, conclusiones, bibliografía y anexos.                                       |                  3 | JavierTello20                 | In-Process |
-| Sprint 4 | —        | Project Report                  | T-198   | Update final collaboration insights             | Incorporar los gráficos y evidencias de colaboración correspondientes al TB2.                                |                  2 | JavierTello20                 | In-Process |
+| Sprint 4 | —        | Project Report                  | T-198   | Update final collaboration insights             | Incorporar los gráficos y evidencias de colaboración correspondientes al TB2.                                |                  2 | JavierTello20                 | Done |
 | Sprint 4 | —        | Final deliverables              | T-199   | Prepare final keynote                           | Elaborar la presentación correspondiente a la entrega final.                                                 |                  3 | JavierTello20                 | To-do |
 | Sprint 4 | —        | Final deliverables              | T-200   | Prepare individual performance report           | Elaborar la evaluación individual de los integrantes del equipo.                                             |                  2 | JavierTello20                 | To-do |
 | Sprint 4 | —        | Final deliverables              | T-201   | Record final project presentation               | Preparar y grabar la exposición final del proyecto EcoTrack.                                                 |                  3 | JavierTello20 / alexrodrigoll | To-do |
@@ -5852,9 +5852,9 @@ El seguimiento de estas actividades conserva los estados documentados al cierre 
 
 | Status | Work Items |
 | --- | ---: |
-| Done | 66 |
-| In-Process | 19 |
-| To-do | 10 |
+| Done | 70 |
+| In-Process | 16 |
+| To-do | 9 |
 | **Total** | **95** |
 
 Los estados corresponden al avance documentado del Sprint 4
@@ -5874,6 +5874,25 @@ Las actividades pendientes se mantienen identificadas hasta verificar el cumplim
 
 ---
 
+
+##### Evidencia de seguimiento del Sprint 4 en Trello
+
+El tablero HORIZON-ECOTRACK registra 95 Work Items del Sprint 4. En la revisión del 29/11/2026 se verificaron 70 tarjetas en Done, 16 en In Progress y 9 en To-do (73.7 % de tarjetas en Done; no equivale al porcentaje de Story Points). El cierre documental se realiza de forma retrospectiva y no acredita la fecha original de ejecución de cada actividad.
+
+Tablero: https://trello.com/b/Hp12BlSW/horizon-ecotrack
+
+| Work Item | Evidencia del estado actualizado |
+| --- | --- |
+| T-117 | [Password recovery service](https://trello.com/c/s0YrM4F5) |
+| T-119 | [Organization invitation service](https://trello.com/c/Y7j0R9GD) |
+| T-189 | [Heuristic evaluation](https://trello.com/c/ORfxTwZt) |
+| T-198 | [Final collaboration insights](https://trello.com/c/QA38zqjc) |
+
+Los servicios de recuperación e invitación están implementados; la validación del envío SMTP sigue pendiente. Los Work Items no finalizados se conservan en sus estados reales.
+
+![Sprint 4 - Trello board status](./assets/chapter-05/sprint-04-trello-final.png)
+
+*Figure: Sprint 4 - Trello board status.*
 
 ##### Conciliación de actividades del Sprint 4
 
