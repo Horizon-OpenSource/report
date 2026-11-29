@@ -10,39 +10,81 @@ skinparam class {
   ArrowColor #4A4A4A
   FontColor #17324D
 }
+skinparam enum {
+  BackgroundColor #FDF3E3
+  BorderColor #C9832B
+  FontColor #5A3E12
+}
+skinparam interface {
+  BackgroundColor #EEF7EE
+  BorderColor #2E7D32
+  FontColor #17324D
+}
+skinparam package {
+  BorderColor #9DB3C4
+  FontColor #17324D
+}
 hide circle
+hide empty members
 
-package "Application" {
-  class EmissionCommandService {
-    +handle(command: RegisterEmissionSourceCommand): EmissionSource
-    +handle(command: EditEmissionSourceCommand): EmissionSource
-    +handle(command: DeleteEmissionSourceCommand): void
-    +handle(command: RecordActivityDataCommand): ActivityData
+package "Application Layer" {
+  package "Application Services" {
+    class ActivityDataService <<Application Service>> {
+      -activities: ActivityDataRepository
+      -sources: EmissionSourceRepository
+      +list(organizationId: Long, sourceId: String, period: String, scope: EmissionScope): List<ActivityData>
+      +get(id: String): ActivityData
+      +create(sourceId: String, period: String, quantity: BigDecimal, unit: String, origin: ActivityOrigin): ActivityData
+      +update(id: String, sourceId: String, period: String, quantity: BigDecimal, unit: String, origin: ActivityOrigin): ActivityData
+      +delete(id: String): void
+    }
+    class EmissionSourceService <<Application Service>> {
+      -sources: EmissionSourceRepository
+      -activities: ActivityDataRepository
+      -organizations: ExternalOrganizationService
+      +list(organizationId: Long, scope: EmissionScope, facilityId: String): List<EmissionSource>
+      +get(id: String): EmissionSource
+      +create(organizationId: Long, facilityId: String, facilityName: String, name: String, type: String, scope: EmissionScope): EmissionSource
+      +update(id: String, organizationId: Long, facilityId: String, facilityName: String, name: String, type: String, scope: EmissionScope): EmissionSource
+      +delete(id: String): void
+    }
   }
-
-  class EmissionQueryService {
-    +handle(query: SearchEmissionSourcesQuery): List<EmissionSource>
-    +handle(query: FilterByScopeQuery): List<EmissionSource>
+  package "Anti-Corruption Layer" {
+    class EmissionsContextFacadeImpl <<Facade Implementation>> {
+      -activityDataService: ActivityDataService
+      -emissionSourceService: EmissionSourceService
+      +activityDataOf(organizationId: Long, period: String): List<ActivityDataSnapshot>
+      +activityDataById(activityDataId: String): Optional<ActivityDataSnapshot>
+      +emissionSourceById(emissionSourceId: String): Optional<EmissionSourceSnapshot>
+      +registerActivityData(emissionSourceId: String, period: String, quantity: BigDecimal, unit: String, origin: String): String
+    }
+    class ExternalOrganizationService <<ACL>> {
+      -organizationsContextFacade: OrganizationsContextFacade
+      +ensureOrganizationExists(organizationId: Long): void
+    }
   }
-
-  interface OrganizationApiPort {
-    +validateFacilityScope(facilityId: Long): boolean
+  package "Exceptions" {
+    class ResourceConflictException <<Exception>> {
+    }
+    class ResourceNotFoundException <<Exception>> {
+    }
   }
-
-  EmissionCommandService ..> OrganizationApiPort : uses
 }
-
-package "Interfaces REST" as Backend_emissions_Interfaces_REST <<layer>> {
+package "Other Layers and Bounded Contexts" #F7F9FA {
+  interface ActivityDataRepository <<Domain Repository>>
+  interface EmissionSourceRepository <<Domain Repository>>
+  interface EmissionsContextFacade <<Interfaces ACL>>
+  interface OrganizationsContextFacade <<Published Facade>>
 }
-package "Domain" as Backend_emissions_Domain <<layer>> {
-}
-package "Infrastructure" as Backend_emissions_Infrastructure <<layer>> {
-}
-
-Backend_emissions_Interfaces_REST ..> EmissionCommandService : delegates
-Backend_emissions_Interfaces_REST ..> EmissionQueryService : delegates
-EmissionCommandService ..> Backend_emissions_Domain : applies rules
-EmissionQueryService ..> Backend_emissions_Domain : reads aggregates
-OrganizationApiPort ..> Backend_emissions_Infrastructure : implemented by
-
+ActivityDataService ..> ActivityDataRepository : uses
+ActivityDataService ..> EmissionSourceRepository : uses
+EmissionSourceService ..> EmissionSourceRepository : uses
+EmissionSourceService ..> ActivityDataRepository : uses
+EmissionSourceService --> ExternalOrganizationService
+EmissionsContextFacadeImpl --> ActivityDataService
+EmissionsContextFacadeImpl --> EmissionSourceService
+EmissionsContextFacadeImpl ..|> EmissionsContextFacade
+ExternalOrganizationService ..> OrganizationsContextFacade : uses
+EmissionSourceService -[hidden]down- EmissionsContextFacadeImpl
+ExternalOrganizationService -[hidden]down- ResourceConflictException
 @enduml

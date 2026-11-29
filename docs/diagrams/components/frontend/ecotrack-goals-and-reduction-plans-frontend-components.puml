@@ -1,28 +1,36 @@
 @startuml
-!includeurl https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Component.puml
+!include <C4/C4_Component>
 
 title EcoTrack - Goals and Reduction Plans Frontend Components Diagram
 
-Container_Boundary(goals, "Goals and Reduction Plans Frontend Bounded Context") {
-  Component(presentation, "Presentation Layer", "Pages / Components / Routes", "Renders goal creation, reduction plan building, initiative tracking and progress views.")
-  Component(application, "Application Layer", "Facade / Store", "Coordinates goal creation, reduction plan definition, initiative registration and progress review.")
-  Component(domain, "Domain Layer", "Models / Rules", "Defines environmental goals, reduction plans, initiatives and progress rules at the view level.")
-  Component(infrastructure, "Infrastructure Layer", "API Clients / Resources / Assemblers", "Consumes the goal, plan and initiative resources, and maps responses to frontend models.")
+Person(user, "EcoTrack User", "Uses this module from the browser.")
+
+Container_Boundary(bc, "Goals and Reduction Plans (Web Application)") {
+  Component(GoalsPage, "GoalsPage", "Angular routed page", "Goals and Reduction Plans page: US-21 to US-25 and US-38 to US-40.")
+  Component(GoalsConfirmDialog, "GoalsConfirmDialog", "Angular standalone component", "Confirmation before deleting a goal, a plan or an initiative (US-25).")
+  Component(GoalFormDialog, "GoalFormDialog", "Angular standalone component", "Form to register (US-21) or edit (US-23) a reduction goal.")
+  Component(InitiativeFormDialog, "InitiativeFormDialog", "Angular standalone component", "Form to register an environmental initiative in a plan (US-39).")
+  Component(PlanFormDialog, "PlanFormDialog", "Angular standalone component", "Form to create a reduction plan for a goal (US-38).")
+  Component(GoalsStore, "GoalsStore", "Signal store (application)", "Application state of Goals and Reduction Plans (US-21 to US-25, US-38 to US-40).")
+  Component(GoalsRepository, "GoalsRepository", "Repository port (domain)", "Repository contract of Goals and Reduction Plans.")
+  Component(GoalsBackendRepository, "GoalsBackendRepository", "Backend repository (infrastructure)", "Goals and Reduction Plans repository backed by the Spring Boot RESTful Web Services.")
+  Component(GoalsOrganizationContext, "GoalsOrganizationContext", "Anti-corruption layer (infrastructure)", "Anti-corruption layer between Goals and Reduction Plans and Organization Management.")
 }
 
-System_Ext(backend, "EcoTrack Backend API", "REST API consumed by this frontend context.")
-Component_Ext(shared, "Shared Kernel Frontend", "Shared UI / Session", "Provides layout, session, preferences and UI primitives.")
-Component_Ext(footprint, "Carbon Footprint Calculation", "Frontend Context", "Provides footprint results used to measure progress toward goals.")
-Component_Ext(analytics, "Analytics and Reports", "Frontend Context", "Uses goal and plan progress to build dashboards and reports.")
+Component_Ext(orgStore, "OrganizationStore", "Organization Management", "Keeps the active organization of the user.")
+Container(api, "RESTful Web Services", "Spring Boot", "/api/v1/reduction-goals")
 
-Rel(presentation, application, "Dispatches UI actions")
-Rel(application, domain, "Applies feature rules")
-Rel(application, infrastructure, "Requests data")
-Rel(infrastructure, backend, "Consumes REST endpoints")
-Rel(presentation, shared, "Uses layout / UI primitives")
-Rel(application, shared, "Uses session / preferences")
-Rel(footprint, application, "Coordinates with")
-Rel(analytics, application, "Coordinates with")
+Rel(GoalsStore, GoalsRepository, "Injects")
+Rel(GoalsStore, GoalsOrganizationContext, "Injects")
+Rel(GoalsOrganizationContext, orgStore, "Reads the active organization")
+Rel(GoalsBackendRepository, api, "Calls", "JSON / HTTPS")
+Rel(GoalsBackendRepository, GoalsRepository, "Implements")
+Rel(user, GoalsPage, "Uses")
+Rel(GoalsPage, GoalsStore, "Injects")
+Rel(GoalsPage, GoalFormDialog, "Opens")
+Rel(GoalsPage, GoalsConfirmDialog, "Opens")
+Rel(GoalsPage, InitiativeFormDialog, "Opens")
+Rel(GoalsPage, PlanFormDialog, "Opens")
 
 SHOW_LEGEND()
 @enduml

@@ -10,58 +10,42 @@ skinparam class {
   ArrowColor #4A4A4A
   FontColor #17324D
 }
+skinparam enum {
+  BackgroundColor #FDF3E3
+  BorderColor #C9832B
+  FontColor #5A3E12
+}
+skinparam interface {
+  BackgroundColor #EEF7EE
+  BorderColor #2E7D32
+  FontColor #17324D
+}
+skinparam package {
+  BorderColor #9DB3C4
+  FontColor #17324D
+}
 hide circle
+hide empty members
 
-package "Infrastructure" {
-  class ReductionGoalJpaRepository {
-    +findById(id: Long): ReductionGoal
-    +findByOrganizationId(organizationId: Long): List<ReductionGoal>
-    +save(goal: ReductionGoal): ReductionGoal
+package "Infrastructure Layer" {
+  package "Persistence" {
+    class JpaReductionGoalRepository <<Repository Adapter>> {
+      -data: SpringDataReductionGoalRepository
+      +findById(id: String): Optional<ReductionGoal>
+      +findAll(organizationId: Long): List<ReductionGoal>
+      +save(goal: ReductionGoal): ReductionGoal
+      +delete(goal: ReductionGoal): void
+    }
+    interface SpringDataReductionGoalRepository <<Spring Data JPA>> {
+      +findByOrganizationIdOrderByCreatedAt(organizationId: Long): List<ReductionGoal>
+    }
   }
-
-  class ReductionGoalEntity {
-    +id: Long
-    +organizationId: Long
-    +name: String
-    +targetValue: Double
-    +targetDate: LocalDate
-    +status: String
-  }
-
-  class ReductionPlanEntity {
-    +id: Long
-    +reductionGoalId: Long
-    +name: String
-    +description: String
-  }
-
-  class EnvironmentalInitiativeEntity {
-    +id: Long
-    +reductionPlanId: Long
-    +name: String
-    +description: String
-  }
-
-  class FootprintApiAdapter {
-    +getFootprintResult(organizationId: Long): FootprintResultDto
-  }
-
-  ReductionGoalJpaRepository ..> ReductionGoalEntity : maps
-  ReductionGoalEntity "1" *-- "0..*" ReductionPlanEntity : has
-  ReductionPlanEntity "1" *-- "0..*" EnvironmentalInitiativeEntity : has
 }
-
-package "Interfaces REST" as Backend_goals_Interfaces_REST <<layer>> {
+package "Other Layers and Bounded Contexts" #F7F9FA {
+  interface JpaRepository <<Spring Data>>
+  interface ReductionGoalRepository <<Domain Repository>>
 }
-package "Application" as Backend_goals_Application <<layer>> {
-}
-package "Domain" as Backend_goals_Domain <<layer>> {
-}
-package "Carbon Footprint Calculation API" as FootprintApi <<external>> {
-}
-
-ReductionGoalJpaRepository ..> Backend_goals_Domain : implements ReductionGoalRepository
-FootprintApiAdapter ..> Backend_goals_Application : implements FootprintApiPort
-FootprintApiAdapter ..> FootprintApi : calls
-
+JpaReductionGoalRepository --> SpringDataReductionGoalRepository
+JpaReductionGoalRepository ..|> ReductionGoalRepository
+SpringDataReductionGoalRepository --|> JpaRepository
 @enduml

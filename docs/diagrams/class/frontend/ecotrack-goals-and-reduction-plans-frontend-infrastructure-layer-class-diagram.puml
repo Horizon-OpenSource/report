@@ -10,93 +10,61 @@ skinparam class {
   ArrowColor #4A4A4A
   FontColor #17324D
 }
+skinparam enum {
+  BackgroundColor #FDF3E3
+  BorderColor #C9832B
+  FontColor #5A3E12
+}
+skinparam interface {
+  BackgroundColor #EEF7EE
+  BorderColor #2E7D32
+  FontColor #17324D
+}
+skinparam package {
+  BorderColor #9DB3C4
+  FontColor #17324D
+}
 hide circle
+hide empty members
 
-package "Infrastructure" {
-  class GoalsApiService {
-    +registerGoal(request: RegisterReductionGoalRequest): Observable<ReductionGoalResponse>
-    +editGoal(id: number, request: EditReductionGoalRequest): Observable<ReductionGoalResponse>
-    +updateStatus(id: number, status: String): Observable<ReductionGoalResponse>
-    +deleteGoal(id: number): Observable<void>
-    +createPlan(request: CreateReductionPlanRequest): Observable<ReductionPlanResponse>
-    +registerInitiative(request: RegisterInitiativeRequest): Observable<EnvironmentalInitiativeResponse>
-    +getProgress(): Observable<ProgressResponse[]>
+package "Infrastructure Layer" {
+  package "Backend Repositories" {
+    class GoalsBackendRepository <<Repository Adapter>> {
+      -url: string
+      +getAll(organizationId: number): Observable<ReductionGoal[]>
+      +create(organizationId: number, input: GoalInput): Observable<ReductionGoal>
+      +update(goalId: string, input: GoalInput): Observable<ReductionGoal>
+      +updateStatus(goalId: string, status: GoalStatus): Observable<ReductionGoal>
+      +delete(goalId: string): Observable<void>
+      +createPlan(goalId: string, input: PlanInput): Observable<ReductionGoal>
+      +deletePlan(goalId: string, planId: string): Observable<ReductionGoal>
+      +registerInitiative(goalId: string, planId: string, input: InitiativeInput): Observable<ReductionGoal>
+      +updateInitiativeStatus(goalId: string, planId: string, initiativeId: string, status: InitiativeStatus): Observable<ReductionGoal>
+      +deleteInitiative(goalId: string, planId: string, initiativeId: string): Observable<ReductionGoal>
+    }
+    class "goals-backend.repository.ts" as goals_backend_repository_ts <<Functions>> {
+      {static} +toNumber(value: number | string | null): number | null
+      {static} +toGoal(resource: ReductionGoalResource): ReductionGoal
+    }
   }
-
-  interface RegisterReductionGoalRequest {
-    +name: String
-    +targetValue: number
-    +targetDate: String
+  package "Resources" {
+    interface ReductionGoalResource <<Resource>> {
+      +baselineValue: number | string
+      +targetValue: number | string
+      +progress: object | null
+      +plans: object[]
+    }
   }
-  interface EditReductionGoalRequest {
-    +name: String
-    +targetValue: number
-    +targetDate: String
+  package "Anti-Corruption Layer" {
+    class GoalsOrganizationContext <<ACL>> {
+      +currentOrganizationId(): number
+    }
   }
-  interface CreateReductionPlanRequest {
-    +reductionGoalId: number
-    +name: String
-    +description: String
-  }
-  interface RegisterInitiativeRequest {
-    +reductionPlanId: number
-    +name: String
-    +description: String
-  }
-  interface ReductionGoalResponse {
-    +id: number
-    +name: String
-    +targetValue: number
-    +targetDate: String
-    +status: String
-  }
-  interface ReductionPlanResponse {
-    +id: number
-    +reductionGoalId: number
-    +name: String
-    +description: String
-  }
-  interface EnvironmentalInitiativeResponse {
-    +id: number
-    +reductionPlanId: number
-    +name: String
-    +description: String
-  }
-  interface ProgressResponse {
-    +reductionGoalId: number
-    +currentValue: number
-    +targetValue: number
-    +percentage: number
-  }
-
-  class ReductionGoalAssembler {
-    +{static} toViewModel(response: ReductionGoalResponse): ReductionGoalViewModel
-  }
-  class ProgressAssembler {
-    +{static} toViewModel(response: ProgressResponse): ProgressViewModel
-  }
-
-  GoalsApiService ..> RegisterReductionGoalRequest : sends
-  GoalsApiService ..> CreateReductionPlanRequest : sends
-  GoalsApiService ..> RegisterInitiativeRequest : sends
-  GoalsApiService ..> ReductionGoalResponse : receives
-  GoalsApiService ..> ProgressResponse : receives
-  ReductionGoalAssembler ..> ReductionGoalResponse : converts
-  ProgressAssembler ..> ProgressResponse : converts
 }
-
-package "Presentation" as Frontend_goals_Presentation <<layer>> {
+package "Other Layers and Bounded Contexts" #F7F9FA {
+  class GoalsRepository <<Domain>>
+  class OrganizationStore <<Organization Management>>
 }
-package "Application" as Frontend_goals_Application <<layer>> {
-}
-package "Domain" as Frontend_goals_Domain <<layer>> {
-}
-package "EcoTrack Backend API" as Backend <<external>> {
-}
-
-Frontend_goals_Application ..> GoalsApiService : requests
-GoalsApiService ..> Backend : HTTPS / JSON
-ReductionGoalAssembler ..> Frontend_goals_Domain : produces
-ProgressAssembler ..> Frontend_goals_Domain : produces
-
+GoalsOrganizationContext ..> OrganizationStore : inject
+GoalsBackendRepository --|> GoalsRepository
 @enduml

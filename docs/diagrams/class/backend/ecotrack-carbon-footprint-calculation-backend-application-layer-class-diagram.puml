@@ -10,38 +10,128 @@ skinparam class {
   ArrowColor #4A4A4A
   FontColor #17324D
 }
+skinparam enum {
+  BackgroundColor #FDF3E3
+  BorderColor #C9832B
+  FontColor #5A3E12
+}
+skinparam interface {
+  BackgroundColor #EEF7EE
+  BorderColor #2E7D32
+  FontColor #17324D
+}
+skinparam package {
+  BorderColor #9DB3C4
+  FontColor #17324D
+}
 hide circle
+hide empty members
 
-package "Application" {
-  class FootprintCommandService {
-    +handle(command: CalculateFootprintCommand): FootprintCalculation
+package "Application Layer" {
+  package "Application Services" {
+    class EmissionFactorService <<Application Service>> {
+      -factors: EmissionFactorRepository
+      -assignments: FactorAssignmentRepository
+      +list(scope: FootprintScope): List<EmissionFactor>
+      +get(id: String): EmissionFactor
+      +create(name: String, scope: FootprintScope, unit: String, value: BigDecimal, source: String): EmissionFactor
+      +update(id: String, name: String, scope: FootprintScope, unit: String, value: BigDecimal, source: String): EmissionFactor
+      +delete(id: String): void
+    }
+    class FactorAssignmentService <<Application Service>> {
+      -assignments: FactorAssignmentRepository
+      -factors: EmissionFactorRepository
+      -emissions: ExternalEmissionsService
+      +list(organizationId: Long): List<FactorAssignment>
+      +assign(organizationId: Long, activityDataId: String, emissionFactorId: String): FactorAssignment
+      +unassign(organizationId: Long, activityDataId: String): void
+    }
+    class FootprintCalculationService <<Application Service>> {
+      -calculations: FootprintCalculationRepository
+      -factors: EmissionFactorRepository
+      -assignments: FactorAssignmentRepository
+      -emissions: ExternalEmissionsService
+      -organizations: ExternalOrganizationService
+      +calculate(command: CalculateFootprintCommand): FootprintCalculation
+      +list(organizationId: Long, period: String): List<FootprintCalculation>
+      +get(id: String): FootprintCalculation
+      +resultsOf(organizationId: Long, period: String): FootprintCalculation
+      +latestByPeriod(organizationId: Long): List<FootprintCalculation>
+      +history(organizationId: Long): List<FootprintCalculation>
+      +delete(id: String): void
+    }
   }
-
-  class FootprintQueryService {
-    +handle(query: GetEmissionFactorsQuery): List<EmissionFactor>
-    +handle(query: GetResultsByScopeQuery): List<FootprintCalculation>
-    +handle(query: GetResultsByPeriodQuery): List<FootprintCalculation>
-    +handle(query: GetHistoryQuery): List<FootprintCalculation>
+  package "Commands and Results" {
+    class CalculateFootprintCommand <<Record>> {
+      -organizationId: Long
+      -period: String
+    }
   }
-
-  interface EmissionsApiPort {
-    +getActivityData(emissionSourceId: Long): ActivityDataDto
+  package "Anti-Corruption Layer" {
+    class CarbonFootprintContextFacadeImpl <<Facade Implementation>> {
+      -calculationService: FootprintCalculationService
+      +resultOf(organizationId: Long, period: String): Optional<FootprintResult>
+      +resultsOf(organizationId: Long): List<FootprintResult>
+    }
+    class ExternalEmissionsService <<ACL>> {
+      -emissionsContextFacade: EmissionsContextFacade
+      +activityDataOf(organizationId: Long, period: String): List<ActivityRecord>
+      +activityDataById(activityDataId: String): Optional<ActivityRecord>
+    }
+    class "ExternalEmissionsService.ActivityRecord" as ExternalEmissionsService_ActivityRecord <<ACL Contract>> {
+      -activityDataId: String
+      -organizationId: Long
+      -sourceName: String
+      -scope: FootprintScope
+      -period: String
+      -quantity: BigDecimal
+      -unit: String
+    }
+    class ExternalOrganizationService <<ACL>> {
+      -organizationsContextFacade: OrganizationsContextFacade
+      +ensureOrganizationExists(organizationId: Long): void
+    }
   }
-
-  FootprintCommandService ..> EmissionsApiPort : uses
+  package "Exceptions" {
+    class CalculationIncompleteException <<Exception>> {
+      -period: String
+      -pending: List<PendingIssue>
+    }
+    class ResourceConflictException <<Exception>> {
+    }
+    class ResourceNotFoundException <<Exception>> {
+    }
+  }
 }
-
-package "Interfaces REST" as Backend_footprint_Interfaces_REST <<layer>> {
+package "Other Layers and Bounded Contexts" #F7F9FA {
+  interface CarbonFootprintContextFacade <<Interfaces ACL>>
+  interface EmissionFactorRepository <<Domain Repository>>
+  interface EmissionsContextFacade <<Published Facade>>
+  interface FactorAssignmentRepository <<Domain Repository>>
+  interface FootprintCalculationRepository <<Domain Repository>>
+  class FootprintScope <<Domain Model>>
+  interface OrganizationsContextFacade <<Published Facade>>
+  class PendingIssue <<Domain Model>>
 }
-package "Domain" as Backend_footprint_Domain <<layer>> {
-}
-package "Infrastructure" as Backend_footprint_Infrastructure <<layer>> {
-}
-
-Backend_footprint_Interfaces_REST ..> FootprintCommandService : delegates
-Backend_footprint_Interfaces_REST ..> FootprintQueryService : delegates
-FootprintCommandService ..> Backend_footprint_Domain : applies rules
-FootprintQueryService ..> Backend_footprint_Domain : reads aggregates
-EmissionsApiPort ..> Backend_footprint_Infrastructure : implemented by
-
+CalculationIncompleteException ..> PendingIssue : uses
+EmissionFactorService ..> EmissionFactorRepository : uses
+EmissionFactorService ..> FactorAssignmentRepository : uses
+FactorAssignmentService ..> FactorAssignmentRepository : uses
+FactorAssignmentService ..> EmissionFactorRepository : uses
+FactorAssignmentService --> ExternalEmissionsService
+FootprintCalculationService ..> FootprintCalculationRepository : uses
+FootprintCalculationService ..> EmissionFactorRepository : uses
+FootprintCalculationService ..> FactorAssignmentRepository : uses
+FootprintCalculationService --> ExternalEmissionsService
+FootprintCalculationService --> ExternalOrganizationService
+CarbonFootprintContextFacadeImpl --> FootprintCalculationService
+CarbonFootprintContextFacadeImpl ..|> CarbonFootprintContextFacade
+ExternalEmissionsService ..> EmissionsContextFacade : uses
+ExternalEmissionsService +-- ExternalEmissionsService_ActivityRecord
+ExternalEmissionsService_ActivityRecord ..> FootprintScope : uses
+ExternalOrganizationService ..> OrganizationsContextFacade : uses
+FootprintCalculationService -[hidden]down- CalculateFootprintCommand
+CarbonFootprintContextFacadeImpl -[hidden]down- ExternalOrganizationService
+CalculateFootprintCommand -[hidden]down- CarbonFootprintContextFacadeImpl
+ExternalOrganizationService -[hidden]down- CalculationIncompleteException
 @enduml

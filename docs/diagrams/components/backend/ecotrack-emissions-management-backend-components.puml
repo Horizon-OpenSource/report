@@ -1,29 +1,41 @@
 @startuml
-!includeurl https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Component.puml
+!include <C4/C4_Component>
 
 title EcoTrack - Emissions Management Backend Components Diagram
 
-Container(spa, "EcoTrack SPA", "Angular", "Browser runtime that consumes this bounded context over HTTPS.")
+Container(webapp, "Web Application", "Angular", "Calls the REST endpoints of this bounded context.")
 
-Container_Boundary(emissions, "Emissions Management Backend Bounded Context") {
-  Component(interfaces, "Interfaces REST Layer", "REST / Resources", "The EmissionController translates emission source and activity data resources into commands and queries.")
-  Component(application, "Application Layer", "Command Services / Query Services / Ports", "Coordinates emission source registration, activity data recording and emissions history queries.")
-  Component(domain, "Domain Layer", "Aggregates / Policies", "Owns emission sources, activity records and scope classification rules.")
-  Component(infrastructure, "Infrastructure Layer", "JPA Adapters", "Implements the emission source and activity data repositories.")
+Container_Boundary(bc, "Emissions Management (RESTful Web Services)") {
+  Component(ActivityDataController, "ActivityDataController", "Spring REST Controller", "Endpoints under /api/v1/activity-data.")
+  Component(EmissionSourceController, "EmissionSourceController", "Spring REST Controller", "Endpoints under /api/v1/emission-sources.")
+  Component(EmissionsExceptionHandler, "EmissionsExceptionHandler", "Spring Controller Advice", "Spring Controller Advice")
+  Component(ActivityDataService, "ActivityDataService", "Spring Application Service", "Spring Application Service")
+  Component(EmissionSourceService, "EmissionSourceService", "Spring Application Service", "Spring Application Service")
+  Component(ExternalOrganizationService, "ExternalOrganizationService", "Anti-Corruption Layer", "Anti-corruption layer between Emissions Management and Organization Management.")
+  Component(EmissionsContextFacadeImpl, "EmissionsContextFacadeImpl", "Facade Implementation", "Implements the Emissions Management facade using its own application services.")
+  Component(EmissionsContextFacade, "EmissionsContextFacade", "Published Facade (Java interface)", "Published contract of the Emissions Management bounded context.")
+  Component(JpaActivityDataRepository, "JpaActivityDataRepository", "Spring Data JPA Adapter", "Implements ActivityDataRepository with Spring Data JPA.")
+  Component(JpaEmissionSourceRepository, "JpaEmissionSourceRepository", "Spring Data JPA Adapter", "Implements EmissionSourceRepository with Spring Data JPA.")
 }
 
-Component_Ext(orgMgmtApi, "Organization Management API", "External Bounded Context", "Validates the facility scope for each emission source.")
-Component_Ext(dataIntegrationApi, "Data Integration API", "External Bounded Context", "Delivers activity data imported from CSV files or external systems.")
-ContainerDb(db, "EcoTrack Database", "PostgreSQL", "Stores emission sources and activity data.")
+Component_Ext(organizationBc, "Organization Management", "Supporting bounded context", "Confirms that the organization exists (OrganizationsContextFacade).")
+ContainerDb(db, "EcoTrack Database", "MySQL", "Tables emission_sources and activity_data.")
 
-Rel(spa, interfaces, "Calls REST endpoints", "JSON / HTTPS")
-Rel(interfaces, application, "Delegates use cases")
-Rel(application, domain, "Applies business rules")
-Rel(application, orgMgmtApi, "Validates facility scope")
-Rel(dataIntegrationApi, application, "Delivers imported activity data")
-Rel(application, infrastructure, "Requests persistence")
-Rel(infrastructure, domain, "Maps persisted state")
-Rel(infrastructure, db, "Reads from and writes to")
+Rel(JpaActivityDataRepository, db, "Reads from and writes to", "JPA")
+Rel(JpaEmissionSourceRepository, db, "Reads from and writes to", "JPA")
+Rel(webapp, ActivityDataController, "Calls", "JSON / HTTPS")
+Rel(ActivityDataController, ActivityDataService, "Uses")
+Rel(webapp, EmissionSourceController, "Calls", "JSON / HTTPS")
+Rel(EmissionSourceController, EmissionSourceService, "Uses")
+Rel(ActivityDataService, JpaActivityDataRepository, "Persists through", "ActivityDataRepository")
+Rel(ActivityDataService, JpaEmissionSourceRepository, "Persists through", "EmissionSourceRepository")
+Rel(EmissionSourceService, JpaEmissionSourceRepository, "Persists through", "EmissionSourceRepository")
+Rel(EmissionSourceService, JpaActivityDataRepository, "Persists through", "ActivityDataRepository")
+Rel(EmissionSourceService, ExternalOrganizationService, "Uses")
+Rel(EmissionsContextFacadeImpl, ActivityDataService, "Uses")
+Rel(EmissionsContextFacadeImpl, EmissionSourceService, "Uses")
+Rel(EmissionsContextFacadeImpl, EmissionsContextFacade, "Implements")
+Rel(ExternalOrganizationService, organizationBc, "Calls", "OrganizationsContextFacade")
 
 SHOW_LEGEND()
 @enduml

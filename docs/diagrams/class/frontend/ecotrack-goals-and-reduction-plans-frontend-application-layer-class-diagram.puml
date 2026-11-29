@@ -10,47 +10,53 @@ skinparam class {
   ArrowColor #4A4A4A
   FontColor #17324D
 }
+skinparam enum {
+  BackgroundColor #FDF3E3
+  BorderColor #C9832B
+  FontColor #5A3E12
+}
+skinparam interface {
+  BackgroundColor #EEF7EE
+  BorderColor #2E7D32
+  FontColor #17324D
+}
+skinparam package {
+  BorderColor #9DB3C4
+  FontColor #17324D
+}
 hide circle
+hide empty members
 
-package "Application" {
-  class ReductionGoalStore {
-    +goals: ReductionGoalViewModel[]
-    +loading: boolean
-    +registerGoal(request: RegisterReductionGoalRequest): void
-    +editGoal(id: number, request: EditReductionGoalRequest): void
-    +updateStatus(id: number, status: String): void
-    +deleteGoal(id: number): void
+package "Application Layer" {
+  package "Stores" {
+    class GoalsStore <<Store>> {
+      -goalsSignal: WritableSignal<ReductionGoal[]>
+      -statusFilterSignal: WritableSignal<GoalStatus | 'ALL'>
+      +goals: Signal
+      +statusFilter: Signal
+      +filteredGoals: Signal
+      +totalGoals: Signal
+      +activeCount: Signal
+      +atRiskCount: Signal
+      +achievedCount: Signal
+      +load(): Observable<ReductionGoal[]>
+      +setStatusFilter(status: GoalStatus | 'ALL'): void
+      +create(input: GoalInput): Observable<ReductionGoal>
+      +update(goalId: string, input: GoalInput): Observable<ReductionGoal>
+      +updateStatus(goalId: string, status: GoalStatus): Observable<ReductionGoal>
+      +delete(goalId: string): Observable<void>
+      +createPlan(goalId: string, input: PlanInput): Observable<ReductionGoal>
+      +deletePlan(goalId: string, planId: string): Observable<ReductionGoal>
+      +registerInitiative(goalId: string, planId: string, input: InitiativeInput): Observable<ReductionGoal>
+      +updateInitiativeStatus(goalId: string, planId: string, initiativeId: string, status: InitiativeStatus): Observable<ReductionGoal>
+      +deleteInitiative(goalId: string, planId: string, initiativeId: string): Observable<ReductionGoal>
+    }
   }
-
-  class ReductionPlanFacade {
-    +createPlan(request: CreateReductionPlanRequest): void
-    +registerInitiative(request: RegisterInitiativeRequest): void
-  }
-
-  class ProgressFacade {
-    +progress: ProgressViewModel[]
-    +loadProgress(): void
-  }
-
-  ReductionPlanFacade ..> ReductionGoalStore : coordinates with
-  ProgressFacade ..> ReductionGoalStore : coordinates with
 }
-
-package "Presentation" as Frontend_goals_Presentation <<layer>> {
+package "Other Layers and Bounded Contexts" #F7F9FA {
+  class GoalsOrganizationContext <<Infrastructure>>
+  class GoalsRepository <<Domain>>
 }
-package "Domain" as Frontend_goals_Domain <<layer>> {
-}
-package "Infrastructure" as Frontend_goals_Infrastructure <<layer>> {
-}
-
-Frontend_goals_Presentation ..> ReductionGoalStore : dispatches
-Frontend_goals_Presentation ..> ReductionPlanFacade : dispatches
-Frontend_goals_Presentation ..> ProgressFacade : dispatches
-ReductionGoalStore ..> Frontend_goals_Domain : updates
-ReductionPlanFacade ..> Frontend_goals_Domain : updates
-ProgressFacade ..> Frontend_goals_Domain : updates
-ReductionGoalStore ..> Frontend_goals_Infrastructure : requests
-ReductionPlanFacade ..> Frontend_goals_Infrastructure : requests
-ProgressFacade ..> Frontend_goals_Infrastructure : requests
-
+GoalsStore ..> GoalsRepository : inject
+GoalsStore ..> GoalsOrganizationContext : inject
 @enduml

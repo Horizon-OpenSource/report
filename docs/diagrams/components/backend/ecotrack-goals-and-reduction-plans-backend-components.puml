@@ -1,27 +1,35 @@
 @startuml
-!includeurl https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Component.puml
+!include <C4/C4_Component>
 
 title EcoTrack - Goals and Reduction Plans Backend Components Diagram
 
-Container(spa, "EcoTrack SPA", "Angular", "Browser runtime that consumes this bounded context over HTTPS.")
+Container(webapp, "Web Application", "Angular", "Calls the REST endpoints of this bounded context.")
 
-Container_Boundary(goals, "Goals and Reduction Plans Backend Bounded Context") {
-  Component(interfaces, "Interfaces REST Layer", "REST / Resources", "The GoalController translates goal, plan and initiative resources into commands and queries.")
-  Component(application, "Application Layer", "Command Services / Query Services / Ports", "Coordinates goal creation, reduction plan definition, initiative registration and progress calculation.")
-  Component(domain, "Domain Layer", "Aggregates / Policies", "Owns environmental goals, reduction plans, initiatives and progress rules.")
-  Component(infrastructure, "Infrastructure Layer", "JPA Adapters", "Implements the goal, plan and initiative repositories.")
+Container_Boundary(bc, "Goals and Reduction Plans (RESTful Web Services)") {
+  Component(ReductionGoalController, "ReductionGoalController", "Spring REST Controller", "Endpoints under /api/v1/reduction-goals.")
+  Component(GoalsExceptionHandler, "GoalsExceptionHandler", "Spring Controller Advice", "Error responses of the Goals and Reduction Plans REST resources.")
+  Component(ReductionGoalService, "ReductionGoalService", "Spring Application Service", "Use cases of Goals and Reduction Plans: US-21 to US-25 and US-38 to US-40.")
+  Component(ExternalCarbonFootprintService, "ExternalCarbonFootprintService", "Anti-Corruption Layer", "Anti-corruption layer between Goals and Reduction Plans and Carbon Footprint Calculation.")
+  Component(ExternalOrganizationService, "ExternalOrganizationService", "Anti-Corruption Layer", "Anti-corruption layer between Goals and Reduction Plans and Organization Management.")
+  Component(GoalsContextFacadeImpl, "GoalsContextFacadeImpl", "Facade Implementation", "Implements the Goals and Reduction Plans facade using its own application service.")
+  Component(GoalsContextFacade, "GoalsContextFacade", "Published Facade (Java interface)", "Published contract of Goals and Reduction Plans.")
+  Component(JpaReductionGoalRepository, "JpaReductionGoalRepository", "Spring Data JPA Adapter", "Implements ReductionGoalRepository with Spring Data JPA.")
 }
 
-Component_Ext(footprintApi, "Carbon Footprint Calculation API", "External Bounded Context", "Provides footprint results used to measure progress toward goals.")
-ContainerDb(db, "EcoTrack Database", "PostgreSQL", "Stores goals, reduction plans and initiatives.")
+Component_Ext(organizationBc, "Organization Management", "Supporting bounded context", "Confirms that the organization exists (OrganizationsContextFacade).")
+Component_Ext(footprintBc, "Carbon Footprint Calculation", "Core bounded context", "Publishes the official footprint results (CarbonFootprintContextFacade).")
+ContainerDb(db, "EcoTrack Database", "MySQL", "Tables reduction_goals, reduction_plans and environmental_initiatives.")
 
-Rel(spa, interfaces, "Calls REST endpoints", "JSON / HTTPS")
-Rel(interfaces, application, "Delegates use cases")
-Rel(application, domain, "Applies business rules")
-Rel(application, footprintApi, "Requests footprint results")
-Rel(application, infrastructure, "Requests persistence")
-Rel(infrastructure, domain, "Maps persisted state")
-Rel(infrastructure, db, "Reads from and writes to")
+Rel(JpaReductionGoalRepository, db, "Reads from and writes to", "JPA")
+Rel(webapp, ReductionGoalController, "Calls", "JSON / HTTPS")
+Rel(ReductionGoalController, ReductionGoalService, "Uses")
+Rel(ReductionGoalService, JpaReductionGoalRepository, "Persists through", "ReductionGoalRepository")
+Rel(ReductionGoalService, ExternalOrganizationService, "Uses")
+Rel(ReductionGoalService, ExternalCarbonFootprintService, "Uses")
+Rel(ExternalCarbonFootprintService, footprintBc, "Calls", "CarbonFootprintContextFacade")
+Rel(ExternalOrganizationService, organizationBc, "Calls", "OrganizationsContextFacade")
+Rel(GoalsContextFacadeImpl, ReductionGoalService, "Uses")
+Rel(GoalsContextFacadeImpl, GoalsContextFacade, "Implements")
 
 SHOW_LEGEND()
 @enduml

@@ -15,56 +15,87 @@ skinparam enum {
   BorderColor #C9832B
   FontColor #5A3E12
 }
+skinparam interface {
+  BackgroundColor #EEF7EE
+  BorderColor #2E7D32
+  FontColor #17324D
+}
+skinparam package {
+  BorderColor #9DB3C4
+  FontColor #17324D
+}
 hide circle
+hide empty members
 
-package "Domain" {
+package "Domain Layer" {
   package "Models" {
-    class EmissionSourceViewModel {
-      +id: number
-      +facilityId: number
-      +name: String
-      +type: String
-      +scope: ScopeType
-    }
-
-    class ActivityDataViewModel {
-      +id: number
-      +emissionSourceId: number
-      +period: String
-      +quantity: number
-      +unit: String
-      +origin: ActivityOrigin
-    }
-  }
-
-  package "Value Objects" {
-    enum ScopeType {
-      SCOPE_1
-      SCOPE_2
-      SCOPE_3
-    }
-    enum ActivityOrigin {
+    enum ActivityDataOrigin {
       MANUAL
-      IMPORTED
+      CSV
+      API
+    }
+    interface EmissionRecord <<Model>> {
+      +source: EmissionSource
+      +activityData: ActivityData
+    }
+    interface EmissionRecordInput <<Model>> {
+      +sourceName: string
+      +sourceType: string
+      +facilityId: string
+      +facilityName: string
+      +scope: EmissionScope
+      +quantity: number
+      +unit: string
+      +period: string
+      +origin: ActivityDataOrigin
+    }
+    interface FacilityOption <<Model>> {
+      +id: string
+      +name: string
     }
   }
-
-  EmissionSourceViewModel "1" *-- "1" ScopeType : classified by
-  EmissionSourceViewModel "1" o-- "0..*" ActivityDataViewModel : has
-  ActivityDataViewModel "1" *-- "1" ActivityOrigin : recorded as
+  package "Domain Rules" {
+    class ActivityData <<Domain Service>> {
+      +id: string
+      +emissionSourceId: string
+      +period: string
+      +quantity: number
+      +unit: string
+      +origin: ActivityDataOrigin
+      +recordedAt: string
+    }
+    class EmissionSource <<Domain Service>> {
+      +id: string
+      +facilityId: string
+      +facilityName: string
+      +name: string
+      +type: string
+      +scope: EmissionScope
+      +createdAt: string
+    }
+    class "emission-validation.ts" as emission_validation_ts <<Functions>> {
+      {static} +isNonBlank(value: unknown, maxLength: number): value is string
+      {static} +isValidPeriod(value: unknown): value is string
+      {static} +isValidQuantity(value: unknown): value is number
+      {static} +isValidScope(value: unknown): value is EmissionScope
+      {static} +isValidOrigin(value: unknown): value is ActivityDataOrigin
+    }
+  }
+  package "Repositories" {
+    abstract class EmissionsRepository <<Repository>> {
+      {abstract} +getAll(organizationId: number): Observable<EmissionRecord[]>
+      {abstract} +getFacilities(organizationId: number): Observable<FacilityOption[]>
+      {abstract} +create(organizationId: number, input: EmissionRecordInput): Observable<EmissionRecord>
+      {abstract} +update(organizationId: number, record: EmissionRecord, input: EmissionRecordInput): Observable<EmissionRecord>
+      {abstract} +delete(record: EmissionRecord): Observable<void>
+    }
+  }
 }
-
-package "Presentation" as Frontend_emissions_Presentation <<layer>> {
-}
-package "Application" as Frontend_emissions_Application <<layer>> {
-}
-package "Infrastructure" as Frontend_emissions_Infrastructure <<layer>> {
-}
-
-Frontend_emissions_Presentation ..> EmissionSourceViewModel : renders
-Frontend_emissions_Presentation ..> ActivityDataViewModel : renders
-Frontend_emissions_Application ..> EmissionSourceViewModel : updates
-Frontend_emissions_Application ..> ActivityDataViewModel : updates
-Frontend_emissions_Infrastructure ..> EmissionSourceViewModel : maps responses to
-
+ActivityData --> ActivityDataOrigin
+EmissionRecord --> EmissionSource
+EmissionRecord --> ActivityData
+EmissionRecordInput --> ActivityDataOrigin
+EmissionsRepository ..> EmissionRecord : returns
+EmissionsRepository ..> FacilityOption : returns
+ActivityDataOrigin -[hidden]down- FacilityOption
 @enduml

@@ -10,68 +10,133 @@ skinparam class {
   ArrowColor #4A4A4A
   FontColor #17324D
 }
+skinparam enum {
+  BackgroundColor #FDF3E3
+  BorderColor #C9832B
+  FontColor #5A3E12
+}
+skinparam interface {
+  BackgroundColor #EEF7EE
+  BorderColor #2E7D32
+  FontColor #17324D
+}
+skinparam package {
+  BorderColor #9DB3C4
+  FontColor #17324D
+}
 hide circle
+hide empty members
 
-package "Interfaces REST" {
-  class EmissionController {
-    +registerEmissionSource(resource: RegisterEmissionSourceResource): EmissionSourceResource
-    +editEmissionSource(id: Long, resource: EditEmissionSourceResource): EmissionSourceResource
-    +deleteEmissionSource(id: Long): void
-    +searchEmissionSources(term: String): List<EmissionSourceResource>
-    +filterByScope(scope: String): List<EmissionSourceResource>
-    +recordActivityData(sourceId: Long, resource: RecordActivityDataResource): ActivityDataResource
+package "Interfaces Layer" {
+  package "REST" {
+    class ActivityDataController <<REST Controller>> {
+      -service: ActivityDataService
+      +list(organizationId: Long, sourceId: String, period: String, scope: EmissionScope): List<ActivityDataResponse>
+      +get(id: String): ActivityDataResponse
+      +create(request: ActivityDataRequest): ResponseEntity<ActivityDataResponse>
+      +update(id: String, request: ActivityDataRequest): ActivityDataResponse
+      +delete(id: String): ResponseEntity<Void>
+    }
+    class EmissionSourceController <<REST Controller>> {
+      -service: EmissionSourceService
+      +list(organizationId: Long, scope: EmissionScope, facilityId: String): List<EmissionSourceResponse>
+      +get(id: String): EmissionSourceResponse
+      +create(request: EmissionSourceRequest): ResponseEntity<EmissionSourceResponse>
+      +update(id: String, request: EmissionSourceRequest): EmissionSourceResponse
+      +delete(id: String): ResponseEntity<Void>
+    }
+    class EmissionsExceptionHandler <<Exception Handler>> {
+      +notFound(ex: ResourceNotFoundException): ResponseEntity<Map<String,String>>
+      +conflict(ex: ResourceConflictException): ResponseEntity<Map<String,String>>
+      +integrityConflict(): ResponseEntity<Map<String,String>>
+      +invalidFields(ex: MethodArgumentNotValidException): ResponseEntity<Map<String,String>>
+      +invalidDomain(ex: IllegalArgumentException): ResponseEntity<Map<String,String>>
+      +invalidRequest(): ResponseEntity<Map<String,String>>
+    }
   }
-
-  class RegisterEmissionSourceResource {
-    +name: String
-    +type: String
-    +scope: String
+  package "Resources" {
+    class ActivityDataRequest <<Resource>> {
+      -emissionSourceId: String
+      -period: String
+      -quantity: BigDecimal
+      -unit: String
+      -origin: String
+    }
+    class ActivityDataResponse <<Resource>> {
+      -id: String
+      -organizationId: Long
+      -emissionSourceId: String
+      -sourceName: String
+      -facilityName: String
+      -scope: EmissionScope
+      -period: String
+      -quantity: BigDecimal
+      -unit: String
+      -origin: ActivityOrigin
+      -recordedAt: Instant
+      {static} +from(activity: ActivityData): ActivityDataResponse
+    }
+    class EmissionSourceRequest <<Resource>> {
+      -organizationId: Long
+      -facilityId: String
+      -facilityName: String
+      -name: String
+      -type: String
+      -scope: String
+    }
+    class EmissionSourceResponse <<Resource>> {
+      -id: String
+      -organizationId: Long
+      -facilityId: String
+      -facilityName: String
+      -name: String
+      -type: String
+      -scope: EmissionScope
+      -createdAt: Instant
+      {static} +from(source: EmissionSource): EmissionSourceResponse
+    }
   }
-  class EditEmissionSourceResource {
-    +name: String
-    +scope: String
+  package "Published Contracts (ACL)" {
+    interface EmissionsContextFacade <<Published Facade>> {
+      +activityDataOf(organizationId: Long, period: String): List<ActivityDataSnapshot>
+      +activityDataById(activityDataId: String): Optional<ActivityDataSnapshot>
+      +emissionSourceById(emissionSourceId: String): Optional<EmissionSourceSnapshot>
+      +registerActivityData(emissionSourceId: String, period: String, quantity: BigDecimal, unit: String, origin: String): String
+    }
+    class "EmissionsContextFacade.ActivityDataSnapshot" as EmissionsContextFacade_ActivityDataSnapshot <<Published Contract>> {
+      -activityDataId: String
+      -organizationId: Long
+      -emissionSourceId: String
+      -sourceName: String
+      -facilityName: String
+      -scope: String
+      -period: String
+      -quantity: BigDecimal
+      -unit: String
+    }
+    class "EmissionsContextFacade.EmissionSourceSnapshot" as EmissionsContextFacade_EmissionSourceSnapshot <<Published Contract>> {
+      -emissionSourceId: String
+      -organizationId: Long
+      -name: String
+      -facilityName: String
+      -scope: String
+    }
   }
-  class RecordActivityDataResource {
-    +quantity: Double
-    +unit: String
-    +period: String
-  }
-  class EmissionSourceResource {
-    +id: Long
-    +facilityId: Long
-    +name: String
-    +type: String
-    +scope: String
-  }
-  class ActivityDataResource {
-    +id: Long
-    +emissionSourceId: Long
-    +quantity: Double
-    +unit: String
-    +period: String
-    +origin: String
-  }
-
-  class EmissionSourceResourceAssembler {
-    +{static} toResourceFrom(source: EmissionSource): EmissionSourceResource
-  }
-
-  EmissionController ..> RegisterEmissionSourceResource : receives
-  EmissionController ..> EditEmissionSourceResource : receives
-  EmissionController ..> RecordActivityDataResource : receives
-  EmissionController ..> EmissionSourceResource : returns
-  EmissionController ..> ActivityDataResource : returns
-  EmissionSourceResourceAssembler ..> EmissionSourceResource : builds
 }
-
-package "Application" as Backend_emissions_Application <<layer>> {
+package "Other Layers and Bounded Contexts" #F7F9FA {
+  class ActivityDataService <<Application>>
+  class ActivityOrigin <<Domain Model>>
+  class EmissionScope <<Domain Model>>
+  class EmissionSourceService <<Application>>
 }
-package "Domain" as Backend_emissions_Domain <<layer>> {
-}
-package "Infrastructure" as Backend_emissions_Infrastructure <<layer>> {
-}
-
-EmissionController ..> Backend_emissions_Application : delegates use cases
-EmissionSourceResourceAssembler ..> Backend_emissions_Domain : reads aggregates
-
+ActivityDataController ..> ActivityDataService : uses
+EmissionSourceController ..> EmissionSourceService : uses
+ActivityDataResponse ..> EmissionScope : uses
+ActivityDataResponse ..> ActivityOrigin : uses
+EmissionSourceResponse ..> EmissionScope : uses
+EmissionsContextFacade +-- EmissionsContextFacade_ActivityDataSnapshot
+EmissionsContextFacade +-- EmissionsContextFacade_EmissionSourceSnapshot
+ActivityDataRequest -[hidden]down- EmissionSourceResponse
+EmissionsExceptionHandler -[hidden]down- ActivityDataRequest
+EmissionSourceResponse -[hidden]down- EmissionsContextFacade
 @enduml

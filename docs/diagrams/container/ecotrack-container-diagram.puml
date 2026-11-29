@@ -1,32 +1,35 @@
 @startuml
-!includeurl https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Container.puml
+!include <C4/C4_Container>
 
 title EcoTrack - C4 Container Diagram
 
-Person(user, "EcoTrack User", "Administrator, environmental analyst or sustainability manager who manages their company's environmental information.")
+skinparam nodesep 70
+skinparam ranksep 60
+
+Person(visitor, "Visitor", "Company representative who discovers EcoTrack on the landing page.")
+Person(user, "EcoTrack User", "Administrator, environmental analyst or sustainability manager.")
 
 System_Boundary(ecotrack, "EcoTrack") {
-  Container(webapp, "Web Application", "Static Hosting", "Serves the public landing page (value proposition, Basic/Pro/Enterprise plans, contact flows) and delivers the compiled SPA to the user's browser.")
-  Container(spa, "EcoTrack SPA", "Angular", "Single-page application that runs in the user's browser and provides full authenticated functionality.")
-  Container(api, "Backend API", "Spring Boot", "Modular monolith organized by DDD bounded contexts.")
-  ContainerDb(db, "EcoTrack Database", "PostgreSQL", "Persists organizations, facilities, emission sources, calculations, goals and reports.")
+  Container(landing, "Landing Page", "HTML5, CSS3, JavaScript - hosted on GitHub Pages", "Static website with the value proposition, features, plans and the access to the web application. Available in English and Spanish.")
+  Container(webapp, "Web Application", "Angular 22, Angular Material, ngx-translate - hosted on Azure App Service", "Single-page application organized by bounded contexts and DDD layers. Consumes only the RESTful Web Services.")
+  Container(api, "RESTful Web Services", "Java, Spring Boot 4, Spring Data JPA, springdoc-openapi - hosted on Azure App Service", "One modular monolith organized by bounded contexts that integrate only through published facades (anti-corruption layers). Documented with OpenAPI and Swagger UI.")
+  ContainerDb(db, "EcoTrack Database", "MySQL", "Relational database. Each bounded context owns its tables; there are no foreign keys between contexts.")
 }
 
-System_Ext(hosting, "Cloud Hosting Platform", "Runs the Web Application, the Backend API and the Database.")
-System_Ext(externalBusiness, "External Business System", "Sends or queries environmental data through the EcoTrack API.")
-System_Ext(emailProvider, "Email Provider", "Delivers account invitation and password recovery emails.")
+System_Ext(externalBusiness, "External Business System", "ERP, BI tool or other company system with an EcoTrack API key.")
+System_Ext(emailProvider, "Email Provider", "Delivers account invitation and password recovery emails for IAM.")
 
-Rel(user, webapp, "Visits EcoTrack using", "HTTPS")
-Rel(webapp, spa, "Delivers to the user's browser")
-Rel(user, spa, "Interacts with", "HTTPS")
-Rel(spa, api, "Calls", "JSON / HTTPS")
-Rel(api, db, "Reads from and writes to", "JPA / SQL")
-Rel(api, externalBusiness, "Integrates with", "EcoTrack API / HTTPS")
-Rel(api, emailProvider, "Sends invitation and recovery emails using", "SMTP / HTTPS")
+Rel(visitor, landing, "Visits", "HTTPS")
+Rel(landing, webapp, "Links to", "HTTPS")
+Rel(user, webapp, "Uses", "HTTPS")
+Rel(webapp, api, "Calls /api/v1 endpoints", "JSON / HTTPS")
+Rel(externalBusiness, api, "Calls /api/v1/external endpoints", "JSON / HTTPS, X-API-Key")
+Rel(api, db, "Reads from and writes to", "JPA / JDBC")
+Rel(api, emailProvider, "Sends invitation and recovery emails", "SMTP")
 
-Rel(webapp, hosting, "Runs on")
-Rel(api, hosting, "Runs on")
-Rel(db, hosting, "Runs on")
+Lay_R(visitor, user)
+Lay_R(user, externalBusiness)
+Lay_R(db, emailProvider)
 
 SHOW_LEGEND()
 @enduml

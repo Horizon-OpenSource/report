@@ -10,58 +10,85 @@ skinparam class {
   ArrowColor #4A4A4A
   FontColor #17324D
 }
+skinparam enum {
+  BackgroundColor #FDF3E3
+  BorderColor #C9832B
+  FontColor #5A3E12
+}
+skinparam interface {
+  BackgroundColor #EEF7EE
+  BorderColor #2E7D32
+  FontColor #17324D
+}
+skinparam package {
+  BorderColor #9DB3C4
+  FontColor #17324D
+}
 hide circle
+hide empty members
 
-package "Infrastructure" {
-  class EmissionFactorJpaRepository {
-    +findAll(): List<EmissionFactor>
-    +findById(id: Long): EmissionFactor
+package "Infrastructure Layer" {
+  package "Persistence" {
+    class EmissionFactorDemoDataLoader {
+      -factors: EmissionFactorRepository
+      +run(args: ApplicationArguments): void
+    }
+    class JpaEmissionFactorRepository <<Repository Adapter>> {
+      -data: SpringDataEmissionFactorRepository
+      +findById(id: String): Optional<EmissionFactor>
+      +findAll(scope: FootprintScope): List<EmissionFactor>
+      +save(factor: EmissionFactor): EmissionFactor
+      +delete(factor: EmissionFactor): void
+    }
+    class JpaFactorAssignmentRepository <<Repository Adapter>> {
+      -data: SpringDataFactorAssignmentRepository
+      +findByActivityDataId(activityDataId: String): Optional<FactorAssignment>
+      +findAll(organizationId: Long): List<FactorAssignment>
+      +existsForFactor(emissionFactorId: String): boolean
+      +save(assignment: FactorAssignment): FactorAssignment
+      +delete(assignment: FactorAssignment): void
+    }
+    class JpaFootprintCalculationRepository <<Repository Adapter>> {
+      -data: SpringDataFootprintCalculationRepository
+      +findById(id: String): Optional<FootprintCalculation>
+      +findAll(organizationId: String, period: String): List<FootprintCalculation>
+      +save(calculation: FootprintCalculation): FootprintCalculation
+      +delete(calculation: FootprintCalculation): void
+    }
+    interface SpringDataEmissionFactorRepository <<Spring Data JPA>> {
+      +findByScope(scope: FootprintScope): List<EmissionFactor>
+    }
+    interface SpringDataFactorAssignmentRepository <<Spring Data JPA>> {
+      +findByActivityDataId(activityDataId: String): Optional<FactorAssignment>
+      +findByOrganizationId(organizationId: Long): List<FactorAssignment>
+      +existsByEmissionFactorId(emissionFactorId: String): boolean
+    }
+    interface SpringDataFootprintCalculationRepository <<Spring Data JPA>> {
+      +findByOrganizationIdOrderByCalculatedAtDesc(organizationId: String): List<FootprintCalculation>
+      +findByOrganizationIdAndPeriodOrderByCalculatedAtDesc(organizationId: String, period: String): List<FootprintCalculation>
+    }
   }
-
-  class FootprintCalculationJpaRepository {
-    +findByScope(scope: String): List<FootprintCalculation>
-    +findByPeriod(period: String): List<FootprintCalculation>
-    +save(calculation: FootprintCalculation): FootprintCalculation
-  }
-
-  class EmissionFactorEntity {
-    +id: Long
-    +name: String
-    +scope: String
-    +value: Double
-    +unit: String
-  }
-
-  class FootprintCalculationEntity {
-    +id: Long
-    +organizationId: Long
-    +activityDataId: Long
-    +emissionFactorId: Long
-    +scope: String
-    +resultValue: Double
-    +period: String
-  }
-
-  class EmissionsApiAdapter {
-    +getActivityData(emissionSourceId: Long): ActivityDataDto
-  }
-
-  EmissionFactorJpaRepository ..> EmissionFactorEntity : maps
-  FootprintCalculationJpaRepository ..> FootprintCalculationEntity : maps
 }
-
-package "Interfaces REST" as Backend_footprint_Interfaces_REST <<layer>> {
+package "Other Layers and Bounded Contexts" #F7F9FA {
+  class ApplicationRunner
+  interface EmissionFactorRepository <<Domain Repository>>
+  interface FactorAssignmentRepository <<Domain Repository>>
+  interface FootprintCalculationRepository <<Domain Repository>>
+  interface JpaRepository <<Spring Data>>
 }
-package "Application" as Backend_footprint_Application <<layer>> {
-}
-package "Domain" as Backend_footprint_Domain <<layer>> {
-}
-package "Emissions Management API" as EmissionsApi <<external>> {
-}
-
-EmissionFactorJpaRepository ..> Backend_footprint_Domain : implements EmissionFactorRepository
-FootprintCalculationJpaRepository ..> Backend_footprint_Domain : implements FootprintCalculationRepository
-EmissionsApiAdapter ..> Backend_footprint_Application : implements EmissionsApiPort
-EmissionsApiAdapter ..> EmissionsApi : calls
-
+EmissionFactorDemoDataLoader ..> EmissionFactorRepository : uses
+EmissionFactorDemoDataLoader ..|> ApplicationRunner
+JpaEmissionFactorRepository --> SpringDataEmissionFactorRepository
+JpaEmissionFactorRepository ..|> EmissionFactorRepository
+JpaFactorAssignmentRepository --> SpringDataFactorAssignmentRepository
+JpaFactorAssignmentRepository ..|> FactorAssignmentRepository
+JpaFootprintCalculationRepository --> SpringDataFootprintCalculationRepository
+JpaFootprintCalculationRepository ..|> FootprintCalculationRepository
+SpringDataEmissionFactorRepository --|> JpaRepository
+SpringDataFactorAssignmentRepository --|> JpaRepository
+SpringDataFootprintCalculationRepository --|> JpaRepository
+EmissionFactorDemoDataLoader -[hidden]down- JpaFootprintCalculationRepository
+JpaEmissionFactorRepository -[hidden]down- SpringDataEmissionFactorRepository
+JpaFactorAssignmentRepository -[hidden]down- SpringDataFactorAssignmentRepository
+JpaFootprintCalculationRepository -[hidden]down- SpringDataFootprintCalculationRepository
 @enduml

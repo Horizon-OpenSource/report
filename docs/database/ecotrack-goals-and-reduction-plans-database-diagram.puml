@@ -1,0 +1,55 @@
+@startuml
+title EcoTrack Platform - Goals and Reduction Plans Database Diagram
+hide circle
+skinparam linetype ortho
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam nodesep 40
+skinparam ranksep 40
+skinparam object {
+  BackgroundColor #FFFFFF
+  BorderColor #555555
+  HeaderBackgroundColor #C9C9C9
+  FontColor #17324D
+  FontStyle italic
+}
+skinparam ArrowColor #444444
+
+map reduction_goals {
+  PK id => varchar(36)
+  REF organization_id => bigint (not null)
+     name => varchar(120) (not null)
+     indicator => varchar(20) (not null)
+     baseline_kg_co2e => decimal(20,6) (not null)
+     target_kg_co2e => decimal(20,6) (not null)
+     target_date => date (not null)
+     status => varchar(20) (not null)
+     created_at => datetime(6) (not null)
+}
+map environmental_initiatives {
+  PK id => varchar(36)
+  FK reduction_plan_id => varchar(36) (not null)
+     name => varchar(120) (not null)
+     description => varchar(500)
+     expected_reduction_kg_co2e => decimal(20,6)
+     status => varchar(20) (not null)
+     created_at => datetime(6) (not null)
+}
+map reduction_plans {
+  PK id => varchar(36)
+  FK reduction_goal_id => varchar(36) (not null)
+     name => varchar(120) (not null)
+     description => varchar(500)
+     responsible => varchar(120)
+     created_at => datetime(6) (not null)
+}
+
+reduction_plans ||--o{ environmental_initiatives
+reduction_goals ||--o{ reduction_plans
+
+legend right
+  PK: primary key | FK: foreign key inside this bounded context
+  REF: identifier of another bounded context (no foreign key)
+  organization_id -> Organization Management (organizations.id)
+endlegend
+@enduml

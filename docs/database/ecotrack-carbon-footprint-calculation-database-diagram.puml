@@ -1,0 +1,64 @@
+@startuml
+title EcoTrack Platform - Carbon Footprint Calculation Database Diagram
+hide circle
+skinparam linetype ortho
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam nodesep 40
+skinparam ranksep 40
+skinparam object {
+  BackgroundColor #FFFFFF
+  BorderColor #555555
+  HeaderBackgroundColor #C9C9C9
+  FontColor #17324D
+  FontStyle italic
+}
+skinparam ArrowColor #444444
+
+map factor_assignments {
+  PK id => varchar(36)
+  REF organization_id => bigint (not null)
+  REF activity_data_id => varchar(36) (not null)
+     emission_factor_id => varchar(36) (not null)
+     assigned_at => datetime(6) (not null)
+  UK uk_assignment_activity => (activity_data_id)
+}
+map emission_factors {
+  PK id => varchar(36)
+     name => varchar(120) (not null)
+     scope => varchar(16) (not null)
+     unit => varchar(20) (not null)
+     factor_value => decimal(18,6) (not null)
+     source => varchar(160) (not null)
+}
+map footprint_calculations {
+  PK id => varchar(36)
+  REF organization_id => varchar(36) (not null)
+     period => varchar(7) (not null)
+     calculated_at => datetime(6) (not null)
+}
+map calculation_items {
+  PK id => varchar(36)
+  FK calculation_id => varchar(36) (not null)
+  REF activity_data_id => varchar(36) (not null)
+     source_name => varchar(120) (not null)
+     scope => varchar(16) (not null)
+     quantity => decimal(18,6) (not null)
+     unit => varchar(20) (not null)
+     emission_factor_id => varchar(36) (not null)
+     factor_name => varchar(120) (not null)
+     factor_value => decimal(18,6) (not null)
+     emissions => decimal(24,6) (not null)
+}
+
+footprint_calculations ||--o{ calculation_items
+emission_factors ||..o{ factor_assignments : emission_factor_id
+emission_factors ||..o{ calculation_items : emission_factor_id (snapshot)
+
+legend right
+  PK: primary key | FK: foreign key inside this bounded context
+  REF: identifier of another bounded context (no foreign key)
+  organization_id -> Organization Management (organizations.id)
+  activity_data_id -> Emissions Management (activity_data.id)
+endlegend
+@enduml

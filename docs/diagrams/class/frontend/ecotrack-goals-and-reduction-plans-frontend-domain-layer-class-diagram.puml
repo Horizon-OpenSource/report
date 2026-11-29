@@ -15,66 +15,115 @@ skinparam enum {
   BorderColor #C9832B
   FontColor #5A3E12
 }
+skinparam interface {
+  BackgroundColor #EEF7EE
+  BorderColor #2E7D32
+  FontColor #17324D
+}
+skinparam package {
+  BorderColor #9DB3C4
+  FontColor #17324D
+}
 hide circle
+hide empty members
 
-package "Domain" {
+package "Domain Layer" {
   package "Models" {
-    class ReductionGoalViewModel {
-      +id: number
-      +name: String
-      +targetValue: number
-      +targetDate: Date
-      +status: GoalStatus
-    }
-
-    class ReductionPlanViewModel {
-      +id: number
-      +reductionGoalId: number
-      +name: String
-      +description: String
-    }
-
-    class EnvironmentalInitiativeViewModel {
-      +id: number
-      +reductionPlanId: number
-      +name: String
-      +description: String
-    }
-
-    class ProgressViewModel {
-      +reductionGoalId: number
-      +currentValue: number
-      +targetValue: number
-      +percentage: number
-    }
-  }
-
-  package "Value Objects" {
     enum GoalStatus {
       ACTIVE
-      ACHIEVED
       AT_RISK
+      ACHIEVED
+    }
+    enum GoalIndicator {
+      TOTAL_EMISSIONS
+      SCOPE_1
+      SCOPE_2
+      SCOPE_3
+    }
+    enum InitiativeStatus {
+      PLANNED
+      IN_PROGRESS
+      COMPLETED
+    }
+    interface EnvironmentalInitiative <<Model>> {
+      +id: string
+      +name: string
+      +description: string | null
+      +expectedReduction: number | null
+      +status: InitiativeStatus
+    }
+    interface ReductionPlan <<Model>> {
+      +id: string
+      +name: string
+      +description: string | null
+      +responsible: string | null
+      +completionPercentage: number | null
+      +initiatives: EnvironmentalInitiative[]
+    }
+    interface GoalProgress <<Model>> {
+      +period: string
+      +currentValue: number
+      +percentage: number
+    }
+    interface ReductionGoal <<Model>> {
+      +id: string
+      +organizationId: number
+      +name: string
+      +indicator: GoalIndicator
+      +baselineValue: number
+      +targetValue: number
+      +unit: string
+      +targetDate: string
+      +status: GoalStatus
+      +progress: GoalProgress | null
+      +plans: ReductionPlan[]
+    }
+    interface GoalInput <<Model>> {
+      +name: string
+      +indicator: GoalIndicator
+      +baselineValue: number
+      +targetValue: number
+      +targetDate: string
+    }
+    interface PlanInput <<Model>> {
+      +name: string
+      +description: string
+      +responsible: string
+    }
+    interface InitiativeInput <<Model>> {
+      +name: string
+      +description: string
+      +expectedReduction: number | null
     }
   }
-
-  ReductionGoalViewModel "1" *-- "1" GoalStatus : currently in
-  ReductionGoalViewModel "1" o-- "0..*" ReductionPlanViewModel : has
-  ReductionPlanViewModel "1" o-- "0..*" EnvironmentalInitiativeViewModel : has
-  ReductionGoalViewModel "1" --> "1" ProgressViewModel : tracked by
+  package "Repositories" {
+    abstract class GoalsRepository <<Repository>> {
+      {abstract} +getAll(organizationId: number): Observable<ReductionGoal[]>
+      {abstract} +create(organizationId: number, input: GoalInput): Observable<ReductionGoal>
+      {abstract} +update(goalId: string, input: GoalInput): Observable<ReductionGoal>
+      {abstract} +updateStatus(goalId: string, status: GoalStatus): Observable<ReductionGoal>
+      {abstract} +delete(goalId: string): Observable<void>
+      {abstract} +createPlan(goalId: string, input: PlanInput): Observable<ReductionGoal>
+      {abstract} +deletePlan(goalId: string, planId: string): Observable<ReductionGoal>
+      {abstract} +registerInitiative(goalId: string, planId: string, input: InitiativeInput): Observable<ReductionGoal>
+      {abstract} +updateInitiativeStatus(goalId: string, planId: string, initiativeId: string, status: InitiativeStatus): Observable<ReductionGoal>
+      {abstract} +deleteInitiative(goalId: string, planId: string, initiativeId: string): Observable<ReductionGoal>
+    }
+  }
 }
-
-package "Presentation" as Frontend_goals_Presentation <<layer>> {
-}
-package "Application" as Frontend_goals_Application <<layer>> {
-}
-package "Infrastructure" as Frontend_goals_Infrastructure <<layer>> {
-}
-
-Frontend_goals_Presentation ..> ReductionGoalViewModel : renders
-Frontend_goals_Presentation ..> ProgressViewModel : renders
-Frontend_goals_Application ..> ReductionGoalViewModel : updates
-Frontend_goals_Application ..> ReductionPlanViewModel : updates
-Frontend_goals_Application ..> EnvironmentalInitiativeViewModel : updates
-Frontend_goals_Infrastructure ..> ReductionGoalViewModel : maps responses to
-
+EnvironmentalInitiative --> InitiativeStatus
+ReductionPlan --> "*" EnvironmentalInitiative
+ReductionGoal --> GoalIndicator
+ReductionGoal --> GoalStatus
+ReductionGoal --> GoalProgress
+ReductionGoal --> "*" ReductionPlan
+GoalInput --> GoalIndicator
+GoalsRepository ..> ReductionGoal : returns
+GoalStatus -[hidden]down- EnvironmentalInitiative
+GoalIndicator -[hidden]down- ReductionPlan
+InitiativeStatus -[hidden]down- GoalProgress
+EnvironmentalInitiative -[hidden]down- ReductionGoal
+ReductionPlan -[hidden]down- GoalInput
+GoalProgress -[hidden]down- PlanInput
+ReductionGoal -[hidden]down- InitiativeInput
 @enduml

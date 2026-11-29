@@ -10,44 +10,75 @@ skinparam class {
   ArrowColor #4A4A4A
   FontColor #17324D
 }
+skinparam enum {
+  BackgroundColor #FDF3E3
+  BorderColor #C9832B
+  FontColor #5A3E12
+}
+skinparam interface {
+  BackgroundColor #EEF7EE
+  BorderColor #2E7D32
+  FontColor #17324D
+}
+skinparam package {
+  BorderColor #9DB3C4
+  FontColor #17324D
+}
 hide circle
+hide empty members
 
-package "Presentation" {
-  class ImportCsvComponent {
-    +file: File
-    +onUpload(): void
+package "Presentation Layer" {
+  package "Pages" {
+    class DataIntegrationPage <<Page>> {
+      #loadError: WritableSignal
+      #activeTab: WritableSignal<'csv' | 'apiKeys'>
+      +ngOnInit(): void
+      #reload(): void
+    }
   }
-
-  class ImportHistoryComponent {
-    +batches: ImportBatchViewModel[]
+  package "Components and Dialogs" {
+    class ApiKeysPanel <<Component>> {
+      #saving: WritableSignal
+      #issue(): void
+      #confirmRevoke(apiKey: ApiKey): void
+    }
+    class CsvImportPanel <<Component>> {
+      #columns: typeof CSV_COLUMNS
+      #busy: WritableSignal
+      #dragging: WritableSignal
+      #fileError: WritableSignal<string | null>
+      #reviewLines: Signal<ReviewLine[]>
+      #lastImportReasons: Signal
+      #onFileInput(event: Event): void
+      #onDragOver(event: DragEvent): void
+      #onDrop(event: DragEvent): void
+      #select(file: File): void
+      #importRows(): void
+      #cancel(): void
+      #startNewImport(): void
+      #downloadTemplate(): void
+    }
+    class IssuedKeyDialog <<Component>> {
+      #copied: WritableSignal
+      #copy(): void
+    }
+    class RevokeKeyDialog <<Component>> {
+    }
   }
-
-  class ApiKeyManagementComponent {
-    +apiKeys: ApiKeyViewModel[]
-    +onGenerateKey(): void
-    +onRevokeKey(keyId: number): void
+  package "Dialog Data" {
+    interface ReviewLine <<View Model>> {
+      +rowNumber: number
+      +row?: PreviewRow
+      +reasons?: IssueReason[]
+    }
   }
-
-  class DataIntegrationRoutes {
-    +routes: Routes
-  }
-
-  DataIntegrationRoutes ..> ImportCsvComponent : routes to
-  DataIntegrationRoutes ..> ImportHistoryComponent : routes to
-  DataIntegrationRoutes ..> ApiKeyManagementComponent : routes to
 }
-
-package "Application" as Frontend_dataint_Application <<layer>> {
+package "Other Layers and Bounded Contexts" #F7F9FA {
+  class DataIntegrationStore <<Application>>
 }
-package "Domain" as Frontend_dataint_Domain <<layer>> {
-}
-package "Infrastructure" as Frontend_dataint_Infrastructure <<layer>> {
-}
-
-ImportCsvComponent ..> Frontend_dataint_Application : dispatches
-ImportHistoryComponent ..> Frontend_dataint_Application : dispatches
-ApiKeyManagementComponent ..> Frontend_dataint_Application : dispatches
-ImportHistoryComponent ..> Frontend_dataint_Domain : reads
-ApiKeyManagementComponent ..> Frontend_dataint_Domain : reads
-
+ApiKeysPanel ..> DataIntegrationStore : inject
+CsvImportPanel ..> DataIntegrationStore : inject
+CsvImportPanel --> "*" ReviewLine
+DataIntegrationPage ..> DataIntegrationStore : inject
+ApiKeysPanel -[hidden]down- RevokeKeyDialog
 @enduml
