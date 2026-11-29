@@ -87,6 +87,12 @@ Durante el desarrollo del AV1, el equipo Horizon utilizó GitHub como plataforma
 
 ### Project Report Collaboration Insights
 
+#### GitHub Contributors
+
+El gráfico de contribuciones de GitHub permite visualizar la participación de los integrantes del equipo durante la elaboración inicial del Project Report correspondiente al AV1, identificando la actividad individual y la distribución temporal de los commits.
+
+![Project Report Contributors - AV1](assets/collaboration-insights/av1-report-contributors.png)
+
 #### Commit History
 
 La siguiente evidencia muestra los commits realizados por los integrantes del equipo durante la elaboración del Project Report correspondiente al AV1.
@@ -107,6 +113,14 @@ Durante el desarrollo del TB1, el equipo Horizon realizó correcciones y mejoras
 
 ### Project Report Collaboration Insights
 
+#### GitHub Contributors
+
+Durante el TB1, los integrantes del equipo realizaron contribuciones orientadas a corregir las observaciones recibidas en el AV1 y complementar los artefactos del Project Report.
+
+El siguiente gráfico evidencia la actividad de los integrantes durante este periodo.
+
+![Project Report Contributors - TB1](assets/collaboration-insights/tb1-report-contributors.png)
+
 #### GitHub Collaboration Network
 
 La siguiente evidencia muestra el flujo de trabajo colaborativo utilizado durante la actualización del Project Report para el TB1.
@@ -124,6 +138,42 @@ La siguiente evidencia muestra los commits realizados por los integrantes del eq
 La siguiente evidencia muestra los Pull Requests utilizados para integrar las contribuciones de los integrantes del equipo durante la preparación del TB1.
 
 ![Project Report Pull Requests - TB1](assets/collaboration-insights/tb1-report-pull-requests.png)
+
+---
+
+## AV2
+
+Durante el desarrollo del AV2, el equipo Horizon continuó utilizando GitHub como plataforma de control de versiones y colaboración para la actualización del Project Report. Las contribuciones estuvieron orientadas a la documentación de los avances de implementación, arquitectura de software, entrevistas de validación y evidencias correspondientes al Sprint 3.
+
+### Project Report Collaboration Insights
+
+#### GitHub Contributors
+
+El siguiente gráfico presenta las contribuciones registradas por los integrantes del equipo durante el periodo correspondiente al AV2.
+
+![Project Report Contributors - AV2](assets/collaboration-insights/av2-report-contributors.png)
+
+#### Project Report Release
+
+Como parte del proceso de control de versiones mediante GitFlow y Semantic Versioning, se publicó la release `v0.15.0`, correspondiente al estado del Project Report entregado durante el AV2.
+
+La publicación se realizó posteriormente a la entrega académica, conservando el contenido original del informe.
+
+- **Versión:** v0.15.0
+- **Entrega:** AV2
+- **Sprint:** Sprint 3
+- **Commit de referencia:** 90f58d7
+- **Release:** [Project Report AV2 - v0.15.0](https://github.com/Horizon-OpenSource/report/releases/tag/v0.15.0)
+
+---
+
+## TB2
+
+Durante el desarrollo del TB2, el equipo Horizon continuó utilizando GitHub para gestionar las contribuciones relacionadas con las correcciones del Project Report, las nuevas funcionalidades y la documentación correspondiente al Sprint 4.
+
+### Project Report Collaboration Insights
+
+<!-- Incorporar gráficos de contribuciones y evidencias de colaboración al finalizar el TB2. -->
 
 ---
 
