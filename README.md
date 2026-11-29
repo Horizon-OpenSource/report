@@ -5480,11 +5480,120 @@ En conclusión, Sprint 3 permitió avanzar en el desarrollo colaborativo de los 
 
 ## 5.2.4.1. Sprint Planning 4
 
-<!-- Completar -->
+La planificación del Sprint 4 considera los resultados obtenidos durante el Sprint 3, las observaciones realizadas por el docente en la evaluación del AV2 y las funcionalidades pendientes para la entrega final del proyecto EcoTrack.
+
+Durante esta etapa, el equipo Horizon reorganizó sus responsabilidades considerando la participación de sus dos integrantes activos. La distribución del trabajo contempla la continuidad de los cuatro Bounded Contexts desarrollados durante las iteraciones anteriores y la implementación de los contextos pendientes: Goals and Reduction Plans, Data Integration e Identity and Access Management.
+
+Asimismo, se consideran las actividades necesarias para completar la integración de los productos de software, atender las observaciones del docente, actualizar los artefactos de diseño y documentación, realizar las validaciones correspondientes y preparar los entregables finales.
+
+| Sprint Planning Background         | Details                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| ---------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Sprint #**                       | Sprint 4                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
+| **Date**                           | [Fecha real de la reunión]                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| **Time**                           | [Hora real de la reunión]                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
+| **Location**                       | [Modalidad y lugar de la reunión]                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| **Prepared By**                    | Tello Murga, Javier Oswaldo                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| **Attendees to Planning Meeting**  | Tello Murga, Javier Oswaldo; Lacuta Lima, Alex Rodrigo                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| **Sprint 3 Review Summary**        | Durante el Sprint 3 se desarrollaron los servicios backend correspondientes a Organization Management, Emissions Management, Carbon Footprint Calculation y Analytics & Reports. También se realizaron mejoras en la Frontend Web Application, se desplegaron los servicios backend y se actualizaron los materiales audiovisuales del Landing Page. Sin embargo, quedaron pendientes actividades relacionadas con la integración completa de los servicios, la migración de funcionalidades que consumían la Mock API y el despliegue actualizado de la aplicación. |
+| **Sprint 3 Retrospective Summary** | A partir de la revisión del AV2, se identificó la necesidad de fortalecer la integración entre los Bounded Contexts, mejorar la trazabilidad de las tareas, mantener actualizadas las ramas principales de los repositorios y documentar adecuadamente las evidencias de colaboración. También se identificaron oportunidades de mejora en los artefactos de Lean UX, arquitectura de software, diagramas de clases y modelos de datos.                                                                                                                              |
+
+### Sprint Goal & User Stories
+
+El Sprint 4 tiene como propósito ofrecer a las organizaciones una experiencia integral de gestión ambiental, permitiendo que sus usuarios administren la información necesaria para medir, analizar y realizar seguimiento de su desempeño ambiental.
+
+**Objetivo del Sprint 4**
+
+> **Nuestro enfoque** es permitir que las empresas exportadoras, corporaciones y medianas empresas industriales gestionen integralmente su información ambiental, desde el registro de datos de actividad hasta el cálculo de su huella de carbono, el seguimiento de metas de reducción y la generación de reportes.
+>
+> **Consideramos que** esto permitirá proporcionar mayor autonomía, trazabilidad y facilidad de acceso a la información ambiental para los responsables de sostenibilidad, analistas ambientales y gerentes de operaciones, facilitando el seguimiento de sus objetivos y la toma de decisiones.
+>
+> **Confirmaremos el cumplimiento del objetivo cuando** los usuarios de ambos segmentos objetivo puedan completar un flujo de gestión ambiental que incluya el acceso a su organización, el registro o importación de datos de actividad, el cálculo de huella de carbono, la consulta de indicadores, el seguimiento de una meta ambiental y la generación de un reporte correspondiente al periodo evaluado.
+
+### Métrica de cumplimiento del Sprint Goal
+
+Se propone verificar el cumplimiento del objetivo mediante la ejecución de los principales flujos funcionales de EcoTrack con usuarios representativos de ambos segmentos objetivo.
+
+Como criterio de éxito, se espera que al menos el 80 % de los participantes de las sesiones de validación pueda completar el flujo principal sin asistencia crítica.
+
+Los resultados obtenidos deberán documentarse en la sección Validation Interviews, indicando la cantidad de participantes, las actividades realizadas, los problemas identificados y las mejoras correspondientes.
+
+### User Stories and Technical Stories
+
+Las historias nuevas consideradas dentro del alcance del Sprint 4 corresponden a las funcionalidades pendientes del Product Backlog.
+
+| User Story Id | User Story Title                                       | Story Points | Main Aspect                    |
+| ------------- | ------------------------------------------------------ | -----------: | ------------------------------ |
+| US-42         | Seleccionar un plan de EcoTrack                        |            3 | Landing Page                   |
+| US-43         | Acceder a la Web Application desde el Landing Page     |            2 | Landing Page                   |
+| US-47         | Crear cuenta de usuario                                |            5 | Identity and Access Management |
+| US-07         | Iniciar sesión                                         |            5 | Identity and Access Management |
+| US-08         | Recuperar contraseña                                   |            3 | Identity and Access Management |
+| US-31         | Invitar usuario a la organización                      |            5 | Identity and Access Management |
+| US-33         | Gestionar roles y permisos                             |            5 | Identity and Access Management |
+| US-21         | Registrar una meta ambiental                           |            3 | Goals and Reduction Plans      |
+| US-22         | Consultar metas ambientales                            |            3 | Goals and Reduction Plans      |
+| US-23         | Editar una meta ambiental                              |            3 | Goals and Reduction Plans      |
+| US-24         | Actualizar estado de una meta                          |            2 | Goals and Reduction Plans      |
+| US-25         | Eliminar una meta                                      |            2 | Goals and Reduction Plans      |
+| US-38         | Crear un plan de reducción                             |            5 | Goals and Reduction Plans      |
+| US-39         | Registrar una iniciativa ambiental                     |            3 | Goals and Reduction Plans      |
+| US-40         | Consultar progreso de objetivos                        |            5 | Goals and Reduction Plans      |
+| US-41         | Importar emisiones mediante CSV                        |            5 | Data Integration               |
+| TS-01         | Registrar emisión mediante EcoTrack API                |            8 | Data Integration               |
+| TS-02         | Consultar emisiones mediante EcoTrack API              |            5 | Data Integration               |
+| TS-03         | Consultar resultados de huella de carbono mediante API |            5 | Carbon Footprint Calculation   |
+| TS-04         | Integrar servicio externo de correo electrónico        |            5 | Identity and Access Management |
+| **Total**     |                                                        |       **82** |                                |
+
+### Sprint Metrics
+
+| Sprint Metric                       | Value                              |
+| ----------------------------------- | ---------------------------------- |
+| **Sprint 4 Velocity (planned)**     | [Capacidad acordada por el equipo] |
+| **Sum of Story Points – New Scope** | 82 Story Points                    |
+| **Completed Story Points**          | Pendiente de evaluación al cierre  |
+| **Sprint 4 Velocity (actual)**      | Pendiente de evaluación al cierre  |
+
+Adicionalmente, el Sprint 4 considera actividades de continuidad relacionadas con las User Stories implementadas parcialmente durante los sprints anteriores.
+
+Estas actividades comprenden la integración definitiva de Organization Management, Emissions Management, Carbon Footprint Calculation y Analytics & Reports, así como la resolución de las observaciones identificadas durante la evaluación del AV2.
+
+Las historias de continuidad y las actividades transversales se detallan en el Sprint Backlog 4, diferenciándolas del alcance nuevo para evitar duplicar los Story Points correspondientes a funcionalidades previamente contabilizadas.
+
+---
 
 ## 5.2.4.2. Aspect Leaders and Collaborators
 
-<!-- Completar -->
+Para el Sprint 4, el equipo Horizon reorganizó la distribución de responsabilidades considerando la participación de sus dos integrantes activos y las actividades necesarias para completar la entrega final de EcoTrack.
+
+Los principales aspectos considerados comprenden los siete Bounded Contexts definidos dentro de la arquitectura de software, el Landing Page, la documentación del proyecto, la actualización de los artefactos de arquitectura, la validación del producto y los despliegues correspondientes.
+
+Cada aspecto cuenta con un integrante responsable de liderar las actividades de implementación y coordinación, mientras que el otro integrante participa como colaborador en las actividades de integración, revisión y validación correspondientes.
+
+### Leadership-and-Collaboration Matrix (LACX)
+
+| Team Member                 | GitHub Username | Landing Page | Organization Management | Emissions Management | Carbon Footprint Calculation | Goals and Reduction Plans | Analytics & Reports | Data Integration | Identity and Access Management |
+| --------------------------- | --------------- | :----------: | :---------------------: | :------------------: | :--------------------------: | :-----------------------: | :-----------------: | :--------------: | :----------------------------: |
+| Tello Murga, Javier Oswaldo | JavierTello20   |      L       |            L            |          C           |              C               |             C             |          L          |        C         |               L                |
+| Lacuta Lima, Alex Rodrigo   | alexrodrigoll   |      C       |            C            |          L           |              L               |             L             |          C          |        L         |               C                |
+
+### Cross-functional Aspects
+
+| Team Member                 | GitHub Username | Project Report | Software Architecture | Deployment | Product Validation |
+| --------------------------- | --------------- | :------------: | :-------------------: | :--------: | :----------------: |
+| Tello Murga, Javier Oswaldo | JavierTello20   |       L        |           C           |     L      |         C          |
+| Lacuta Lima, Alex Rodrigo   | alexrodrigoll   |       C        |           L           |     C      |         L          |
+
+**Legend:**
+
+- **L (Leader):** integrante responsable de liderar las actividades correspondientes al aspecto asignado, coordinar su implementación y mantener la comunicación con el equipo.
+- **C (Collaborator):** integrante que participa en las actividades de apoyo, integración, revisión y validación relacionadas con el aspecto.
+
+La distribución de responsabilidades busca facilitar el desarrollo paralelo de las funcionalidades de EcoTrack, manteniendo una coordinación continua entre los Bounded Contexts y los productos de software.
+
+Los líderes y colaboradores identificados en esta matriz mantienen correspondencia con las responsabilidades y Work Items definidos en el Sprint Backlog 4.
+
+---
 
 ## 5.2.4.3. Sprint Backlog 4
 
