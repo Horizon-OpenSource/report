@@ -4499,6 +4499,19 @@ La publicación realizada durante Sprint 1 servirá como base para las siguiente
 
 #### 5.2.1.8. Team Collaboration Insights during Sprint
 
+##### Shared Face-to-Face Collaboration Evidence — Sprint 1
+
+Como referencia transversal del trabajo colaborativo del equipo Horizon, se incluyen las fotografías compartidas de una sesión presencial en el laboratorio de cómputo. Son las mismas imágenes presentadas en el Sprint 4; no se dispone de una fecha verificada que permita atribuirlas específicamente al Sprint 1. Las evidencias propias de este sprint se mantienen en los apartados correspondientes.
+
+![Horizon - Evidencia fotográfica compartida 1](assets/chapter-05/sprint-04-team-collaboration-01.png)
+
+*Figure: Horizon — Shared face-to-face collaboration evidence 1.*
+
+![Horizon - Evidencia fotográfica compartida 2](assets/chapter-05/sprint-04-team-collaboration-02.png)
+
+*Figure: Horizon — Shared face-to-face collaboration evidence 2.*
+
+
 Durante Sprint 1, los integrantes de Horizon colaboraron en la implementación de la primera versión del Landing Page de EcoTrack utilizando Git y GitHub como principales herramientas para la gestión e integración del código fuente.
 
 El desarrollo fue organizado mediante feature branches, permitiendo que los miembros del equipo trabajaran en diferentes secciones del Landing Page antes de integrar sus cambios a la rama `develop`. Posteriormente, las contribuciones fueron revisadas e integradas mediante Pull Requests y finalmente consolidadas en la rama `main`.
@@ -5082,6 +5095,19 @@ _Figura: Configuración de GitHub Pages para la publicación del Landing Page de
 
 #### 5.2.2.8. Team Collaboration Insights during Sprint
 
+##### Shared Face-to-Face Collaboration Evidence — Sprint 2
+
+Como referencia transversal del trabajo colaborativo del equipo Horizon, se incluyen las fotografías compartidas de una sesión presencial en el laboratorio de cómputo. Son las mismas imágenes presentadas en el Sprint 4; no se dispone de una fecha verificada que permita atribuirlas específicamente al Sprint 2. Las evidencias propias de este sprint se mantienen en los apartados correspondientes.
+
+![Horizon - Evidencia fotográfica compartida 1](assets/chapter-05/sprint-04-team-collaboration-01.png)
+
+*Figure: Horizon — Shared face-to-face collaboration evidence 1.*
+
+![Horizon - Evidencia fotográfica compartida 2](assets/chapter-05/sprint-04-team-collaboration-02.png)
+
+*Figure: Horizon — Shared face-to-face collaboration evidence 2.*
+
+
 Durante Sprint 2, los integrantes participantes organizaron el trabajo de implementación utilizando Trello, GitHub y GitFlow.
 
 La distribución del desarrollo se realizó de acuerdo con los cuatro aspectos funcionales definidos durante Sprint Planning. Cada integrante asumió el liderazgo de un aspecto principal y colaboró en actividades de integración y revisión de la Frontend Web Application.
@@ -5510,6 +5536,19 @@ La captura evidencia la disponibilidad pública del sitio web y su interfaz prin
 Estas evidencias muestran la publicación del backend y la Landing Page de EcoTrack. La integración completa y el despliegue de la nueva versión frontend no forman parte de las evidencias presentadas en esta sección.
 
 #### 5.2.3.8. Team Collaboration Insights during Sprint
+
+##### Shared Face-to-Face Collaboration Evidence — Sprint 3
+
+Como referencia transversal del trabajo colaborativo del equipo Horizon, se incluyen las fotografías compartidas de una sesión presencial en el laboratorio de cómputo. Son las mismas imágenes presentadas en el Sprint 4; no se dispone de una fecha verificada que permita atribuirlas específicamente al Sprint 3. Las evidencias propias de este sprint se mantienen en los apartados correspondientes.
+
+![Horizon - Evidencia fotográfica compartida 1](assets/chapter-05/sprint-04-team-collaboration-01.png)
+
+*Figure: Horizon — Shared face-to-face collaboration evidence 1.*
+
+![Horizon - Evidencia fotográfica compartida 2](assets/chapter-05/sprint-04-team-collaboration-02.png)
+
+*Figure: Horizon — Shared face-to-face collaboration evidence 2.*
+
 
 Durante Sprint 3, el equipo Horizon trabajó colaborativamente en el desarrollo de EcoTrack mediante GitHub, utilizando ramas de desarrollo, commits y Pull Requests para integrar los avances de cada Bounded Context.
 
@@ -6372,7 +6411,7 @@ cerrados una vez incorporados sus commits.
 
 ##### Evidence of Face-to-Face Team Collaboration
 
-Como complemento de las evidencias de GitHub, se incorporan fotografías de una sesión presencial de trabajo del equipo Horizon en el laboratorio de cómputo. Las imágenes muestran a dos integrantes trabajando conjuntamente frente a una estación de trabajo.
+Como complemento de las evidencias de GitHub, se incorporan fotografías de una sesión presencial de trabajo del equipo Horizon en el laboratorio de cómputo. Las imágenes muestran a dos integrantes trabajando conjuntamente frente a una estación de trabajo. Estas fotografías se comparten como evidencia transversal del proyecto; no se ha verificado la fecha exacta de la sesión ni su correspondencia temporal con un sprint específico.
 
 ![Horizon - Sesión presencial de trabajo colaborativo 1](assets/chapter-05/sprint-04-team-collaboration-01.png)
 
