@@ -19,8 +19,8 @@ skinparam rectangle<<rm>> {
   FontColor white
 }
 skinparam rectangle<<pol>> {
-  BackgroundColor #EB5757
-  FontColor white
+  BackgroundColor #C8A2C8
+  FontColor #3B1E54
 }
 skinparam rectangle<<evt>> {
   BackgroundColor #F2994A
@@ -35,8 +35,8 @@ skinparam rectangle<<cmd>> {
   FontColor white
 }
 skinparam rectangle<<actor>> {
-  BackgroundColor #9B51E0
-  FontColor white
+  BackgroundColor #FFF59D
+  FontColor #17324D
 }
 skinparam titleFontSize 20
 hide stereotype
@@ -125,11 +125,11 @@ g1 -[hidden]right-> e1
 e1 -[hidden]right-> p1
 p1 -[hidden]right-> x
 legend right
-  |<#9B51E0><color:white> Actor </color>|
+  |<#FFF59D><color:#17324D> Actor </color>|
   |<#2D9CDB><color:white> Command </color>|
   |<#F2C94C><color:#17324D> Aggregate </color>|
   |<#F2994A><color:white> Domain Event </color>|
-  |<#EB5757><color:white> Policy </color>|
+  |<#C8A2C8><color:#3B1E54> Policy </color>|
   |<#27AE60><color:white> Read Model / Query </color>|
   |<#828282><color:white> External </color>|
 endlegend

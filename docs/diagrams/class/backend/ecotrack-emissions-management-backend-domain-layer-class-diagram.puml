@@ -15,139 +15,85 @@ skinparam enum {
   BorderColor #C9832B
   FontColor #5A3E12
 }
+skinparam interface {
+  BackgroundColor #EEF7EE
+  BorderColor #2E7D32
+  FontColor #17324D
+}
+skinparam package {
+  BorderColor #9DB3C4
+  FontColor #17324D
+}
 hide circle
+hide empty members
 
-package "Domain" {
+package "Domain Layer" {
   package "Aggregates" {
+    class ActivityData <<Aggregate Root>> {
+      -id: String
+      -source: EmissionSource
+      -period: String
+      -quantity: BigDecimal
+      -unit: String
+      -origin: ActivityOrigin
+      -recordedAt: Instant
+      +changeDetails(source: EmissionSource, period: String, quantity: BigDecimal, unit: String, origin: ActivityOrigin): void
+    }
     class EmissionSource <<Aggregate Root>> {
-      -id: EmissionSourceId
-      -facilityId: FacilityId
+      -id: String
+      -organizationId: Long
+      -facilityId: String
+      -facilityName: String
       -name: String
       -type: String
-      -scope: ScopeType
-      -createdAt: LocalDateTime
-      +edit(name: String, scope: ScopeType): void
-      +recordActivityData(quantity: ActivityQuantity, period: ReportingPeriod, origin: ActivityOrigin): ActivityData
+      -scope: EmissionScope
+      -createdAt: Instant
+      +changeDetails(facilityId: String, facilityName: String, name: String, type: String, scope: EmissionScope): void
+      +belongsTo(organizationId: Long): boolean
     }
   }
-
-  package "Entities" {
-    class ActivityData <<Entity>> {
-      -id: ActivityDataId
-      -quantity: ActivityQuantity
-      -period: ReportingPeriod
-      -origin: ActivityOrigin
-      -recordedAt: LocalDateTime
+  package "Enumerations" {
+    enum ActivityOrigin {
+      MANUAL
+      CSV
+      API
     }
-  }
-
-  package "Value Objects" {
-    class EmissionSourceId <<Value Object>> {
-      -value: UUID
-    }
-    class ActivityDataId <<Value Object>> {
-      -value: UUID
-    }
-    enum ScopeType <<Value Object>> {
+    enum EmissionScope {
       SCOPE_1
       SCOPE_2
       SCOPE_3
     }
-    enum ActivityOrigin <<Value Object>> {
-      MANUAL
-      IMPORTED
-    }
-    class FacilityId <<Value Object>> {
-      -value: UUID
-    }
-    class ActivityQuantity <<Value Object>> {
-      -amount: BigDecimal
-      -unit: String
-      +isPositive(): boolean
-    }
-    class ReportingPeriod <<Value Object>> {
-      -year: int
-      -month: int
-      +toString(): String
+  }
+  package "Domain Services and Rules" {
+    class EmissionRules <<Domain Service>> {
+      {static} +text(value: String, field: String, maxLength: int): String
+      {static} +period(value: String): String
+      {static} +quantity(value: BigDecimal): BigDecimal
+      {static} +positiveId(value: Long, field: String): Long
+      {static} +required(value: T, field: String): T
     }
   }
-
-  package "Commands" {
-    class RegisterEmissionSourceCommand {
-      +facilityId: FacilityId
-      +name: String
-      +type: String
-      +scope: ScopeType
-    }
-    class EditEmissionSourceCommand {
-      +sourceId: EmissionSourceId
-      +name: String
-      +scope: ScopeType
-    }
-    class DeleteEmissionSourceCommand {
-      +sourceId: EmissionSourceId
-    }
-    class RecordActivityDataCommand {
-      +emissionSourceId: EmissionSourceId
-      +quantity: ActivityQuantity
-      +period: ReportingPeriod
-      +origin: ActivityOrigin
-    }
-  }
-
-  package "Queries" {
-    class SearchEmissionSourcesQuery {
-      +term: String
-    }
-    class FilterByScopeQuery {
-      +scope: ScopeType
-    }
-  }
-
-  package "Events" {
-    class EmissionSourceRegisteredEvent {
-      +sourceId: EmissionSourceId
-      +occurredOn: LocalDateTime
-    }
-    class ActivityDataRecordedEvent {
-      +sourceId: EmissionSourceId
-      +activityDataId: ActivityDataId
-      +occurredOn: LocalDateTime
-    }
-  }
-
   package "Repositories" {
-    interface EmissionSourceRepository {
-      +findById(id: EmissionSourceId): Optional<EmissionSource>
-      +search(term: String): List<EmissionSource>
-      +findByScope(scope: ScopeType): List<EmissionSource>
+    interface ActivityDataRepository <<Repository>> {
+      +findById(id: String): Optional<ActivityData>
+      +findAll(organizationId: Long, sourceId: String, period: String, scope: EmissionScope): List<ActivityData>
+      +existsForSource(sourceId: String): boolean
+      +save(data: ActivityData): ActivityData
+      +delete(data: ActivityData): void
+    }
+    interface EmissionSourceRepository <<Repository>> {
+      +findById(id: String): Optional<EmissionSource>
+      +findAll(organizationId: Long, scope: EmissionScope, facilityId: String): List<EmissionSource>
       +save(source: EmissionSource): EmissionSource
+      +delete(source: EmissionSource): void
     }
   }
-
-  EmissionSource "1" *-- "0..*" ActivityData : has >
-  EmissionSource "1" *-- "1" ScopeType : classified by >
-  EmissionSource "1" *-- "1" FacilityId : located at >
-  ActivityData "1" *-- "1" ActivityQuantity : measured as >
-  ActivityData "1" *-- "1" ReportingPeriod : covers >
-  ActivityData "1" *-- "1" ActivityOrigin : recorded as >
-  EmissionSourceRepository ..> EmissionSource : persists
-  EmissionSource "1" *-- "1" EmissionSourceId : identified by
-  ActivityData "1" *-- "1" ActivityDataId : identified by
 }
-
-package "Interfaces REST" as Backend_emissions_Interfaces_REST <<layer>> {
-}
-package "Application" as Backend_emissions_Application <<layer>> {
-}
-package "Infrastructure" as Backend_emissions_Infrastructure <<layer>> {
-}
-
-Backend_emissions_Interfaces_REST ..> EmissionSource : resources from
-Backend_emissions_Application ..> RegisterEmissionSourceCommand : handles
-Backend_emissions_Application ..> EditEmissionSourceCommand : handles
-Backend_emissions_Application ..> DeleteEmissionSourceCommand : handles
-Backend_emissions_Application ..> RecordActivityDataCommand : handles
-Backend_emissions_Infrastructure ..> EmissionSourceRepository : implements
-
+ActivityData --> ActivityOrigin
+EmissionSource --> EmissionScope
+ActivityDataRepository ..> ActivityData : persists
+EmissionSourceRepository ..> EmissionSource : persists
+EmissionSource -[hidden]down- ActivityOrigin
+EmissionScope -[hidden]down- EmissionRules
+EmissionRules -[hidden]down- ActivityDataRepository
 @enduml

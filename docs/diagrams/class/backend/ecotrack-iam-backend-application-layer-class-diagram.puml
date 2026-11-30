@@ -3,66 +3,88 @@ title EcoTrack Platform - IAM Backend Application Layer
 skinparam backgroundColor #FFFFFF
 skinparam shadowing false
 skinparam classAttributeIconSize 0
-skinparam classFontStyle bold
-skinparam class {
-  BackgroundColor #EAF3FC
-  BorderColor #0B6FB3
-  ArrowColor #4A4A4A
-  FontColor #17324D
-}
+skinparam classBackgroundColor #EAF3FC
+skinparam classBorderColor #0B6FB3
+skinparam classFontColor #17324D
 hide circle
-
-package "Application" {
-  class UserCommandService {
-    +handle(command: CreateUserAccountCommand): User
-    +handle(command: AssignRoleCommand): User
+hide empty members
+package "Application Layer" {
+  class UserAccountService {
+    -repository: UserAccountRepository
+    -passwordEncoder: PasswordEncoder
+    +register(fullName: String, email: String, password: String): UserAccount
   }
-
-  class AuthCommandService {
-    +handle(command: SignInCommand): String
+  class MembershipService {
+    -accounts: UserAccountRepository
+    -codes: ActionCodeRepository
+    -emailGateway: EmailGateway
+    +invite(administratorId: Long, email: String, role: Role): void
+    +acceptInvitation(userId: Long, token: String): AccountView
+    +listUsers(administratorId: Long): List<AccountView>
+    +changeRole(administratorId: Long, targetUserId: Long, newRole: Role): AccountView
   }
-
-  class PasswordRecoveryCommandService {
-    +handle(command: RequestPasswordResetCommand): void
-    +handle(command: ResetPasswordCommand): void
+  class PasswordRecoveryService {
+    -accounts: UserAccountRepository
+    -codes: ActionCodeRepository
+    -sessions: UserSessionRepository
+    -encoder: PasswordEncoder
+    -emailGateway: EmailGateway
+    +requestRecovery(email: String): void
+    +resetPassword(token: String, newPassword: String): void
   }
-
-  class InvitationCommandService {
-    +handle(command: InviteUserCommand): Invitation
-    +handle(command: AcceptInvitationCommand): User
+  class SessionService {
+    -accounts: UserAccountRepository
+    -sessions: UserSessionRepository
+    -encoder: PasswordEncoder
+    -dummyHash: String
+    +signIn(email: String, password: String): SignInResult
+    +authenticate(token: String): Optional<AccountView>
+    +signOut(token: String): void
   }
-
-  class UserQueryService {
-    +handle(query: GetUserByIdQuery): User
-    +handle(query: GetUsersByOrganizationQuery): List<User>
+  class OrganizationOnboardingService {
+    -accounts: UserAccountRepository
+    -organizations: OrganizationCommandService
+    +registerOrganization(userId: Long, command: CreateOrganizationCommand): Organization
   }
-
-  interface EmailSenderPort {
-    +sendPasswordResetEmail(to: String, token: String): void
-    +sendInvitationEmail(to: String, token: String): void
+  class AccountView <<record>> {
+    +id: Long
+    +fullName: String
+    +email: String
+    +organizationId: Long
+    +role: Role
+    +{static} from(account: UserAccount): AccountView
   }
-
-  PasswordRecoveryCommandService ..> EmailSenderPort : uses
-  InvitationCommandService ..> EmailSenderPort : uses
+  class SignInResult <<record>> {
+    +accessToken: String
+    +tokenType: String
+    +expiresAt: Instant
+    +user: AccountView
+  }
 }
-
-package "Interfaces REST" as Backend_iam_Interfaces_REST <<layer>> {
+package "Referenced Types" {
+  class ActionCodeRepository <<reference>>
+  class EmailGateway <<reference>>
+  class OrganizationCommandService <<reference>>
+  class PasswordEncoder <<reference>>
+  class UserAccountRepository <<reference>>
+  class UserSessionRepository <<reference>>
 }
-package "Domain" as Backend_iam_Domain <<layer>> {
-}
-package "Infrastructure" as Backend_iam_Infrastructure <<layer>> {
-}
-
-Backend_iam_Interfaces_REST ..> UserCommandService : delegates
-Backend_iam_Interfaces_REST ..> AuthCommandService : delegates
-Backend_iam_Interfaces_REST ..> PasswordRecoveryCommandService : delegates
-Backend_iam_Interfaces_REST ..> InvitationCommandService : delegates
-Backend_iam_Interfaces_REST ..> UserQueryService : delegates
-UserCommandService ..> Backend_iam_Domain : applies rules
-AuthCommandService ..> Backend_iam_Domain : applies rules
-PasswordRecoveryCommandService ..> Backend_iam_Domain : applies rules
-InvitationCommandService ..> Backend_iam_Domain : applies rules
-UserQueryService ..> Backend_iam_Domain : reads aggregates
-EmailSenderPort ..> Backend_iam_Infrastructure : implemented by
-
+UserAccountService ..> UserAccountRepository
+UserAccountService ..> PasswordEncoder
+MembershipService ..> UserAccountRepository
+MembershipService ..> ActionCodeRepository
+MembershipService ..> EmailGateway
+PasswordRecoveryService ..> UserAccountRepository
+PasswordRecoveryService ..> ActionCodeRepository
+PasswordRecoveryService ..> UserSessionRepository
+PasswordRecoveryService ..> PasswordEncoder
+PasswordRecoveryService ..> EmailGateway
+SessionService ..> UserAccountRepository
+SessionService ..> UserSessionRepository
+SessionService ..> PasswordEncoder
+SessionService ..> SignInResult
+SessionService ..> AccountView
+OrganizationOnboardingService ..> UserAccountRepository
+OrganizationOnboardingService ..> OrganizationCommandService
+SignInResult ..> AccountView
 @enduml

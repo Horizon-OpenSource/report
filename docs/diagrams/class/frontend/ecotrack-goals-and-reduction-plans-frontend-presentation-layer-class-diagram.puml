@@ -10,74 +10,98 @@ skinparam class {
   ArrowColor #4A4A4A
   FontColor #17324D
 }
+skinparam enum {
+  BackgroundColor #FDF3E3
+  BorderColor #C9832B
+  FontColor #5A3E12
+}
+skinparam interface {
+  BackgroundColor #EEF7EE
+  BorderColor #2E7D32
+  FontColor #17324D
+}
+skinparam package {
+  BorderColor #9DB3C4
+  FontColor #17324D
+}
 hide circle
+hide empty members
 
-package "Presentation" {
-  class RegisterReductionGoalComponent {
-    +name: String
-    +targetValue: number
-    +targetDate: Date
-    +onSubmit(): void
+package "Presentation Layer" {
+  package "Pages" {
+    class GoalsPage <<Page>> {
+      #statuses: typeof GOAL_STATUSES
+      #initiativeStatuses: typeof INITIATIVE_STATUSES
+      #loadError: WritableSignal
+      #loading: WritableSignal
+      +ngOnInit(): void
+      #reload(): void
+      #openCreate(): void
+      #openEdit(goal: ReductionGoal): void
+      #updateStatus(goal: ReductionGoal, status: GoalStatus): void
+      #confirmDeleteGoal(goal: ReductionGoal): void
+      #openCreatePlan(goal: ReductionGoal): void
+      #confirmDeletePlan(goal: ReductionGoal, plan: ReductionPlan): void
+      #openCreateInitiative(goal: ReductionGoal, plan: ReductionPlan): void
+      #updateInitiativeStatus(goal: ReductionGoal, plan: ReductionPlan, initiative: EnvironmentalInitiative, status: InitiativeStatus): void
+      #confirmDeleteInitiative(goal: ReductionGoal, plan: ReductionPlan, initiative: EnvironmentalInitiative): void
+    }
   }
-
-  class ReductionGoalListComponent {
-    +goals: ReductionGoalViewModel[]
+  package "Components and Dialogs" {
+    class GoalsConfirmDialog <<Component>> {
+      #close(confirmed: boolean): void
+    }
+    class GoalFormDialog <<Component>> {
+      #indicators: typeof GOAL_INDICATORS
+      #isEditing: boolean
+      #saving: WritableSignal
+      #saveError: WritableSignal
+      #form: FormGroup
+      #submit(): void
+      #cancel(): void
+    }
+    class InitiativeFormDialog <<Component>> {
+      #saving: WritableSignal
+      #saveError: WritableSignal
+      #form: FormGroup
+      #submit(): void
+    }
+    class PlanFormDialog <<Component>> {
+      #saving: WritableSignal
+      #saveError: WritableSignal
+      #form: FormGroup
+      #submit(): void
+    }
   }
-
-  class EditReductionGoalComponent {
-    +goalId: number
-    +name: String
-    +targetValue: number
-    +targetDate: Date
-    +onSubmit(): void
-    +onUpdateStatus(status: String): void
-    +onDelete(): void
+  package "Dialog Data" {
+    interface ConfirmDialogData <<Dialog Data>> {
+      +title: string
+      +message: string
+      +name: string
+    }
+    interface GoalFormDialogData <<Dialog Data>> {
+      +goal?: ReductionGoal
+      +save: (input: GoalInput) => Observable<ReductionGoal>
+    }
+    interface InitiativeFormDialogData <<Dialog Data>> {
+      +planName: string
+      +save: (input: InitiativeInput) => Observable<ReductionGoal>
+    }
+    interface PlanFormDialogData <<Dialog Data>> {
+      +goalName: string
+      +save: (input: PlanInput) => Observable<ReductionGoal>
+    }
+    class "goal-form-dialog.ts" as goal_form_dialog_ts <<Functions>> {
+      {static} +targetBelowBaseline(group: AbstractControl): ValidationErrors | null
+      {static} +futureDate(control: AbstractControl): ValidationErrors | null
+    }
   }
-
-  class CreateReductionPlanComponent {
-    +goalId: number
-    +name: String
-    +description: String
-    +onSubmit(): void
-  }
-
-  class RegisterEnvironmentalInitiativeComponent {
-    +reductionPlanId: number
-    +name: String
-    +description: String
-    +onSubmit(): void
-  }
-
-  class ProgressViewComponent {
-    +progress: ProgressViewModel[]
-  }
-
-  class GoalsRoutes {
-    +routes: Routes
-  }
-
-  GoalsRoutes ..> RegisterReductionGoalComponent : routes to
-  GoalsRoutes ..> ReductionGoalListComponent : routes to
-  GoalsRoutes ..> EditReductionGoalComponent : routes to
-  GoalsRoutes ..> CreateReductionPlanComponent : routes to
-  GoalsRoutes ..> RegisterEnvironmentalInitiativeComponent : routes to
-  GoalsRoutes ..> ProgressViewComponent : routes to
 }
-
-package "Application" as Frontend_goals_Application <<layer>> {
+package "Other Layers and Bounded Contexts" #F7F9FA {
+  class GoalsStore <<Application>>
 }
-package "Domain" as Frontend_goals_Domain <<layer>> {
-}
-package "Infrastructure" as Frontend_goals_Infrastructure <<layer>> {
-}
-
-RegisterReductionGoalComponent ..> Frontend_goals_Application : dispatches
-ReductionGoalListComponent ..> Frontend_goals_Application : dispatches
-EditReductionGoalComponent ..> Frontend_goals_Application : dispatches
-CreateReductionPlanComponent ..> Frontend_goals_Application : dispatches
-RegisterEnvironmentalInitiativeComponent ..> Frontend_goals_Application : dispatches
-ProgressViewComponent ..> Frontend_goals_Application : dispatches
-ReductionGoalListComponent ..> Frontend_goals_Domain : reads
-ProgressViewComponent ..> Frontend_goals_Domain : reads
-
+GoalsPage ..> GoalsStore : inject
+GoalsConfirmDialog -[hidden]down- PlanFormDialog
+ConfirmDialogData -[hidden]down- PlanFormDialogData
+GoalFormDialogData -[hidden]down- goal_form_dialog_ts
 @enduml

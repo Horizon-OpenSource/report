@@ -1,27 +1,54 @@
 @startuml
-!includeurl https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Component.puml
+!include <C4/C4_Component>
 
 title EcoTrack - Carbon Footprint Calculation Backend Components Diagram
 
-Container(spa, "EcoTrack SPA", "Angular", "Browser runtime that consumes this bounded context over HTTPS.")
+Container(webapp, "Web Application", "Angular", "Calls the REST endpoints of this bounded context.")
 
-Container_Boundary(footprint, "Carbon Footprint Calculation Backend Bounded Context") {
-  Component(interfaces, "Interfaces REST Layer", "REST / Resources", "The FootprintController translates emission factor and footprint calculation resources into commands and queries.")
-  Component(application, "Application Layer", "Command Services / Query Services / Ports", "Coordinates emission factor management and footprint calculation execution by scope and period.")
-  Component(domain, "Domain Layer", "Aggregates / Policies", "Owns emission factors, footprint calculations and the calculation formulas.")
-  Component(infrastructure, "Infrastructure Layer", "JPA Adapters", "Implements the emission factor and footprint calculation repositories.")
+Container_Boundary(bc, "Carbon Footprint Calculation (RESTful Web Services)") {
+  Component(EmissionFactorController, "EmissionFactorController", "Spring REST Controller", "Endpoints under /api/v1/emission-factors.")
+  Component(FactorAssignmentController, "FactorAssignmentController", "Spring REST Controller", "Endpoints under /api/v1/factor-assignments.")
+  Component(FootprintCalculationController, "FootprintCalculationController", "Spring REST Controller", "Endpoints under /api/v1/footprint-calculations.")
+  Component(CarbonFootprintExceptionHandler, "CarbonFootprintExceptionHandler", "Spring Controller Advice", "Spring Controller Advice")
+  Component(EmissionFactorService, "EmissionFactorService", "Spring Application Service", "Spring Application Service")
+  Component(FactorAssignmentService, "FactorAssignmentService", "Spring Application Service", "Selection of the emission factor of each activity data record (US-46).")
+  Component(FootprintCalculationService, "FootprintCalculationService", "Spring Application Service", "Official carbon footprint calculation (US-34 to US-37).")
+  Component(ExternalEmissionsService, "ExternalEmissionsService", "Anti-Corruption Layer", "Anti-corruption layer between Carbon Footprint Calculation and Emissions Management.")
+  Component(ExternalOrganizationService, "ExternalOrganizationService", "Anti-Corruption Layer", "Anti-corruption layer between Carbon Footprint Calculation and Organization Management.")
+  Component(CarbonFootprintContextFacadeImpl, "CarbonFootprintContextFacadeImpl", "Facade Implementation", "Implements the Carbon Footprint Calculation facade using its own application service.")
+  Component(CarbonFootprintContextFacade, "CarbonFootprintContextFacade", "Published Facade (Java interface)", "Published contract of the Carbon Footprint Calculation bounded context.")
+  Component(JpaEmissionFactorRepository, "JpaEmissionFactorRepository", "Spring Data JPA Adapter", "Implements EmissionFactorRepository with Spring Data JPA.")
+  Component(JpaFactorAssignmentRepository, "JpaFactorAssignmentRepository", "Spring Data JPA Adapter", "Implements FactorAssignmentRepository with Spring Data JPA.")
+  Component(JpaFootprintCalculationRepository, "JpaFootprintCalculationRepository", "Spring Data JPA Adapter", "Implements FootprintCalculationRepository with Spring Data JPA.")
 }
 
-Component_Ext(emissionsApi, "Emissions Management API", "External Bounded Context", "Provides the activity data used as calculation input.")
-ContainerDb(db, "EcoTrack Database", "PostgreSQL", "Stores emission factors and footprint calculations.")
+Component_Ext(organizationBc, "Organization Management", "Supporting bounded context", "Confirms that the organization exists (OrganizationsContextFacade).")
+Component_Ext(emissionsBc, "Emissions Management", "Core bounded context", "Publishes emission sources and activity data (EmissionsContextFacade).")
+ContainerDb(db, "EcoTrack Database", "MySQL", "Tables emission_factors, factor_assignments, footprint_calculations, calculation_items.")
 
-Rel(spa, interfaces, "Calls REST endpoints", "JSON / HTTPS")
-Rel(interfaces, application, "Delegates use cases")
-Rel(application, domain, "Applies business rules")
-Rel(application, emissionsApi, "Requests activity data")
-Rel(application, infrastructure, "Requests persistence")
-Rel(infrastructure, domain, "Maps persisted state")
-Rel(infrastructure, db, "Reads from and writes to")
+Rel(JpaEmissionFactorRepository, db, "Reads from and writes to", "JPA")
+Rel(JpaFactorAssignmentRepository, db, "Reads from and writes to", "JPA")
+Rel(JpaFootprintCalculationRepository, db, "Reads from and writes to", "JPA")
+Rel(webapp, EmissionFactorController, "Calls", "JSON / HTTPS")
+Rel(EmissionFactorController, EmissionFactorService, "Uses")
+Rel(webapp, FactorAssignmentController, "Calls", "JSON / HTTPS")
+Rel(FactorAssignmentController, FactorAssignmentService, "Uses")
+Rel(webapp, FootprintCalculationController, "Calls", "JSON / HTTPS")
+Rel(FootprintCalculationController, FootprintCalculationService, "Uses")
+Rel(EmissionFactorService, JpaEmissionFactorRepository, "Persists through", "EmissionFactorRepository")
+Rel(EmissionFactorService, JpaFactorAssignmentRepository, "Persists through", "FactorAssignmentRepository")
+Rel(FactorAssignmentService, JpaFactorAssignmentRepository, "Persists through", "FactorAssignmentRepository")
+Rel(FactorAssignmentService, JpaEmissionFactorRepository, "Persists through", "EmissionFactorRepository")
+Rel(FactorAssignmentService, ExternalEmissionsService, "Uses")
+Rel(FootprintCalculationService, JpaFootprintCalculationRepository, "Persists through", "FootprintCalculationRepository")
+Rel(FootprintCalculationService, JpaEmissionFactorRepository, "Persists through", "EmissionFactorRepository")
+Rel(FootprintCalculationService, JpaFactorAssignmentRepository, "Persists through", "FactorAssignmentRepository")
+Rel(FootprintCalculationService, ExternalEmissionsService, "Uses")
+Rel(FootprintCalculationService, ExternalOrganizationService, "Uses")
+Rel(CarbonFootprintContextFacadeImpl, FootprintCalculationService, "Uses")
+Rel(CarbonFootprintContextFacadeImpl, CarbonFootprintContextFacade, "Implements")
+Rel(ExternalEmissionsService, emissionsBc, "Calls", "EmissionsContextFacade")
+Rel(ExternalOrganizationService, organizationBc, "Calls", "OrganizationsContextFacade")
 
 SHOW_LEGEND()
 @enduml

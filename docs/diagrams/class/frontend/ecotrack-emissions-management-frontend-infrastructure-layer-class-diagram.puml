@@ -10,77 +10,79 @@ skinparam class {
   ArrowColor #4A4A4A
   FontColor #17324D
 }
+skinparam enum {
+  BackgroundColor #FDF3E3
+  BorderColor #C9832B
+  FontColor #5A3E12
+}
+skinparam interface {
+  BackgroundColor #EEF7EE
+  BorderColor #2E7D32
+  FontColor #17324D
+}
+skinparam package {
+  BorderColor #9DB3C4
+  FontColor #17324D
+}
 hide circle
+hide empty members
 
-package "Infrastructure" {
-  class EmissionApiService {
-    +registerEmissionSource(request: RegisterEmissionSourceRequest): Observable<EmissionSourceResponse>
-    +editEmissionSource(id: number, request: EditEmissionSourceRequest): Observable<EmissionSourceResponse>
-    +deleteEmissionSource(id: number): Observable<void>
-    +searchEmissionSources(term: String): Observable<EmissionSourceResponse[]>
-    +filterByScope(scope: String): Observable<EmissionSourceResponse[]>
-    +recordActivityData(request: RecordActivityDataRequest): Observable<ActivityDataResponse>
+package "Infrastructure Layer" {
+  package "Backend Repositories" {
+    class EmissionsBackendRepository <<Repository Adapter>> {
+      -sourcesUrl: string
+      -activityDataUrl: string
+      +getAll(organizationId: number): Observable<EmissionRecord[]>
+      +getFacilities(organizationId: number): Observable<FacilityOption[]>
+      +create(organizationId: number, input: EmissionRecordInput): Observable<EmissionRecord>
+      +update(organizationId: number, record: EmissionRecord, input: EmissionRecordInput): Observable<EmissionRecord>
+      +delete(record: EmissionRecord): Observable<void>
+    }
+    class "emissions-backend.repository.ts" as emissions_backend_repository_ts <<Functions>> {
+      {static} +toSourceBody(organizationId: number, input: EmissionRecordInput): void
+      {static} +toActivityBody(emissionSourceId: string, input: EmissionRecordInput): void
+      {static} +toRecord(source: EmissionSourceResource, activity: ActivityDataResource): EmissionRecord
+    }
   }
-
-  interface RegisterEmissionSourceRequest {
-    +name: String
-    +type: String
-    +scope: String
+  package "Resources" {
+    interface EmissionSourceResource <<Resource>> {
+      +id: string
+      +organizationId: number
+      +facilityId: string
+      +facilityName: string
+      +name: string
+      +type: string
+      +scope: EmissionScope
+      +createdAt: string
+    }
+    interface ActivityDataResource <<Resource>> {
+      +id: string
+      +organizationId: number
+      +emissionSourceId: string
+      +sourceName: string
+      +facilityName: string
+      +scope: EmissionScope
+      +period: string
+      +quantity: number
+      +unit: string
+      +origin: ActivityDataOrigin
+      +recordedAt: string
+    }
   }
-  interface EditEmissionSourceRequest {
-    +name: String
-    +scope: String
+  package "Anti-Corruption Layer" {
+    class OrganizationContextService <<ACL>> {
+      +currentOrganizationId(): number
+      +getFacilities(organizationId: number): Observable<FacilityOption[]>
+    }
   }
-  interface RecordActivityDataRequest {
-    +emissionSourceId: number
-    +quantity: number
-    +unit: String
-    +period: String
-  }
-  interface EmissionSourceResponse {
-    +id: number
-    +facilityId: number
-    +name: String
-    +type: String
-    +scope: String
-  }
-  interface ActivityDataResponse {
-    +id: number
-    +emissionSourceId: number
-    +period: String
-    +quantity: number
-    +unit: String
-    +origin: String
-  }
-
-  class EmissionSourceAssembler {
-    +{static} toViewModel(response: EmissionSourceResponse): EmissionSourceViewModel
-  }
-  class ActivityDataAssembler {
-    +{static} toViewModel(response: ActivityDataResponse): ActivityDataViewModel
-  }
-
-  EmissionApiService ..> RegisterEmissionSourceRequest : sends
-  EmissionApiService ..> EditEmissionSourceRequest : sends
-  EmissionApiService ..> RecordActivityDataRequest : sends
-  EmissionApiService ..> EmissionSourceResponse : receives
-  EmissionApiService ..> ActivityDataResponse : receives
-  EmissionSourceAssembler ..> EmissionSourceResponse : converts
-  ActivityDataAssembler ..> ActivityDataResponse : converts
 }
-
-package "Presentation" as Frontend_emissions_Presentation <<layer>> {
+package "Other Layers and Bounded Contexts" #F7F9FA {
+  class EmissionsRepository <<Domain>>
+  class OrganizationRepository
+  class OrganizationStore <<Organization Management>>
 }
-package "Application" as Frontend_emissions_Application <<layer>> {
-}
-package "Domain" as Frontend_emissions_Domain <<layer>> {
-}
-package "EcoTrack Backend API" as Backend <<external>> {
-}
-
-Frontend_emissions_Application ..> EmissionApiService : requests
-EmissionApiService ..> Backend : HTTPS / JSON
-EmissionSourceAssembler ..> Frontend_emissions_Domain : produces
-ActivityDataAssembler ..> Frontend_emissions_Domain : produces
-
+OrganizationContextService ..> OrganizationStore : inject
+OrganizationContextService ..> OrganizationRepository : inject
+EmissionsBackendRepository ..> OrganizationContextService : inject
+EmissionsBackendRepository --|> EmissionsRepository
 @enduml

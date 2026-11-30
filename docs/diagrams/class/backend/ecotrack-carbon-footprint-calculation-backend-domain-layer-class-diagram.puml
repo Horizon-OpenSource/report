@@ -15,160 +15,159 @@ skinparam enum {
   BorderColor #C9832B
   FontColor #5A3E12
 }
+skinparam interface {
+  BackgroundColor #EEF7EE
+  BorderColor #2E7D32
+  FontColor #17324D
+}
+skinparam package {
+  BorderColor #9DB3C4
+  FontColor #17324D
+}
 hide circle
+hide empty members
 
-package "Domain" {
+package "Domain Layer" {
   package "Aggregates" {
     class EmissionFactor <<Aggregate Root>> {
-      -id: EmissionFactorId
+      -id: String
       -name: String
-      -scope: ScopeType
-      -factorValue: EmissionFactorValue
-      -source: FactorSource
-      +isCompatibleWith(scope: ScopeType, unit: String): boolean
-      +convert(quantity: ActivityQuantity): CarbonEmissions
+      -scope: FootprintScope
+      -unit: String
+      -value: BigDecimal
+      -source: String
+      +changeDetails(name: String, scope: FootprintScope, unit: String, value: BigDecimal, source: String): void
+      +isCompatibleWith(activityScope: FootprintScope, activityUnit: String): boolean
+      +emissionsFor(quantity: ActivityQuantity): CarbonEmissions
+    }
+    class FactorAssignment <<Aggregate Root>> {
+      -id: String
+      -organizationId: Long
+      -activityDataId: String
+      -emissionFactorId: String
+      -assignedAt: Instant
+      +changeFactor(factor: EmissionFactor): void
+      +belongsTo(organizationId: Long): boolean
     }
     class FootprintCalculation <<Aggregate Root>> {
-      -id: FootprintCalculationId
-      -organizationId: OrganizationId
-      -period: ReportingPeriod
+      -id: String
+      -organizationId: String
+      -period: String
+      -calculatedAt: Instant
       -items: List<CalculationItem>
-      -calculatedAt: LocalDateTime
-      +addItem(item: CalculationItem): void
-      +totalEmissions(): CarbonEmissions
-      +totalByScope(scope: ScopeType): CarbonEmissions
-    }
-    class CalculationItem <<Entity>> {
-      -id: CalculationItemId
-      -activityDataId: ActivityDataId
-      -emissionFactorId: EmissionFactorId
-      -scope: ScopeType
-      -emissions: CarbonEmissions
+      {static} +calculate(organizationId: String, period: ReportingPeriod, lines: List<ActivityLine>): FootprintCalculation
+      +total(): CarbonEmissions
+      +resultFor(scope: FootprintScope): ScopeResult
+      +resultsByScope(): List<ScopeResult>
     }
   }
-
+  package "Entities" {
+    class CalculationItem <<Entity>> {
+      -id: String
+      -calculation: FootprintCalculation
+      -activityDataId: String
+      -sourceName: String
+      -scope: FootprintScope
+      -quantity: BigDecimal
+      -unit: String
+      -emissionFactorId: String
+      -factorName: String
+      -factorValue: BigDecimal
+      -emissions: BigDecimal
+    }
+  }
   package "Value Objects" {
-    class ActivityDataId <<Value Object>> {
-      -value: UUID
-    }
-    class EmissionFactorId <<Value Object>> {
-      -value: UUID
-    }
-    class FootprintCalculationId <<Value Object>> {
-      -value: UUID
-    }
-    class CalculationItemId <<Value Object>> {
-      -value: UUID
+    class ActivityLine <<Value Object>> {
+      -activityDataId: String
+      -sourceName: String
+      -scope: FootprintScope
+      -quantity: ActivityQuantity
+      -factor: EmissionFactor
     }
     class ActivityQuantity <<Value Object>> {
       -amount: BigDecimal
       -unit: String
-      +isPositive(): boolean
     }
-    class FactorSource <<Value Object>> {
-      -name: String
-      -year: int
+    class CarbonEmissions <<Value Object>> {
+      -kgCo2e: BigDecimal
+      +plus(other: CarbonEmissions): CarbonEmissions
     }
-    class ActivityFactorSelection <<Value Object>> {
-      -factorId: EmissionFactorId
-      -quantity: ActivityQuantity
-      -scope: ScopeType
+    class PendingIssue <<Value Object>> {
+      -reason: Reason
+      -activityDataId: String
+      -sourceName: String
+      {static} +noActivityData(): PendingIssue
     }
-    enum ScopeType <<Value Object>> {
+    class ReportingPeriod <<Value Object>> {
+      -value: String
+      {static} +of(value: String): ReportingPeriod
+      +toString(): String
+    }
+    class ScopeResult <<Value Object>> {
+      -scope: FootprintScope
+      -total: CarbonEmissions
+      -records: int
+    }
+  }
+  package "Enumerations" {
+    enum FootprintScope {
       SCOPE_1
       SCOPE_2
       SCOPE_3
     }
-    class OrganizationId <<Value Object>> {
-      -value: UUID
-    }
-    class ReportingPeriod <<Value Object>> {
-      -year: int
-      -month: int
-      +toString(): String
-      +contains(date: LocalDate): boolean
-    }
-    class EmissionFactorValue <<Value Object>> {
-      -factor: BigDecimal
-      -unit: String
-      +multiply(quantity: ActivityQuantity): CarbonEmissions
-    }
-    class CarbonEmissions <<Value Object>> {
-      -amount: BigDecimal
-      -unit: String = "kgCO2e"
-      +add(other: CarbonEmissions): CarbonEmissions
-      +toTonnes(): BigDecimal
+    enum "PendingIssue.Reason" as PendingIssue_Reason {
+      NO_ACTIVITY_DATA
+      MISSING_FACTOR
+      INCOMPATIBLE_FACTOR
     }
   }
-
-  package "Commands" {
-    class CalculateFootprintCommand {
-      +organizationId: OrganizationId
-      +period: ReportingPeriod
-      +items: List<ActivityFactorSelection>
+  package "Domain Services and Rules" {
+    class CarbonRules <<Domain Service>> {
+      {static} +text(value: String, field: String, maxLength: int): String
+      {static} +positive(value: BigDecimal, field: String): BigDecimal
+      {static} +required(value: T, field: String): T
     }
   }
-
-  package "Queries" {
-    class GetEmissionFactorsQuery {
-    }
-    class GetResultsByScopeQuery {
-      +scope: ScopeType
-    }
-    class GetResultsByPeriodQuery {
-      +period: ReportingPeriod
-    }
-    class GetHistoryQuery {
-      +organizationId: OrganizationId
-    }
-  }
-
-  package "Events" {
-    class CarbonFootprintCalculatedEvent {
-      +footprintCalculationId: FootprintCalculationId
-      +occurredOn: LocalDateTime
-    }
-  }
-
   package "Repositories" {
-    interface EmissionFactorRepository {
-      +findAll(): List<EmissionFactor>
-      +findById(id: EmissionFactorId): Optional<EmissionFactor>
+    interface EmissionFactorRepository <<Repository>> {
+      +findById(id: String): Optional<EmissionFactor>
+      +findAll(scope: FootprintScope): List<EmissionFactor>
+      +save(factor: EmissionFactor): EmissionFactor
+      +delete(factor: EmissionFactor): void
     }
-    interface FootprintCalculationRepository {
-      +findByScope(scope: ScopeType): List<FootprintCalculation>
-      +findByPeriod(period: ReportingPeriod): List<FootprintCalculation>
+    interface FactorAssignmentRepository <<Repository>> {
+      +findByActivityDataId(activityDataId: String): Optional<FactorAssignment>
+      +findAll(organizationId: Long): List<FactorAssignment>
+      +existsForFactor(emissionFactorId: String): boolean
+      +save(assignment: FactorAssignment): FactorAssignment
+      +delete(assignment: FactorAssignment): void
+    }
+    interface FootprintCalculationRepository <<Repository>> {
+      +findById(id: String): Optional<FootprintCalculation>
+      +findAll(organizationId: String, period: String): List<FootprintCalculation>
       +save(calculation: FootprintCalculation): FootprintCalculation
+      +delete(calculation: FootprintCalculation): void
     }
   }
-
-  EmissionFactor "1" *-- "1" FactorSource : sourced from
-  FootprintCalculation "1" *-- "1..*" CalculationItem : contains >
-  FootprintCalculation "1" *-- "1" ReportingPeriod : covers >
-  FootprintCalculation "1" *-- "1" OrganizationId : belongs to >
-  CalculationItem "1" *-- "1" CarbonEmissions : results in >
-  CalculationItem "1" *-- "1" ScopeType : classified by >
-  CalculationItem "0..*" ..> "1" EmissionFactor : calculated with >
-  EmissionFactor "1" *-- "1" EmissionFactorValue : defined by >
-  EmissionFactor "1" *-- "1" ScopeType : applies to >
-  EmissionFactorValue ..> CarbonEmissions : produces
-  EmissionFactorRepository ..> EmissionFactor : persists
-  FootprintCalculationRepository ..> FootprintCalculation : persists
-  EmissionFactor "1" *-- "1" EmissionFactorId : identified by
-  FootprintCalculation "1" *-- "1" FootprintCalculationId : identified by
-  CalculationItem "1" *-- "1" CalculationItemId : identified by
 }
-
-package "Interfaces REST" as Backend_footprint_Interfaces_REST <<layer>> {
-}
-package "Application" as Backend_footprint_Application <<layer>> {
-}
-package "Infrastructure" as Backend_footprint_Infrastructure <<layer>> {
-}
-
-Backend_footprint_Interfaces_REST ..> FootprintCalculation : resources from
-Backend_footprint_Application ..> CalculateFootprintCommand : handles
-Backend_footprint_Infrastructure ..> EmissionFactorRepository : implements
-Backend_footprint_Infrastructure ..> FootprintCalculationRepository : implements
-
+ActivityLine --> FootprintScope
+ActivityLine --> ActivityQuantity
+ActivityLine --> EmissionFactor
+CalculationItem --> FootprintScope
+EmissionFactor --> FootprintScope
+FootprintCalculation *-- "*" CalculationItem
+PendingIssue +-- PendingIssue_Reason
+ScopeResult --> FootprintScope
+ScopeResult --> CarbonEmissions
+EmissionFactorRepository ..> EmissionFactor : persists
+FactorAssignmentRepository ..> FactorAssignment : persists
+FootprintCalculationRepository ..> FootprintCalculation : persists
+FootprintCalculation -[hidden]down- CalculationItem
+ActivityLine -[hidden]down- PendingIssue
+ActivityQuantity -[hidden]down- ReportingPeriod
+CarbonEmissions -[hidden]down- ScopeResult
+CalculationItem -[hidden]down- ActivityLine
+ScopeResult -[hidden]down- FootprintScope
+PendingIssue_Reason -[hidden]down- CarbonRules
+CarbonRules -[hidden]down- EmissionFactorRepository
 @enduml

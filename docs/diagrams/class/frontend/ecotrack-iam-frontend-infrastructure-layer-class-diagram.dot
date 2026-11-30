@@ -1,0 +1,20 @@
+digraph G {
+graph [bgcolor="white", rankdir=TB, pad=0.3, nodesep=0.45, ranksep=0.65, dpi=145, labelloc=t, fontsize=20, fontname="Arial", label="EcoTrack Platform - IAM Frontend Infrastructure Layer"]
+node [shape=plain, fontname="Arial"];
+edge [fontname="Arial", fontsize=10, color="#536B7C", fontcolor="#36536A"];
+"authGuard" [label=<<TABLE BORDER="1" COLOR="#0B6FB3" CELLBORDER="1" CELLSPACING="0" CELLPADDING="7"><TR><TD BGCOLOR="#EAF3FC" ALIGN="CENTER"><FONT POINT-SIZE="11">«function»</FONT><BR/><B>authGuard</B></TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">+ CanActivateFn</TD></TR></TABLE>>];
+"onboardingGuard" [label=<<TABLE BORDER="1" COLOR="#0B6FB3" CELLBORDER="1" CELLSPACING="0" CELLPADDING="7"><TR><TD BGCOLOR="#EAF3FC" ALIGN="CENTER"><FONT POINT-SIZE="11">«function»</FONT><BR/><B>onboardingGuard</B></TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">+ CanActivateFn</TD></TR></TABLE>>];
+"adminGuard" [label=<<TABLE BORDER="1" COLOR="#0B6FB3" CELLBORDER="1" CELLSPACING="0" CELLPADDING="7"><TR><TD BGCOLOR="#EAF3FC" ALIGN="CENTER"><FONT POINT-SIZE="11">«function»</FONT><BR/><B>adminGuard</B></TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">+ CanActivateFn</TD></TR></TABLE>>];
+"authInterceptor" [label=<<TABLE BORDER="1" COLOR="#0B6FB3" CELLBORDER="1" CELLSPACING="0" CELLPADDING="7"><TR><TD BGCOLOR="#EAF3FC" ALIGN="CENTER"><FONT POINT-SIZE="11">«function»</FONT><BR/><B>authInterceptor</B></TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">+ HttpInterceptorFn</TD></TR></TABLE>>];
+"AuthService" [label=<<TABLE BORDER="1" COLOR="#0B6FB3" CELLBORDER="1" CELLSPACING="0" CELLPADDING="7"><TR><TD BGCOLOR="#EAF3FC" ALIGN="CENTER"><FONT POINT-SIZE="11">«reference»</FONT><BR/><B>AuthService</B></TD></TR></TABLE>>];
+"Router" [label=<<TABLE BORDER="1" COLOR="#0B6FB3" CELLBORDER="1" CELLSPACING="0" CELLPADDING="7"><TR><TD BGCOLOR="#EAF3FC" ALIGN="CENTER"><FONT POINT-SIZE="11">«reference»</FONT><BR/><B>Router</B></TD></TR></TABLE>>];
+"BACKEND_API_BASE_URL" [label=<<TABLE BORDER="1" COLOR="#0B6FB3" CELLBORDER="1" CELLSPACING="0" CELLPADDING="7"><TR><TD BGCOLOR="#EAF3FC" ALIGN="CENTER"><FONT POINT-SIZE="11">«reference»</FONT><BR/><B>BACKEND_API_BASE_URL</B></TD></TR></TABLE>>];
+"authGuard" -> "AuthService" [label="uses",style=dashed,arrowhead=vee];
+"onboardingGuard" -> "AuthService" [label="uses",style=dashed,arrowhead=vee];
+"adminGuard" -> "AuthService" [label="uses",style=dashed,arrowhead=vee];
+"authInterceptor" -> "AuthService" [label="uses",style=dashed,arrowhead=vee];
+"authGuard" -> "Router" [label="redirects",style=dashed,arrowhead=vee];
+"onboardingGuard" -> "Router" [label="redirects",style=dashed,arrowhead=vee];
+"adminGuard" -> "Router" [label="redirects",style=dashed,arrowhead=vee];
+"authInterceptor" -> "BACKEND_API_BASE_URL" [label="checks API origin",style=dashed,arrowhead=vee];
+}

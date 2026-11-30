@@ -10,38 +10,54 @@ skinparam class {
   ArrowColor #4A4A4A
   FontColor #17324D
 }
+skinparam enum {
+  BackgroundColor #FDF3E3
+  BorderColor #C9832B
+  FontColor #5A3E12
+}
+skinparam interface {
+  BackgroundColor #EEF7EE
+  BorderColor #2E7D32
+  FontColor #17324D
+}
+skinparam package {
+  BorderColor #9DB3C4
+  FontColor #17324D
+}
 hide circle
+hide empty members
 
-package "Application" {
-  class EmissionFactorStore {
-    +factors: EmissionFactorViewModel[]
-    +loading: boolean
-    +loadFactors(): void
+package "Application Layer" {
+  package "Stores" {
+    class FootprintStore <<Store>> {
+      -activitySignal: WritableSignal<ActivityDataItem[]>
+      -factorSignal: WritableSignal<EmissionFactor[]>
+      -assignmentSignal: WritableSignal<FactorAssignments>
+      -calculationSignal: WritableSignal<FootprintCalculation[]>
+      -periodSignal: WritableSignal
+      -outcomeSignal: WritableSignal<CalculationOutcome | null>
+      -loadedSignal: WritableSignal
+      +period: Signal
+      +lastOutcome: Signal
+      +loaded: Signal
+      +periods: Signal
+      +rows: Signal<ActivityFactorRow[]>
+      +periodCalculations: Signal
+      +periodTotal: Signal
+      +scopeResults: Signal
+      +history: Signal
+      +pendingIssues: Signal
+      +completedTotal: Signal
+      +load(): Promise<void>
+      +selectPeriod(period: string): void
+      +assignFactor(activityDataId: string, factorId: string | null): Promise<void>
+      +calculate(): Promise<CalculationOutcome>
+    }
   }
-
-  class FootprintFacade {
-    +results: FootprintResultViewModel[]
-    +calculateFootprint(emissionSourceId: number, emissionFactorId: number): void
-    +loadResultsByScope(): void
-    +loadResultsByPeriod(period: String): void
-    +loadHistory(): void
-  }
-
-  FootprintFacade ..> EmissionFactorStore : coordinates with
 }
-
-package "Presentation" as Frontend_footprint_Presentation <<layer>> {
+package "Other Layers and Bounded Contexts" #F7F9FA {
+  class FootprintRepository <<Domain>>
 }
-package "Domain" as Frontend_footprint_Domain <<layer>> {
-}
-package "Infrastructure" as Frontend_footprint_Infrastructure <<layer>> {
-}
-
-Frontend_footprint_Presentation ..> EmissionFactorStore : dispatches
-Frontend_footprint_Presentation ..> FootprintFacade : dispatches
-EmissionFactorStore ..> Frontend_footprint_Domain : updates
-FootprintFacade ..> Frontend_footprint_Domain : updates
-EmissionFactorStore ..> Frontend_footprint_Infrastructure : requests
-FootprintFacade ..> Frontend_footprint_Infrastructure : requests
-
+FootprintStore ..> FootprintRepository : inject
+FootprintStore --> "*" ActivityFactorRow
 @enduml

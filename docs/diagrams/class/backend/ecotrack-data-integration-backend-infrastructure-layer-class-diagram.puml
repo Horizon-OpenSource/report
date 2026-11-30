@@ -10,79 +10,56 @@ skinparam class {
   ArrowColor #4A4A4A
   FontColor #17324D
 }
+skinparam enum {
+  BackgroundColor #FDF3E3
+  BorderColor #C9832B
+  FontColor #5A3E12
+}
+skinparam interface {
+  BackgroundColor #EEF7EE
+  BorderColor #2E7D32
+  FontColor #17324D
+}
+skinparam package {
+  BorderColor #9DB3C4
+  FontColor #17324D
+}
 hide circle
+hide empty members
 
-package "Infrastructure" {
-  class ImportBatchJpaRepository {
-    +findByOrganizationId(organizationId: Long): List<ImportBatch>
-    +save(batch: ImportBatch): ImportBatch
+package "Infrastructure Layer" {
+  package "Persistence" {
+    class JpaApiKeyRepository <<Repository Adapter>> {
+      -data: SpringDataApiKeyRepository
+      +findById(id: String): Optional<ApiKey>
+      +findByKeyHash(keyHash: String): Optional<ApiKey>
+      +findAll(organizationId: Long): List<ApiKey>
+      +save(apiKey: ApiKey): ApiKey
+    }
+    class JpaImportBatchRepository <<Repository Adapter>> {
+      -data: SpringDataImportBatchRepository
+      +findAll(organizationId: Long): List<ImportBatch>
+      +save(batch: ImportBatch): ImportBatch
+    }
+    interface SpringDataApiKeyRepository <<Spring Data JPA>> {
+      +findByKeyHash(keyHash: String): Optional<ApiKey>
+      +findByOrganizationIdOrderByCreatedAtDesc(organizationId: Long): List<ApiKey>
+    }
+    interface SpringDataImportBatchRepository <<Spring Data JPA>> {
+      +findByOrganizationIdOrderByImportedAtDesc(organizationId: Long): List<ImportBatch>
+    }
   }
-  class ApiKeyJpaRepository {
-    +findByKeyHash(keyHash: String): ApiKey
-    +save(apiKey: ApiKey): ApiKey
-  }
-
-  class ImportBatchEntity {
-    +id: Long
-    +organizationId: Long
-    +fileName: String
-    +status: String
-    +importedAt: LocalDateTime
-  }
-  class ApiKeyEntity {
-    +id: Long
-    +organizationId: Long
-    +keyHash: String
-    +createdAt: LocalDateTime
-    +revokedAt: LocalDateTime
-  }
-
-  class CsvFileParser {
-    +parse(file: MultipartFile): List<ActivityDataDto>
-  }
-  class ApiKeyHasher {
-    +hash(rawKey: String): String
-    +matches(rawKey: String, hash: String): boolean
-  }
-
-  class IamApiAdapter {
-    +validateUserRole(userId: Long): boolean
-    +validateApiKey(key: String): boolean
-  }
-  class EmissionsApiAdapter {
-    +deliverActivityData(data: ActivityDataDto): void
-    +queryEmissions(organizationId: Long): List<EmissionDataDto>
-  }
-  class FootprintApiAdapter {
-    +queryFootprintResults(organizationId: Long): List<FootprintResultDto>
-  }
-
-  ImportBatchJpaRepository ..> ImportBatchEntity : maps
-  ApiKeyJpaRepository ..> ApiKeyEntity : maps
 }
-
-package "Interfaces REST" as Backend_dataint_Interfaces_REST <<layer>> {
+package "Other Layers and Bounded Contexts" #F7F9FA {
+  interface ApiKeyRepository <<Domain Repository>>
+  interface ImportBatchRepository <<Domain Repository>>
+  interface JpaRepository <<Spring Data>>
 }
-package "Application" as Backend_dataint_Application <<layer>> {
-}
-package "Domain" as Backend_dataint_Domain <<layer>> {
-}
-package "IAM API" as IamApi <<external>> {
-}
-package "Emissions Management API" as EmissionsApi <<external>> {
-}
-package "Carbon Footprint Calculation API" as FootprintApi <<external>> {
-}
-
-ImportBatchJpaRepository ..> Backend_dataint_Domain : implements ImportBatchRepository
-ApiKeyJpaRepository ..> Backend_dataint_Domain : implements ApiKeyRepository
-CsvFileParser ..> Backend_dataint_Application : used by ImportCommandService
-ApiKeyHasher ..> Backend_dataint_Domain : used by ApiKey
-IamApiAdapter ..> Backend_dataint_Application : implements IamApiPort
-EmissionsApiAdapter ..> Backend_dataint_Application : implements EmissionsApiPort
-FootprintApiAdapter ..> Backend_dataint_Application : implements FootprintApiPort
-IamApiAdapter ..> IamApi : calls
-EmissionsApiAdapter ..> EmissionsApi : calls
-FootprintApiAdapter ..> FootprintApi : calls
-
+JpaApiKeyRepository --> SpringDataApiKeyRepository
+JpaApiKeyRepository ..|> ApiKeyRepository
+JpaImportBatchRepository --> SpringDataImportBatchRepository
+JpaImportBatchRepository ..|> ImportBatchRepository
+SpringDataApiKeyRepository --|> JpaRepository
+SpringDataImportBatchRepository --|> JpaRepository
+JpaApiKeyRepository -[hidden]down- SpringDataImportBatchRepository
 @enduml

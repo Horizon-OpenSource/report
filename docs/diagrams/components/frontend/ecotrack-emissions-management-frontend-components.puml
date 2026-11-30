@@ -1,30 +1,36 @@
 @startuml
-!includeurl https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Component.puml
+!include <C4/C4_Component>
 
 title EcoTrack - Emissions Management Frontend Components Diagram
 
-Container_Boundary(emissions, "Emissions Management Frontend Bounded Context") {
-  Component(presentation, "Presentation Layer", "Pages / Components / Routes", "Renders emission source registration, activity data entry and emissions history views.")
-  Component(application, "Application Layer", "Facade / Store", "Coordinates emission source registration, activity data recording and emissions history review.")
-  Component(domain, "Domain Layer", "Models / Rules", "Defines emission sources, activity records and emission scopes at the view level.")
-  Component(infrastructure, "Infrastructure Layer", "API Clients / Resources / Assemblers", "Consumes the emission source and activity data resources, and maps responses to frontend models.")
+Person(user, "EcoTrack User", "Uses this module from the browser.")
+
+Container_Boundary(bc, "Emissions Management (Web Application)") {
+  Component(EmissionsPage, "EmissionsPage", "Angular routed page", "Angular routed page")
+  Component(ConfirmDeleteDialog, "ConfirmDeleteDialog", "Angular standalone component", "Angular standalone component")
+  Component(EmissionDetailDialog, "EmissionDetailDialog", "Angular standalone component", "Angular standalone component")
+  Component(EmissionFormDialog, "EmissionFormDialog", "Angular standalone component", "Angular standalone component")
+  Component(EmissionsStore, "EmissionsStore", "Signal store (application)", "Signal store (application)")
+  Component(EmissionsRepository, "EmissionsRepository", "Repository port (domain)", "Repository contract of Emissions Management.")
+  Component(EmissionsBackendRepository, "EmissionsBackendRepository", "Backend repository (infrastructure)", "Emissions Management repository backed by the Spring Boot RESTful Web Services.")
+  Component(OrganizationContextService, "OrganizationContextService", "Anti-corruption layer (infrastructure)", "Anti-corruption layer between Emissions Management and Organization Management.")
 }
 
-System_Ext(backend, "EcoTrack Backend API", "REST API consumed by this frontend context.")
-Component_Ext(shared, "Shared Kernel Frontend", "Shared UI / Session", "Provides layout, session, preferences and UI primitives.")
-Component_Ext(orgMgmt, "Organization Management", "Frontend Context", "Provides the facility catalog used to scope emission sources.")
-Component_Ext(footprint, "Carbon Footprint Calculation", "Frontend Context", "Uses recorded activity data to run footprint calculations.")
-Component_Ext(dataIntegration, "Data Integration", "Frontend Context", "Delivers activity data imported from CSV files or the EcoTrack API.")
+Component_Ext(orgStore, "OrganizationStore", "Organization Management", "Keeps the active organization of the user.")
+Container(api, "RESTful Web Services", "Spring Boot", "/api/v1/emission-sources, /activity-data")
 
-Rel(presentation, application, "Dispatches UI actions")
-Rel(application, domain, "Applies feature rules")
-Rel(application, infrastructure, "Requests data")
-Rel(infrastructure, backend, "Consumes REST endpoints")
-Rel(presentation, shared, "Uses layout / UI primitives")
-Rel(application, shared, "Uses session / preferences")
-Rel(orgMgmt, application, "Coordinates with")
-Rel(footprint, application, "Coordinates with")
-Rel(dataIntegration, application, "Coordinates with")
+Rel(EmissionsStore, EmissionsRepository, "Injects")
+Rel(EmissionsStore, OrganizationContextService, "Injects")
+Rel(OrganizationContextService, orgStore, "Reads the active organization")
+Rel(OrganizationContextService, OrganizationRepository, "Depends on the port")
+Rel(EmissionsBackendRepository, api, "Calls", "JSON / HTTPS")
+Rel(EmissionsBackendRepository, OrganizationContextService, "Injects")
+Rel(EmissionsBackendRepository, EmissionsRepository, "Implements")
+Rel(user, EmissionsPage, "Uses")
+Rel(EmissionsPage, EmissionsStore, "Injects")
+Rel(EmissionsPage, ConfirmDeleteDialog, "Opens")
+Rel(EmissionsPage, EmissionDetailDialog, "Opens")
+Rel(EmissionsPage, EmissionFormDialog, "Opens")
 
 SHOW_LEGEND()
 @enduml

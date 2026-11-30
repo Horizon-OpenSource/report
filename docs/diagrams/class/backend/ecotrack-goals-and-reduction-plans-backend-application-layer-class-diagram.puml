@@ -10,45 +10,92 @@ skinparam class {
   ArrowColor #4A4A4A
   FontColor #17324D
 }
+skinparam enum {
+  BackgroundColor #FDF3E3
+  BorderColor #C9832B
+  FontColor #5A3E12
+}
+skinparam interface {
+  BackgroundColor #EEF7EE
+  BorderColor #2E7D32
+  FontColor #17324D
+}
+skinparam package {
+  BorderColor #9DB3C4
+  FontColor #17324D
+}
 hide circle
+hide empty members
 
-package "Application" {
-  class GoalCommandService {
-    +handle(command: RegisterReductionGoalCommand): ReductionGoal
-    +handle(command: EditReductionGoalCommand): ReductionGoal
-    +handle(command: UpdateGoalStatusCommand): ReductionGoal
-    +handle(command: DeleteReductionGoalCommand): void
+package "Application Layer" {
+  package "Application Services" {
+    class ReductionGoalService <<Application Service>> {
+      -goals: ReductionGoalRepository
+      -organizations: ExternalOrganizationService
+      -carbonFootprint: ExternalCarbonFootprintService
+      -clock: Clock
+      +list(organizationId: Long): List<GoalWithProgress>
+      +get(goalId: String): GoalWithProgress
+      +register(organizationId: Long, name: String, indicator: GoalIndicator, baselineValue: BigDecimal, targetValue: BigDecimal, targetDate: LocalDate): GoalWithProgress
+      +edit(goalId: String, name: String, indicator: GoalIndicator, baselineValue: BigDecimal, targetValue: BigDecimal, targetDate: LocalDate): GoalWithProgress
+      +updateStatus(goalId: String, status: GoalStatus): GoalWithProgress
+      +delete(goalId: String): void
+      +createReductionPlan(goalId: String, name: String, description: String, responsible: String): GoalWithProgress
+      +removeReductionPlan(goalId: String, planId: String): GoalWithProgress
+      +registerInitiative(goalId: String, planId: String, name: String, description: String, expectedReduction: BigDecimal): GoalWithProgress
+      +updateInitiativeStatus(goalId: String, planId: String, initiativeId: String, status: InitiativeStatus): GoalWithProgress
+      +removeInitiative(goalId: String, planId: String, initiativeId: String): GoalWithProgress
+    }
   }
-
-  class PlanCommandService {
-    +handle(command: CreateReductionPlanCommand): ReductionPlan
-    +handle(command: RegisterInitiativeCommand): EnvironmentalInitiative
+  package "Commands and Results" {
+    class GoalWithProgress <<Record>> {
+      -goal: ReductionGoal
+      -progress: GoalProgress
+    }
   }
-
-  class ProgressQueryService {
-    +handle(query: GetProgressQuery): List<ProgressDto>
+  package "Anti-Corruption Layer" {
+    class ExternalCarbonFootprintService <<ACL>> {
+      -carbonFootprintContextFacade: CarbonFootprintContextFacade
+      +latestEmissions(organizationId: Long, indicator: GoalIndicator): Optional<LatestEmissions>
+    }
+    class "ExternalCarbonFootprintService.LatestEmissions" as ExternalCarbonFootprintService_LatestEmissions <<ACL Contract>> {
+      -period: String
+      -kgCo2e: BigDecimal
+    }
+    class ExternalOrganizationService <<ACL>> {
+      -organizationsContextFacade: OrganizationsContextFacade
+      +ensureOrganizationExists(organizationId: Long): void
+    }
+    class GoalsContextFacadeImpl <<Facade Implementation>> {
+      -goalService: ReductionGoalService
+      +goalsOf(organizationId: Long): List<GoalSummary>
+    }
   }
-
-  interface FootprintApiPort {
-    +getFootprintResult(organizationId: Long): FootprintResultDto
+  package "Exceptions" {
+    class ResourceNotFoundException <<Exception>> {
+    }
   }
-
-  ProgressQueryService ..> FootprintApiPort : uses
 }
-
-package "Interfaces REST" as Backend_goals_Interfaces_REST <<layer>> {
+package "Other Layers and Bounded Contexts" #F7F9FA {
+  interface CarbonFootprintContextFacade <<Published Facade>>
+  class GoalProgress <<Domain Model>>
+  interface GoalsContextFacade <<Interfaces ACL>>
+  interface OrganizationsContextFacade <<Published Facade>>
+  class ReductionGoal <<Domain Model>>
+  interface ReductionGoalRepository <<Domain Repository>>
 }
-package "Domain" as Backend_goals_Domain <<layer>> {
-}
-package "Infrastructure" as Backend_goals_Infrastructure <<layer>> {
-}
-
-Backend_goals_Interfaces_REST ..> GoalCommandService : delegates
-Backend_goals_Interfaces_REST ..> PlanCommandService : delegates
-Backend_goals_Interfaces_REST ..> ProgressQueryService : delegates
-GoalCommandService ..> Backend_goals_Domain : applies rules
-PlanCommandService ..> Backend_goals_Domain : applies rules
-ProgressQueryService ..> Backend_goals_Domain : reads aggregates
-FootprintApiPort ..> Backend_goals_Infrastructure : implemented by
-
+GoalWithProgress ..> ReductionGoal : uses
+GoalWithProgress ..> GoalProgress : uses
+ReductionGoalService ..> ReductionGoalRepository : uses
+ReductionGoalService --> ExternalOrganizationService
+ReductionGoalService --> ExternalCarbonFootprintService
+ExternalCarbonFootprintService ..> CarbonFootprintContextFacade : uses
+ExternalCarbonFootprintService +-- ExternalCarbonFootprintService_LatestEmissions
+ExternalOrganizationService ..> OrganizationsContextFacade : uses
+GoalsContextFacadeImpl --> ReductionGoalService
+GoalsContextFacadeImpl ..|> GoalsContextFacade
+ReductionGoalService -[hidden]down- GoalWithProgress
+ExternalCarbonFootprintService -[hidden]down- GoalsContextFacadeImpl
+GoalWithProgress -[hidden]down- ExternalCarbonFootprintService
+GoalsContextFacadeImpl -[hidden]down- ResourceNotFoundException
 @enduml

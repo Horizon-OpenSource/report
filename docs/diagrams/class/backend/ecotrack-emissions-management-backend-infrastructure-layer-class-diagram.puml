@@ -10,52 +10,60 @@ skinparam class {
   ArrowColor #4A4A4A
   FontColor #17324D
 }
+skinparam enum {
+  BackgroundColor #FDF3E3
+  BorderColor #C9832B
+  FontColor #5A3E12
+}
+skinparam interface {
+  BackgroundColor #EEF7EE
+  BorderColor #2E7D32
+  FontColor #17324D
+}
+skinparam package {
+  BorderColor #9DB3C4
+  FontColor #17324D
+}
 hide circle
+hide empty members
 
-package "Infrastructure" {
-  class EmissionSourceJpaRepository {
-    +findById(id: Long): EmissionSource
-    +search(term: String): List<EmissionSource>
-    +findByScope(scope: String): List<EmissionSource>
-    +save(source: EmissionSource): EmissionSource
+package "Infrastructure Layer" {
+  package "Persistence" {
+    class JpaActivityDataRepository <<Repository Adapter>> {
+      -data: SpringDataActivityDataRepository
+      +findById(id: String): Optional<ActivityData>
+      +findAll(organizationId: Long, sourceId: String, period: String, scope: EmissionScope): List<ActivityData>
+      +existsForSource(sourceId: String): boolean
+      +save(activity: ActivityData): ActivityData
+      +delete(activity: ActivityData): void
+    }
+    class JpaEmissionSourceRepository <<Repository Adapter>> {
+      -data: SpringDataEmissionSourceRepository
+      +findById(id: String): Optional<EmissionSource>
+      +findAll(organizationId: Long, scope: EmissionScope, facilityId: String): List<EmissionSource>
+      +save(source: EmissionSource): EmissionSource
+      +delete(source: EmissionSource): void
+    }
+    interface SpringDataActivityDataRepository <<Spring Data JPA>> {
+      +findById(id: String): Optional<ActivityData>
+      +search(organizationId: Long, sourceId: String, period: String, scope: EmissionScope): List<ActivityData>
+      +existsBySource_Id(sourceId: String): boolean
+    }
+    interface SpringDataEmissionSourceRepository <<Spring Data JPA>> {
+      +search(organizationId: Long, scope: EmissionScope, facilityId: String): List<EmissionSource>
+    }
   }
-
-  class EmissionSourceEntity {
-    +id: Long
-    +facilityId: Long
-    +name: String
-    +type: String
-    +scope: String
-  }
-
-  class ActivityDataEntity {
-    +id: Long
-    +emissionSourceId: Long
-    +quantity: Double
-    +unit: String
-    +period: String
-    +origin: String
-  }
-
-  class OrganizationApiAdapter {
-    +validateFacilityScope(facilityId: Long): boolean
-  }
-
-  EmissionSourceJpaRepository ..> EmissionSourceEntity : maps
-  EmissionSourceEntity "1" *-- "0..*" ActivityDataEntity : has
 }
-
-package "Interfaces REST" as Backend_emissions_Interfaces_REST <<layer>> {
+package "Other Layers and Bounded Contexts" #F7F9FA {
+  interface ActivityDataRepository <<Domain Repository>>
+  interface EmissionSourceRepository <<Domain Repository>>
+  interface JpaRepository <<Spring Data>>
 }
-package "Application" as Backend_emissions_Application <<layer>> {
-}
-package "Domain" as Backend_emissions_Domain <<layer>> {
-}
-package "Organization Management API" as OrgMgmtApi <<external>> {
-}
-
-EmissionSourceJpaRepository ..> Backend_emissions_Domain : implements EmissionSourceRepository
-OrganizationApiAdapter ..> Backend_emissions_Application : implements OrganizationApiPort
-OrganizationApiAdapter ..> OrgMgmtApi : calls
-
+JpaActivityDataRepository --> SpringDataActivityDataRepository
+JpaActivityDataRepository ..|> ActivityDataRepository
+JpaEmissionSourceRepository --> SpringDataEmissionSourceRepository
+JpaEmissionSourceRepository ..|> EmissionSourceRepository
+SpringDataActivityDataRepository --|> JpaRepository
+SpringDataEmissionSourceRepository --|> JpaRepository
+JpaActivityDataRepository -[hidden]down- SpringDataEmissionSourceRepository
 @enduml

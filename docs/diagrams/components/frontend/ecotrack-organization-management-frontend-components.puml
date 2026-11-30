@@ -1,5 +1,5 @@
 @startuml
-!includeurl https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Component.puml
+!include <C4/C4_Component>
 
 title EcoTrack - Organization Management Frontend Components Diagram
 
@@ -10,7 +10,7 @@ Container_Boundary(orgMgmt, "Organization Management Frontend Bounded Context") 
   Component(infrastructure, "Infrastructure Layer", "API Clients / Resources / Assemblers", "Consumes the organization, facility and business unit resources, and maps responses to frontend models.")
 }
 
-System_Ext(backend, "EcoTrack Backend API", "REST API consumed by this frontend context.")
+System_Ext(backend, "RESTful Web Services", "REST API consumed by this frontend context.")
 Component_Ext(shared, "Shared Kernel Frontend", "Shared UI / Session", "Provides layout, session, preferences and UI primitives.")
 Component_Ext(iam, "IAM", "Frontend Context", "Provides the authenticated user's scope and permissions.")
 Component_Ext(emissions, "Emissions Management", "Frontend Context", "Uses the facility catalog to scope emission sources.")

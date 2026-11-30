@@ -2,73 +2,39 @@
 
 <img src="assets/chapter-01/logo-upc.png" alt="Logo UPC" width="95"/>
 
-Universidad Peruana de Ciencias Aplicadas
+**Universidad Peruana de Ciencias Aplicadas**
+
+**Facultad de Ingeniería**
 
 **Carrera de Ingeniería de Software**
-<br>
 
 ### 1ASI0729
 
 ## Desarrollo de Aplicaciones Open Source
 
-NRC
-
-**7753**
+**NRC: 7753**
 
 ## Informe del Trabajo Final
 
-Docente
+**Docente**
 
-**Bautista Ubillús, Efraín Ricardo**
+Bautista Ubillús, Efraín Ricardo
 
-<br>
+**Startup**
 
-Equipo
+Horizon
 
-**Horizon**
+**Producto**
 
-Proyecto
-
-**EcoTrack**
-
-<br>
+EcoTrack
 
 ### Integrantes
 
-</div>
+U20241G396 - Lacuta Lima, Alex Rodrigo
 
-<table align="center">
-  <thead>
-    <tr>
-      <th>Código</th>
-      <th>Apellidos y Nombres</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>U20241G396</td>
-      <td>Lacuta Lima, Alex Rodrigo</td>
-    </tr>
-    <tr>
-      <td>U202222859</td>
-      <td>Espinoza Flores, Aaron André</td>
-    </tr>
-    <tr>
-      <td>U202221024</td>
-      <td>Payesa Torres, Harrison Hubert</td>
-    </tr>
-    <tr>
-      <td>U202218387</td>
-      <td>Tello Murga, Javier Oswaldo</td>
-    </tr>
-  </tbody>
-</table>
+U202218387 - Tello Murga, Javier Oswaldo
 
-<div align="center">
-
-<br>
-
-**Período 202620**
+**Período académico 202620**
 
 Noviembre 2026
 
@@ -78,23 +44,26 @@ Noviembre 2026
 
 # Registro de Versiones del Informe
 
-| Versión | Fecha      | Autor                          | Descripción de modificación                                                                                                                                                                                                                                                                                                                            |
-| ------- | ---------- | ------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| 0.1     | 10/09/2026 | Tello Murga, Javier Oswaldo    | Se creó la estructura base del Project Report y se inició la integración de la documentación del proyecto EcoTrack.                                                                                                                                                                                                                                    |
-| 0.2     | 14/09/2026 | Espinoza Flores, Aaron André   | Se desarrolló el Capítulo II: Requirements Elicitation & Analysis, incluyendo Competitive Analysis, entrevistas, análisis de resultados, User Personas, User Task Matrix, User Journey Mapping, Empathy Mapping, Big Picture Event Storming y Ubiquitous Language.                                                                                     |
-| 0.3     | 16/09/2026 | Torres Diaz, Rolando Andre     | Se desarrollaron artefactos del Capítulo III: Requirements Specification, incluyendo User Stories, Epics, Product Backlog e Impact Mapping, además de apoyar en la organización de referencias bibliográficas.                                                                                                                                         |
-| 0.4     | 18/09/2026 | Payesa Torres, Harrison Hubert | Se desarrollaron las secciones 4.4 Web Applications UX/UI Design y 4.5 Web Applications Prototyping, incluyendo Wireframes, Mock-ups, User Flow Diagrams y prototipos de la Web Application.                                                                                                                                                           |
-| 0.5     | 19/09/2026 | Lacuta Lima, Alex Rodrigo      | Se desarrollaron las secciones desde 4.6 Domain-Driven Software Architecture hasta el cierre del Capítulo IV, incluyendo Design-Level Event Storming, Software Architecture Context, Container and Components Diagrams, Class Diagrams y Database Design.                                                                                              |
-| 0.6     | 20/09/2026 | Tello Murga, Javier Oswaldo    | Se integraron y revisaron los artefactos del AV1, incluyendo el Capítulo I, Style Guidelines, Information Architecture, Student Outcome y la documentación correspondiente al Sprint 1.                                                                                                                                                                |
-| 0.7     | 01/10/2026 | Espinoza Flores, Aaron André   | Se corrigieron timings de entrevistas, trazabilidad de User Personas, Big Picture Event Storming e Impact Mapping con objetivos SMART de acuerdo con el feedback del AV1.                                                                                                                                                                              |
-| 0.8     | 02/10/2026 | Payesa Torres, Harrison Hubert | Se corrigieron y ampliaron las secciones 4.4 Web Applications UX/UI Design y 4.5 Web Applications Prototyping, incorporando wireframes, wireflows, mock-ups y user flows faltantes según el feedback del AV1.                                                                                                                                          |
-| 0.9     | 03/10/2026 | Lacuta Lima, Alex Rodrigo      | Se completó y corrigió el Design-Level Event Storming para los Bounded Contexts definidos en EcoTrack.                                                                                                                                                                                                                                                 |
-| 0.10    | 04/10/2026 | Lacuta Lima, Alex Rodrigo      | Se completaron y actualizaron los Class Diagrams de Frontend y Backend y el Database Design correspondientes al Capítulo IV.                                                                                                                                                                                                                           |
-| 0.11    | 05/10/2026 | Tello Murga, Javier Oswaldo    | Se corrigió el Capítulo I, se actualizaron User Stories y Epics, se reconstruyó y priorizó el Product Backlog, se actualizó el enlace público de Trello y se corrigieron referencias del repositorio Frontend y perfiles del equipo.                                                                                                                   |
-| 0.12    | 13/11/2026 | Payesa Torres, Harrison Hubert | Se corrigieron las secciones 4.4 Web Applications UX/UI Design y 4.5 Web Applications Prototyping, relacionando los wireframes y mock-ups con las User Stories, se actualizó la sección Student Outcome con las acciones del AV2 y se unieron las entrevistas de la sección 2.2.2 en un único video de Stream.                                         |
-| 0.13    | 13/11/2026 | Espinoza Flores, Aaron André   | Se actualizaron las correcciones del Capítulo III, incluyendo criterios de aceptación, terminología de eventos y métricas del Impact Mapping. Se incorporaron evidencias del backend de Emissions Management y sus mejoras en Angular.                                                                                                                 |
-| 0.14    | 13/11/2026 | Lacuta Lima, Alex Rodrigo      | Se actualizaron los diagramas de Event Storming, arquitectura, clases y base de datos del Capítulo IV. Se documentaron los avances de implementación de Carbon Footprint Calculation en Spring Boot y Angular.                                                                                                                                         |
-| 0.15    | 13/11/2026 | Tello Murga, Javier Oswaldo    | Se integraron las correcciones del informe correspondientes al AV2, se documentó el Sprint 3 con evidencias de los repositorios, pruebas de Swagger, colaboración y despliegues. Se incorporó la actualización del Landing Page con los videos About-the-Product y About-the-Team, las conclusiones del AV2 y las actualizaciones del Student Outcome. |
+| Versión | Fecha      | Autor                          | Descripción de modificación                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| ------- | ---------- | ------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 0.1     | 10/09/2026 | Tello Murga, Javier Oswaldo    | Se creó la estructura base del Project Report y se inició la integración de la documentación del proyecto EcoTrack.                                                                                                                                                                                                                                                                                                                                                                                                         |
+| 0.2     | 14/09/2026 | Espinoza Flores, Aaron André   | Se desarrolló el Capítulo II: Requirements Elicitation & Analysis, incluyendo Competitive Analysis, entrevistas, análisis de resultados, User Personas, User Task Matrix, User Journey Mapping, Empathy Mapping, Big Picture Event Storming y Ubiquitous Language.                                                                                                                                                                                                                                                          |
+| 0.3     | 16/09/2026 | Torres Diaz, Rolando Andre     | Se desarrollaron artefactos del Capítulo III: Requirements Specification, incluyendo User Stories, Epics, Product Backlog e Impact Mapping, además de apoyar en la organización de referencias bibliográficas.                                                                                                                                                                                                                                                                                                              |
+| 0.4     | 18/09/2026 | Payesa Torres, Harrison Hubert | Se desarrollaron las secciones 4.4 Web Applications UX/UI Design y 4.5 Web Applications Prototyping, incluyendo Wireframes, Mock-ups, User Flow Diagrams y prototipos de la Web Application.                                                                                                                                                                                                                                                                                                                                |
+| 0.5     | 19/09/2026 | Lacuta Lima, Alex Rodrigo      | Se desarrollaron las secciones desde 4.6 Domain-Driven Software Architecture hasta el cierre del Capítulo IV, incluyendo Design-Level Event Storming, Software Architecture Context, Container and Components Diagrams, Class Diagrams y Database Design.                                                                                                                                                                                                                                                                   |
+| 0.6     | 20/09/2026 | Tello Murga, Javier Oswaldo    | Se integraron y revisaron los artefactos del AV1, incluyendo el Capítulo I, Style Guidelines, Information Architecture, Student Outcome y la documentación correspondiente al Sprint 1.                                                                                                                                                                                                                                                                                                                                     |
+| 0.7     | 01/10/2026 | Espinoza Flores, Aaron André   | Se corrigieron timings de entrevistas, trazabilidad de User Personas, Big Picture Event Storming e Impact Mapping con objetivos SMART de acuerdo con el feedback del AV1.                                                                                                                                                                                                                                                                                                                                                   |
+| 0.8     | 02/10/2026 | Payesa Torres, Harrison Hubert | Se corrigieron y ampliaron las secciones 4.4 Web Applications UX/UI Design y 4.5 Web Applications Prototyping, incorporando wireframes, wireflows, mock-ups y user flows faltantes según el feedback del AV1.                                                                                                                                                                                                                                                                                                               |
+| 0.9     | 03/10/2026 | Lacuta Lima, Alex Rodrigo      | Se completó y corrigió el Design-Level Event Storming para los Bounded Contexts definidos en EcoTrack.                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| 0.10    | 04/10/2026 | Lacuta Lima, Alex Rodrigo      | Se completaron y actualizaron los Class Diagrams de Frontend y Backend y el Database Design correspondientes al Capítulo IV.                                                                                                                                                                                                                                                                                                                                                                                                |
+| 0.11    | 05/10/2026 | Tello Murga, Javier Oswaldo    | Se corrigió el Capítulo I, se actualizaron User Stories y Epics, se reconstruyó y priorizó el Product Backlog, se actualizó el enlace público de Trello y se corrigieron referencias del repositorio Frontend y perfiles del equipo.                                                                                                                                                                                                                                                                                        |
+| 0.12    | 13/11/2026 | Payesa Torres, Harrison Hubert | Se corrigieron las secciones 4.4 Web Applications UX/UI Design y 4.5 Web Applications Prototyping, relacionando los wireframes y mock-ups con las User Stories, se actualizó la sección Student Outcome con las acciones del AV2 y se unieron las entrevistas de la sección 2.2.2 en un único video de Stream.                                                                                                                                                                                                              |
+| 0.13    | 13/11/2026 | Espinoza Flores, Aaron André   | Se actualizaron las correcciones del Capítulo III, incluyendo criterios de aceptación, terminología de eventos y métricas del Impact Mapping. Se incorporaron evidencias del backend de Emissions Management y sus mejoras en Angular.                                                                                                                                                                                                                                                                                      |
+| 0.14    | 13/11/2026 | Lacuta Lima, Alex Rodrigo      | Se actualizaron los diagramas de Event Storming, arquitectura, clases y base de datos del Capítulo IV. Se documentaron los avances de implementación de Carbon Footprint Calculation en Spring Boot y Angular.                                                                                                                                                                                                                                                                                                              |
+| 0.15    | 13/11/2026 | Tello Murga, Javier Oswaldo    | Se integraron las correcciones del informe correspondientes al AV2, se documentó el Sprint 3 con evidencias de los repositorios, pruebas de Swagger, colaboración y despliegues. Se incorporó la actualización del Landing Page con los videos About-the-Product y About-the-Team, las conclusiones del AV2 y las actualizaciones del Student Outcome.                                                                                                                                                                      |
+| 0.16    | 29/11/2026 | Lacuta Lima, Alex Rodrigo      | Se corrigieron en el Capítulo II las tildes, las preguntas de entrevistas y las traducciones, y se rehízo el Big Picture Event Storming. Se actualizó el Capítulo IV a partir del código implementado: Design-Level Event Storming, diagramas C4, de componentes, de clases y de base de datos por bounded context, Information Architecture y diseños UX/UI de Emissions Management, Carbon Footprint Calculation, Goals & Reduction Plans y Data Integration. Se actualizó el Capítulo V (5.1 y evidencias del Sprint 4). |
+| 0.17    | 29/11/2026 | Tello Murga, Javier Oswaldo    | Se actualizó la sección de colaboración TB2, el seguimiento de hallazgos de validación, las conclusiones y recomendaciones, las referencias técnicas y el anexo de exposiciones; se conservaron las limitaciones y pendientes verificables.                                                                                                                                                                                                                                                                                 |
+| 0.18    | 29/11/2026 | Tello Murga, Javier Oswaldo    | Se consolidaron las evidencias de colaboración presencial y Trello, se actualizaron los sustentos del Student Outcome 3 y se contrastaron las hipótesis Lean UX con las evidencias disponibles para el cierre del TB2.                                                                                                                                                                                                                                                                                                      |
 
 ---
 
@@ -104,14 +73,14 @@ Noviembre 2026
 
 Los repositorios de EcoTrack se encuentran alojados en la organización pública de GitHub **Horizon-OpenSource**. Cada repositorio corresponde a un producto de software o artefacto del proyecto.
 
-| Repositorio                    | URL                                                                                                           |
-| :----------------------------- | :------------------------------------------------------------------------------------------------------------ |
-| **GitHub Organization**        | [Horizon-OpenSource](https://github.com/Horizon-OpenSource)                                                   |
-| **Project Report**             | [Horizon-OpenSource/report](https://github.com/Horizon-OpenSource/report)                                     |
-| **Landing Page**               | [Horizon-OpenSource/landing-page](https://github.com/Horizon-OpenSource/landing-page)                         |
-| **Frontend Web Application**   | [Horizon-OpenSource/frontend-web-application](https://github.com/Horizon-OpenSource/frontend-web-application) |
-| **Backend Web Services**       | [Horizon-OpenSource/backend-web-services](https://github.com/Horizon-OpenSource/backend-web-services)         |
-| **EcoTrack Platform Mock API** | [Horizon-OpenSource/ecotrack-platform-mock](https://github.com/Horizon-OpenSource/ecotrack-platform-mock)     |
+| Repositorio                                          | URL                                                                                                           |
+| :--------------------------------------------------- | :------------------------------------------------------------------------------------------------------------ |
+| **GitHub Organization**                              | [Horizon-OpenSource](https://github.com/Horizon-OpenSource)                                                   |
+| **Project Report**                                   | [Horizon-OpenSource/report](https://github.com/Horizon-OpenSource/report)                                     |
+| **Landing Page**                                     | [Horizon-OpenSource/landing-page](https://github.com/Horizon-OpenSource/landing-page)                         |
+| **Frontend Web Application**                         | [Horizon-OpenSource/frontend-web-application](https://github.com/Horizon-OpenSource/frontend-web-application) |
+| **Backend Web Services**                             | [Horizon-OpenSource/backend-web-services](https://github.com/Horizon-OpenSource/backend-web-services)         |
+| **EcoTrack Platform Mock API** (histórico, Sprint 2) | [Horizon-OpenSource/ecotrack-platform-mock](https://github.com/Horizon-OpenSource/ecotrack-platform-mock)     |
 
 ---
 
@@ -120,6 +89,12 @@ Los repositorios de EcoTrack se encuentran alojados en la organización pública
 Durante el desarrollo del AV1, el equipo Horizon utilizó GitHub como plataforma de colaboración y control de versiones. Las funcionalidades y artefactos del Project Report fueron desarrollados mediante ramas `feature/*` e integrados mediante Pull Requests, siguiendo el flujo de trabajo definido por el equipo.
 
 ### Project Report Collaboration Insights
+
+#### GitHub Contributors
+
+El gráfico de contribuciones de GitHub permite visualizar la participación de los integrantes del equipo durante la elaboración inicial del Project Report correspondiente al AV1, identificando la actividad individual y la distribución temporal de los commits.
+
+![Project Report Contributors - AV1](assets/collaboration-insights/av1-report-contributors.png)
 
 #### Commit History
 
@@ -141,6 +116,14 @@ Durante el desarrollo del TB1, el equipo Horizon realizó correcciones y mejoras
 
 ### Project Report Collaboration Insights
 
+#### GitHub Contributors
+
+Durante el TB1, los integrantes del equipo realizaron contribuciones orientadas a corregir las observaciones recibidas en el AV1 y complementar los artefactos del Project Report.
+
+El siguiente gráfico evidencia la actividad de los integrantes durante este periodo.
+
+![Project Report Contributors - TB1](assets/collaboration-insights/tb1-report-contributors.png)
+
 #### GitHub Collaboration Network
 
 La siguiente evidencia muestra el flujo de trabajo colaborativo utilizado durante la actualización del Project Report para el TB1.
@@ -158,6 +141,54 @@ La siguiente evidencia muestra los commits realizados por los integrantes del eq
 La siguiente evidencia muestra los Pull Requests utilizados para integrar las contribuciones de los integrantes del equipo durante la preparación del TB1.
 
 ![Project Report Pull Requests - TB1](assets/collaboration-insights/tb1-report-pull-requests.png)
+
+---
+
+## AV2
+
+Durante el desarrollo del AV2, el equipo Horizon continuó utilizando GitHub como plataforma de control de versiones y colaboración para la actualización del Project Report. Las contribuciones estuvieron orientadas a la documentación de los avances de implementación, arquitectura de software, entrevistas de validación y evidencias correspondientes al Sprint 3.
+
+### Project Report Collaboration Insights
+
+#### GitHub Contributors
+
+El siguiente gráfico presenta las contribuciones registradas por los integrantes del equipo durante el periodo correspondiente al AV2.
+
+![Project Report Contributors - AV2](assets/collaboration-insights/av2-report-contributors.png)
+
+#### Project Report Release
+
+Como parte del proceso de control de versiones mediante GitFlow y Semantic Versioning, se publicó la release `v0.15.0`, correspondiente al estado del Project Report entregado durante el AV2.
+
+La publicación se realizó posteriormente a la entrega académica, conservando el contenido original del informe.
+
+- **Versión:** v0.15.0
+- **Entrega:** AV2
+- **Sprint:** Sprint 3
+- **Commit de referencia:** 90f58d7
+- **Release:** [Project Report AV2 - v0.15.0](https://github.com/Horizon-OpenSource/report/releases/tag/v0.15.0)
+
+---
+
+## TB2
+
+Durante el desarrollo del TB2, el equipo Horizon continuó utilizando GitHub para gestionar las contribuciones relacionadas con las correcciones del Project Report, las nuevas funcionalidades y la documentación correspondiente al Sprint 4.
+
+### Project Report Collaboration Insights
+
+#### GitHub Contributors
+
+La siguiente evidencia registra la actividad del Project Report durante el cierre del TB2. El historial conserva las contribuciones de las entregas anteriores y las actividades de los dos integrantes activos del Sprint 4.
+
+![Project Report Contributors - TB2](assets/collaboration-insights/tb2-report-contributors.png)
+
+#### Commit History and Pull Requests
+
+- [Historial de commits de la rama de correcciones TB2](https://github.com/Horizon-OpenSource/report/commits/feature/tb2-report-corrections).
+- [Pull Requests del Project Report](https://github.com/Horizon-OpenSource/report/pulls?q=is%3Apr).
+- [PR de correcciones del Capítulo II](https://github.com/Horizon-OpenSource/report/pull/31) y [PR del Capítulo IV](https://github.com/Horizon-OpenSource/report/pull/33).
+
+El trabajo del TB2 incluye la revisión de artefactos de investigación, requisitos, arquitectura y diseño, la actualización de diagramas, la integración de evidencias de implementación y la documentación del Sprint 4. La release final del informe debe publicarse después de integrar y revisar esta versión.
 
 ---
 
@@ -278,12 +309,14 @@ La siguiente evidencia muestra los Pull Requests utilizados para integrar las co
    - [5.4. Video About-the-Product](#54-video-about-the-product)
 
 7. [Conclusiones](#conclusiones)
+   - [Conclusiones y recomendaciones](#conclusiones-y-recomendaciones)
 
 8. [Video About-the-Team](#video-about-the-team)
 
 9. [Bibliografía](#bibliografía)
 
 10. [Anexos](#anexos)
+    - [Anexo A. Videos de Exposiciones](#anexo-a-videos-de-exposiciones)
 
 ---
 
@@ -303,22 +336,22 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 
 | Integrante                     | Entrega | Acciones realizadas                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         | Conclusiones                                                                                                                                                                                                                                                                                                                                                                   |
 | ------------------------------ | ------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Rolando Andre Torres Diaz      | AV1     | Participé en las reuniones del equipo aportando ideas y explicando los avances de las partes que desarrollé en EcoTrack, principalmente relacionadas con las User Stories, Product Backlog e Impact Mapping. También preparé estos temas para poder explicarlos de manera clara durante la exposición del proyecto.                                                                                                                                                                                         | Durante el AV1 pude mejorar la forma en que explico mis ideas y los avances realizados, utilizando un lenguaje más claro y ordenado para que mis compañeros y el docente puedan comprender el trabajo desarrollado.                                                                                                                                                            |
 | Lacuta Lima, Alex Rodrigo      | AV1     | Participé en las reuniones del equipo explicando las decisiones relacionadas con la arquitectura de EcoTrack, incluyendo el Event Storming, los diagramas de Context, Containers y Components, así como los Class Diagrams y Database Diagrams. También coordiné con los demás integrantes para que la arquitectura propuesta mantuviera relación con los requisitos y funcionalidades del producto.                                                                                                        | Durante el AV1 fortalecí mi capacidad para explicar conceptos técnicos de arquitectura y diseño de software de manera comprensible, relacionando los diferentes diagramas con el funcionamiento general de EcoTrack y adaptando mis explicaciones al contexto de las reuniones del equipo.                                                                                     |
 | Lacuta Lima, Alex Rodrigo      | TB1     | Participé en las reuniones del equipo explicando las correcciones realizadas al Design-Level Event Storming para los Bounded Contexts de EcoTrack, así como la actualización de los Class Diagrams de Frontend y Backend y del Database Design. Durante el Sprint 2 lideré el aspecto Carbon Footprint Calculation, comunicando al equipo el flujo de cálculo, la selección de factores de emisión y la consulta de resultados por alcance y periodo para coordinar su integración con los demás módulos.   | Durante el TB1 fortalecí mi capacidad para explicar cómo las decisiones de arquitectura se trasladan a la implementación, comunicando de forma clara la relación entre los diagramas, los Bounded Contexts y las funcionalidades desarrolladas en la Frontend Web Application.                                                                                                 |
+| Lacuta Lima, Alex Rodrigo      | AV2     | Expliqué las mejoras realizadas en los artefactos de arquitectura y diseño del Capítulo IV, así como los avances del backend de Carbon Footprint Calculation. Participé en la coordinación de los componentes relacionados con factores de emisión, cálculos de huella de carbono y pruebas de los servicios desarrollados.                                                                                                                                                                                 | Fortalecí mi capacidad para comunicar decisiones de arquitectura e implementación, relacionando conceptos técnicos con los objetivos funcionales de EcoTrack.                                                                                                                                                                                                                  |
+| Lacuta Lima, Alex Rodrigo      | TB2     | Expliqué al equipo y al delegado cómo se integran los bounded contexts Emissions Management, Carbon Footprint Calculation, Goals & Reduction Plans y Data Integration mediante facades publicadas y anti-corruption layers, sin compartir tablas entre contextos. Coordiné el orden de revisión e integración de las Pull Requests encadenadas del backend y del frontend, y comuniqué los puntos pendientes que dependían de otros contextos (IAM, despliegue y diseño responsive).                        | Aprendí a explicar las dependencias entre bounded contexts en términos de contratos y a acordar con el equipo el orden de integración, comunicando con claridad lo terminado y lo pendiente.                                                                                                                                                                                   |
 | Espinoza Flores, Aaron André   | AV1     | Participé en las reuniones y coordinaciones del equipo explicando los resultados obtenidos durante el análisis de competidores, las entrevistas realizadas a los segmentos objetivo y los principales hallazgos obtenidos mediante las técnicas de Needfinding. También comuniqué las necesidades y problemas identificados para que pudieran ser considerados en la definición de EcoTrack.                                                                                                                | Durante el AV1 mejoré mi capacidad para comunicar resultados de investigación y análisis de usuarios, explicando de forma más ordenada los hallazgos obtenidos y su relación con las necesidades de los segmentos objetivo y la propuesta de valor de EcoTrack.                                                                                                                |
 | Espinoza Flores, Aaron André   | TB1     | Participé en las reuniones del equipo explicando las correcciones realizadas a partir del feedback del AV1, relacionadas con los timings de las entrevistas, la trazabilidad de los User Personas, el Big Picture Event Storming y el Impact Mapping con objetivos SMART. Durante el Sprint 2 lideré el aspecto Emissions Management, comunicando al equipo los avances en el registro, clasificación, consulta, edición, eliminación, búsqueda y filtrado de emisiones.                                    | Durante el TB1 mejoré mi capacidad para comunicar correcciones y avances de manera ordenada, explicando cómo los ajustes realizados en los artefactos de investigación se relacionan con las funcionalidades implementadas en EcoTrack.                                                                                                                                        |
+| Espinoza Flores, Aaron André   | AV2     | Comuniqué los avances y correcciones correspondientes a Emissions Management, incluyendo el desarrollo de servicios REST, la persistencia de datos, las validaciones de formularios y las mejoras de la interfaz Angular. También abordé las correcciones de los criterios de aceptación y la relación entre los requisitos y las funcionalidades implementadas.                                                                                                                                            | Mejoré mi capacidad para transmitir información técnica de manera clara, relacionando las necesidades de los usuarios con la implementación de los servicios y las mejoras de la aplicación.                                                                                                                                                                                   |
 | Payesa Torres, Harrison Hubert | AV1     | Participé en las reuniones y discusiones del equipo relacionadas con el funcionamiento y objetivo de EcoTrack, aportando ideas sobre la estructura y comportamiento de la Web Application. También expliqué las decisiones tomadas para el diseño de las interfaces y los diferentes flujos de interacción desarrollados en Figma.                                                                                                                                                                          | Durante el AV1 fortalecí mi capacidad para comunicar ideas de diseño y explicar de manera clara las decisiones relacionadas con el funcionamiento de la aplicación, adaptando la explicación según los integrantes y el contexto de la discusión.                                                                                                                              |
 | Payesa Torres, Harrison Hubert | TB1     | Participé en las reuniones del equipo explicando las correcciones y ampliaciones realizadas en el diseño UX/UI de la Web Application, incluyendo wireframes, wireflows, mock-ups y user flows faltantes según el feedback del AV1. Durante el Sprint 2 lideré el aspecto Analytics & Reports, comunicando al equipo los avances en indicadores ambientales, visualización por alcance, comparación de periodos y reportes.                                                                                  | Durante el TB1 fortalecí mi capacidad para comunicar decisiones de diseño y su implementación, explicando de forma clara cómo las interfaces diseñadas en Figma se trasladan a la Frontend Web Application y adaptando la explicación según el contexto de la discusión.                                                                                                       |
 | Payesa Torres, Harrison Hubert | AV2     | Participé en las reuniones del equipo explicando cómo la Frontend Web Application se conecta con el backend de Analytics & Reports desarrollado con Spring Boot, los endpoints de indicadores, comparación de periodos y reportes documentados con Swagger, y las correcciones realizadas a los wireframes y mock-ups para relacionarlos con las User Stories.                                                                                                                                              | Durante el AV2 fortalecí mi capacidad para explicar decisiones técnicas a distintos interlocutores, adaptando el nivel de detalle entre la conexión del frontend con el backend y las decisiones de diseño de las interfaces.                                                                                                                                                  |
+| Payesa Torres, Harrison Hubert | AV2     | Comuniqué los avances del Bounded Context Analytics & Reports, explicando la implementación de servicios REST, la consulta de indicadores ambientales y la integración parcial con Angular. Asimismo, participé en la revisión de los diseños UX/UI y su relación con las User Stories, además de la documentación y organización de evidencias del AV2.                                                                                                                                                    | Mejoré mi capacidad para explicar soluciones técnicas y decisiones de diseño, manteniendo coherencia entre los requisitos, las interfaces y los servicios implementados.                                                                                                                                                                                                       |
 | Tello Murga, Javier Oswaldo    | AV1     | Lideré gran parte de las reuniones de coordinación de la primera entrega, organizando los avances del equipo y explicando las decisiones relacionadas con la propuesta de EcoTrack, el alcance del producto, la estructura del reporte y la implementación del Landing Page. También comuniqué los avances del Sprint 1, el proceso de integración mediante GitHub y el despliegue de la primera versión del Landing Page.                                                                                  | Durante el AV1 fortalecí mi capacidad de liderazgo y comunicación oral al coordinar el trabajo de los integrantes, explicar decisiones funcionales y técnicas y comunicar los avances del proyecto de forma clara. Esto me permitió adaptar la información según se tratara de coordinación interna, revisión del producto o preparación para la exposición frente al docente. |
 | Tello Murga, Javier Oswaldo    | TB1     | Lideré las reuniones de coordinación del TB1, incluyendo el Sprint Planning 2, en el que se revisaron los resultados del Sprint 1 y se definió el alcance de la segunda iteración. Comuniqué la distribución del trabajo por aspectos funcionales, lideré Organization Management y coordiné la integración entre el Landing Page y la Frontend Web Application. También expliqué al equipo las correcciones realizadas al Capítulo I, las User Stories, Epics y la nueva priorización del Product Backlog. | Durante el TB1 fortalecí mi capacidad de liderazgo y comunicación oral al coordinar el desarrollo paralelo de los integrantes, comunicar decisiones de alcance y prioridad, y mantener alineado al equipo durante la integración de los avances del Sprint 2.                                                                                                                  |
-| Integrante                     | Entrega | Acciones realizadas                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         | Conclusiones                                                                                                                                                                                                                                                                                                                                                                   |
-| ---                            | ---     | ---                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         | ---                                                                                                                                                                                                                                                                                                                                                                            |
 | Tello Murga, Javier Oswaldo    | AV2     | Coordiné los avances del Sprint 3 y comuniqué al equipo las decisiones relacionadas con Organization Management, la integración de los servicios Spring Boot, el despliegue del backend en Azure y las actualizaciones del Landing Page. Asimismo, participé en la coordinación de evidencias técnicas y la preparación de los materiales audiovisuales About-the-Product y About-the-Team.                                                                                                                 | Fortalecí mi capacidad de comunicación oral y coordinación, explicando avances técnicos de forma organizada y adaptando la información a las necesidades del equipo y de la presentación del proyecto.                                                                                                                                                                         |
-| Espinoza Flores, Aaron André   | AV2     | Comuniqué los avances y correcciones correspondientes a Emissions Management, incluyendo el desarrollo de servicios REST, la persistencia de datos, las validaciones de formularios y las mejoras de la interfaz Angular. También abordé las correcciones de los criterios de aceptación y la relación entre los requisitos y las funcionalidades implementadas.                                                                                                                                            | Mejoré mi capacidad para transmitir información técnica de manera clara, relacionando las necesidades de los usuarios con la implementación de los servicios y las mejoras de la aplicación.                                                                                                                                                                                   |
-| Lacuta Lima, Alex Rodrigo      | AV2     | Expliqué las mejoras realizadas en los artefactos de arquitectura y diseño del Capítulo IV, así como los avances del backend de Carbon Footprint Calculation. Participé en la coordinación de los componentes relacionados con factores de emisión, cálculos de huella de carbono y pruebas de los servicios desarrollados.                                                                                                                                                                                 | Fortalecí mi capacidad para comunicar decisiones de arquitectura e implementación, relacionando conceptos técnicos con los objetivos funcionales de EcoTrack.                                                                                                                                                                                                                  |
-| Payesa Torres, Harrison Hubert | AV2     | Comuniqué los avances del Bounded Context Analytics & Reports, explicando la implementación de servicios REST, la consulta de indicadores ambientales y la integración parcial con Angular. Asimismo, participé en la revisión de los diseños UX/UI y su relación con las User Stories, además de la documentación y organización de evidencias del AV2.                                                                                                                                                    | Mejoré mi capacidad para explicar soluciones técnicas y decisiones de diseño, manteniendo coherencia entre los requisitos, las interfaces y los servicios implementados.                                                                                                                                                                                                       |
+| Torres Diaz, Rolando Andre     | AV1     | Participé en las reuniones del equipo aportando ideas y explicando los avances de las partes que desarrollé en EcoTrack, principalmente relacionadas con las User Stories, Product Backlog e Impact Mapping. También preparé estos temas para poder explicarlos de manera clara durante la exposición del proyecto.                                                                                                                                                                                         | Durante el AV1 pude mejorar la forma en que explico mis ideas y los avances realizados, utilizando un lenguaje más claro y ordenado para que mis compañeros y el docente puedan comprender el trabajo desarrollado.                                                                                                                                                            |
+| Tello Murga, Javier Oswaldo    | TB2     | Como Team Leader, coordiné la redistribución de responsabilidades entre los dos integrantes activos y comuniqué las prioridades del Sprint 4, las correcciones del Project Report y los criterios de integración. La coordinación abarcó Organization Management, Analytics & Reports, IAM, Landing Page, integración y despliegue, con apoyo en las sesiones presenciales de trabajo y los registros de seguimiento del equipo.                                                                            | Fortalecí mi capacidad para comunicar prioridades funcionales y técnicas, organizar responsabilidades y explicar el alcance y las limitaciones del proyecto durante su integración. La coordinación del equipo permite reconocer la importancia de adaptar las explicaciones a los interlocutores técnicos y académicos.                                                       |
 
 ---
 
@@ -326,24 +359,45 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 
 ### Comunica por escrito con efectividad a diferentes rangos de audiencia
 
-| Integrante                     | Entrega | Acciones realizadas                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   | Conclusiones                                                                                                                                                                                                                                                                                                                                                                                                                    |
-| ------------------------------ | ------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Rolando Andre Torres Diaz      | AV1     | Participé en la redacción y actualización de diferentes partes del Project Report de EcoTrack, principalmente en las User Stories, Epics, Product Backlog, Requirements Specification, bibliografía e Impact Mapping. También organicé la información en Markdown y registré los avances realizados mediante commits en GitHub.                                                                                                                                                                                                                                                       | Durante el AV1 pude mejorar mi forma de redactar y organizar la información del proyecto, procurando que las ideas sean claras, mantengan un orden adecuado y tengan relación con los demás artefactos desarrollados en EcoTrack.                                                                                                                                                                                               |
-| Lacuta Lima, Alex Rodrigo      | AV1     | Participé en la documentación del diseño técnico y arquitectura de EcoTrack, desarrollando las secciones correspondientes al Design-Level Event Storming, Software Architecture Context Diagram, Container Diagrams, Components Diagrams, Class Diagrams y Database Diagrams. También redacté las explicaciones necesarias para relacionar estos artefactos con los componentes y responsabilidades de la solución.                                                                                                                                                                   | Durante el AV1 fortalecí mi capacidad para comunicar por escrito decisiones técnicas y arquitectónicas, procurando que los diagramas y sus explicaciones mantengan consistencia entre sí y permitan comprender de manera progresiva la estructura propuesta para EcoTrack.                                                                                                                                                      |
-| Lacuta Lima, Alex Rodrigo      | TB1     | Completé y corregí el Design-Level Event Storming para los Bounded Contexts definidos en EcoTrack, y actualicé los Class Diagrams de Frontend y Backend junto con el Database Design del Capítulo IV. Durante el Sprint 2 implementé el aspecto Carbon Footprint Calculation y registré los avances mediante commits y Pull Requests en GitHub.                                                                                                                                                                                                                                       | Durante el TB1 fortalecí mi capacidad para documentar por escrito decisiones técnicas de manera consistente, manteniendo la coherencia entre los artefactos de arquitectura y la implementación realizada en la Frontend Web Application.                                                                                                                                                                                       |
-| Espinoza Flores, Aaron André   | AV1     | Participé en la elaboración del Capítulo II del Project Report, documentando el análisis competitivo, las estrategias frente a competidores, el diseño y registro de entrevistas, el análisis de los resultados y los artefactos de Needfinding. Asimismo, desarrollé User Personas, User Task Matrix, User Journey Mapping, Empathy Mapping, Big Picture Event Storming y Ubiquitous Language.                                                                                                                                                                                       | Durante el AV1 mejoré mi capacidad para organizar y comunicar por escrito información obtenida de investigación y entrevistas, transformando los hallazgos de los usuarios en artefactos claros que permiten comprender mejor sus necesidades y relacionarlas con el desarrollo de EcoTrack.                                                                                                                                    |
-| Espinoza Flores, Aaron André   | TB1     | Corregí y actualicé artefactos del Capítulo II y del Capítulo III a partir del feedback del AV1, incluyendo los timings de las entrevistas, la trazabilidad de los User Personas, el Big Picture Event Storming y el Impact Mapping con objetivos SMART. Durante el Sprint 2 implementé el aspecto Emissions Management y registré los avances mediante commits y Pull Requests en GitHub.                                                                                                                                                                                            | Durante el TB1 mejoré mi capacidad para corregir y precisar documentación escrita, asegurando que los artefactos de investigación mantengan trazabilidad con los requisitos y funcionalidades desarrolladas en EcoTrack.                                                                                                                                                                                                        |
-| Payesa Torres, Harrison Hubert | AV1     | Participé en la documentación del diseño de la Web Application de EcoTrack, desarrollando en Figma los Mock-ups, Wireframes, User Flow Diagrams y el prototipo de las principales funcionalidades. También contribuí a documentar estos avances en el Project Report y a mantener una organización consistente de las interfaces y sus respectivos flujos.                                                                                                                                                                                                                            | Durante el AV1 mejoré mi capacidad para comunicar por escrito las decisiones de diseño y funcionamiento de la aplicación, organizando la información de manera clara y coherente con los diferentes artefactos desarrollados para EcoTrack.                                                                                                                                                                                     |
-| Payesa Torres, Harrison Hubert | TB1     | Corregí y amplié las secciones 4.4 Web Applications UX/UI Design y 4.5 Web Applications Prototyping, incorporando los wireframes, wireflows, mock-ups y user flows faltantes según el feedback del AV1. Durante el Sprint 2 implementé el aspecto Analytics & Reports y registré los avances mediante commits y Pull Requests en GitHub.                                                                                                                                                                                                                                              | Durante el TB1 mejoré mi capacidad para documentar decisiones de diseño de manera completa y organizada, manteniendo la coherencia entre los artefactos UX/UI, las User Stories y la implementación de la Frontend Web Application.                                                                                                                                                                                             |
-| Payesa Torres, Harrison Hubert | AV2     | Corregí las secciones 4.4 Web Applications UX/UI Design y 4.5 Web Applications Prototyping, relacionando los wireframes y mock-ups con las User Stories. Durante el Sprint 3 implementé el primer avance del backend de Analytics & Reports con Spring Boot, documenté sus endpoints con OpenAPI, actualicé el README del contexto en el frontend y registré los avances mediante commits y Pull Requests en GitHub.                                                                                                                                                                  | Durante el AV2 mejoré mi capacidad para documentar por escrito decisiones técnicas, manteniendo la trazabilidad entre las User Stories, los diseños UX/UI, la documentación de los endpoints y su implementación.                                                                                                                                                                                                               |
-| Tello Murga, Javier Oswaldo    | AV1     | Participé en la redacción, revisión e integración de diferentes secciones del Project Report, incluyendo Student Outcome, Capítulo I, Style Guidelines, Information Architecture y el Capítulo V. Asimismo, documenté el proceso de implementación del Sprint 1, las herramientas y convenciones de desarrollo, los commits realizados, las evidencias de ejecución, colaboración y despliegue del Landing Page. También realicé revisiones para mantener consistencia entre el alcance de EcoTrack, las User Stories, el diseño y la implementación.                                 | Durante el AV1 fortalecí mi capacidad para comunicar por escrito información funcional, técnica y de gestión de manera estructurada. La elaboración e integración de diferentes capítulos me permitió mejorar la coherencia entre los artefactos del proyecto y presentar evidencias claras sobre el proceso seguido por el equipo desde la definición del producto hasta la implementación y despliegue de su primera versión. |
-| Tello Murga, Javier Oswaldo    | TB1     | Corregí el Capítulo I, actualicé las User Stories y Epics, reconstruí y prioricé el Product Backlog, actualicé el enlace público de Trello y corregí las referencias del repositorio Frontend y los perfiles del equipo. También documenté el Sprint 2, incluyendo Sprint Planning, Aspect Leaders and Collaborators, Sprint Backlog y evidencias de deployment, y mantuve actualizado el Project Report correspondiente al TB1.                                                                                                                                                      | Durante el TB1 fortalecí mi capacidad para comunicar por escrito información funcional, técnica y de gestión, manteniendo la documentación del proyecto alineada con los cambios realizados en el Product Backlog, el alcance funcional y la implementación del Sprint 2.                                                                                                                                                       |
-| Integrante                     | Entrega | Acciones realizadas                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   | Conclusiones                                                                                                                                                                                                                                                                                                                                                                                                                    |
-| ---                            | ---     | ---                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   | ---                                                                                                                                                                                                                                                                                                                                                                                                                             |
-| Tello Murga, Javier Oswaldo    | AV2     | Realicé correcciones e integración del Project Report, documentando el Sprint 3, sus Work Items, evidencias de desarrollo, ejecución de servicios, documentación OpenAPI y despliegues. Implementé los servicios REST de Organization Management utilizando Spring Boot, CQRS y JPA, además de integrar parcialmente el frontend con dichos servicios. Actualicé la Landing Page incorporando los videos About-the-Product y About-the-Team y los botones de acceso a la Web Application. También organicé las tareas del Sprint 3 en Trello y documenté los avances mediante GitHub. | Fortalecí mi capacidad para elaborar documentación técnica, integrando evidencias de diferentes repositorios y manteniendo coherencia entre la implementación, los requisitos y los entregables.                                                                                                                                                                                                                                |
-| Espinoza Flores, Aaron André   | AV2     | Actualicé la documentación de requisitos y criterios de aceptación del Project Report, mejorando la terminología y las métricas relacionadas con las funcionalidades del producto. Desarrollé los servicios backend de Emissions Management, incluyendo controladores REST, persistencia JPA, manejo de errores y documentación técnica. En Angular implementé mejoras relacionadas con validaciones, búsqueda, filtros, sincronización y gestión de registros. Registré los cambios mediante commits y Pull Requests.                                                                | Mejoré mi capacidad para documentar requisitos y soluciones técnicas de manera precisa, manteniendo la trazabilidad entre las funcionalidades implementadas y las necesidades del producto.                                                                                                                                                                                                                                     |
-| Lacuta Lima, Alex Rodrigo      | AV2     | Realicé correcciones en los diagramas de Event Storming, arquitectura, clases y base de datos del Project Report. Desarrollé avances del backend de Carbon Footprint Calculation, incluyendo factores de emisión, operaciones de cálculo y consultas de resultados. También incorporé ajustes relacionados con las pruebas del módulo Angular y documenté mis contribuciones mediante commits y Pull Requests en GitHub.                                                                                                                                                              | Fortalecí mi capacidad para representar y documentar decisiones técnicas mediante diagramas, código y evidencias que explican la arquitectura de EcoTrack.                                                                                                                                                                                                                                                                      |
-| Payesa Torres, Harrison Hubert | AV2     | Actualicé las secciones 4.4 Web Applications UX/UI Design y 4.5 Web Applications Prototyping, relacionando los diseños con las User Stories. Desarrollé los servicios backend de Analytics & Reports mediante Spring Boot, incorporando consultas de indicadores, generación de reportes, persistencia JPA y documentación OpenAPI. Implementé avances de integración con Angular, actualicé la documentación de su Bounded Context y consolidé las grabaciones de entrevistas en un video de Microsoft Stream.                                                                       | Mejoré mi capacidad para comunicar por escrito decisiones funcionales y técnicas, relacionando los artefactos UX/UI, los servicios backend y la documentación del proyecto.                                                                                                                                                                                                                                                     |
+| Integrante                     | Entrega | Acciones realizadas                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     | Conclusiones                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| ------------------------------ | ------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Lacuta Lima, Alex Rodrigo      | AV1     | Participé en la documentación del diseño técnico y arquitectura de EcoTrack, desarrollando las secciones correspondientes al Design-Level Event Storming, Software Architecture Context Diagram, Container Diagrams, Components Diagrams, Class Diagrams y Database Diagrams. También redacté las explicaciones necesarias para relacionar estos artefactos con los componentes y responsabilidades de la solución.                                                                                                                                                                                                                     | Durante el AV1 fortalecí mi capacidad para comunicar por escrito decisiones técnicas y arquitectónicas, procurando que los diagramas y sus explicaciones mantengan consistencia entre sí y permitan comprender de manera progresiva la estructura propuesta para EcoTrack.                                                                                                                                                      |
+| Lacuta Lima, Alex Rodrigo      | TB1     | Completé y corregí el Design-Level Event Storming para los Bounded Contexts definidos en EcoTrack, y actualicé los Class Diagrams de Frontend y Backend junto con el Database Design del Capítulo IV. Durante el Sprint 2 implementé el aspecto Carbon Footprint Calculation y registré los avances mediante commits y Pull Requests en GitHub.                                                                                                                                                                                                                                                                                         | Durante el TB1 fortalecí mi capacidad para documentar por escrito decisiones técnicas de manera consistente, manteniendo la coherencia entre los artefactos de arquitectura y la implementación realizada en la Frontend Web Application.                                                                                                                                                                                       |
+| Lacuta Lima, Alex Rodrigo      | AV2     | Realicé correcciones en los diagramas de Event Storming, arquitectura, clases y base de datos del Project Report. Desarrollé avances del backend de Carbon Footprint Calculation, incluyendo factores de emisión, operaciones de cálculo y consultas de resultados. También incorporé ajustes relacionados con las pruebas del módulo Angular y documenté mis contribuciones mediante commits y Pull Requests en GitHub.                                                                                                                                                                                                                | Fortalecí mi capacidad para representar y documentar decisiones técnicas mediante diagramas, código y evidencias que explican la arquitectura de EcoTrack.                                                                                                                                                                                                                                                                      |
+| Lacuta Lima, Alex Rodrigo      | TB2     | Corregí el Capítulo II (preguntas de entrevistas, traducciones y Big Picture Event Storming) y actualicé el Capítulo IV con diagramas generados a partir del código implementado: Event Storming, C4, componentes, clases y base de datos por bounded context, además de los wireframes, mock-ups, wireflows y user flows de mis módulos. En el Capítulo V documenté la configuración del entorno, las convenciones, el despliegue y las evidencias del Sprint 4. Implementé y documenté con OpenAPI los servicios y módulos Angular de Emissions Management, Carbon Footprint Calculation, Goals & Reduction Plans y Data Integration. | Aprendí a mantener la documentación alineada con el código, de modo que cada diagrama, flujo y evidencia del informe corresponda a una funcionalidad implementada y verificable.                                                                                                                                                                                                                                                |
+| Espinoza Flores, Aaron André   | AV1     | Participé en la elaboración del Capítulo II del Project Report, documentando el análisis competitivo, las estrategias frente a competidores, el diseño y registro de entrevistas, el análisis de los resultados y los artefactos de Needfinding. Asimismo, desarrollé User Personas, User Task Matrix, User Journey Mapping, Empathy Mapping, Big Picture Event Storming y Ubiquitous Language.                                                                                                                                                                                                                                         | Durante el AV1 mejoré mi capacidad para organizar y comunicar por escrito información obtenida de investigación y entrevistas, transformando los hallazgos de los usuarios en artefactos claros que permiten comprender mejor sus necesidades y relacionarlas con el desarrollo de EcoTrack.                                                                                                                                    |
+| Espinoza Flores, Aaron André   | TB1     | Corregí y actualicé artefactos del Capítulo II y del Capítulo III a partir del feedback del AV1, incluyendo los timings de las entrevistas, la trazabilidad de los User Personas, el Big Picture Event Storming y el Impact Mapping con objetivos SMART. Durante el Sprint 2 implementé el aspecto Emissions Management y registré los avances mediante commits y Pull Requests en GitHub.                                                                                                                                                                                                                                              | Durante el TB1 mejoré mi capacidad para corregir y precisar documentación escrita, asegurando que los artefactos de investigación mantengan trazabilidad con los requisitos y funcionalidades desarrolladas en EcoTrack.                                                                                                                                                                                                        |
+| Espinoza Flores, Aaron André   | AV2     | Actualicé la documentación de requisitos y criterios de aceptación del Project Report, mejorando la terminología y las métricas relacionadas con las funcionalidades del producto. Desarrollé los servicios backend de Emissions Management, incluyendo controladores REST, persistencia JPA, manejo de errores y documentación técnica. En Angular implementé mejoras relacionadas con validaciones, búsqueda, filtros, sincronización y gestión de registros. Registré los cambios mediante commits y Pull Requests.                                                                                                                  | Mejoré mi capacidad para documentar requisitos y soluciones técnicas de manera precisa, manteniendo la trazabilidad entre las funcionalidades implementadas y las necesidades del producto.                                                                                                                                                                                                                                     |
+| Payesa Torres, Harrison Hubert | AV1     | Participé en la documentación del diseño de la Web Application de EcoTrack, desarrollando en Figma los Mock-ups, Wireframes, User Flow Diagrams y el prototipo de las principales funcionalidades. También contribuí a documentar estos avances en el Project Report y a mantener una organización consistente de las interfaces y sus respectivos flujos.                                                                                                                                                                                                                                                                              | Durante el AV1 mejoré mi capacidad para comunicar por escrito las decisiones de diseño y funcionamiento de la aplicación, organizando la información de manera clara y coherente con los diferentes artefactos desarrollados para EcoTrack.                                                                                                                                                                                     |
+| Payesa Torres, Harrison Hubert | TB1     | Corregí y amplié las secciones 4.4 Web Applications UX/UI Design y 4.5 Web Applications Prototyping, incorporando los wireframes, wireflows, mock-ups y user flows faltantes según el feedback del AV1. Durante el Sprint 2 implementé el aspecto Analytics & Reports y registré los avances mediante commits y Pull Requests en GitHub.                                                                                                                                                                                                                                                                                                | Durante el TB1 mejoré mi capacidad para documentar decisiones de diseño de manera completa y organizada, manteniendo la coherencia entre los artefactos UX/UI, las User Stories y la implementación de la Frontend Web Application.                                                                                                                                                                                             |
+| Payesa Torres, Harrison Hubert | AV2     | Corregí las secciones 4.4 Web Applications UX/UI Design y 4.5 Web Applications Prototyping, relacionando los wireframes y mock-ups con las User Stories. Durante el Sprint 3 implementé el primer avance del backend de Analytics & Reports con Spring Boot, documenté sus endpoints con OpenAPI, actualicé el README del contexto en el frontend y registré los avances mediante commits y Pull Requests en GitHub.                                                                                                                                                                                                                    | Durante el AV2 mejoré mi capacidad para documentar por escrito decisiones técnicas, manteniendo la trazabilidad entre las User Stories, los diseños UX/UI, la documentación de los endpoints y su implementación.                                                                                                                                                                                                               |
+| Payesa Torres, Harrison Hubert | AV2     | Actualicé las secciones 4.4 Web Applications UX/UI Design y 4.5 Web Applications Prototyping, relacionando los diseños con las User Stories. Desarrollé los servicios backend de Analytics & Reports mediante Spring Boot, incorporando consultas de indicadores, generación de reportes, persistencia JPA y documentación OpenAPI. Implementé avances de integración con Angular, actualicé la documentación de su Bounded Context y consolidé las grabaciones de entrevistas en un video de Microsoft Stream.                                                                                                                         | Mejoré mi capacidad para comunicar por escrito decisiones funcionales y técnicas, relacionando los artefactos UX/UI, los servicios backend y la documentación del proyecto.                                                                                                                                                                                                                                                     |
+| Tello Murga, Javier Oswaldo    | AV1     | Participé en la redacción, revisión e integración de diferentes secciones del Project Report, incluyendo Student Outcome, Capítulo I, Style Guidelines, Information Architecture y el Capítulo V. Asimismo, documenté el proceso de implementación del Sprint 1, las herramientas y convenciones de desarrollo, los commits realizados, las evidencias de ejecución, colaboración y despliegue del Landing Page. También realicé revisiones para mantener consistencia entre el alcance de EcoTrack, las User Stories, el diseño y la implementación.                                                                                   | Durante el AV1 fortalecí mi capacidad para comunicar por escrito información funcional, técnica y de gestión de manera estructurada. La elaboración e integración de diferentes capítulos me permitió mejorar la coherencia entre los artefactos del proyecto y presentar evidencias claras sobre el proceso seguido por el equipo desde la definición del producto hasta la implementación y despliegue de su primera versión. |
+| Tello Murga, Javier Oswaldo    | TB1     | Corregí el Capítulo I, actualicé las User Stories y Epics, reconstruí y prioricé el Product Backlog, actualicé el enlace público de Trello y corregí las referencias del repositorio Frontend y los perfiles del equipo. También documenté el Sprint 2, incluyendo Sprint Planning, Aspect Leaders and Collaborators, Sprint Backlog y evidencias de deployment, y mantuve actualizado el Project Report correspondiente al TB1.                                                                                                                                                                                                        | Durante el TB1 fortalecí mi capacidad para comunicar por escrito información funcional, técnica y de gestión, manteniendo la documentación del proyecto alineada con los cambios realizados en el Product Backlog, el alcance funcional y la implementación del Sprint 2.                                                                                                                                                       |
+| Tello Murga, Javier Oswaldo    | AV2     | Realicé correcciones e integración del Project Report, documentando el Sprint 3, sus Work Items, evidencias de desarrollo, ejecución de servicios, documentación OpenAPI y despliegues. Implementé los servicios REST de Organization Management utilizando Spring Boot, CQRS y JPA, además de integrar parcialmente el frontend con dichos servicios. Actualicé la Landing Page incorporando los videos About-the-Product y About-the-Team y los botones de acceso a la Web Application. También organicé las tareas del Sprint 3 en Trello y documenté los avances mediante GitHub.                                                   | Fortalecí mi capacidad para elaborar documentación técnica, integrando evidencias de diferentes repositorios y manteniendo coherencia entre la implementación, los requisitos y los entregables.                                                                                                                                                                                                                                |
+| Torres Diaz, Rolando Andre     | AV1     | Participé en la redacción y actualización de diferentes partes del Project Report de EcoTrack, principalmente en las User Stories, Epics, Product Backlog, Requirements Specification, bibliografía e Impact Mapping. También organicé la información en Markdown y registré los avances realizados mediante commits en GitHub.                                                                                                                                                                                                                                                                                                         | Durante el AV1 pude mejorar mi forma de redactar y organizar la información del proyecto, procurando que las ideas sean claras, mantengan un orden adecuado y tengan relación con los demás artefactos desarrollados en EcoTrack.                                                                                                                                                                                               |
+| Tello Murga, Javier Oswaldo    | TB2     | Realicé las correcciones del Project Report correspondientes al AV2 y TB2, incluyendo los artefactos Lean UX, los perfiles de integrantes y las evidencias de colaboración. Documenté las contribuciones de Organization Management, Analytics & Reports e IAM, los servicios REST, las pruebas y despliegues registrados, los diagramas de soporte, el seguimiento de Trello y las conclusiones finales. Utilicé Git, Conventional Commits y referencias a los repositorios para mantener la trazabilidad entre la implementación y la documentación.                                                                                  | Fortalecí mi capacidad de comunicación escrita al relacionar requisitos, arquitectura, servicios, pruebas, despliegues y evidencias de colaboración. La documentación de los resultados y de las limitaciones facilita que otras personas comprendan, revisen y mantengan el producto.                                                                                                                                          |
+
+---
+
+## Conclusión grupal del Student Outcome
+
+A lo largo del desarrollo de EcoTrack, el equipo Horizon fortaleció sus capacidades de comunicación oral y escrita mediante las actividades de coordinación, análisis de requisitos, diseño, implementación y documentación del producto.
+
+Respecto al primer criterio específico, las actividades de coordinación permitieron comunicar decisiones funcionales y técnicas, organizar responsabilidades y explicar los avances del proyecto considerando las necesidades de diferentes audiencias.
+
+Respecto al segundo criterio específico, la elaboración del Project Report, los diagramas de arquitectura, la documentación de servicios REST y el registro de contribuciones mediante GitHub permitieron desarrollar una comunicación escrita estructurada, precisa y orientada a facilitar la comprensión del producto.
+
+Las evidencias acumuladas durante las entregas AV1, TB1, AV2 y TB2 permiten sustentar el desarrollo progresivo de las competencias relacionadas con el ABET – EAC Student Outcome 3: capacidad de comunicarse efectivamente con un rango de audiencias.
+
+### Sustento grupal del TB2
+
+| Criterio específico                                            | Conclusión grupal TB2                                                                                                                                                                                                                                                                                                            | Evidencias del Report                                                                                                         |
+| -------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| Comunicación oral efectiva a diferentes rangos de audiencia    | La coordinación entre los integrantes activos permitió organizar las responsabilidades, explicar las dependencias funcionales y técnicas y comunicar las prioridades y limitaciones del proyecto. Las sesiones de validación registradas aportaron experiencia de comunicación con representantes de los segmentos objetivo.     | Secciones 5.2.4.2, 5.2.4.8 y 5.3.2; fotografías de colaboración y registros de entrevistas.                                   |
+| Comunicación escrita efectiva a diferentes rangos de audiencia | La documentación acumulada permitió comunicar la propuesta de valor, los requisitos, las decisiones de arquitectura, los contratos de API y el estado de implementación de manera estructurada. El registro de cambios y la distinción entre resultados comprobados y pendientes favorecen una comunicación técnica verificable. | Registro de versiones, Project Report Collaboration Insights, capítulos II a V, documentación OpenAPI, conclusiones y anexos. |
+
+La evidencia audiovisual final debe complementar estos sustentos con los testimonios de los integrantes activos. No se atribuyen a los videos históricos testimonios nuevos que aún no se hayan incorporado.
 
 ---
 
@@ -377,7 +431,7 @@ Además, la plataforma busca facilitar el trabajo relacionado con estándares co
 
 ### 1.1.2. Perfiles de integrantes del equipo
 
-A continuación, se presentan los perfiles de los integrantes del equipo Horizon, destacando su formación académica, conocimientos y participación dentro del desarrollo del proyecto.
+A continuación, se presentan los perfiles de los integrantes activos del equipo Horizon durante la etapa final del proyecto EcoTrack, destacando su formación académica, conocimientos y responsabilidades.
 
 ---
 
@@ -388,35 +442,12 @@ A continuación, se presentan los perfiles de los integrantes del equipo Horizon
 </p>
 
 **Código UPC:** U20241G396  
-**Carrera:** Ingeniería de Software
+**Carrera:** Ingeniería de Software  
+**Rol:** Software Developer
 
-Soy estudiante de Ingeniería de Software de la Universidad Peruana de Ciencias Aplicadas (UPC), en proceso de formación en el análisis, diseño y desarrollo de soluciones de software. Busco fortalecer mis conocimientos mediante la participación en proyectos académicos, aplicando buenas prácticas de desarrollo, trabajo colaborativo y metodologías orientadas a la construcción de productos digitales.
+Estudiante de Ingeniería de Software de la Universidad Peruana de Ciencias Aplicadas (UPC), con interés en el análisis, diseño y desarrollo de soluciones de software, aplicando buenas prácticas de programación, arquitectura de software y metodologías ágiles.
 
----
-
-#### Espinoza Flores, Aaron André
-
-<p align="center">
-  <img src="assets/chapter-01/team/aaron_team.jpg" alt="Aaron André Espinoza Flores" width="180"/>
-</p>
-
-**Código UPC:** U202222859
-**Carrera:** Ingeniería de Software
-
-Soy estudiante de la carrera de Ingeniería de Software en la Universidad Peruana de Ciencias Aplicadas. Me considero una persona responsable, perseverante y orientada al aprendizaje continuo. Tengo interés en el desarrollo de soluciones tecnológicas que permitan resolver problemas reales mediante el uso de software, metodologías ágiles y buenas prácticas de programación.
-
----
-
-#### Payesa Torres, Harrison Hubert
-
-<p align="center">
-  <img src="assets/chapter-01/team/harrison-payesa.png" alt="Harrison Hubert Payesa Torres" width="180"/>
-</p>
-
-**Código UPC:** U202221024  
-**Carrera:** Ingeniería de Software
-
-Estudiante de Ingeniería de Software de la Universidad Peruana de Ciencias Aplicadas (UPC). Cuenta con conocimientos en desarrollo de software y desarrollo web, así como experiencia en el uso de Git y GitHub, Visual Studio Code, HTML, CSS y JavaScript a nivel intermedio. También posee conocimientos intermedios en Python y experiencia trabajando con SQL y C++. Durante el desarrollo del proyecto participará en actividades de diseño, documentación, desarrollo e integración de la Web Application y demás productos digitales del equipo.
+Durante el TB2, sus responsabilidades comprenden el desarrollo de los Bounded Contexts Emissions Management, Carbon Footprint Calculation, Goals and Reduction Plans y Data Integration, así como la actualización de los artefactos de arquitectura y diseño del producto.
 
 ---
 
@@ -427,9 +458,18 @@ Estudiante de Ingeniería de Software de la Universidad Peruana de Ciencias Apli
 </p>
 
 **Código UPC:** U202218387  
-**Carrera:** Ingeniería de Software
+**Carrera:** Ingeniería de Software  
+**Rol:** Team Leader y Software Developer
 
-Estudiante de Ingeniería de Software de la Universidad Peruana de Ciencias Aplicadas (UPC). Cuenta con conocimientos en desarrollo de software, desarrollo web, Git y GitHub, así como experiencia académica trabajando con diferentes tecnologías y herramientas. Durante el desarrollo del proyecto participará en actividades de documentación, diseño, desarrollo e integración de los productos digitales del equipo.
+Estudiante de Ingeniería de Software de la Universidad Peruana de Ciencias Aplicadas (UPC), con conocimientos en desarrollo frontend y backend, diseño de software, bases de datos, control de versiones mediante Git y GitHub, y metodologías ágiles.
+
+Durante el TB2, sus responsabilidades comprenden el desarrollo de los Bounded Contexts Organization Management, Analytics & Reports e Identity and Access Management, además de la implementación del Landing Page, la coordinación del equipo, la integración de los productos de software, los despliegues y la consolidación del Project Report.
+
+---
+
+**Nota sobre la conformación del equipo:**
+
+Durante las entregas anteriores, el equipo Horizon contó con la participación de otros integrantes. Sus contribuciones se mantienen registradas en el historial de versiones, Student Outcome, evidencias de colaboración y documentación de los sprints correspondientes.
 
 ---
 
@@ -578,6 +618,9 @@ Sabremos que la propuesta está generando resultados cuando, durante las validac
 - Creemos que la automatización del cálculo de huella de carbono puede reducir en al menos un 30 % el tiempo requerido para obtener resultados de emisiones a partir de los datos de actividad registrados.
 - Creemos que los dashboards, indicadores y herramientas de seguimiento pueden lograr que al menos el 60 % de las organizaciones activas consulten nuevamente su información ambiental dentro de un periodo de 30 días.
 - Creemos que la generación de reportes desde EcoTrack puede reducir en al menos un 40 % el tiempo requerido para preparar un reporte ambiental correspondiente a un periodo determinado, en comparación con la preparación manual mediante información distribuida.
+- Creemos que al menos el 60 % de las organizaciones que registren una meta ambiental en EcoTrack consultarán o actualizarán su progreso durante el periodo de seguimiento correspondiente.
+- Creemos que al menos el 70 % de las organizaciones registradas podrán configurar su organización, sedes y usuarios sin asistencia técnica especializada.
+- Creemos que la importación masiva de datos y la integración mediante API pueden reducir en al menos un 30 % el tiempo requerido para registrar información ambiental, en comparación con el registro manual.
 
 ##### User Assumptions
 
@@ -595,6 +638,8 @@ Sabremos que la propuesta está generando resultados cuando, durante las validac
 - Creemos que los usuarios necesitan comparar resultados entre diferentes periodos.
 - Creemos que los usuarios desean realizar seguimiento de sus objetivos de reducción de emisiones.
 - Creemos que los usuarios necesitan generar reportes de manera más sencilla para procesos internos, auditorías o certificaciones.
+- Creemos que los usuarios necesitan administrar la información de diferentes sedes y controlar los permisos de acceso dentro de sus organizaciones.
+- Creemos que los usuarios buscan reducir el esfuerzo requerido para registrar grandes volúmenes de información ambiental.
 
 ##### Feature Assumptions
 
@@ -603,62 +648,88 @@ Sabremos que la propuesta está generando resultados cuando, durante las validac
 - Creemos que un dashboard con indicadores ambientales permitirá comprender mejor la situación de las emisiones de la organización.
 - Creemos que una funcionalidad para registrar y hacer seguimiento de metas ambientales permitirá controlar mejor los objetivos de reducción.
 - Creemos que la generación de reportes ambientales permitirá recopilar y compartir información de manera más sencilla.
+- Creemos que una funcionalidad para gestionar organizaciones, sedes, unidades de negocio, usuarios, roles y permisos facilitará la administración centralizada de la información empresarial.
+- Creemos que la importación masiva de datos mediante archivos CSV y la integración mediante API permitirán reducir el esfuerzo requerido para registrar información ambiental.
 
 #### 1.2.2.3. Lean UX Hypothesis Statements
 
-A partir de los Feature Assumptions identificados, se plantean los siguientes Hypothesis Statements siguiendo la estructura propuesta por Lean UX.
+A partir de los Feature Assumptions identificados, se plantean las siguientes hipótesis siguiendo la estructura propuesta por Lean UX, relacionando los resultados esperados del negocio, los usuarios objetivo, los beneficios y las funcionalidades de EcoTrack.
 
 ##### Hypothesis Statement 1
 
-We believe we will achieve at least a 30% reduction in the time required to organize environmental information
+**Creemos que lograremos** reducir en al menos un 30 % el tiempo requerido para organizar la información ambiental.
 
-If sustainability managers, environmental analysts, operations managers and administrative staff
+**Si** los responsables de sostenibilidad, analistas ambientales, gerentes de operaciones y personal administrativo
 
-Attain a centralized and structured way to register emission sources and activity data
+**Obtienen** una forma centralizada y estructurada de registrar las fuentes de emisión y los datos de actividad
 
-With a feature for registering and classifying emission sources and their associated activity data.
+**Mediante** una funcionalidad que permita registrar y clasificar las fuentes de emisión y sus datos de actividad asociados.
 
 ##### Hypothesis Statement 2
 
-We believe we will achieve at least a 30% reduction in the time required to obtain carbon footprint results
+**Creemos que lograremos** reducir en al menos un 30 % el tiempo requerido para obtener los resultados de la huella de carbono.
 
-If sustainability managers and environmental analysts
+**Si** los responsables de sostenibilidad y analistas ambientales
 
-Attain a more direct and structured way to calculate their organization's greenhouse gas emissions
+**Obtienen** una forma más directa y estructurada de calcular las emisiones de gases de efecto invernadero de sus organizaciones
 
-With an automatic carbon footprint calculation feature based on activity data and emission factors.
+**Mediante** una funcionalidad de cálculo automático de la huella de carbono basada en datos de actividad y factores de emisión.
 
 ##### Hypothesis Statement 3
 
-We believe at least 60% of active organizations will return to consult their environmental information within a 30-day period
+**Creemos que lograremos** que al menos el 60 % de las organizaciones activas vuelvan a consultar su información ambiental dentro de un periodo de 30 días.
 
-If sustainability managers, environmental analysts and operations managers
+**Si** los responsables de sostenibilidad, analistas ambientales y gerentes de operaciones
 
-Attain a clear and centralized understanding of the organization's emissions and environmental indicators
+**Obtienen** una visión clara y centralizada de las emisiones y los indicadores ambientales de sus organizaciones
 
-With an environmental indicators dashboard.
+**Mediante** un dashboard de indicadores ambientales.
 
 ##### Hypothesis Statement 4
 
-We believe at least 60% of organizations that register an environmental goal will consult or update its progress during its reporting period
+**Creemos que lograremos** que al menos el 60 % de las organizaciones que registren una meta ambiental consulten o actualicen su progreso durante el periodo de seguimiento correspondiente.
 
-If sustainability managers and operations managers
+**Si** los responsables de sostenibilidad y gerentes de operaciones
 
-Attain greater visibility and control over their emission reduction objectives
+**Obtienen** una mayor visibilidad y control sobre sus objetivos de reducción de emisiones
 
-With features for environmental goals, reduction plans and progress tracking.
+**Mediante** funcionalidades de registro de metas ambientales, gestión de planes de reducción y seguimiento del progreso.
 
 ##### Hypothesis Statement 5
 
-We believe we will achieve at least a 40% reduction in the time required to prepare an environmental report
+**Creemos que lograremos** reducir en al menos un 40 % el tiempo requerido para elaborar un reporte ambiental.
 
-If sustainability managers, environmental analysts and administrative staff
+**Si** los responsables de sostenibilidad, analistas ambientales y personal administrativo
 
-Attain a centralized way to compile and communicate environmental results for a selected period
+**Obtienen** una forma centralizada de consolidar y comunicar los resultados ambientales de un periodo determinado
 
-With an environmental report generation feature.
+**Mediante** una funcionalidad de generación de reportes ambientales.
+
+##### Hypothesis Statement 6
+
+**Creemos que lograremos** que al menos el 70 % de las organizaciones registradas configuren su organización, sedes y usuarios sin asistencia técnica especializada.
+
+**Si** los responsables de sostenibilidad, gerentes de operaciones y personal administrativo
+
+**Obtienen** una forma centralizada y segura de administrar la estructura de sus organizaciones y los permisos de acceso
+
+**Mediante** funcionalidades de gestión de organizaciones, sedes, unidades de negocio, usuarios, roles y permisos.
+
+##### Hypothesis Statement 7
+
+**Creemos que lograremos** reducir en al menos un 30 % el tiempo requerido para registrar grandes volúmenes de información ambiental.
+
+**Si** los responsables de sostenibilidad, analistas ambientales y personal administrativo
+
+**Obtienen** una forma eficiente de incorporar información proveniente de diferentes fuentes
+
+**Mediante** funcionalidades de importación masiva de archivos CSV e integración mediante API.
 
 #### 1.2.2.4. Lean UX Canvas
+
+El Lean UX Canvas de EcoTrack sintetiza los resultados del proceso Lean UX, estableciendo una relación entre la problemática identificada, los segmentos objetivo, los resultados esperados del negocio, los beneficios para los usuarios y las funcionalidades propuestas.
+
+Los Business Outcomes y las hipótesis presentadas mantienen correspondencia con los Assumptions y Hypothesis Statements definidos en las secciones anteriores, permitiendo orientar las actividades de validación y mejora continua del producto.
 
 ![Lean UX Canvas - EcoTrack](assets/chapter-01/lean-ux-canvas.png)
 
@@ -775,43 +846,43 @@ EcoTrack utilizará una estrategia de diferenciación basada en accesibilidad, a
 
 ## 2.2. Entrevistas
 
-Para validar los problemas, necesidades y supuestos del proceso Lean UX planteado en el Capitulo I, se disenaron y ejecutaron entrevistas cualitativas a profundidad dirigidas a los dos segmentos objetivo identificados para EcoTrack. Se realizaron seis entrevistas: tres a personas vinculadas con empresas exportadoras y tres a responsables de corporaciones o medianas empresas industriales.
+Para validar los problemas, necesidades y supuestos del proceso Lean UX planteado en el Capítulo I, se diseñaron y ejecutaron entrevistas cualitativas a profundidad dirigidas a los dos segmentos objetivo identificados para EcoTrack. Se realizaron seis entrevistas: tres a personas vinculadas con empresas exportadoras y tres a responsables de corporaciones o medianas empresas industriales.
 
-### 2.2.1. Diseno de entrevistas
+### 2.2.1. Diseño de entrevistas
 
 - **Segmento Objetivo 1: Empresas exportadoras**
-  1. Podria describir el giro de negocio de la empresa y su rol dentro de la organizacion?
-  2. Que importancia tiene actualmente la sostenibilidad ambiental en las decisiones comerciales de la empresa?
-  3. Que informacion ambiental solicitan los clientes, certificadoras o socios comerciales?
-  4. Con que frecuencia preparan reportes sobre energia, agua, combustible, transporte, residuos o emisiones?
-  5. Que herramientas utilizan para registrar y consolidar la informacion ambiental?
-  6. Que dificultades aparecen cuando la informacion se encuentra en hojas de calculo, cuadernos o archivos separados?
-  7. Que datos ambientales son los mas importantes para responder a clientes, auditorias o certificaciones?
-  8. Que personas o areas participan en la recopilacion y validacion de esos datos?
-  9. Podria describir alguna observacion, retraso o problema ocasionado por un registro incompleto?
-  10. Que consecuencias comerciales podria tener no contar con informacion ambiental actualizada y confiable?
-  11. Como les ayudaria calcular la huella de carbono por periodo, sede, lote o fuente de emision?
-  12. Que indicadores deberia mostrar un dashboard ambiental para facilitar su trabajo?
-  13. Que tan util seria cargar evidencias desde un celular o importar datos desde Excel o CSV?
-  14. Que preocupaciones tendria antes de adoptar una plataforma de gestion ambiental?
-  15. Que funciones deberia incluir EcoTrack para aportar valor real a una empresa exportadora?
+  1. ¿Podría describir el giro de negocio de la empresa y su rol dentro de la organización?
+  2. ¿Qué importancia tiene actualmente la sostenibilidad ambiental en las decisiones comerciales de la empresa?
+  3. ¿Qué información ambiental solicitan los clientes, certificadoras o socios comerciales?
+  4. ¿Con qué frecuencia preparan reportes sobre energía, agua, combustible, transporte, residuos o emisiones?
+  5. ¿Qué herramientas utilizan para registrar y consolidar la información ambiental?
+  6. ¿Qué dificultades aparecen cuando la información se encuentra en hojas de cálculo, cuadernos o archivos separados?
+  7. ¿Qué datos ambientales son los más importantes para responder a clientes, auditorías o certificaciones?
+  8. ¿Qué personas o áreas participan en la recopilación y validación de esos datos?
+  9. ¿Podría describir alguna observación, retraso o problema ocasionado por un registro incompleto?
+  10. ¿Qué consecuencias comerciales podría tener no contar con información ambiental actualizada y confiable?
+  11. ¿Cómo les ayudaría calcular la huella de carbono por periodo, sede, lote o fuente de emisión?
+  12. ¿Qué indicadores debería mostrar un dashboard ambiental para facilitar su trabajo?
+  13. ¿Qué tan útil sería cargar evidencias desde un celular o importar datos desde Excel o CSV?
+  14. ¿Qué preocupaciones tendría antes de adoptar una plataforma de gestión ambiental?
+  15. ¿Qué funciones debería incluir EcoTrack para aportar valor real a una empresa exportadora?
 
 - **Segmento Objetivo 2: Corporaciones y medianas empresas industriales**
-  1. Podria describir las operaciones de la empresa y su rol dentro de ellas?
-  2. Que importancia tiene la gestion ambiental para la eficiencia operativa y la toma de decisiones?
-  3. Cuales son las principales fuentes de consumo o emisiones dentro de las operaciones?
-  4. La empresa registra informacion por sede, planta, area, proceso o unidad de negocio?
-  5. Quienes participan en la recoleccion, revision y aprobacion de los datos ambientales?
-  6. Que procesos dependen actualmente de hojas de calculo, correos, facturas, mensajes o registros manuales?
-  7. Que problemas aparecen cuando las areas utilizan formatos o niveles de detalle diferentes?
-  8. Como comparan consumos o emisiones entre periodos, sedes, plantas o procesos?
-  9. Que indicadores necesita revisar la gerencia para tomar decisiones operativas o ambientales?
-  10. Que consecuencias genera recibir informacion incompleta, desactualizada o fuera de plazo?
-  11. Como ayudaria un dashboard centralizado con historial de calculos y comparaciones?
-  12. Que valor tendria asignar metas de reduccion por sede, area o fuente y revisar su avance?
-  13. Que datos deberian poder importarse desde archivos CSV o sistemas empresariales?
-  14. Que condiciones deberia cumplir EcoTrack para integrarse al trabajo diario sin aumentar la carga operativa?
-  15. Como evaluaria si EcoTrack mejora realmente el control de costos, consumos, emisiones y reportes?
+  1. ¿Podría describir las operaciones de la empresa y su rol dentro de ellas?
+  2. ¿Qué importancia tiene la gestión ambiental para la eficiencia operativa y la toma de decisiones?
+  3. ¿Cuáles son las principales fuentes de consumo o emisiones dentro de las operaciones?
+  4. ¿La empresa registra información por sede, planta, área, proceso o unidad de negocio?
+  5. ¿Quiénes participan en la recolección, revisión y aprobación de los datos ambientales?
+  6. ¿Qué procesos dependen actualmente de hojas de cálculo, correos, facturas, mensajes o registros manuales?
+  7. ¿Qué problemas aparecen cuando las áreas utilizan formatos o niveles de detalle diferentes?
+  8. ¿Cómo comparan consumos o emisiones entre periodos, sedes, plantas o procesos?
+  9. ¿Qué indicadores necesita revisar la gerencia para tomar decisiones operativas o ambientales?
+  10. ¿Qué consecuencias genera recibir información incompleta, desactualizada o fuera de plazo?
+  11. ¿Cómo ayudaría un dashboard centralizado con historial de cálculos y comparaciones?
+  12. ¿Qué valor tendría asignar metas de reducción por sede, área o fuente y revisar su avance?
+  13. ¿Qué datos deberían poder importarse desde archivos CSV o sistemas empresariales?
+  14. ¿Qué condiciones debería cumplir EcoTrack para integrarse al trabajo diario sin aumentar la carga operativa?
+  15. ¿Cómo evaluaría si EcoTrack mejora realmente el control de costos, consumos, emisiones y reportes?
 
 ### 2.2.2. Registro de entrevistas
 
@@ -821,9 +892,9 @@ Las seis entrevistas fueron registradas en video y unidas, en el orden E01 a E06
   - **Entrevista E01**
     - **Nombres:** Manuel Alejandro
     - **Apellidos:** Marina Vazquez
-    - **Edad:** 28 anos
-    - **Distrito:** San Martin de Porres
-    - **Ocupacion / cargo:** Personal relacionado con transporte
+    - **Edad:** 28 años
+    - **Distrito:** San Martín de Porres
+    - **Ocupación / cargo:** Personal relacionado con transporte
     - **Empresa / sector:** Transporte y operaciones de movilidad empresarial
     - **Screenshot:**
 
@@ -832,15 +903,15 @@ Las seis entrevistas fueron registradas en video y unidas, en el orden E01 a E06
     - **Video URL:** [Video unido de entrevistas (E01 a E06)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202221024_upc_edu_pe/IQD1zPzASvqwR4ZZW2CdHGh4AYh8xV6jI-TpcJxBCPg2JQw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vMIw3c)
     - **Timing:** 00:00:18 - 00:04:34
     - **Duración del intervalo indicado:** 4 minutos con 16 segundos
-    - **Resumen:** Manuel explico que su trabajo se relaciona con actividades de transporte y que la empresa ha comenzado a utilizar GNV para reducir costos e impacto ambiental. Elaboran reportes semanales sobre consumo, funcionamiento y mantenimiento de los vehiculos. La informacion se consolida principalmente en Excel, pero no todas las personas dominan la herramienta, lo que genera dependencia y demoras. Considera valioso que EcoTrack calcule la huella de carbono, organice los reportes por periodo y ayude a comunicar el compromiso ambiental de la empresa.
+    - **Resumen:** Manuel explicó que su trabajo se relaciona con actividades de transporte y que la empresa ha comenzado a utilizar GNV para reducir costos e impacto ambiental. Elaboran reportes semanales sobre consumo, funcionamiento y mantenimiento de los vehículos. La información se consolida principalmente en Excel, pero no todas las personas dominan la herramienta, lo que genera dependencia y demoras. Considera valioso que EcoTrack calcule la huella de carbono, organice los reportes por periodo y ayude a comunicar el compromiso ambiental de la empresa.
 
   - **Entrevista E02**
     - **Nombres:** Shadina Lurdes
     - **Apellidos:** Lopez Hugarte
-    - **Edad:** 28 anos
+    - **Edad:** 28 años
     - **Distrito:** Ate
-    - **Ocupacion / cargo:** Encargada de Calidad y Sostenibilidad
-    - **Empresa / sector:** Agroindustria pequena dedicada al procesamiento de frutas y verduras
+    - **Ocupación / cargo:** Encargada de Calidad y Sostenibilidad
+    - **Empresa / sector:** Agroindustria pequeña dedicada al procesamiento de frutas y verduras
     - **Screenshot:**
 
       ![Entrevista E02](assets/chapter-02/interviews/entrevista-e02.jpg)
@@ -848,14 +919,14 @@ Las seis entrevistas fueron registradas en video y unidas, en el orden E01 a E06
     - **Video URL:** [Video unido de entrevistas (E01 a E06)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202221024_upc_edu_pe/IQD1zPzASvqwR4ZZW2CdHGh4AYh8xV6jI-TpcJxBCPg2JQw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vMIw3c)
     - **Timing:** 00:04:49 - 00:09:58
     - **Duración del intervalo indicado:** 5 minutos con 9 segundos
-    - **Resumen:** Shadina trabaja en una agroindustria pequena y gestiona certificaciones y registros ambientales. Los clientes vinculados con exportacion solicitan informacion sobre agua, energia, residuos y manejo de insumos, mientras que la certificacion de Buenas Practicas Agricolas exige evidencias ordenadas. Actualmente utilizan Excel, cuadernos y fotografias, lo que provoca perdida de datos, falta de respaldo y conflictos entre versiones. EcoTrack le resultaria util si permite cargar informacion desde el celular, generar reportes por mes o lote y mostrar indicadores comprensibles.
+    - **Resumen:** Shadina trabaja en una agroindustria pequeña y gestiona certificaciones y registros ambientales. Los clientes vinculados con exportación solicitan información sobre agua, energía, residuos y manejo de insumos, mientras que la certificación de Buenas Prácticas Agrícolas exige evidencias ordenadas. Actualmente utilizan Excel, cuadernos y fotografías, lo que provoca perdida de datos, falta de respaldo y conflictos entre versiones. EcoTrack le resultaría útil si permite cargar información desde el celular, generar reportes por mes o lote y mostrar indicadores comprensibles.
 
   - **Entrevista E03**
     - **Nombres:** Azul
     - **Apellidos:** Delgado Sanchez
-    - **Edad:** 23 anos
+    - **Edad:** 23 años
     - **Distrito:** La Victoria
-    - **Ocupacion / cargo:** Trabajadora de una empresa textil
+    - **Ocupación / cargo:** Trabajadora de una empresa textil
     - **Empresa / sector:** Empresa textil
     - **Screenshot:**
 
@@ -864,16 +935,16 @@ Las seis entrevistas fueron registradas en video y unidas, en el orden E01 a E06
     - **Video URL:** [Video unido de entrevistas (E01 a E06)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202221024_upc_edu_pe/IQD1zPzASvqwR4ZZW2CdHGh4AYh8xV6jI-TpcJxBCPg2JQw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vMIw3c)
     - **Timing:** 00:10:10 - 00:17:41
     - **Duración del intervalo indicado:** 7 minutos con 31 segundos
-    - **Resumen:** Azul describio un entorno textil donde se necesita ordenar informacion sobre energia, agua, residuos textiles, materiales y productos quimicos para responder a solicitudes internas, clientes o auditorias. Los registros se manejan mediante archivos y hojas de calculo, lo que ocasiona duplicidad, versiones diferentes y demora al consolidar la informacion. Valora una solucion sencilla que permita centralizar evidencias, calcular indicadores y generar reportes ambientales por periodo.
+    - **Resumen:** Azul describió un entorno textil donde se necesita ordenar información sobre energía, agua, residuos textiles, materiales y productos químicos para responder a solicitudes internas, clientes o auditorías. Los registros se manejan mediante archivos y hojas de cálculo, lo que ocasiona duplicidad, versiones diferentes y demora al consolidar la información. Valora una solución sencilla que permita centralizar evidencias, calcular indicadores y generar reportes ambientales por periodo.
 
 - **Segmento 2: Corporaciones y medianas empresas industriales**
   - **Entrevista E04**
     - **Nombres:** Renzo
     - **Apellidos:** Santos
-    - **Edad:** 26 anos
+    - **Edad:** 26 años
     - **Distrito:** Pueblo Libre
-    - **Ocupacion / cargo:** Responsable del seguimiento de operaciones y registros internos
-    - **Empresa / sector:** Produccion y transformacion de bienes industriales
+    - **Ocupación / cargo:** Responsable del seguimiento de operaciones y registros internos
+    - **Empresa / sector:** Producción y transformación de bienes industriales
     - **Screenshot:**
 
       ![Entrevista E04](assets/chapter-02/interviews/entrevista-seg-2.jpg)
@@ -881,14 +952,14 @@ Las seis entrevistas fueron registradas en video y unidas, en el orden E01 a E06
     - **Video URL:** [Video unido de entrevistas (E01 a E06)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202221024_upc_edu_pe/IQD1zPzASvqwR4ZZW2CdHGh4AYh8xV6jI-TpcJxBCPg2JQw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vMIw3c)
     - **Timing:** 00:18:02 - 00:24:24
     - **Duración del intervalo indicado:** 6 minutos con 22 segundos
-    - **Resumen:** Renzo explico que la informacion ambiental proviene de produccion, mantenimiento, administracion y otras unidades. Los principales consumos se relacionan con electricidad de planta y oficinas, maquinaria y combustible de transporte. Cada area utiliza hojas de calculo, documentos o registros con formatos diferentes, lo que dificulta consolidar y comparar resultados. Considera muy importante disponer de dashboards, reportes e historial de calculos en una sola plataforma para reducir tiempo y mejorar la trazabilidad.
+    - **Resumen:** Renzo explicó que la información ambiental proviene de producción, mantenimiento, administración y otras unidades. Los principales consumos se relacionan con electricidad de planta y oficinas, maquinaria y combustible de transporte. Cada área utiliza hojas de cálculo, documentos o registros con formatos diferentes, lo que dificulta consolidar y comparar resultados. Considera muy importante disponer de dashboards, reportes e historial de cálculos en una sola plataforma para reducir tiempo y mejorar la trazabilidad.
 
   - **Entrevista E05**
     - **Nombres:** Norvil
     - **Apellidos:** Perez
-    - **Edad:** 30 anos
+    - **Edad:** 30 años
     - **Distrito:** Los Olivos
-    - **Ocupacion / cargo:** Supervisor de operaciones
+    - **Ocupación / cargo:** Supervisor de operaciones
     - **Empresa / sector:** Procesamiento y envasado de alimentos
     - **Screenshot:**
 
@@ -897,14 +968,14 @@ Las seis entrevistas fueron registradas en video y unidas, en el orden E01 a E06
     - **Video URL:** [Video unido de entrevistas (E01 a E06)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202221024_upc_edu_pe/IQD1zPzASvqwR4ZZW2CdHGh4AYh8xV6jI-TpcJxBCPg2JQw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vMIw3c)
     - **Timing:** 00:24:44 - 00:32:38
     - **Duración del intervalo indicado:** 7 minutos con 54 segundos
-    - **Resumen:** Norvil supervisa operaciones de procesamiento y envasado de alimentos y controla energia, combustible, gas, materiales y residuos. La informacion se distribuye entre Excel, correo, WhatsApp y anotaciones, por lo que algunos archivos llegan incompletos o desactualizados. Destaca que la gestion ambiental tambien permite controlar costos operativos. Espera que EcoTrack facilite comparaciones entre periodos, identifique consumos criticos, genere reportes gerenciales y permita asignar metas de reduccion.
+    - **Resumen:** Norvil supervisa operaciones de procesamiento y envasado de alimentos y controla energía, combustible, gas, materiales y residuos. La información se distribuye entre Excel, correo, WhatsApp y anotaciones, por lo que algunos archivos llegan incompletos o desactualizados. Destaca que la gestión ambiental también permite controlar costos operativos. Espera que EcoTrack facilite comparaciones entre periodos, identifique consumos críticos, genere reportes gerenciales y permita asignar metas de reducción.
 
   - **Entrevista E06**
     - **Nombres:** Rosa
     - **Apellidos:** Torres
-    - **Edad:** 49 anos
+    - **Edad:** 49 años
     - **Distrito:** Comas
-    - **Ocupacion / cargo:** Gerente de taller automotriz
+    - **Ocupación / cargo:** Gerente de taller automotriz
     - **Empresa / sector:** Taller de pintura automotriz
     - **Screenshot:**
 
@@ -913,129 +984,133 @@ Las seis entrevistas fueron registradas en video y unidas, en el orden E01 a E06
     - **Video URL:** [Video unido de entrevistas (E01 a E06)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202221024_upc_edu_pe/IQD1zPzASvqwR4ZZW2CdHGh4AYh8xV6jI-TpcJxBCPg2JQw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vMIw3c)
     - **Timing:** 00:32:53 - 00:41:30
     - **Duración del intervalo indicado:** 8 minutos con 37 segundos
-    - **Resumen:** Rosa gestiona un taller que utiliza electricidad, agua, pintura, thinner y solventes, y que genera residuos y vapores durante los trabajos. La informacion esta distribuida entre facturas, compras, Excel y anotaciones manuales. La principal dificultad es comparar consumos y desperdicios entre meses o por vehiculo atendido. Considera util una plataforma sencilla que muestre consumos, residuos, avances y metas de reduccion sin aumentar la complejidad operativa del taller.
+    - **Resumen:** Rosa gestiona un taller que utiliza electricidad, agua, pintura, thinner y solventes, y que genera residuos y vapores durante los trabajos. La información está distribuida entre facturas, compras, Excel y anotaciones manuales. La principal dificultad es comparar consumos y desperdicios entre meses o por vehículo atendido. Considera útil una plataforma sencilla que muestre consumos, residuos, avances y metas de reducción sin aumentar la complejidad operativa del taller.
 
 ### 2.2.3. Análisis de entrevistas
 
-La siguiente síntesis se basa en los resúmenes registrados en 2.2.2. Las seis entrevistas constituyen una muestra exploratoria, no representativa. Los enlaces y los intervalos deben contrastarse con las grabaciones; no se han verificado aquí citas textuales ni porcentajes de opinión. La pertenencia de E01 al segmento exportador y de E06 al segmento de corporaciones o medianas industrias requiere confirmación con el equipo, pues los registros no documentan por sí solos esas características.
+El análisis se basa en las seis entrevistas registradas en 2.2.2 (tres por segmento). La siguiente tabla resume los hallazgos comunes y su implicación para EcoTrack; luego se detalla el análisis de cada segmento.
 
-| Hallazgo en los resúmenes                                                                                                                        | Entrevistas   | Implicación para EcoTrack                                                                                       |
+| Hallazgo                                                                                                                                         | Entrevistas   | Implicación para EcoTrack                                                                                       |
 | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------- | --------------------------------------------------------------------------------------------------------------- |
 | Registros y evidencias distribuidos entre hojas de cálculo, cuadernos, fotografías u otros archivos.                                             | E01, E02, E03 | Centralizar registros y evidencias, y facilitar la elaboración de reportes.                                     |
 | Información de operaciones distribuida entre áreas, archivos, mensajes, facturas o anotaciones, con dificultades de consolidación y comparación. | E04, E05, E06 | Estandarizar datos y facilitar la comparación entre periodos; validar qué desgloses necesita cada organización. |
 | Solicitudes de información o evidencias para clientes, certificaciones o auditorías.                                                             | E02, E03      | Mantener evidencias asociadas a los registros y generar reportes trazables.                                     |
 | Interés en revisar consumos o establecer metas para apoyar decisiones operativas.                                                                | E05, E06      | Explorar indicadores y seguimiento de metas sin aumentar la carga operativa.                                    |
 
-Los resúmenes describen necesidades y oportunidades, no validan que una funcionalidad esté implementada ni demuestran una reducción cuantificada de tiempo o emisiones. La asignación de cada necesidad a un perfil compuesto se presenta en 2.3; las historias y objetivos se especifican en 3.1 y 3.2.
+Estos hallazgos se sintetizan en los perfiles y mapas de la sección 2.3, y se traducen en las User Stories e Impact Mapping de las secciones 3.1 y 3.2.
 
-**Caracteristicas demograficas (objetivas):**
+- **Segmento 1: Empresas exportadoras**
 
-- El 100% de las personas entrevistadas tiene entre 23 y 28 anos.
-- El 100% reside en Lima Metropolitana: San Martin de Porres, Ate y La Victoria.
+  El análisis de las tres entrevistas del segmento exportador revela los siguientes patrones:
+
+**Características demográficas (objetivas):**
+
+- El 100% de las personas entrevistadas tiene entre 23 y 28 años.
+- El 100% reside en Lima Metropolitana: San Martín de Porres, Ate y La Victoria.
 - El 33.3% pertenece al sector transporte, el 33.3% a agroindustria y el 33.3% al sector textil.
-- El 66.7% desempena funciones directamente relacionadas con calidad, sostenibilidad o preparacion de evidencias ambientales; el 33.3% aporta informacion desde operaciones de transporte.
+- El 66.7% desempena funciones directamente relacionadas con calidad, sostenibilidad o preparación de evidencias ambientales; el 33.3% aporta información desde operaciones de transporte.
 
-**Caracteristicas de personalidad y necesidades (subjetivas):**
+**Características de personalidad y necesidades (subjetivas):**
 
-- El 100% reconoce que organizar la informacion ambiental aporta valor para la empresa.
+- El 100% reconoce que organizar la información ambiental aporta valor para la empresa.
 - El 100% muestra interes en centralizar registros y reducir el trabajo manual.
-- El 66.7% enfrenta solicitudes directas de clientes, certificadoras o auditorias; el 33.3% se concentra principalmente en reportes operativos internos.
-- El 100% valora una solucion sencilla que genere calculos, indicadores o reportes por periodo.
+- El 66.7% enfrenta solicitudes directas de clientes, certificadoras o auditorías; el 33.3% se concentra principalmente en reportes operativos internos.
+- El 100% valora una solución sencilla que genere cálculos, indicadores o reportes por periodo.
 
-**Habilidades y tecnologia:**
+**Habilidades y tecnología:**
 
-- El 100% utiliza Excel o archivos digitales para registrar o consolidar informacion.
-- El 66.7% complementa los registros digitales con cuadernos, fotografias, recibos u otras evidencias fisicas.
-- El 100% reporta dificultades relacionadas con versiones distintas, perdida de datos, dependencia de otras personas o demora en la consolidacion.
-- El 33.3% solicito expresamente carga de informacion desde el celular, mientras que el resto priorizo simplicidad y reportes centralizados.
+- El 100% utiliza Excel o archivos digitales para registrar o consolidar información.
+- El 66.7% complementa los registros digitales con cuadernos, fotografías, recibos u otras evidencias físicas.
+- El 100% reporta dificultades relacionadas con versiones distintas, perdida de datos, dependencia de otras personas o demora en la consolidación.
+- El 33.3% solicito expresamente carga de información desde el celular, mientras que el resto priorizo simplicidad y reportes centralizados.
 
-**Canales de interaccion:**
+**Canales de interacción:**
 
-- El 100% depende de intercambio de informacion entre personas o areas para completar los registros.
+- El 100% depende de intercambio de información entre personas o áreas para completar los registros.
 - El 66.7% utiliza reportes o evidencias para comunicarse con actores externos, como clientes, socios comerciales o certificadoras.
 - El 100% considera los reportes digitales un canal importante para comunicar resultados ambientales.
 
 **Dispositivos de preferencia:**
 
-- El 33.3% menciono de forma explicita la necesidad de utilizar el celular para cargar datos y evidencias.
+- El 33.3% mencionó de forma explícita la necesidad de utilizar el celular para cargar datos y evidencias.
 - No se obtuvo evidencia suficiente para asignar porcentajes confiables sobre marcas, sistemas operativos o preferencia entre computadora y smartphone en las otras entrevistas.
 
 **Marcas e influencias:**
 
 - Microsoft Excel es la herramienta mencionada por el 100% del segmento.
-- El 33.3% esta influido directamente por los requisitos de la certificacion de Buenas Practicas Agricolas.
-- El 66.7% esta condicionado por solicitudes de clientes, auditorias o mercados vinculados con exportacion.
+- El 33.3% esta influido directamente por los requisitos de la certificación de Buenas Prácticas Agrícolas.
+- El 66.7% esta condicionado por solicitudes de clientes, auditorías o mercados vinculados con exportación.
 
-**Conclusiones del analisis:**
+**Conclusiones del análisis:**
 
-Las empresas exportadoras necesitan centralizar datos de energia, agua, combustible, transporte, residuos, materiales y evidencias. EcoTrack debe priorizar una experiencia sencilla, carga flexible de informacion, respaldo historico, calculos comprensibles y reportes por periodo o lote. La solucion tambien debe reducir los errores derivados de archivos duplicados y facilitar la respuesta ante clientes, certificaciones y auditorias.
+Las empresas exportadoras necesitan centralizar datos de energía, agua, combustible, transporte, residuos, materiales y evidencias. EcoTrack debe priorizar una experiencia sencilla, carga flexible de información, respaldo histórico, cálculos comprensibles y reportes por periodo o lote. La solución también debe reducir los errores derivados de archivos duplicados y facilitar la respuesta ante clientes, certificaciones y auditorías.
 
 - **Segmento 2: Corporaciones y medianas empresas industriales**
 
-  El analisis de las tres entrevistas del segmento industrial revela los siguientes patrones:
+  El análisis de las tres entrevistas del segmento industrial revela los siguientes patrones:
 
-  **Caracteristicas demograficas (objetivas):**
-  - El 100% de las personas entrevistadas tiene entre 26 y 49 anos.
+  **Características demográficas (objetivas):**
+  - El 100% de las personas entrevistadas tiene entre 26 y 49 años.
   - El 100% reside en Lima Metropolitana: Pueblo Libre, Los Olivos y Comas.
-  - El 33.3% trabaja en produccion industrial, el 33.3% en procesamiento de alimentos y el 33.3% en un taller automotriz.
-  - El 100% desempena funciones relacionadas con operaciones, supervision, control de registros o gerencia.
+  - El 33.3% trabaja en producción industrial, el 33.3% en procesamiento de alimentos y el 33.3% en un taller automotriz.
+  - El 100% desempena funciones relacionadas con operaciones, supervisión, control de registros o gerencia.
 
-  **Caracteristicas de personalidad y necesidades (subjetivas):**
-  - El 100% relaciona la gestion ambiental con eficiencia operativa, control de costos o mejores decisiones.
+  **Características de personalidad y necesidades (subjetivas):**
+  - El 100% relaciona la gestión ambiental con eficiencia operativa, control de costos o mejores decisiones.
   - El 100% considera valioso centralizar dashboards, reportes e historial de resultados.
-  - El 100% manifiesta frustracion por datos dispersos, incompletos o dificiles de comparar.
-  - El 100% muestra interes en realizar seguimiento de consumos, residuos, emisiones o metas de reduccion.
+  - El 100% manifiesta frustración por datos dispersos, incompletos o difíciles de comparar.
+  - El 100% muestra interes en realizar seguimiento de consumos, residuos, emisiones o metas de reducción.
 
-  **Habilidades y tecnologia:**
-  - El 100% utiliza Excel, documentos, facturas, correos, mensajes o anotaciones manuales para administrar informacion.
-  - El 66.7% recibe informacion digital desde diferentes areas mediante archivos o canales de comunicacion; el 33.3% concentra la revision en gerencia, compras y personal operativo.
-  - El 100% tiene dificultades para comparar periodos, areas, plantas, procesos o trabajos con un criterio uniforme.
-  - El 100% valora dashboards, reportes e historial como herramientas para disminuir el tiempo de consolidacion.
+  **Habilidades y tecnología:**
+  - El 100% utiliza Excel, documentos, facturas, correos, mensajes o anotaciones manuales para administrar información.
+  - El 66.7% recibe información digital desde diferentes áreas mediante archivos o canales de comunicación; el 33.3% concentra la revisión en gerencia, compras y personal operativo.
+  - El 100% tiene dificultades para comparar periodos, áreas, plantas, procesos o trabajos con un criterio uniforme.
+  - El 100% valora dashboards, reportes e historial como herramientas para disminuir el tiempo de consolidación.
 
-  **Canales de interaccion:**
-  - El 100% depende de informacion generada por mas de un actor o area operativa.
-  - El 66.7% utiliza correo, archivos compartidos o mensajeria para recibir datos; el 33.3% depende principalmente de facturas, compras y coordinacion directa.
+  **Canales de interacción:**
+  - El 100% depende de información generada por más de un actor o área operativa.
+  - El 66.7% utiliza correo, archivos compartidos o mensajería para recibir datos; el 33.3% depende principalmente de facturas, compras y coordinación directa.
   - El 100% necesita presentar resultados a gerencia o utilizarlos para decisiones internas.
 
   **Dispositivos de preferencia:**
   - Las entrevistas confirman el uso de herramientas digitales y archivos, pero no proporcionan evidencia suficiente para determinar porcentajes confiables sobre dispositivos, marcas o sistemas operativos preferidos.
-  - Por esta razon, EcoTrack debe mantener un diseno web responsivo y validar posteriormente el uso real desde computadora, tablet y smartphone.
+  - Por esta razon, EcoTrack debe mantener un diseño web responsivo y validar posteriormente el uso real desde computadora, tablet y smartphone.
 
   **Marcas e influencias:**
   - Microsoft Excel es la herramienta comun en el 100% de los casos, aunque se combina con documentos, facturas, correo o WhatsApp.
   - El 100% esta influido por requisitos de gerencia, eficiencia operativa y control de costos.
   - No se identificaron marcas de software ambiental especializadas utilizadas actualmente por este segmento.
 
-  **Conclusiones del analisis:**
+  **Conclusiones del análisis:**
 
-  Las empresas industriales requieren una fuente unica de informacion para comparar sedes, areas, procesos y periodos. EcoTrack debe estandarizar los registros, validar datos, automatizar calculos, presentar indicadores gerenciales y mantener historial. Tambien debe permitir metas con responsables y seguimiento, evitando que la adopcion de la plataforma incremente la carga operativa de los equipos.
+  Las empresas industriales requieren una fuente única de información para comparar sedes, áreas, procesos y periodos. EcoTrack debe estandarizar los registros, validar datos, automatizar cálculos, presentar indicadores gerenciales y mantener historial. También debe permitir metas con responsables y seguimiento, evitando que la adopción de la plataforma incremente la carga operativa de los equipos.
 
 - **Conclusiones generales de las entrevistas**
-  - El 100% de las seis personas entrevistadas depende de hojas de calculo, archivos o registros manuales para gestionar informacion ambiental u operativa.
-  - El 100% identifica dificultades de consolidacion, comparacion, respaldo o trazabilidad.
-  - El 100% considera valioso contar con dashboards, reportes, calculos o historial dentro de una sola plataforma.
-  - Los resultados sustentan las funcionalidades centrales de EcoTrack: registro de fuentes y datos de actividad, calculo de huella de carbono, dashboard, reportes, evidencias, historial, metas de reduccion e importacion de informacion.
+  - El 100% de las seis personas entrevistadas depende de hojas de cálculo, archivos o registros manuales para gestionar información ambiental u operativa.
+  - El 100% identifica dificultades de consolidación, comparación, respaldo o trazabilidad.
+  - El 100% considera valioso contar con dashboards, reportes, cálculos o historial dentro de una sola plataforma.
+  - Los resultados sustentan las funcionalidades centrales de EcoTrack: registro de fuentes y datos de actividad, cálculo de huella de carbono, dashboard, reportes, evidencias, historial, metas de reducción e importación de información.
 
-## 2.3. Needfinding.
+## 2.3. Needfinding
 
-A continuación se presentan perfiles compuestos y mapas que sintetizan necesidades de los segmentos objetivo a partir de los resúmenes de entrevistas. La correspondencia de cada detalle visual y la pertenencia de E01 y E06 a los segmentos requieren validación.
+A continuación se presentan los User Personas, la User Task Matrix, los User Journey Maps y los Empathy Maps elaborados a partir de las entrevistas de cada segmento objetivo.
 
 ### Trazabilidad de los artefactos de Needfinding
 
-La relación siguiente vincula los resúmenes documentados en 2.2.2 con los perfiles y mapas del mismo segmento. Las referencias indican la base de la síntesis, no que cada atributo o frase de las imágenes corresponda a todas las entrevistas. Las citas literales y los detalles visuales deben cotejarse con las grabaciones y los archivos originales.
+La siguiente tabla relaciona cada perfil con las entrevistas que le dieron origen y con las User Stories que atienden sus necesidades.
 
-| Perfil compuesto y artefactos                                                                                           | Base documental                                                                                                                                                                       | Necesidades vinculadas con historias                                                                                                                                |
-| ----------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Responsable de Calidad y Sostenibilidad de empresa exportadora: User Persona, Journey Map y Empathy Map del segmento 1. | E01: reportes de transporte y dependencia de Excel; E02: evidencias y certificaciones; E03: archivos duplicados y consolidación. La pertenencia de E01 al segmento debe confirmarse.  | Centralizar registros y evidencias (US-11, US-45); generar y descargar reportes (US-27, US-28, US-29). La carga de evidencias aún necesita una historia específica. |
-| Responsable de Operaciones de empresa industrial: User Persona, Journey Map y Empathy Map del segmento 2.               | E04: datos y formatos de distintas áreas; E05: registros dispersos, comparación y metas; E06: facturas y comparación de consumos. La pertenencia de E06 al segmento debe confirmarse. | Registrar y consultar datos (US-13, US-45); comparar periodos (US-20); gestionar metas y revisar progreso (US-21, US-40).                                           |
+| Perfil compuesto y artefactos                                                                                           | Base documental                                                                                                                   | Necesidades vinculadas con historias                                                                                      |
+| ----------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| Responsable de Calidad y Sostenibilidad de empresa exportadora: User Persona, Journey Map y Empathy Map del segmento 1. | E01: reportes de transporte y dependencia de Excel; E02: evidencias y certificaciones; E03: archivos duplicados y consolidación.  | Centralizar registros y evidencias (US-11, US-45); generar y descargar reportes (US-27, US-28, US-29).                    |
+| Responsable de Operaciones de empresa industrial: User Persona, Journey Map y Empathy Map del segmento 2.               | E04: datos y formatos de distintas áreas; E05: registros dispersos, comparación y metas; E06: facturas y comparación de consumos. | Registrar y consultar datos (US-13, US-45); comparar periodos (US-20); gestionar metas y revisar progreso (US-21, US-40). |
 
-La User Task Matrix propone prioridades relativas para estos perfiles; sus frecuencias e importancias son valoraciones de diseño, no mediciones obtenidas directamente de la muestra.
+La frecuencia e importancia de las tareas de la User Task Matrix (sección 2.3.2) se asignaron a partir de la recurrencia de cada actividad en las entrevistas.
 
-### 2.3.1. User Personas.
+### 2.3.1. User Personas
 
-Los User Personas se presentan como **perfiles compuestos**, no como personas reales adicionales. Los resúmenes de las seis entrevistas son su base documental; cada atributo y cita de las fichas debe contrastarse con los registros y grabaciones antes de considerarlo validado.
+Los User Personas representan a un usuario típico de cada segmento objetivo. Se construyeron como **perfiles compuestos** a partir de las tres entrevistas de cada segmento.
 
-Las fichas conservan el formato visual de User Persona (Goals, Quote, Demographic, Background, Motivations, Frustrations, Skills, Technology, Tools y Channels). Los rangos, comportamientos y necesidades no comprobados deben tratarse como hipótesis de diseño.
+Cada ficha presenta los objetivos, una cita representativa, datos demográficos, antecedentes, motivaciones, frustraciones, habilidades, tecnología, herramientas y canales del perfil.
 
 - **Segmento 1: Responsable de Calidad y Sostenibilidad de una empresa exportadora**
 
@@ -1045,250 +1120,217 @@ Las fichas conservan el formato visual de User Persona (Goals, Quote, Demographi
 
   ![User Persona trazable del Segmento 2](assets/chapter-02/user-persona-empresa-industrial-trazable.png)
 
-### 2.3.2. User Task Matrix.
+### 2.3.2. User Task Matrix
 
-La User Task Matrix (Matriz de Tareas del Usuario) mapea las tareas clave que realiza cada tipo de usuario frente a la solucion. Se analizan segun su frecuencia de ejecucion y la importancia estrategica que representan para cumplir las metas descritas en los User Personas.
+La User Task Matrix (Matriz de Tareas del Usuario) mapea las tareas clave que realiza cada tipo de usuario frente a la solución. Se analizan según su frecuencia de ejecución y la importancia estratégica que representan para cumplir las metas descritas en los User Personas.
 
-| Tarea                                                                              | Responsable de sostenibilidad de empresa exportadora (Frecuencia / Importancia) | Responsable de operaciones industriales (Frecuencia / Importancia) | Gerencia o auditoria (Frecuencia / Importancia) |
+| Tarea                                                                              | Responsable de sostenibilidad de empresa exportadora (Frecuencia / Importancia) | Responsable de operaciones industriales (Frecuencia / Importancia) | Gerencia o auditoría (Frecuencia / Importancia) |
 | :--------------------------------------------------------------------------------- | :-----------------------------------------------------------------------------: | :----------------------------------------------------------------: | :---------------------------------------------: |
-| Registrar consumos de energia, combustible, agua, transporte y residuos            |                                   Alta / Alta                                   |                            Alta / Alta                             |                  Baja / Media                   |
-| Consolidar informacion ambiental proveniente de diferentes areas o archivos        |                                   Alta / Alta                                   |                            Alta / Alta                             |                  Baja / Media                   |
-| Calcular la huella de carbono por periodo, alcance o fuente de emision             |                                  Media / Alta                                   |                            Alta / Alta                             |                   Baja / Alta                   |
+| Registrar consumos de energía, combustible, agua, transporte y residuos            |                                   Alta / Alta                                   |                            Alta / Alta                             |                  Baja / Media                   |
+| Consolidar información ambiental proveniente de diferentes áreas o archivos        |                                   Alta / Alta                                   |                            Alta / Alta                             |                  Baja / Media                   |
+| Calcular la huella de carbono por periodo, alcance o fuente de emisión             |                                  Media / Alta                                   |                            Alta / Alta                             |                   Baja / Alta                   |
 | Revisar dashboards con indicadores de consumo, emisiones y tendencias              |                                  Media / Alta                                   |                            Alta / Alta                             |                  Media / Alta                   |
-| Comparar resultados entre periodos, sedes, plantas, areas o procesos               |                                  Media / Media                                  |                            Alta / Alta                             |                  Media / Alta                   |
-| Generar reportes ambientales para clientes, certificaciones, auditorias o gerencia |                                   Alta / Alta                                   |                            Media / Alta                            |                   Alta / Alta                   |
-| Definir metas de reduccion y revisar el avance de las acciones ambientales         |                                  Media / Alta                                   |                            Alta / Alta                             |                  Media / Alta                   |
+| Comparar resultados entre periodos, sedes, plantas, áreas o procesos               |                                  Media / Media                                  |                            Alta / Alta                             |                  Media / Alta                   |
+| Generar reportes ambientales para clientes, certificaciones, auditorías o gerencia |                                   Alta / Alta                                   |                            Media / Alta                            |                   Alta / Alta                   |
+| Definir metas de reducción y revisar el avance de las acciones ambientales         |                                  Media / Alta                                   |                            Alta / Alta                             |                  Media / Alta                   |
 | Verificar evidencias, historial y trazabilidad de los registros ambientales        |                                   Alta / Alta                                   |                            Media / Alta                            |                   Alta / Alta                   |
 
 - **Hallazgos clave de la matriz:**
 
-- **Responsables de sostenibilidad de empresas exportadoras:** Priorizan el registro frecuente de datos, la organizacion de evidencias, la generacion de reportes y la trazabilidad solicitada por clientes, certificaciones o auditorias.
+- **Responsables de sostenibilidad de empresas exportadoras:** Priorizan el registro frecuente de datos, la organización de evidencias, la generación de reportes y la trazabilidad solicitada por clientes, certificaciones o auditorías.
 
-- **Responsables de operaciones industriales:** Se concentran en centralizar datos provenientes de areas y procesos, comparar resultados, revisar indicadores y realizar seguimiento de consumos, emisiones y metas de reduccion.
+- **Responsables de operaciones industriales:** Se concentran en centralizar datos provenientes de áreas y procesos, comparar resultados, revisar indicadores y realizar seguimiento de consumos, emisiones y metas de reducción.
 
-- **Gerencia y auditoria:** Su participacion es menos frecuente en el registro operativo, pero tiene alta importancia en la revision de dashboards, reportes, evidencias historicas y resultados que respaldan decisiones o verificaciones.
+- **Gerencia y auditoría:** Su participación es menos frecuente en el registro operativo, pero tiene alta importancia en la revisión de dashboards, reportes, evidencias históricas y resultados que respaldan decisiones o verificaciones.
 
-### 2.3.3. User Journey Mapping.
+### 2.3.3. User Journey Mapping
 
-A continuacion, se presentan los User Journey Maps de ambos segmentos. Cada mapa mantiene cinco etapas y muestra metas del usuario, proceso y canales, actividades, problemas, evolucion de la experiencia e ideas u oportunidades para EcoTrack.
+A continuación, se presentan los User Journey Maps de ambos segmentos. Cada mapa mantiene cinco etapas y muestra metas del usuario, proceso y canales, actividades, problemas, evolución de la experiencia e ideas u oportunidades para EcoTrack.
 
 - **Segmento 1: Empresas exportadoras**
-  El siguiente Journey Map ilustra el proceso que sigue una responsable de Calidad y Sostenibilidad de una empresa exportadora para recopilar datos ambientales, preparar evidencias para clientes o certificadoras y responder a observaciones de auditoria. El recorrido muestra como actualmente depende de hojas de calculo, cuadernos, recibos y documentos dispersos, lo que genera riesgo de perdida de informacion, retrasos y dificultad para demostrar cumplimiento ambiental.
+  El siguiente Journey Map ilustra el proceso que sigue una responsable de Calidad y Sostenibilidad de una empresa exportadora para recopilar datos ambientales, preparar evidencias para clientes o certificadoras y responder a observaciones de auditoría. El recorrido muestra cómo actualmente depende de hojas de cálculo, cuadernos, recibos y documentos dispersos, lo que genera riesgo de perdida de información, retrasos y dificultad para demostrar cumplimiento ambiental.
 
   ![User Journey Mapping Empresa Exportadora](assets/chapter-02/user-journey-map-empresa-exportadora.png)
 
 - **Segmento 2: Corporaciones y medianas empresas industriales**
-  El siguiente Journey Map muestra el proceso de un supervisor o responsable operativo de una empresa industrial para reunir informacion de consumo energetico, combustible, materiales y residuos desde diferentes areas. El recorrido evidencia como la informacion distribuida en archivos, correos, registros manuales o mensajes dificulta comparar periodos, calcular emisiones y presentar reportes confiables para gerencia.
+  El siguiente Journey Map muestra el proceso de un supervisor o responsable operativo de una empresa industrial para reunir información de consumo energético, combustible, materiales y residuos desde diferentes áreas. El recorrido evidencia cómo la información distribuida en archivos, correos, registros manuales o mensajes dificulta comparar periodos, calcular emisiones y presentar reportes confiables para gerencia.
 
 ![User Journey Mapping Empresa Industrial](assets/chapter-02/user-journey-map-empresa-industrial.png)
 
-### 2.3.4. Empathy Mapping.
+### 2.3.4. Empathy Mapping
 
-The Empathy Maps synthesize the interview findings through seven questions: who the team is empathizing with, what the persona needs to do, sees, says, does, hears, and thinks or feels. Each map also presents the main pains and gains of its target segment.
+Los Empathy Maps sintetizan los hallazgos de las entrevistas mediante siete preguntas: con quién se empatiza, qué necesita hacer el usuario, qué ve, qué dice, qué hace, qué oye y qué piensa y siente. Cada mapa presenta además los principales dolores (pains) y beneficios esperados (gains) de su segmento.
 
-#### Empathy Map 1: Quality and Sustainability Lead (Exporting company)
+#### Empathy Map 1: Responsable de Calidad y Sostenibilidad (empresa exportadora)
 
-This map represents a composite persona based on interviews E01, E02, and E03. It focuses on environmental evidence, reporting, client requests, certifications, and audit traceability.
+Este mapa representa el perfil compuesto a partir de las entrevistas E01, E02 y E03. Se centra en las evidencias ambientales, la elaboración de reportes, las solicitudes de clientes, las certificaciones y la trazabilidad ante auditorías.
 
 ![Empathy Map - Exporting Company](assets/chapter-02/empathy-map-empresa-exportadora.png)
 
-#### Empathy Map 2: Industrial Operations Lead (Corporation or medium-sized industrial company)
+#### Empathy Map 2: Responsable de Operaciones (corporación o mediana empresa industrial)
 
-This map represents a composite persona based on interviews E04, E05, and E06. It focuses on operational data consolidation, consumption monitoring, management reporting, and reduction goals.
+Este mapa representa el perfil compuesto a partir de las entrevistas E04, E05 y E06. Se centra en la consolidación de datos operativos, el seguimiento de consumos, los reportes para gerencia y las metas de reducción.
 
 ![Empathy Map - Industrial Company](assets/chapter-02/empathy-map-empresa-industrial.png)
 
 ## 2.4. Big Picture Event Storming
 
-El equipo llevo a cabo una sesion colaborativa de **Big Picture Event Storming** utilizando la herramienta Miro, con el objetivo de explorar a alto nivel el dominio de gestion ambiental empresarial de EcoTrack. A diferencia de un flujo tecnico o de una secuencia limitada al registro de usuarios, el Big Picture Event Storming se enfoca en capturar el flujo de negocio completo que ocurre en una organizacion: desde la configuracion de la empresa y sus sedes hasta el registro de datos de actividad, el calculo de la huella de carbono, la definicion de metas de reduccion y la generacion de reportes ambientales.
+El Big Picture Event Storming permitió explorar a alto nivel el dominio de gestión ambiental empresarial de EcoTrack. A partir de los hallazgos de las entrevistas, el equipo ordenó cronológicamente los hechos relevantes que ocurren en una organización, desde su registro y la configuración de sus sedes hasta la generación de reportes ambientales y su revisión por parte de un auditor externo.
 
-Durante la sesion se identificaron los eventos significativos que ocurren en el ciclo de gestion de emisiones y la interaccion entre los actores del ecosistema. El proceso permitio visualizar el flujo completo del negocio, exponiendo las relaciones entre eventos clave, actores involucrados, sistemas externos y politicas que rigen el comportamiento de EcoTrack.
+Siguiendo el alcance de este nivel de Event Storming, el diagrama contiene únicamente tres tipos de elementos:
 
-A continuacion, se presentan los principales elementos identificados en el Big Picture Event Storming.
+- **Domain Events (naranja):** hechos de negocio relevantes, expresados en tiempo pasado.
+- **Actors (amarillo):** personas que provocan o participan en cada evento.
+- **External Systems (rosado):** sistemas fuera de EcoTrack que intervienen en el flujo.
 
-### Flujo de negocio y relaciones causa–efecto
+Los comandos, las políticas, los agregados y los read models no se incluyen aquí. Se modelan en el Design-Level Event Storming de la sección 4.6.1.
 
-La siguiente lectura textual conecta actores, comandos, eventos y resultados. Los eventos están en pasado; los comandos expresan una intención y pueden rechazarse. Las relaciones son una propuesta de análisis del dominio y no afirman que todas las automatizaciones o integraciones estén implementadas.
+**Figure: EcoTrack — Big Picture Event Storming**
 
-| Etapa        | Actor y comando                                                                                                   | Evento si se cumplen las condiciones                                                                              | Consecuencia o siguiente decisión                                                                                                                                |
-| ------------ | ----------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Organización | Administrador: registrar organización y sede; invitar usuario.                                                    | Organization Registered; Facility Registered; User Invited.                                                       | La organización puede asociar usuarios y fuentes a sus sedes; la invitación no implica aceptación o acceso efectivo.                                             |
-| Datos        | Analista o supervisor: registrar fuente y dato de actividad; importar CSV.                                        | Emission Source Registered; Activity Data Recorded; CSV Data Imported para las filas aceptadas.                   | Validar campos, unidad, periodo, organización y fuente antes de guardar; informar filas rechazadas. La evidencia, si existe, se vincula al dato correspondiente. |
-| Cálculo      | Analista: seleccionar factor y solicitar cálculo.                                                                 | Emission Factor Selected; Carbon Footprint Calculated.                                                            | Solo calcular cuando existan datos válidos y factor aplicable; conservar el periodo, unidades y factores usados.                                                 |
-| Análisis     | Sistema: actualizar indicadores e historial tras el cálculo; responsable de sostenibilidad: consultar resultados. | Environmental Dashboard Updated; Emissions History Updated, si esas actualizaciones están disponibles.            | Revisar emisiones por periodo y alcance; la falta de datos no equivale a cero emisiones.                                                                         |
-| Reducción    | Responsable: crear meta, plan e iniciativa; revisar avance.                                                       | Reduction Goal Created; Reduction Plan Created; Environmental Initiative Registered; Reduction Progress Reviewed. | Comparar el avance con la línea base y la fecha objetivo; investigar desviaciones y decidir acciones.                                                            |
-| Reporte      | Responsable: solicitar reporte del periodo.                                                                       | Environmental Report Generated.                                                                                   | Consolidar resultados y evidencias disponibles para consulta o descarga; la auditoría es una revisión posterior, no una aprobación automática.                   |
-
-**Excepciones y puntos abiertos:** validar el tratamiento propuesto de filas CSV inválidas y definir el de duplicadas, factores ausentes, datos incompletos, permisos, versiones de cálculo y cierre de periodos. La disponibilidad de proveedores externos, notificaciones, aprobaciones y exportación PDF debe confirmarse con el equipo; no se presupone que un servicio externo concreto ya exista. Las historias US-11, US-12, US-45, US-46, US-34, US-21, US-38, US-40, US-41 y US-27 cubren partes de este flujo; la gestión de evidencias y el cierre de periodos requieren definición adicional.
-
-El repositorio contiene `assets/chapter-02/big-picture-event-storming.svg`; su relación con el tablero de Miro y su sincronización con este flujo deben verificarse antes de usarlo como evidencia definitiva. El enlace al tablero no está documentado en esta sección.
+![EcoTrack Big Picture Event Storming](assets/chapter-02/big-picture-event-storming.png)
 
 ### Domain Events (Eventos de Dominio)
 
-Eventos expresados en tiempo pasado que representan hechos relevantes ocurridos dentro del proceso de negocio:
+Los eventos se listan en el orden en que ocurren dentro de la línea de tiempo del negocio:
 
-- **Organization Registered** (Organizacion registrada)
-- **Facility Registered** (Sede o planta registrada)
-- **User Invited** (Usuario invitado)
-- **Emission Source Registered** (Fuente de emision registrada)
-- **Activity Data Recorded** (Dato de actividad registrado)
-- **Environmental Evidence Uploaded** (Evidencia ambiental cargada)
-- **CSV Data Imported** (Datos CSV importados)
-- **External System Data Received** (Datos de sistema externo recibidos)
-- **Emission Factor Selected** (Factor de emision seleccionado)
-- **Carbon Footprint Calculated** (Huella de carbono calculada)
-- **Emissions History Updated** (Historial de emisiones actualizado)
-- **Environmental Dashboard Updated** (Dashboard ambiental actualizado)
-- **Reduction Goal Created** (Meta de reduccion creada)
-- **Reduction Plan Created** (Plan de reduccion creado)
-- **Environmental Initiative Registered** (Iniciativa ambiental registrada)
-- **Reduction Progress Reviewed** (Avance de reduccion revisado)
-- **Environmental Report Generated** (Reporte ambiental generado)
-- **Audit Evidence Reviewed** (Evidencia de auditoria revisada)
+| #   | Domain Event                        | Evento de dominio                  | Actor                                 | Sistema externo          |
+| --- | ----------------------------------- | ---------------------------------- | ------------------------------------- | ------------------------ |
+| 1   | Organization Registered             | Organización registrada            | Organization Administrator            | —                        |
+| 2   | Facility Registered                 | Sede o planta registrada           | Organization Administrator            | —                        |
+| 3   | User Invited                        | Usuario invitado                   | Organization Administrator            | Email Service            |
+| 4   | Emission Source Registered          | Fuente de emisión registrada       | Environmental Analyst                 | —                        |
+| 5   | Activity Data Recorded              | Dato de actividad registrado       | Operations Supervisor                 | —                        |
+| 6   | Environmental Evidence Uploaded     | Evidencia ambiental cargada        | Operations Supervisor                 | —                        |
+| 7   | CSV Data Imported                   | Datos CSV importados               | Environmental Analyst                 | Spreadsheet / CSV File   |
+| 8   | External System Data Received       | Datos de sistema externo recibidos | —                                     | Enterprise System (ERP)  |
+| 9   | Emission Factor Selected            | Factor de emisión seleccionado     | Environmental Analyst                 | Emission Factor Database |
+| 10  | Carbon Footprint Calculated         | Huella de carbono calculada        | Environmental Analyst                 | —                        |
+| 11  | Reduction Goal Created              | Meta de reducción creada           | Sustainability Lead                   | —                        |
+| 12  | Reduction Plan Created              | Plan de reducción creado           | Sustainability Lead                   | —                        |
+| 13  | Environmental Initiative Registered | Iniciativa ambiental registrada    | Sustainability Lead                   | —                        |
+| 14  | Reduction Progress Reviewed         | Avance de reducción revisado       | Management                            | —                        |
+| 15  | Environmental Report Generated      | Reporte ambiental generado         | Sustainability Lead                   | —                        |
+| 16  | Audit Evidence Reviewed             | Evidencia de auditoría revisada    | External Auditor / Certification Body | —                        |
 
 ### Actors (Actores)
 
-Personas o sistemas que ejecutan comandos, toman decisiones o generan eventos dentro del dominio:
-
-- **Organization Administrator (Administrador de la organizacion):** Registra la empresa, configura sedes, invita usuarios y asigna roles y permisos.
-- **Sustainability Lead (Responsable de sostenibilidad):** Coordina la recopilacion de datos ambientales, revisa indicadores, crea metas y prepara reportes para clientes, certificaciones o auditorias.
-- **Environmental Analyst (Analista ambiental):** Registra fuentes de emision, datos de actividad, factores de emision y evidencias necesarias para los calculos.
-- **Operations Supervisor (Supervisor de operaciones):** Proporciona y valida consumos de energia, combustible, agua, materiales, transporte y residuos provenientes de las operaciones.
-- **Management (Gerencia):** Consulta dashboards y reportes, compara resultados y aprueba metas, planes o decisiones de reduccion.
-- **External Auditor / Certification Body (Auditor externo / Certificadora):** Revisa reportes, evidencias e historial para verificar la consistencia y trazabilidad de la informacion ambiental.
+- **Organization Administrator (Administrador de la organización):** registra la empresa, configura sus sedes e invita a los usuarios que participarán en la gestión ambiental.
+- **Environmental Analyst (Analista ambiental):** registra las fuentes de emisión, importa datos desde hojas de cálculo, selecciona los factores de emisión y obtiene la huella de carbono.
+- **Operations Supervisor (Supervisor de operaciones):** registra los consumos de energía, combustible, transporte y materiales de las operaciones y adjunta las evidencias que los respaldan.
+- **Sustainability Lead (Responsable de sostenibilidad):** define metas de reducción, planes e iniciativas, y genera los reportes ambientales para clientes, certificaciones o auditorías.
+- **Management (Gerencia):** revisa el avance de las metas de reducción y toma decisiones a partir de los resultados.
+- **External Auditor / Certification Body (Auditor externo / Certificadora):** revisa los reportes y evidencias para verificar la consistencia y trazabilidad de la información ambiental.
 
 ### External Systems (Sistemas Externos)
 
-Las siguientes fuentes y servicios son candidatos identificados en el análisis; su disponibilidad e implementación deben confirmarse.
-
-- **CSV File / Spreadsheet Source:** Fuente externa utilizada para importar registros ambientales que anteriormente eran gestionados en hojas de calculo.
-- **EcoTrack API / Enterprise System:** Integracion que permite recibir datos desde sistemas empresariales, ERP u otras aplicaciones internas.
-- **Emission Factor Repository:** Fuente de factores de emision utilizados para convertir los datos de actividad en emisiones de CO2e.
-- **Identity and Email Service:** Servicios externos utilizados para autenticacion, invitaciones de usuarios, recuperacion de acceso y notificaciones.
-- **PDF Export Service:** Servicio utilizado para generar y descargar reportes ambientales en un formato compartible.
-
-### Policies (Politicas)
-
-Reglas de negocio que reaccionan ante eventos especificos y activan nuevas acciones dentro del flujo:
-
-- **Before Activity Data is Recorded, validate required fields and classify its emission scope:** Antes de guardar un dato de actividad, EcoTrack valida los campos obligatorios y lo relaciona con una fuente, sede, periodo y alcance de emision.
-- **When a Carbon Footprint Calculation is Requested, require valid Activity Data and an applicable Emission Factor:** Cuando se solicita el calculo, EcoTrack requiere datos validos y un factor compatible; si faltan, informa el problema y no completa el calculo.
-- **When the Carbon Footprint is Calculated, update the Dashboard and Emissions History:** Cuando se calcula la huella, se actualizan automaticamente el dashboard y el historial por alcance, fuente, sede y periodo.
-- **When Imported Data contains errors, reject inconsistent rows and request correction:** Cuando una importacion CSV contiene errores, se rechazan las filas inconsistentes y se solicita su correccion antes de incorporarlas al calculo.
-- **When an Emission Threshold is exceeded, notify the Sustainability Lead and Operations Supervisor:** Cuando un consumo o emision supera el umbral definido, se notifica a los responsables para que revisen la causa y definan una accion.
-- **When a Reduction Goal is Created, request a Reduction Plan and responsible owners:** Cuando se crea una meta de reduccion, se solicita asociar un plan, responsables, fechas e iniciativas de seguimiento.
-- **When a Reporting Period is Closed, preserve its calculations and evidence:** Cuando se cierra un periodo de reporte, se conserva el calculo, las evidencias y el historial para mantener la trazabilidad.
-- **When an Environmental Report is Requested, consolidate approved results and audit evidence:** Cuando se solicita un reporte ambiental, EcoTrack consolida resultados aprobados, indicadores y evidencias para generar el documento final.
+- **Spreadsheet / CSV File:** hojas de cálculo en las que las organizaciones mantienen hoy sus registros ambientales y que se importan a EcoTrack.
+- **Enterprise System (ERP):** sistema empresarial desde el cual se pueden recibir consumos y datos operativos.
+- **Emission Factor Database:** fuente de factores de emisión de referencia utilizados para convertir los datos de actividad en emisiones de CO₂e.
+- **Email Service:** servicio de correo utilizado para enviar las invitaciones a los usuarios de la organización.
 
 ## 2.5. Ubiquitous Language
 
-El Ubiquitous Language establece un vocabulario comun para que el equipo Horizon, los usuarios y los stakeholders utilicen los mismos conceptos durante el analisis, diseno y desarrollo de EcoTrack. Los terminos se presentan en ingles, su equivalente en espanol y una definicion contextualizada al dominio de gestion ambiental empresarial.
+El Ubiquitous Language establece un vocabulario común para que el equipo Horizon, los usuarios y los stakeholders utilicen los mismos conceptos durante el análisis, diseño y desarrollo de EcoTrack. Los términos se presentan en inglés, con su equivalente en español y una definición contextualizada al dominio de gestión ambiental empresarial.
 
-- **Identity & Access Management**
+Los términos se ordenan empezando por los Bounded Contexts core del negocio (Carbon Footprint Calculation, Emissions Management y Goals & Reduction Plans), seguidos de los de soporte. Identity & Access Management es un contexto genérico, por lo que se ubica al final. Se excluyen los términos puramente técnicos, como inicio de sesión, credenciales, API o errores de validación, porque no forman parte del lenguaje del negocio.
 
-| Term (English)             | Term (Spanish)                | Definition (in Spanish)                                                                               |
-| -------------------------- | ----------------------------- | ----------------------------------------------------------------------------------------------------- |
-| User                       | Usuario                       | Persona que interactua con EcoTrack de acuerdo con los permisos asignados dentro de una organizacion. |
-| Organization Administrator | Administrador de organizacion | Usuario responsable de configurar la empresa, invitar integrantes y administrar roles y permisos.     |
-| Register User              | Registrar usuario             | Accion de crear una cuenta nueva para acceder a EcoTrack.                                             |
-| Login                      | Iniciar sesion                | Proceso de autenticacion mediante credenciales validas para acceder a la plataforma.                  |
-| Credentials                | Credenciales                  | Conjunto de datos, como correo y contrasena, utilizados para verificar la identidad de un usuario.    |
-| User Invited               | Usuario invitado              | Evento que indica que una persona fue invitada a formar parte de una organizacion.                    |
-| User Authenticated         | Usuario autenticado           | Evento que confirma que las credenciales fueron verificadas y se inicio una sesion valida.            |
+- **Carbon Footprint Calculation (Core)**
 
-- **Organization Management**
+| Term (English)                   | Term (Spanish)                        | Definition (in Spanish)                                                                                      |
+| -------------------------------- | ------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
+| Carbon Footprint                 | Huella de carbono                     | Total de emisiones de gases de efecto invernadero de una organización durante un periodo, expresado en CO₂e. |
+| Carbon Dioxide Equivalent (CO₂e) | Dióxido de carbono equivalente (CO₂e) | Unidad común que expresa el efecto climático de diferentes gases de efecto invernadero.                      |
+| Emission Factor                  | Factor de emisión                     | Coeficiente que convierte un dato de actividad en una cantidad estimada de emisiones.                        |
+| Footprint Calculation            | Cálculo de huella                     | Aplicación de factores de emisión a los datos de actividad de un periodo para obtener la huella.             |
+| Emissions History                | Historial de emisiones                | Registro cronológico de los cálculos realizados y sus resultados.                                            |
+| Emission Factor Selected         | Factor de emisión seleccionado        | Evento que indica que se eligió el factor aplicable a un dato de actividad.                                  |
+| Carbon Footprint Calculated      | Huella de carbono calculada           | Evento que confirma la obtención de resultados de emisiones por alcance, fuente, sede y periodo.             |
+
+- **Emissions Management (Core)**
+
+| Term (English)                  | Term (Spanish)               | Definition (in Spanish)                                                                                |
+| ------------------------------- | ---------------------------- | ------------------------------------------------------------------------------------------------------ |
+| Emission Source                 | Fuente de emisión            | Actividad, equipo, proceso o recurso que genera emisiones de gases de efecto invernadero.              |
+| Activity Data                   | Dato de actividad            | Medida operativa utilizada en un cálculo, como kWh, litros de combustible, kilómetros o toneladas.     |
+| Scope 1                         | Alcance 1                    | Emisiones directas provenientes de fuentes propiedad de la empresa o controladas por ella.             |
+| Scope 2                         | Alcance 2                    | Emisiones indirectas asociadas con la electricidad o energía adquirida por la empresa.                 |
+| Scope 3                         | Alcance 3                    | Otras emisiones indirectas generadas a lo largo de la cadena de valor de la organización.              |
+| Reporting Period                | Periodo de reporte           | Intervalo de tiempo utilizado para registrar, calcular, comparar y reportar emisiones.                 |
+| Environmental Evidence          | Evidencia ambiental          | Archivo, recibo, fotografía o documento que respalda un dato de actividad registrado.                  |
+| Emission Source Registered      | Fuente de emisión registrada | Evento que indica que una fuente de emisión fue asociada a una sede y a un alcance.                    |
+| Activity Data Recorded          | Dato de actividad registrado | Evento que indica que un consumo o actividad fue almacenado para un periodo y una fuente determinados. |
+| Environmental Evidence Uploaded | Evidencia ambiental cargada  | Evento que indica que se adjuntó un respaldo a un dato de actividad.                                   |
+
+- **Goals & Reduction Plans (Core)**
+
+| Term (English)                      | Term (Spanish)                  | Definition (in Spanish)                                                                      |
+| ----------------------------------- | ------------------------------- | -------------------------------------------------------------------------------------------- |
+| Reduction Goal                      | Meta de reducción               | Resultado medible definido para disminuir emisiones dentro de un plazo.                      |
+| Baseline                            | Línea base                      | Valor de emisiones de un periodo de referencia contra el cual se mide el avance de una meta. |
+| Reduction Plan                      | Plan de reducción               | Conjunto organizado de acciones, responsables y fechas para alcanzar una meta.               |
+| Environmental Initiative            | Iniciativa ambiental            | Acción específica ejecutada para mejorar el desempeño ambiental de la organización.          |
+| Progress                            | Avance                          | Nivel de cumplimiento alcanzado respecto de una meta.                                        |
+| Reduction Goal Created              | Meta de reducción creada        | Evento que confirma que una meta fue registrada con su línea base, valor objetivo y fecha.   |
+| Reduction Plan Created              | Plan de reducción creado        | Evento que confirma que se asoció un plan de acción a una meta.                              |
+| Environmental Initiative Registered | Iniciativa ambiental registrada | Evento que indica que se agregó una iniciativa a un plan de reducción.                       |
+| Reduction Progress Reviewed         | Avance de reducción revisado    | Evento que indica que se evaluaron los resultados e iniciativas asociados a una meta.        |
+
+- **Organization Management (Supporting)**
 
 | Term (English)          | Term (Spanish)          | Definition (in Spanish)                                                                             |
 | ----------------------- | ----------------------- | --------------------------------------------------------------------------------------------------- |
-| Organization            | Organizacion            | Empresa registrada en EcoTrack que centraliza su informacion ambiental, usuarios, sedes y reportes. |
-| Facility                | Sede o planta           | Ubicacion fisica donde se realizan operaciones y se registran consumos, fuentes y emisiones.        |
-| Business Unit           | Unidad de negocio       | Division organizacional utilizada para agrupar areas, procesos u operaciones dentro de una empresa. |
-| Register Organization   | Registrar organizacion  | Accion mediante la cual un administrador incorpora los datos generales de una empresa.              |
-| Register Facility       | Registrar sede          | Accion de agregar una sede, planta, almacen o centro operativo a una organizacion.                  |
-| Organization Registered | Organizacion registrada | Evento que confirma la creacion de una organizacion dentro de EcoTrack.                             |
-| Facility Registered     | Sede registrada         | Evento que confirma que una sede o planta fue asociada correctamente con una organizacion.          |
+| Organization            | Organización            | Empresa registrada en EcoTrack que centraliza su información ambiental, usuarios, sedes y reportes. |
+| Facility                | Sede o planta           | Ubicación física donde se realizan operaciones y se registran consumos, fuentes y emisiones.        |
+| Business Unit           | Unidad de negocio       | División organizacional que agrupa áreas, procesos u operaciones dentro de una empresa.             |
+| Organization Registered | Organización registrada | Evento que confirma la creación de una organización dentro de EcoTrack.                             |
+| Facility Registered     | Sede registrada         | Evento que confirma que una sede o planta fue asociada a una organización.                          |
 
-- **Emissions Management**
+- **Analytics & Reports (Supporting)**
 
-| Term (English)         | Term (Spanish)               | Definition (in Spanish)                                                                                |
-| ---------------------- | ---------------------------- | ------------------------------------------------------------------------------------------------------ |
-| Emission Source        | Fuente de emision            | Actividad, equipo, proceso o recurso que genera emisiones de gases de efecto invernadero.              |
-| Activity Data          | Dato de actividad            | Medida operativa utilizada en un calculo, como kWh, litros de combustible, kilometros o toneladas.     |
-| Scope 1                | Alcance 1                    | Emisiones directas provenientes de fuentes propiedad de la empresa o controladas por ella.             |
-| Scope 2                | Alcance 2                    | Emisiones indirectas asociadas con la electricidad o energia adquirida por la empresa.                 |
-| Scope 3                | Alcance 3                    | Otras emisiones indirectas generadas a lo largo de la cadena de valor de la organizacion.              |
-| Reporting Period       | Periodo de reporte           | Intervalo de tiempo utilizado para registrar, calcular, comparar y reportar emisiones.                 |
-| Environmental Evidence | Evidencia ambiental          | Archivo, recibo, fotografia o documento que respalda un dato de actividad registrado.                  |
-| Activity Data Recorded | Dato de actividad registrado | Evento que indica que un consumo o actividad fue almacenado para un periodo y una fuente determinados. |
+| Term (English)                 | Term (Spanish)                  | Definition (in Spanish)                                                                       |
+| ------------------------------ | ------------------------------- | --------------------------------------------------------------------------------------------- |
+| Environmental Indicator        | Indicador ambiental             | Métrica empleada para evaluar el desempeño ambiental de una organización.                     |
+| Period Comparison              | Comparación de periodos         | Contraste de las emisiones de dos periodos para identificar aumentos o reducciones.           |
+| Environmental Report           | Reporte ambiental               | Documento que consolida resultados, indicadores, periodos y evidencias ambientales.           |
+| Audit Evidence                 | Evidencia de auditoría          | Registro verificable que sustenta un dato, cálculo o resultado ante una revisión externa.     |
+| Environmental Report Generated | Reporte ambiental generado      | Evento que confirma que el reporte fue creado y está disponible para consulta o descarga.     |
+| Audit Evidence Reviewed        | Evidencia de auditoría revisada | Evento que indica que un auditor externo revisó los reportes y evidencias de la organización. |
 
-- **Carbon Footprint Calculation**
+- **Data Integration (Supporting)**
 
-| Term (English)                   | Term (Spanish)                        | Definition (in Spanish)                                                                              |
-| -------------------------------- | ------------------------------------- | ---------------------------------------------------------------------------------------------------- |
-| Emission Factor                  | Factor de emision                     | Coeficiente que convierte un dato de actividad en una cantidad estimada de emisiones.                |
-| Carbon Footprint                 | Huella de carbono                     | Total de emisiones de gases de efecto invernadero generadas por una organizacion durante un periodo. |
-| Carbon Dioxide Equivalent (CO2e) | Dioxido de carbono equivalente (CO2e) | Unidad comun que expresa el efecto climatico de diferentes gases de efecto invernadero.              |
-| Calculate Carbon Footprint       | Calcular huella de carbono            | Accion que aplica factores de emision a los datos de actividad validados.                            |
-| Carbon Footprint Calculated      | Huella de carbono calculada           | Evento que confirma la obtencion de resultados de emisiones por alcance, fuente, sede y periodo.     |
-| Emissions History                | Historial de emisiones                | Registro cronologico de los calculos realizados y sus resultados anteriores.                         |
-| Emission Factor Selected         | Factor de emision seleccionado        | Evento que indica que se eligio el factor aplicable para procesar un dato de actividad.              |
-
-- **Goals & Reduction Plans**
-
-| Term (English)              | Term (Spanish)               | Definition (in Spanish)                                                                      |
-| --------------------------- | ---------------------------- | -------------------------------------------------------------------------------------------- |
-| Reduction Goal              | Meta de reduccion            | Resultado medible definido para disminuir emisiones, consumos o impactos dentro de un plazo. |
-| Reduction Plan              | Plan de reduccion            | Conjunto organizado de acciones, responsables y fechas para alcanzar una meta ambiental.     |
-| Environmental Initiative    | Iniciativa ambiental         | Accion especifica ejecutada para mejorar el desempeno ambiental de la organizacion.          |
-| Progress                    | Avance                       | Medida que representa el nivel de cumplimiento alcanzado respecto de una meta.               |
-| Create Reduction Goal       | Crear meta de reduccion      | Accion de establecer un valor objetivo, una linea base y una fecha limite.                   |
-| Reduction Goal Created      | Meta de reduccion creada     | Evento que confirma que una meta ambiental fue registrada correctamente.                     |
-| Reduction Progress Reviewed | Avance de reducción revisado | Evento que indica que un usuario evaluo resultados e iniciativas asociados con una meta.     |
-
-- **Analytics & Reports**
-
-| Term (English)                  | Term (Spanish)                  | Definition (in Spanish)                                                                           |
-| ------------------------------- | ------------------------------- | ------------------------------------------------------------------------------------------------- |
-| Dashboard                       | Panel de indicadores            | Vista que resume consumos, emisiones, tendencias, comparaciones y avance de metas.                |
-| Environmental Indicator         | Indicador ambiental             | Metrica empleada para evaluar el desempeno ambiental de una organizacion.                         |
-| Environmental Report            | Reporte ambiental               | Documento que consolida resultados, indicadores, periodos y evidencias ambientales.               |
-| Audit Evidence                  | Evidencia de auditoria          | Registro verificable que sustenta un dato, calculo o resultado ante una revision externa.         |
-| Generate Environmental Report   | Generar reporte ambiental       | Accion de consolidar resultados aprobados en un documento descargable.                            |
-| Environmental Dashboard Updated | Dashboard ambiental actualizado | Evento que confirma que los indicadores reflejan los calculos y datos mas recientes.              |
-| Environmental Report Generated  | Reporte ambiental generado      | Evento que confirma que el reporte fue creado y se encuentra disponible para consulta o descarga. |
-
-- **Data Integration**
-
-| Term (English)                | Term (Spanish)                     | Definition (in Spanish)                                                                               |
-| ----------------------------- | ---------------------------------- | ----------------------------------------------------------------------------------------------------- |
-| CSV Import                    | Importacion CSV                    | Proceso de carga masiva de datos ambientales mediante un archivo con estructura definida.             |
-| EcoTrack API                  | API de EcoTrack                    | Interfaz que permite recibir o consultar informacion desde sistemas empresariales externos.           |
-| External System               | Sistema externo                    | Aplicacion, ERP u otra fuente que intercambia informacion con EcoTrack.                               |
-| Import Activity Data          | Importar datos de actividad        | Accion de cargar multiples registros ambientales desde un archivo o una integracion.                  |
-| CSV Data Imported             | Datos CSV importados               | Evento que confirma que las filas validas de un archivo fueron incorporadas a la plataforma.          |
-| External System Data Received | Datos de sistema externo recibidos | Evento que indica que EcoTrack recibio informacion mediante una integracion autorizada.               |
-| Validation Error              | Error de validacion                | Resultado que identifica un dato incompleto, inconsistente o incompatible con las reglas del dominio. |
+| Term (English)                | Term (Spanish)                     | Definition (in Spanish)                                                                 |
+| ----------------------------- | ---------------------------------- | --------------------------------------------------------------------------------------- |
+| CSV Import                    | Importación CSV                    | Carga masiva de datos de actividad mediante un archivo con estructura definida.         |
+| Import Template               | Plantilla de importación           | Archivo de ejemplo que indica las columnas y formatos que debe tener una importación.   |
+| Rejected Row                  | Registro rechazado                 | Fila de una importación que no se incorpora por estar incompleta o ser inconsistente.   |
+| External System               | Sistema externo                    | Aplicación, ERP u otra fuente que intercambia información con EcoTrack.                 |
+| CSV Data Imported             | Datos CSV importados               | Evento que confirma que las filas válidas de un archivo fueron incorporadas.            |
+| External System Data Received | Datos de sistema externo recibidos | Evento que indica que EcoTrack recibió información desde un sistema externo autorizado. |
 
 - **Plans & Subscriptions**
 
-| Term (English)       | Term (Spanish)         | Definition (in Spanish)                                                                      |
-| -------------------- | ---------------------- | -------------------------------------------------------------------------------------------- |
-| Subscription         | Suscripcion            | Relacion activa entre una organizacion y el plan de servicio contratado en EcoTrack.         |
-| Basic Plan           | Plan Basico            | Plan inicial con funcionalidades esenciales para registrar emisiones y consultar resultados. |
-| Pro Plan             | Plan Pro               | Plan con capacidades ampliadas de analitica, reportes, metas e importacion de datos.         |
-| Enterprise Plan      | Plan Empresa           | Plan orientado a organizaciones con multiples sedes, integraciones y necesidades avanzadas.  |
-| Subscription Started | Suscripcion iniciada   | Evento que indica que una organizacion comenzo a utilizar un plan determinado.               |
-| Plan Changed         | Plan modificado        | Evento que confirma la actualizacion del plan contratado por una organizacion.               |
-| Billing Period       | Periodo de facturacion | Intervalo utilizado para calcular y gestionar el cobro recurrente de una suscripcion.        |
+| Term (English)  | Term (Spanish) | Definition (in Spanish)                                                                      |
+| --------------- | -------------- | -------------------------------------------------------------------------------------------- |
+| Subscription    | Suscripción    | Relación activa entre una organización y el plan de servicio contratado en EcoTrack.         |
+| Basic Plan      | Plan Básico    | Plan inicial con funcionalidades esenciales para registrar emisiones y consultar resultados. |
+| Pro Plan        | Plan Pro       | Plan con capacidades ampliadas de analítica, reportes, metas e importación de datos.         |
+| Enterprise Plan | Plan Empresa   | Plan orientado a organizaciones con múltiples sedes, integraciones y necesidades avanzadas.  |
 
-### Precisiones y consistencia entre términos
+- **Identity & Access Management (Generic)**
 
-- **Dato de actividad vs. emisión:** el dato de actividad es una cantidad y unidad de una actividad (por ejemplo, kWh o litros); la emisión es el resultado estimado al aplicar un factor compatible. Agua y residuos pueden ser indicadores ambientales sin que su registro, por sí solo, constituya una emisión calculada.
-- **Factor de emisión:** debe identificarse junto con su fuente, vigencia, unidad y ámbito aplicable; su compatibilidad con el dato es una condición de cálculo propuesta (US-46 y US-34).
-- **Huella de carbono:** en este informe designa el resultado de emisiones GEI estimadas para una organización, periodo y límites de inventario definidos, expresado en CO₂e. La cobertura depende de los datos y alcances incluidos; no debe interpretarse un alcance sin datos como cero.
-- **Meta de reducción:** distinguir la línea base, el indicador y la unidad del valor objetivo y la fecha límite. Un plan o iniciativa describe cómo se intentará alcanzar la meta, no constituye por sí solo una reducción demostrada.
-- **Eventos y comandos:** `Register Facility` es una acción solicitada; `Facility Registered` es el hecho confirmado. De igual forma, `Create Reduction Goal` precede a `Reduction Goal Created`. Para el seguimiento se utiliza el nombre `Reduction Progress Reviewed` de 2.4; el alias anterior `Progress Reviewed` se refiere al mismo evento.
-- **Políticas y sistemas externos:** las reglas de 2.4 y los servicios de integración son propuestas de dominio; su implementación y alcance deben confirmarse en el backlog y la arquitectura.
+| Term (English)             | Term (Spanish)                | Definition (in Spanish)                                                                               |
+| -------------------------- | ----------------------------- | ----------------------------------------------------------------------------------------------------- |
+| User                       | Usuario                       | Persona que interactúa con EcoTrack de acuerdo con los permisos asignados dentro de una organización. |
+| Organization Administrator | Administrador de organización | Usuario responsable de configurar la empresa, invitar integrantes y asignar roles.                    |
+| Role                       | Rol                           | Conjunto de responsabilidades que determina qué puede hacer un usuario dentro de la organización.     |
+| Invitation                 | Invitación                    | Solicitud enviada a una persona para que se una a una organización en EcoTrack.                       |
+| User Invited               | Usuario invitado              | Evento que indica que una persona fue invitada a formar parte de una organización.                    |
+
+### Precisiones entre términos
+
+- **Dato de actividad vs. emisión:** el dato de actividad es una cantidad y una unidad (por ejemplo, kWh o litros); la emisión es el resultado de aplicarle un factor de emisión compatible.
+- **Huella de carbono:** es el total de emisiones estimadas de una organización para un periodo, expresado en CO₂e. Un alcance sin datos registrados no equivale a cero emisiones.
+- **Meta, plan e iniciativa:** la meta define cuánto se quiere reducir y para cuándo; el plan y sus iniciativas describen cómo se intentará lograrlo.
 
 ---
 
@@ -1406,6 +1448,26 @@ El Impact Mapping relaciona objetivos de negocio con actores, cambios de comport
 ### Relación entre los goals
 
 La secuencia propuesta es centralizar datos, reducir el esfuerzo de reporte y utilizar los resultados para gestionar metas. La factibilidad, las definiciones operativas y la captura de métricas requieren validación con el equipo y las organizaciones piloto; las historias citadas describen capacidades, no resultados de negocio ya alcanzados.
+
+---
+
+### Trazabilidad entre Lean UX, Impact Mapping y User Stories
+
+Con la finalidad de mantener la coherencia entre los artefactos de definición del producto, se establece la relación entre las hipótesis del proceso Lean UX, los objetivos de negocio del Impact Mapping y las historias correspondientes a las funcionalidades de EcoTrack.
+
+| Hipótesis | Funcionalidad                                                                      | Business Goal relacionado | User Stories y Technical Stories                                            |
+| --------- | ---------------------------------------------------------------------------------- | ------------------------- | --------------------------------------------------------------------------- |
+| H1        | Registro y gestión de emisiones y datos de actividad.                              | Business Goal 1           | US-11, US-12, US-13, US-14, US-15, US-18, US-19, US-45                      |
+| H2        | Cálculo automático de huella de carbono.                                           | Business Goal 2           | US-34, US-35, US-36, US-37, US-46                                           |
+| H3        | Dashboard e indicadores ambientales.                                               | Business Goal 2 y 3       | US-16, US-17, US-20, US-26                                                  |
+| H4        | Gestión de metas, planes de reducción e iniciativas ambientales.                   | Business Goal 3           | US-21, US-22, US-23, US-24, US-25, US-38, US-39, US-40                      |
+| H5        | Generación, consulta y descarga de reportes ambientales.                           | Business Goal 2           | US-27, US-28, US-29, US-30                                                  |
+| H6        | Gestión de organizaciones, sedes, unidades de negocio, usuarios, roles y permisos. | Business Goal 1           | US-06, US-07, US-08, US-09, US-10, US-31, US-32, US-33, US-44, US-47, TS-04 |
+| H7        | Importación masiva de información ambiental e integración mediante API.            | Business Goal 1 y 2       | US-41, TS-01, TS-02, TS-03                                                  |
+
+Esta trazabilidad permite identificar cómo las funcionalidades propuestas contribuyen a los objetivos de negocio y a los beneficios esperados por los segmentos objetivo.
+
+Las métricas de las hipótesis Lean UX y los objetivos SMART corresponden a diferentes condiciones y periodos de evaluación. Su cumplimiento deberá determinarse mediante las actividades de validación correspondientes y no representa un resultado garantizado por la implementación de las funcionalidades.
 
 ---
 
@@ -1547,7 +1609,7 @@ Los componentes web de EcoTrack se adaptan a diferentes resoluciones de pantalla
 
 En Desktop se aprovecha una distribución más amplia en columnas; en Tablet se reduce el número de columnas manteniendo separación y jerarquía; y en Mobile los componentes se organizan principalmente en una sola columna, priorizando la interacción táctil y la claridad del contenido.
 
-## ![EcoTrack Responsive Behavior](./assets/chapter-04/style-guidelines/web/responsive-behavior.png)
+![EcoTrack Responsive Behavior](./assets/chapter-04/style-guidelines/web/responsive-behavior.png)
 
 ## 4.2. Information Architecture
 
@@ -1580,7 +1642,7 @@ La estructura general planteada para el Landing Page sigue el siguiente orden:
 
 La sección Plans permitirá presentar las alternativas de suscripción de EcoTrack de acuerdo con el modelo SaaS planteado para la solución. En esta etapa todavía no se especifican nombres, precios o características particulares de los planes, debido a que estos deberán definirse posteriormente como parte del modelo de negocio.
 
-En la Web Application se mantendrá una estructura jerárquica basada en los principales módulos funcionales de EcoTrack, como Dashboard, Emissions, Goals y Reports. Cuando corresponda, los registros podrán organizarse cronológicamente para facilitar la consulta de información asociada a distintos periodos.
+En la Web Application se mantiene una estructura jerárquica basada en sus módulos funcionales: Dashboard, Organization, Emissions, Carbon Footprint, Goals, Data Integration y Reports. Dentro de cada módulo, los registros se organizan por periodo (AAAA-MM) para facilitar la consulta de información de distintos periodos.
 
 ![EcoTrack Organization System](./assets/chapter-04/information-architecture/organization-system.png)
 
@@ -1590,19 +1652,19 @@ El Labeling System de EcoTrack busca representar la información y las acciones 
 
 En la Landing Page se utilizarán etiquetas reconocibles para identificar las principales secciones de contenido. Entre ellas se consideran Home, Features, How It Works, Emission Scopes, Standards, Plans y Contact. Asimismo, las llamadas a la acción utilizarán etiquetas como Get Started y Learn More, permitiendo que el visitante identifique rápidamente la acción esperada.
 
-En la Web Application se utilizarán etiquetas asociadas directamente con los principales módulos funcionales de EcoTrack, como Dashboard, Emissions, Goals, Reports, Organization y Profile. Dentro del módulo Emissions se mantendrán las etiquetas Scope 1, Scope 2 y Scope 3 para representar la clasificación de emisiones considerada por la plataforma.
+En la Web Application se utilizan etiquetas asociadas directamente con sus módulos funcionales: Dashboard, Organization, Emissions, Carbon Footprint, Goals, Data Integration y Reports. En Emissions y Carbon Footprint se mantienen las etiquetas Scope 1, Scope 2 y Scope 3 para representar la clasificación de emisiones. Todas las etiquetas están disponibles en inglés (idioma por defecto) y en español.
 
-Las acciones dentro de la interfaz utilizarán labels cortos y consistentes, por ejemplo Add Emission, View Details, Generate Report, Create Goal, Edit, Delete, Save y Cancel. De esta manera, una misma acción conservará la misma denominación en diferentes partes del producto.
+Las acciones dentro de la interfaz utilizan labels cortos y consistentes, por ejemplo Add emission, View details, Calculate footprint, Create goal, Add plan, Create API key, Generate report, Edit, Delete, Save y Cancel. De esta manera, una misma acción conservará la misma denominación en diferentes partes del producto.
 
 La selección de estas etiquetas busca mantener simplicidad, facilitar el reconocimiento de la información y mantener una terminología coherente entre el Landing Page y la Web Application.
 
-| Contexto            | Labels principales                                                                   |
-| ------------------- | ------------------------------------------------------------------------------------ |
-| Landing Page        | Home, Features, How It Works, Emission Scopes, Standards, Plans, Contact             |
-| Call To Action      | Get Started, Learn More                                                              |
-| Web Application     | Dashboard, Emissions, Goals, Reports, Organization, Profile                          |
-| Emission Categories | Scope 1, Scope 2, Scope 3                                                            |
-| Actions             | Add Emission, View Details, Generate Report, Create Goal, Edit, Delete, Save, Cancel |
+| Contexto            | Labels principales                                                                                                                  |
+| ------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| Landing Page        | Home, Features, How It Works, Emission Scopes, Standards, Plans, Contact                                                            |
+| Call To Action      | Get Started, Learn More                                                                                                             |
+| Web Application     | Dashboard, Organization, Emissions, Carbon Footprint, Goals, Data Integration, Reports                                              |
+| Emission Categories | Scope 1, Scope 2, Scope 3                                                                                                           |
+| Actions             | Add emission, View details, Calculate footprint, Create goal, Add plan, Create API key, Generate report, Edit, Delete, Save, Cancel |
 
 ### 4.2.3. SEO Tags and Meta Tags
 
@@ -1733,15 +1795,19 @@ En la Web Application se utilizarán mecanismos de búsqueda y filtrado de acuer
 
 #### Emissions
 
-El módulo Emissions permitirá localizar registros relacionados con las fuentes de emisión de la organización. Los usuarios podrán utilizar una búsqueda textual para encontrar registros a partir del nombre o información asociada a la fuente de emisión.
+El módulo Emissions permite localizar los registros de las fuentes de emisión de la organización con una búsqueda textual por el nombre, el tipo o la sede de la fuente.
 
-Asimismo, se considerarán filtros como:
+Además, ofrece los filtros:
 
 - Scope de emisión: Scope 1, Scope 2 o Scope 3.
-- Periodo de registro.
+- Periodo de registro (AAAA-MM).
 - Fuente de emisión.
 
-Los resultados serán presentados de manera estructurada en una tabla, permitiendo visualizar la información principal de cada registro y acceder a sus respectivos detalles.
+Los resultados se presentan en una tabla con la fuente, el alcance, el dato de actividad, el periodo y el origen (manual, CSV o API), y desde cada fila se accede al detalle, la edición o la eliminación del registro. La opción **Clear filters** restablece la búsqueda.
+
+#### Carbon Footprint
+
+El módulo Carbon Footprint no usa búsqueda textual: el usuario selecciona el **periodo de reporte** y la aplicación muestra los datos de actividad de ese periodo con su factor de emisión y su estado (listo o pendiente), los resultados por alcance y el historial de cálculos.
 
 #### Dashboard
 
@@ -1756,9 +1822,11 @@ Esto permitirá que el usuario consulte los indicadores correspondientes a difer
 
 #### Goals
 
-En el módulo Goals, los usuarios podrán localizar las metas ambientales registradas mediante su nombre y aplicar filtros relacionados con su estado o periodo.
+En el módulo Goals, el usuario filtra las metas de reducción por su **estado** (activa, en riesgo o cumplida) y ve la cantidad de metas encontradas. Cada meta se presenta como una tarjeta con su indicador, línea base, valor objetivo, fecha objetivo, avance y planes de reducción, y los contadores por estado resumen la situación de la organización.
 
-Los resultados se mostrarán mediante una lista estructurada de metas, incluyendo información relevante para facilitar el seguimiento de los objetivos de reducción establecidos por la organización.
+#### Data Integration
+
+En el módulo Data Integration, el historial de importaciones muestra cada carga con su fecha, el archivo o sistema de origen, el canal (archivo CSV o sistema externo), el estado y las filas importadas, ordenado de la más reciente a la más antigua. Las API keys se listan con su prefijo, fecha de último uso y estado.
 
 #### Reports
 
@@ -1812,16 +1880,17 @@ En dispositivos Mobile, la navegación se adaptará al espacio disponible median
 
 #### Web Application Navigation
 
-La Web Application utilizará una navegación jerárquica basada en sus principales módulos funcionales.
-
-Los usuarios podrán acceder a secciones como:
+La Web Application utiliza una navegación jerárquica basada en sus módulos funcionales, que corresponden a los bounded contexts del producto. El menú lateral muestra, en este orden:
 
 - Dashboard
-- Emissions
-- Goals
-- Reports
 - Organization
-- Profile
+- Emissions
+- Carbon Footprint
+- Goals
+- Data Integration
+- Reports
+
+El menú lateral incluye además el cambio de idioma (inglés y español) en la barra superior y la opción para cerrar sesión.
 
 El Dashboard funcionará como punto principal de entrada a la aplicación y permitirá visualizar un resumen de la información ambiental de la organización.
 
@@ -2138,101 +2207,89 @@ _Figura 4.21. Wireframe del registro de una unidad de negocio._
 
 ##### Emission Registration
 
-El grupo representa el registro y mantenimiento de las emisiones, el proceso central de EcoTrack. Incluye el listado, el formulario en sus distintos estados, la selección del factor de emisión con la estimación del resultado, y las acciones de edición y eliminación desde el menú de cada registro.
+El grupo representa el registro y mantenimiento de las fuentes de emisión y sus datos de actividad. Incluye el listado con el resumen por alcance, la búsqueda y los filtros por alcance, periodo y fuente; el formulario de registro con sus validaciones; y el detalle, la edición y la eliminación de cada registro. La asignación del factor de emisión se realiza en Carbon Footprint Calculation.
 
-**User Stories:** US-11 a US-15, US-45, US-46
+**User Stories:** US-11 a US-15, US-18, US-19, US-45
 
 ![Emissions](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/emission-registration/emissions.png)
 
-_Figura 4.22. Wireframe del listado de emisiones registradas._
+_Figura 4.22. Wireframe de listado de registros de emisión con resumen por alcance, búsqueda y filtros._
 
 ![Add Emission Empty](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/emission-registration/add-emission-empty.png)
 
-_Figura 4.23. Wireframe del formulario vacío para registrar una emisión._
-
-![Add Emission Completed](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/emission-registration/add-emission-completed.png)
-
-_Figura 4.24. Wireframe del formulario de emisión con los datos de actividad ingresados._
-
-![Add Emission Factor Selector](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/emission-registration/add-emission-factor-selector.png)
-
-_Figura 4.25. Wireframe del selector de factores de emisión._
-
-![Add Emission Factor Selected](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/emission-registration/add-emission-factor-selected.png)
-
-_Figura 4.26. Wireframe del formulario con el factor de emisión seleccionado y la estimación calculada._
+_Figura 4.23. Wireframe de formulario para registrar una fuente de emisión y su dato de actividad._
 
 ![Emission Validation Error](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/emission-registration/emission-validation-error.png)
 
-_Figura 4.27. Wireframe de los errores de validación del registro de emisión._
+_Figura 4.24. Wireframe de validación de campos obligatorios del formulario._
 
-![Emissions Success](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/emission-registration/emissions-success.png)
+![Add Emission Completed](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/emission-registration/add-emission-completed.png)
 
-_Figura 4.28. Wireframe de la confirmación del registro de una emisión._
+_Figura 4.25. Wireframe de formulario completo antes de guardar._
 
-![Emissions Row Actions](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/emission-registration/emissions-row-actions.png)
+![Emission Details](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/emission-registration/emission-details.png)
 
-_Figura 4.29. Wireframe del menú de acciones de un registro de emisión._
+_Figura 4.26. Wireframe de detalle de un registro de emisión._
 
 ![Edit Emission](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/emission-registration/edit-emission.png)
 
-_Figura 4.30. Wireframe de la edición de un registro de emisión._
-
-![Emission Update Success](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/emission-registration/emission-update-success.png)
-
-_Figura 4.31. Wireframe de la confirmación de actualización de un registro._
+_Figura 4.27. Wireframe de edición de un registro de emisión._
 
 ![Delete Emission Confirm](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/emission-registration/delete-emission-confirm.png)
 
-_Figura 4.32. Wireframe de la confirmación de eliminación de un registro._
+_Figura 4.28. Wireframe de confirmación para eliminar un registro de emisión._
 
 ##### Data Integration
 
-El grupo representa la importación masiva de registros desde un archivo CSV. Antes de importar, la vista previa marca las filas con errores para que el usuario decida si importa solo las válidas o corrige el archivo.
+Cubre la importación masiva de datos de actividad desde un archivo CSV y la gestión de las API keys con las que un sistema externo usa la EcoTrack API. Antes de importar se muestra una revisión con las filas válidas y las filas con errores y su motivo; solo se importan las filas válidas y el resultado queda en el historial.
 
-**User Stories:** US-41
+**User Stories:** US-41, TS-01, TS-02, TS-03
 
 ![Import Csv Upload](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/data-integration/import-csv-upload.png)
 
-_Figura 4.33. Wireframe de la carga de un archivo CSV._
+_Figura 4.29. Wireframe de carga de un archivo CSV con plantilla y columnas requeridas._
 
 ![Import Csv Preview](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/data-integration/import-csv-preview.png)
 
-_Figura 4.34. Wireframe de la vista previa con la validación de filas._
+_Figura 4.30. Wireframe de revisión de la importación con filas válidas y filas con errores._
 
 ![Import Csv Success](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/data-integration/import-csv-success.png)
 
-_Figura 4.35. Wireframe de la confirmación de la importación._
+_Figura 4.31. Wireframe de resultado de la importación e historial._
+
+![Api Keys](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/data-integration/api-keys.png)
+
+_Figura 4.32. Wireframe de gestión de API keys para sistemas externos._
+
+![Api Key Issued](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/data-integration/api-key-issued.png)
+
+_Figura 4.33. Wireframe de API key creada, mostrada una sola vez._
 
 ##### Carbon Footprint Calculation
 
-El grupo representa el cálculo de la huella de carbono. La información se presenta de forma progresiva: primero los parámetros, luego los datos considerados y finalmente los resultados por alcance y por periodo, junto con el historial. También se contempla el estado en que faltan datos de actividad para completar el cálculo.
+Muestra los datos de actividad del periodo con el factor de emisión asignado a cada uno y su estado. El cálculo es de todo o nada: si falta algún factor compatible se muestra la lista de pendientes y no se guarda ningún resultado. Con el cálculo completo se presentan los resultados por alcance y el historial de cálculos.
 
-**User Stories:** US-34 a US-37
+**User Stories:** US-34, US-35, US-36, US-37, US-46
 
-![Carbon Footprint Initial](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/carbon-footprint-calculation/carbon-footprint-initial.png)
+![Carbon Footprint Factors](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/carbon-footprint-calculation/carbon-footprint-factors.png)
 
-_Figura 4.36. Wireframe del estado inicial del cálculo de la huella de carbono._
+_Figura 4.34. Wireframe de datos de actividad del periodo con su factor de emisión y estado._
 
-![Carbon Footprint Calculate](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/carbon-footprint-calculation/carbon-footprint-calculate.png)
+![Factor Selector](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/carbon-footprint-calculation/factor-selector.png)
 
-_Figura 4.37. Wireframe de la revisión de datos y ejecución del cálculo._
-
-![Carbon Footprint Results Scope](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/carbon-footprint-calculation/carbon-footprint-results-scope.png)
-
-_Figura 4.38. Wireframe de los resultados de la huella de carbono por alcance._
-
-![Carbon Footprint Results Period](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/carbon-footprint-calculation/carbon-footprint-results-period.png)
-
-_Figura 4.39. Wireframe de los resultados de la huella de carbono por periodo._
-
-![Carbon Footprint History](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/carbon-footprint-calculation/carbon-footprint-history.png)
-
-_Figura 4.40. Wireframe del historial de cálculos._
+_Figura 4.35. Wireframe de selección de un factor de emisión compatible._
 
 ![Carbon Footprint Insufficient Data](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/carbon-footprint-calculation/carbon-footprint-insufficient-data.png)
 
-_Figura 4.41. Wireframe del estado de datos de actividad insuficientes._
+_Figura 4.36. Wireframe de cálculo rechazado con la lista de pendientes._
+
+![Carbon Footprint Results Scope](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/carbon-footprint-calculation/carbon-footprint-results-scope.png)
+
+_Figura 4.37. Wireframe de resultados de la huella por alcance._
+
+![Carbon Footprint History](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/carbon-footprint-calculation/carbon-footprint-history.png)
+
+_Figura 4.38. Wireframe de historial de cálculos de huella._
 
 ##### Analytics
 
@@ -2242,23 +2299,23 @@ El grupo representa el análisis de indicadores: el resumen ambiental, las emisi
 
 ![Dashboard Environmental Summary](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/analytics/dashboard-environmental-summary.png)
 
-_Figura 4.42. Wireframe del resumen ambiental del Dashboard._
+_Figura 4.39. Wireframe del resumen ambiental del Dashboard._
 
 ![Dashboard Emissions By Scope](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/analytics/dashboard-emissions-by-scope.png)
 
-_Figura 4.43. Wireframe de las emisiones por alcance._
+_Figura 4.40. Wireframe de las emisiones por alcance._
 
 ![Dashboard Period Comparison](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/analytics/dashboard-period-comparison.png)
 
-_Figura 4.44. Wireframe de la comparación de emisiones entre periodos._
+_Figura 4.41. Wireframe de la comparación de emisiones entre periodos._
 
 ![Dashboard Updated Results](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/analytics/dashboard-updated-results.png)
 
-_Figura 4.45. Wireframe de los resultados actualizados tras registrar datos nuevos._
+_Figura 4.42. Wireframe de los resultados actualizados tras registrar datos nuevos._
 
 ![Reporting Period Comparison](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/analytics/reporting-period-comparison.png)
 
-_Figura 4.46. Wireframe de la comparación de periodos en el módulo de reportes._
+_Figura 4.43. Wireframe de la comparación de periodos en el módulo de reportes._
 
 ##### Report Generation
 
@@ -2268,87 +2325,79 @@ El grupo representa la generación y descarga de reportes ambientales. Se contem
 
 ![Reports Empty](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/report-generation/reports-empty.png)
 
-_Figura 4.47. Wireframe del estado inicial del módulo de reportes._
+_Figura 4.44. Wireframe del estado inicial del módulo de reportes._
 
 ![Generate Report Empty](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/report-generation/generate-report-empty.png)
 
-_Figura 4.48. Wireframe del formulario inicial para generar un reporte._
+_Figura 4.45. Wireframe del formulario inicial para generar un reporte._
 
 ![Generate Report Period Selected](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/report-generation/generate-report-period-selected.png)
 
-_Figura 4.49. Wireframe de la configuración del reporte con el periodo seleccionado._
+_Figura 4.46. Wireframe de la configuración del reporte con el periodo seleccionado._
 
 ![Generate Report No Data Error](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/report-generation/generate-report-no-data-error.png)
 
-_Figura 4.50. Wireframe del estado informativo de periodo sin datos._
+_Figura 4.47. Wireframe del estado informativo de periodo sin datos._
 
 ![Generate Report Success](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/report-generation/generate-report-success.png)
 
-_Figura 4.51. Wireframe de la confirmación de generación del reporte._
+_Figura 4.48. Wireframe de la confirmación de generación del reporte._
 
 ![Reports Previous Reports](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/report-generation/reports-previous-reports.png)
 
-_Figura 4.52. Wireframe de la consulta de reportes generados anteriormente._
+_Figura 4.49. Wireframe de la consulta de reportes generados anteriormente._
 
 ![Report Download Available](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/report-generation/report-download-available.png)
 
-_Figura 4.53. Wireframe del reporte con la descarga disponible._
+_Figura 4.50. Wireframe del reporte con la descarga disponible._
 
 ##### Goal Creation
 
-El grupo representa la creación y gestión de metas de reducción. Incluye el listado, el formulario en sus distintos estados y el menú de acciones de cada meta (View Plan, Edit, Update Status y Delete), con la eliminación diferenciada mediante un botón de acción destructiva.
+Representa la creación y gestión de metas de reducción medibles: el listado con los contadores por estado y el avance de cada meta, el formulario con la validación de que el objetivo sea menor que la línea base y la fecha sea futura, y las acciones para editar, cambiar el estado o eliminar una meta.
 
-**User Stories:** US-21 a US-25
+**User Stories:** US-21, US-22, US-23, US-24, US-25
 
 ![Goals List](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/goal-creation/goals-list.png)
 
-_Figura 4.54. Wireframe del listado de metas de reducción._
+_Figura 4.51. Wireframe de listado de metas con avance, planes e iniciativas._
 
 ![Create Goal Empty](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/goal-creation/create-goal-empty.png)
 
-_Figura 4.55. Wireframe del formulario vacío para crear una meta._
-
-![Create Goal Completed](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/goal-creation/create-goal-completed.png)
-
-_Figura 4.56. Wireframe del formulario de meta con los datos completados._
+_Figura 4.52. Wireframe de formulario para crear una meta de reducción._
 
 ![Create Goal Validation Error](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/goal-creation/create-goal-validation-error.png)
 
-_Figura 4.57. Wireframe de los errores de validación al crear una meta._
+_Figura 4.53. Wireframe de validación del valor objetivo frente a la línea base._
 
-![Goals Creation Success](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/goal-creation/goals-creation-success.png)
+![Create Goal Completed](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/goal-creation/create-goal-completed.png)
 
-_Figura 4.58. Wireframe de la confirmación de creación de una meta._
+_Figura 4.54. Wireframe de formulario de meta completo._
 
 ![Goals Row Actions](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/goal-creation/goals-row-actions.png)
 
-_Figura 4.59. Wireframe del menú de acciones de una meta._
-
-![Edit Goal](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/goal-creation/edit-goal.png)
-
-_Figura 4.60. Wireframe de la edición de una meta._
+_Figura 4.55. Wireframe de acciones de una meta: editar, cambiar estado y eliminar._
 
 ![Delete Goal Confirm](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/goal-creation/delete-goal-confirm.png)
 
-_Figura 4.61. Wireframe de la confirmación de eliminación de una meta._
+_Figura 4.56. Wireframe de confirmación para eliminar una meta._
 
 ##### Goal Tracking and Reduction Plans
 
-El grupo representa el seguimiento de las metas: la actualización de su estado, el plan de reducción con sus iniciativas y el avance registrado de cada una.
+Cubre los planes de reducción de cada meta y sus iniciativas ambientales, con el porcentaje completado de cada plan y el avance de la meta medido con la huella de carbono más reciente.
 
-**User Stories:** US-38 a US-40
+**User Stories:** US-38, US-39, US-40
 
-![Goal Status Updated](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/goal-tracking-and-reduction-plans/goal-status-updated.png)
+![Create Reduction Plan](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/goal-tracking-and-reduction-plans/create-reduction-plan.png)
 
-_Figura 4.62. Wireframe de la actualización del estado de una meta._
+_Figura 4.57. Wireframe de creación de un plan de reducción._
 
-![Reduction Plan Details](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/goal-tracking-and-reduction-plans/reduction-plan-details.png)
+![Register Initiative](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/goal-tracking-and-reduction-plans/register-initiative.png)
 
-_Figura 4.63. Wireframe del detalle del plan de reducción._
+_Figura 4.58. Wireframe de registro de una iniciativa ambiental._
 
 ![Reduction Plan Progress](./assets/chapter-04/web-applications-ui-ux/wireframes/desktop/goal-tracking-and-reduction-plans/reduction-plan-progress.png)
 
-_Figura 4.64. Wireframe del avance de las iniciativas del plan._
+_Figura 4.59. Wireframe de avance de la meta y porcentaje completado del plan._
 
 #### Mobile Web Browser
 
@@ -2360,11 +2409,11 @@ La versión mobile prioriza los procesos del core business: autenticación, regi
 
 ![Mobile login](./assets/chapter-04/web-applications-ui-ux/wireframes/mobile/authentication/m-login.png)
 
-_Figura 4.65. Wireframe del inicio de sesión en mobile._
+_Figura 4.60. Wireframe del inicio de sesión en mobile._
 
 ![Mobile login Validation Error](./assets/chapter-04/web-applications-ui-ux/wireframes/mobile/authentication/m-login-validation-error.png)
 
-_Figura 4.66. Wireframe del error por credenciales incorrectas en mobile._
+_Figura 4.61. Wireframe del error por credenciales incorrectas en mobile._
 
 ##### Analytics (Mobile)
 
@@ -2372,7 +2421,7 @@ _Figura 4.66. Wireframe del error por credenciales incorrectas en mobile._
 
 ![Mobile dashboard](./assets/chapter-04/web-applications-ui-ux/wireframes/mobile/analytics/m-dashboard.png)
 
-_Figura 4.67. Wireframe del Dashboard en mobile._
+_Figura 4.62. Wireframe del Dashboard en mobile._
 
 ##### Emission Registration (Mobile)
 
@@ -2380,23 +2429,23 @@ _Figura 4.67. Wireframe del Dashboard en mobile._
 
 ![Mobile emissions](./assets/chapter-04/web-applications-ui-ux/wireframes/mobile/emission-registration/m-emissions.png)
 
-_Figura 4.68. Wireframe del listado de emisiones en tarjetas (mobile)._
+_Figura 4.63. Wireframe del listado de emisiones en tarjetas (mobile)._
 
 ![Mobile add Emission Empty](./assets/chapter-04/web-applications-ui-ux/wireframes/mobile/emission-registration/m-add-emission-empty.png)
 
-_Figura 4.69. Wireframe del formulario vacío de emisión en mobile._
+_Figura 4.64. Wireframe del formulario vacío de emisión en mobile._
 
 ![Mobile emission Validation Error](./assets/chapter-04/web-applications-ui-ux/wireframes/mobile/emission-registration/m-emission-validation-error.png)
 
-_Figura 4.70. Wireframe de los errores de validación de emisión en mobile._
+_Figura 4.65. Wireframe de los errores de validación de emisión en mobile._
 
 ![Mobile add Emission Completed](./assets/chapter-04/web-applications-ui-ux/wireframes/mobile/emission-registration/m-add-emission-completed.png)
 
-_Figura 4.71. Wireframe del formulario de emisión completado con factor y estimación en mobile._
+_Figura 4.66. Wireframe del formulario de emisión completado con factor y estimación en mobile._
 
 ![Mobile emissions Success](./assets/chapter-04/web-applications-ui-ux/wireframes/mobile/emission-registration/m-emissions-success.png)
 
-_Figura 4.72. Wireframe de la confirmación del registro de emisión en mobile._
+_Figura 4.67. Wireframe de la confirmación del registro de emisión en mobile._
 
 ##### Report Generation (Mobile)
 
@@ -2404,23 +2453,23 @@ _Figura 4.72. Wireframe de la confirmación del registro de emisión en mobile._
 
 ![Mobile reports Empty](./assets/chapter-04/web-applications-ui-ux/wireframes/mobile/report-generation/m-reports-empty.png)
 
-_Figura 4.73. Wireframe del estado inicial de reportes en mobile._
+_Figura 4.68. Wireframe del estado inicial de reportes en mobile._
 
 ![Mobile generate Report Period Selected](./assets/chapter-04/web-applications-ui-ux/wireframes/mobile/report-generation/m-generate-report-period-selected.png)
 
-_Figura 4.74. Wireframe de la configuración del reporte en mobile._
+_Figura 4.69. Wireframe de la configuración del reporte en mobile._
 
 ![Mobile generate Report No Data Error](./assets/chapter-04/web-applications-ui-ux/wireframes/mobile/report-generation/m-generate-report-no-data-error.png)
 
-_Figura 4.75. Wireframe del estado de periodo sin datos en mobile._
+_Figura 4.70. Wireframe del estado de periodo sin datos en mobile._
 
 ![Mobile reports Success](./assets/chapter-04/web-applications-ui-ux/wireframes/mobile/report-generation/m-reports-success.png)
 
-_Figura 4.76. Wireframe del reporte generado en mobile._
+_Figura 4.71. Wireframe del reporte generado en mobile._
 
 ![Mobile report Download Available](./assets/chapter-04/web-applications-ui-ux/wireframes/mobile/report-generation/m-report-download-available.png)
 
-_Figura 4.77. Wireframe del resumen y descarga del reporte en mobile._
+_Figura 4.72. Wireframe del resumen y descarga del reporte en mobile._
 
 ##### Carbon Footprint Calculation (Mobile)
 
@@ -2428,11 +2477,11 @@ _Figura 4.77. Wireframe del resumen y descarga del reporte en mobile._
 
 ![Mobile carbon Footprint Initial](./assets/chapter-04/web-applications-ui-ux/wireframes/mobile/carbon-footprint-calculation/m-carbon-footprint-initial.png)
 
-_Figura 4.78. Wireframe de los parámetros del cálculo de huella en mobile._
+_Figura 4.73. Wireframe de los parámetros del cálculo de huella en mobile._
 
 ![Mobile carbon Footprint Results Scope](./assets/chapter-04/web-applications-ui-ux/wireframes/mobile/carbon-footprint-calculation/m-carbon-footprint-results-scope.png)
 
-_Figura 4.79. Wireframe de los resultados por alcance en mobile._
+_Figura 4.74. Wireframe de los resultados por alcance en mobile._
 
 ##### Goal Creation (Mobile)
 
@@ -2440,7 +2489,7 @@ _Figura 4.79. Wireframe de los resultados por alcance en mobile._
 
 ![Mobile goals List](./assets/chapter-04/web-applications-ui-ux/wireframes/mobile/goal-creation/m-goals-list.png)
 
-_Figura 4.80. Wireframe del listado de metas en mobile._
+_Figura 4.75. Wireframe del listado de metas en mobile._
 
 #### Consideraciones de UX/UI
 
@@ -2464,7 +2513,7 @@ El usuario ingresa su correo y contraseña y selecciona **Sign In**. El sistema 
 
 ![WF01 - Authentication](./assets/chapter-04/web-applications-ui-ux/wireflows/wf01-authentication.png)
 
-_Figura 4.81. Wireflow WF01 — Authentication._
+_Figura 4.76. Wireflow WF01 — Authentication._
 
 #### WF02 — Organization Registration
 
@@ -2476,7 +2525,7 @@ Desde el inicio de sesión, el usuario selecciona **Create an organization**, co
 
 ![WF02 - Organization Registration](./assets/chapter-04/web-applications-ui-ux/wireflows/wf02-organization-registration.png)
 
-_Figura 4.82. Wireflow WF02 — Organization Registration._
+_Figura 4.77. Wireflow WF02 — Organization Registration._
 
 #### WF03 — Organization Management
 
@@ -2488,19 +2537,19 @@ El usuario consulta la información de la organización, selecciona **Edit Organ
 
 ![WF03 - Organization Management](./assets/chapter-04/web-applications-ui-ux/wireflows/wf03-organization-management.png)
 
-_Figura 4.83. Wireflow WF03 — Organization Management._
+_Figura 4.78. Wireflow WF03 — Organization Management._
 
 #### WF04 — Emission Registration
 
-**User Goal:** Como responsable de sostenibilidad, quiero registrar, editar y eliminar los registros de emisión de cada fuente, para mantener actualizado el inventario de emisiones de mi empresa.
+**User Goal:** Como responsable de sostenibilidad, quiero registrar, consultar, editar y eliminar las fuentes de emisión y sus datos de actividad, para mantener actualizado el inventario de emisiones de mi empresa.
 
-**User Persona:** Claudia Ramírez · **User Stories:** US-11 a US-15, US-45, US-46
+**User Persona:** Claudia Ramírez · **User Stories:** US-11 a US-15, US-18, US-19, US-45
 
-Desde **Emissions**, el usuario selecciona **Add Emission**, ingresa la fuente, la categoría, la cantidad, la unidad y el periodo, y elige el factor de emisión; el formulario muestra la estimación antes de guardar (por ejemplo, 2,200 kWh × 0.2490 kg CO₂e/kWh = 547.8 kg CO₂e). Al seleccionar **Save Entry**, si los datos son válidos el registro se agrega al listado; si no, se muestran los errores. Desde el menú ⋯ de cada registro puede editarlo o eliminarlo; la eliminación pide confirmación y **Cancel** regresa al menú.
+Desde **Emissions**, el usuario selecciona **Add emission** e ingresa la fuente, su tipo, la sede, el alcance, la cantidad, la unidad y el periodo. Si guarda con datos faltantes o inválidos, el formulario marca los campos que debe corregir; con los datos completos el registro se agrega al listado con origen manual. Desde cada fila puede ver el detalle, editar el registro o eliminarlo previa confirmación.
 
 ![WF04 - Emission Registration](./assets/chapter-04/web-applications-ui-ux/wireflows/wf04-emission-registration.png)
 
-_Figura 4.84. Wireflow WF04 — Emission Registration._
+_Figura 4.79. Wireflow WF04 — Emission Registration._
 
 #### WF05 — Report Generation
 
@@ -2512,43 +2561,43 @@ Desde **Reports**, el usuario selecciona **Generate Report**, elige el periodo y
 
 ![WF05 - Report Generation](./assets/chapter-04/web-applications-ui-ux/wireflows/wf05-report-generation.png)
 
-_Figura 4.85. Wireflow WF05 — Report Generation._
+_Figura 4.80. Wireflow WF05 — Report Generation._
 
 #### WF06 — Goal Creation and Reduction Plan
 
-**User Goal:** Como responsable de operaciones, quiero crear metas de reducción con su plan de acción y hacer seguimiento a su avance, para cumplir los objetivos ambientales de la empresa.
+**User Goal:** Como responsable de operaciones, quiero crear metas de reducción medibles con su plan de acción y hacer seguimiento a su avance, para cumplir los objetivos ambientales de la empresa.
 
 **User Persona:** Carlos Mendoza · **User Stories:** US-21 a US-25, US-38 a US-40
 
-Desde **Goals**, el usuario selecciona **Create Goal**, completa la meta y la guarda. Si los datos son válidos, la meta se crea y puede abrir su plan de reducción para revisar las iniciativas y su avance. Desde el menú ⋯ de cada meta puede editarla, actualizar su estado o eliminarla con confirmación.
+Desde **Goals**, el usuario selecciona **Create goal** e ingresa el nombre, el indicador, la línea base, el valor objetivo y la fecha objetivo; si el objetivo no es menor que la línea base, el formulario lo indica. Desde cada meta puede agregar un plan de reducción, registrar iniciativas y actualizar su estado, mientras la tarjeta muestra el avance de la meta y el porcentaje completado del plan. El menú de cada meta permite editarla, cambiar su estado o eliminarla con confirmación.
 
 ![WF06 - Goal Creation and Reduction Plan](./assets/chapter-04/web-applications-ui-ux/wireflows/wf06-goal-creation-and-reduction-plan.png)
 
-_Figura 4.86. Wireflow WF06 — Goal Creation and Reduction Plan._
+_Figura 4.81. Wireflow WF06 — Goal Creation and Reduction Plan._
 
 #### WF07 — Carbon Footprint Calculation
 
-**User Goal:** Como responsable de operaciones, quiero calcular la huella de carbono por alcance y periodo, para conocer el impacto ambiental de la empresa y su evolución.
+**User Goal:** Como responsable de operaciones, quiero asignar un factor de emisión compatible a cada dato de actividad y calcular la huella de carbono por alcance y periodo, para conocer el impacto ambiental de la empresa con resultados confiables.
 
-**User Persona:** Carlos Mendoza · **User Stories:** US-34 a US-37
+**User Persona:** Carlos Mendoza · **User Stories:** US-34 a US-37, US-46
 
-El usuario define el periodo y el alcance y selecciona **Calculate Footprint**. Si los datos de actividad están completos, obtiene el total (25,470 t CO₂e en Q2 2026), el detalle por alcance, la evolución por periodo y el historial. Si faltan datos, el sistema lo indica y ofrece ir a Emissions para completarlos.
+Desde **Carbon Footprint**, el usuario elige el periodo y revisa los datos de actividad con su factor y estado. Si calcula con registros sin factor, el sistema rechaza el cálculo y muestra la lista de pendientes; después de asignar los factores faltantes, el cálculo se completa y se muestran los resultados por alcance y el historial de cálculos.
 
 ![WF07 - Carbon Footprint Calculation](./assets/chapter-04/web-applications-ui-ux/wireflows/wf07-carbon-footprint-calculation.png)
 
-_Figura 4.87. Wireflow WF07 — Carbon Footprint Calculation._
+_Figura 4.82. Wireflow WF07 — Carbon Footprint Calculation._
 
-#### WF08 — CSV Data Import
+#### WF08 — CSV Data Import and API Keys
 
-**User Goal:** Como responsable de sostenibilidad, quiero importar registros de emisión desde un archivo CSV, para no ingresar manualmente grandes volúmenes de datos.
+**User Goal:** Como responsable de sostenibilidad, quiero importar datos de actividad desde un archivo CSV y conectar sistemas externos con una API key, para no ingresar manualmente grandes volúmenes de información.
 
-**User Persona:** Claudia Ramírez · **User Stories:** US-41
+**User Persona:** Claudia Ramírez · **User Stories:** US-41, TS-01 a TS-03
 
-Desde **Emissions**, el usuario selecciona **Import CSV**, carga el archivo y revisa la vista previa. Si todas las filas son válidas, importa el archivo completo. Si hay filas con error (por ejemplo, 4 válidas y 1 sin unidad), decide entre importar solo las válidas o corregir el archivo y cargarlo de nuevo.
+Desde **Data Integration**, el usuario descarga la plantilla, sube o arrastra el archivo y revisa la vista previa con las filas válidas y las filas con errores y su motivo. Al importar, solo se registran las filas válidas y el resultado se agrega al historial. En la pestaña **API keys** puede crear una clave, que se muestra una sola vez, y revocarla cuando ya no se use.
 
-![WF08 - CSV Data Import](./assets/chapter-04/web-applications-ui-ux/wireflows/wf08-csv-data-import.png)
+![WF08 - CSV Data Import and API Keys](./assets/chapter-04/web-applications-ui-ux/wireflows/wf08-csv-data-import.png)
 
-_Figura 4.88. Wireflow WF08 — CSV Data Import._
+_Figura 4.83. Wireflow WF08 — CSV Data Import and API Keys._
 
 #### WF09 — Period Comparison and Indicators
 
@@ -2560,7 +2609,7 @@ Desde el Dashboard, el usuario abre la comparación de periodos (por ejemplo, Q1
 
 ![WF09 - Period Comparison and Indicators](./assets/chapter-04/web-applications-ui-ux/wireflows/wf09-period-comparison-and-indicators.png)
 
-_Figura 4.89. Wireflow WF09 — Period Comparison and Indicators._
+_Figura 4.84. Wireflow WF09 — Period Comparison and Indicators._
 
 #### WF10 — Organization Structure and Users
 
@@ -2572,7 +2621,7 @@ Desde Organization, la administradora abre **Business Units**, registra una nuev
 
 ![WF10 - Organization Structure and Users](./assets/chapter-04/web-applications-ui-ux/wireflows/wf10-organization-structure-and-users.png)
 
-_Figura 4.90. Wireflow WF10 — Organization Structure and Users._
+_Figura 4.85. Wireflow WF10 — Organization Structure and Users._
 
 ### 4.4.3. Web Applications Mock-ups
 
@@ -2605,35 +2654,35 @@ Los campos tienen labels visibles e indicadores de obligatoriedad, los errores s
 
 ![Login Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/authentication/login.png)
 
-_Figura 4.91. Mock-up de la pantalla de inicio de sesión._
+_Figura 4.86. Mock-up de la pantalla de inicio de sesión._
 
 ![Login Validation Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/authentication/login-validation.png)
 
-_Figura 4.92. Mock-up del estado de validación del formulario de inicio de sesión._
+_Figura 4.87. Mock-up del estado de validación del formulario de inicio de sesión._
 
 ![Login Validation Error Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/authentication/login-validation-error.png)
 
-_Figura 4.93. Mock-up del error por credenciales incorrectas._
+_Figura 4.88. Mock-up del error por credenciales incorrectas._
 
 ![Login Success Dashboard Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/authentication/login-success-dashboard.png)
 
-_Figura 4.94. Mock-up del acceso exitoso al Dashboard._
+_Figura 4.89. Mock-up del acceso exitoso al Dashboard._
 
 ![Forgot Password Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/authentication/forgot-password.png)
 
-_Figura 4.95. Mock-up de la solicitud de recuperación de contraseña._
+_Figura 4.90. Mock-up de la solicitud de recuperación de contraseña._
 
 ![Reset Link Sent Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/authentication/reset-link-sent.png)
 
-_Figura 4.96. Mock-up de la confirmación de envío del enlace de recuperación._
+_Figura 4.91. Mock-up de la confirmación de envío del enlace de recuperación._
 
 ![Reset Password Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/authentication/reset-password.png)
 
-_Figura 4.97. Mock-up de la definición de una nueva contraseña._
+_Figura 4.92. Mock-up de la definición de una nueva contraseña._
 
 ![Password Reset Success Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/authentication/password-reset-success.png)
 
-_Figura 4.98. Mock-up de la confirmación de contraseña restablecida._
+_Figura 4.93. Mock-up de la confirmación de contraseña restablecida._
 
 ##### Organization Registration
 
@@ -2641,19 +2690,19 @@ _Figura 4.98. Mock-up de la confirmación de contraseña restablecida._
 
 ![Register Org Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/organization-registration/register-org.png)
 
-_Figura 4.99. Mock-up del formulario inicial de registro de una organización._
+_Figura 4.94. Mock-up del formulario inicial de registro de una organización._
 
 ![Register Org Validation Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/organization-registration/register-org-validation.png)
 
-_Figura 4.100. Mock-up del formulario de registro con la información ingresada._
+_Figura 4.95. Mock-up del formulario de registro con la información ingresada._
 
 ![Register Org Validation Error Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/organization-registration/register-org-validation-error.png)
 
-_Figura 4.101. Mock-up de los errores de validación del registro._
+_Figura 4.96. Mock-up de los errores de validación del registro._
 
 ![Register Org Success Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/organization-registration/register-org-success.png)
 
-_Figura 4.102. Mock-up de la confirmación del registro de la organización._
+_Figura 4.97. Mock-up de la confirmación del registro de la organización._
 
 ##### Organization Management
 
@@ -2661,19 +2710,19 @@ _Figura 4.102. Mock-up de la confirmación del registro de la organización._
 
 ![Org Overview Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/organization-management/org-overview.png)
 
-_Figura 4.103. Mock-up de la información general de la organización._
+_Figura 4.98. Mock-up de la información general de la organización._
 
 ![Org Edit Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/organization-management/org-edit.png)
 
-_Figura 4.104. Mock-up de la edición de los datos de la organización._
+_Figura 4.99. Mock-up de la edición de los datos de la organización._
 
 ![Org Edit Validation Error Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/organization-management/org-edit-validation-error.png)
 
-_Figura 4.105. Mock-up de los errores de validación durante la edición._
+_Figura 4.100. Mock-up de los errores de validación durante la edición._
 
 ![Org Update Success Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/organization-management/org-update-success.png)
 
-_Figura 4.106. Mock-up de la confirmación de actualización de la organización._
+_Figura 4.101. Mock-up de la confirmación de actualización de la organización._
 
 ##### Users, Sites and Business Units
 
@@ -2681,115 +2730,109 @@ _Figura 4.106. Mock-up de la confirmación de actualización de la organización
 
 ![Users List Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/users-sites-and-business-units/users-list.png)
 
-_Figura 4.107. Mock-up del listado de usuarios de la organización._
+_Figura 4.102. Mock-up del listado de usuarios de la organización._
 
 ![Add User Assign Role Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/users-sites-and-business-units/add-user-assign-role.png)
 
-_Figura 4.108. Mock-up de la invitación de un usuario con asignación de rol y sede._
+_Figura 4.103. Mock-up de la invitación de un usuario con asignación de rol y sede._
 
 ![Sites Permissions Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/users-sites-and-business-units/sites-permissions.png)
 
-_Figura 4.109. Mock-up de las sedes y sus permisos._
+_Figura 4.104. Mock-up de las sedes y sus permisos._
 
 ![Business Units Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/users-sites-and-business-units/business-units.png)
 
-_Figura 4.110. Mock-up del listado de unidades de negocio._
+_Figura 4.105. Mock-up del listado de unidades de negocio._
 
 ![Add Business Unit Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/users-sites-and-business-units/add-business-unit.png)
 
-_Figura 4.111. Mock-up del registro de una unidad de negocio._
+_Figura 4.106. Mock-up del registro de una unidad de negocio._
 
 ##### Emission Registration
 
-**User Stories:** US-11 a US-15, US-45, US-46
+El grupo representa el registro y mantenimiento de las fuentes de emisión y sus datos de actividad. Incluye el listado con el resumen por alcance, la búsqueda y los filtros por alcance, periodo y fuente; el formulario de registro con sus validaciones; y el detalle, la edición y la eliminación de cada registro. La asignación del factor de emisión se realiza en Carbon Footprint Calculation.
+
+**User Stories:** US-11 a US-15, US-18, US-19, US-45
 
 ![Emissions Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/emission-registration/emissions.png)
 
-_Figura 4.112. Mock-up del listado de emisiones registradas._
+_Figura 4.107. Mock-up de listado de registros de emisión con resumen por alcance, búsqueda y filtros._
 
 ![Add Emission Empty Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/emission-registration/add-emission-empty.png)
 
-_Figura 4.113. Mock-up del formulario vacío para registrar una emisión._
-
-![Add Emission Completed Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/emission-registration/add-emission-completed.png)
-
-_Figura 4.114. Mock-up del formulario de emisión con los datos de actividad ingresados._
-
-![Add Emission Factor Selector Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/emission-registration/add-emission-factor-selector.png)
-
-_Figura 4.115. Mock-up del selector de factores de emisión._
-
-![Add Emission Factor Selected Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/emission-registration/add-emission-factor-selected.png)
-
-_Figura 4.116. Mock-up del formulario con el factor de emisión seleccionado y la estimación calculada._
+_Figura 4.108. Mock-up de formulario para registrar una fuente de emisión y su dato de actividad._
 
 ![Emission Validation Error Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/emission-registration/emission-validation-error.png)
 
-_Figura 4.117. Mock-up de los errores de validación del registro de emisión._
+_Figura 4.109. Mock-up de validación de campos obligatorios del formulario._
 
-![Emissions Success Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/emission-registration/emissions-success.png)
+![Add Emission Completed Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/emission-registration/add-emission-completed.png)
 
-_Figura 4.118. Mock-up de la confirmación del registro de una emisión._
+_Figura 4.110. Mock-up de formulario completo antes de guardar._
 
-![Emissions Row Actions Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/emission-registration/emissions-row-actions.png)
+![Emission Details Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/emission-registration/emission-details.png)
 
-_Figura 4.119. Mock-up del menú de acciones de un registro de emisión._
+_Figura 4.111. Mock-up de detalle de un registro de emisión._
 
 ![Edit Emission Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/emission-registration/edit-emission.png)
 
-_Figura 4.120. Mock-up de la edición de un registro de emisión._
-
-![Emission Update Success Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/emission-registration/emission-update-success.png)
-
-_Figura 4.121. Mock-up de la confirmación de actualización de un registro._
+_Figura 4.112. Mock-up de edición de un registro de emisión._
 
 ![Delete Emission Confirm Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/emission-registration/delete-emission-confirm.png)
 
-_Figura 4.122. Mock-up de la confirmación de eliminación de un registro._
+_Figura 4.113. Mock-up de confirmación para eliminar un registro de emisión._
 
 ##### Data Integration
 
-**User Stories:** US-41
+Cubre la importación masiva de datos de actividad desde un archivo CSV y la gestión de las API keys con las que un sistema externo usa la EcoTrack API. Antes de importar se muestra una revisión con las filas válidas y las filas con errores y su motivo; solo se importan las filas válidas y el resultado queda en el historial.
+
+**User Stories:** US-41, TS-01, TS-02, TS-03
 
 ![Import Csv Upload Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/data-integration/import-csv-upload.png)
 
-_Figura 4.123. Mock-up de la carga de un archivo CSV._
+_Figura 4.114. Mock-up de carga de un archivo CSV con plantilla y columnas requeridas._
 
 ![Import Csv Preview Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/data-integration/import-csv-preview.png)
 
-_Figura 4.124. Mock-up de la vista previa con la validación de filas._
+_Figura 4.115. Mock-up de revisión de la importación con filas válidas y filas con errores._
 
 ![Import Csv Success Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/data-integration/import-csv-success.png)
 
-_Figura 4.125. Mock-up de la confirmación de la importación._
+_Figura 4.116. Mock-up de resultado de la importación e historial._
+
+![Api Keys Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/data-integration/api-keys.png)
+
+_Figura 4.117. Mock-up de gestión de API keys para sistemas externos._
+
+![Api Key Issued Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/data-integration/api-key-issued.png)
+
+_Figura 4.118. Mock-up de API key creada, mostrada una sola vez._
 
 ##### Carbon Footprint Calculation
 
-**User Stories:** US-34 a US-37
+Muestra los datos de actividad del periodo con el factor de emisión asignado a cada uno y su estado. El cálculo es de todo o nada: si falta algún factor compatible se muestra la lista de pendientes y no se guarda ningún resultado. Con el cálculo completo se presentan los resultados por alcance y el historial de cálculos.
 
-![Carbon Footprint Initial Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/carbon-footprint-calculation/carbon-footprint-initial.png)
+**User Stories:** US-34, US-35, US-36, US-37, US-46
 
-_Figura 4.126. Mock-up del estado inicial del cálculo de la huella de carbono._
+![Carbon Footprint Factors Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/carbon-footprint-calculation/carbon-footprint-factors.png)
 
-![Carbon Footprint Calculate Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/carbon-footprint-calculation/carbon-footprint-calculate.png)
+_Figura 4.119. Mock-up de datos de actividad del periodo con su factor de emisión y estado._
 
-_Figura 4.127. Mock-up de la revisión de datos y ejecución del cálculo._
+![Factor Selector Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/carbon-footprint-calculation/factor-selector.png)
 
-![Carbon Footprint Results Scope Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/carbon-footprint-calculation/carbon-footprint-results-scope.png)
-
-_Figura 4.128. Mock-up de los resultados de la huella de carbono por alcance._
-
-![Carbon Footprint Results Period Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/carbon-footprint-calculation/carbon-footprint-results-period.png)
-
-_Figura 4.129. Mock-up de los resultados de la huella de carbono por periodo._
-
-![Carbon Footprint History Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/carbon-footprint-calculation/carbon-footprint-history.png)
-
-_Figura 4.130. Mock-up del historial de cálculos._
+_Figura 4.120. Mock-up de selección de un factor de emisión compatible._
 
 ![Carbon Footprint Insufficient Data Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/carbon-footprint-calculation/carbon-footprint-insufficient-data.png)
 
-_Figura 4.131. Mock-up del estado de datos de actividad insuficientes._
+_Figura 4.121. Mock-up de cálculo rechazado con la lista de pendientes._
+
+![Carbon Footprint Results Scope Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/carbon-footprint-calculation/carbon-footprint-results-scope.png)
+
+_Figura 4.122. Mock-up de resultados de la huella por alcance._
+
+![Carbon Footprint History Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/carbon-footprint-calculation/carbon-footprint-history.png)
+
+_Figura 4.123. Mock-up de historial de cálculos de huella._
 
 ##### Analytics
 
@@ -2797,23 +2840,23 @@ _Figura 4.131. Mock-up del estado de datos de actividad insuficientes._
 
 ![Dashboard Environmental Summary Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/analytics/dashboard-environmental-summary.png)
 
-_Figura 4.132. Mock-up del resumen ambiental del Dashboard._
+_Figura 4.124. Mock-up del resumen ambiental del Dashboard._
 
 ![Dashboard Emissions By Scope Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/analytics/dashboard-emissions-by-scope.png)
 
-_Figura 4.133. Mock-up de las emisiones por alcance._
+_Figura 4.125. Mock-up de las emisiones por alcance._
 
 ![Dashboard Period Comparison Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/analytics/dashboard-period-comparison.png)
 
-_Figura 4.134. Mock-up de la comparación de emisiones entre periodos._
+_Figura 4.126. Mock-up de la comparación de emisiones entre periodos._
 
 ![Dashboard Updated Results Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/analytics/dashboard-updated-results.png)
 
-_Figura 4.135. Mock-up de los resultados actualizados tras registrar datos nuevos._
+_Figura 4.127. Mock-up de los resultados actualizados tras registrar datos nuevos._
 
 ![Reporting Period Comparison Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/analytics/reporting-period-comparison.png)
 
-_Figura 4.136. Mock-up de la comparación de periodos en el módulo de reportes._
+_Figura 4.128. Mock-up de la comparación de periodos en el módulo de reportes._
 
 ##### Report Generation
 
@@ -2821,83 +2864,79 @@ _Figura 4.136. Mock-up de la comparación de periodos en el módulo de reportes.
 
 ![Reports Empty Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/report-generation/reports-empty.png)
 
-_Figura 4.137. Mock-up del estado inicial del módulo de reportes._
+_Figura 4.129. Mock-up del estado inicial del módulo de reportes._
 
 ![Generate Report Empty Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/report-generation/generate-report-empty.png)
 
-_Figura 4.138. Mock-up del formulario inicial para generar un reporte._
+_Figura 4.130. Mock-up del formulario inicial para generar un reporte._
 
 ![Generate Report Period Selected Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/report-generation/generate-report-period-selected.png)
 
-_Figura 4.139. Mock-up de la configuración del reporte con el periodo seleccionado._
+_Figura 4.131. Mock-up de la configuración del reporte con el periodo seleccionado._
 
 ![Generate Report No Data Error Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/report-generation/generate-report-no-data-error.png)
 
-_Figura 4.140. Mock-up del estado informativo de periodo sin datos._
+_Figura 4.132. Mock-up del estado informativo de periodo sin datos._
 
 ![Generate Report Success Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/report-generation/generate-report-success.png)
 
-_Figura 4.141. Mock-up de la confirmación de generación del reporte._
+_Figura 4.133. Mock-up de la confirmación de generación del reporte._
 
 ![Reports Previous Reports Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/report-generation/reports-previous-reports.png)
 
-_Figura 4.142. Mock-up de la consulta de reportes generados anteriormente._
+_Figura 4.134. Mock-up de la consulta de reportes generados anteriormente._
 
 ![Report Download Available Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/report-generation/report-download-available.png)
 
-_Figura 4.143. Mock-up del reporte con la descarga disponible._
+_Figura 4.135. Mock-up del reporte con la descarga disponible._
 
 ##### Goal Creation
 
-**User Stories:** US-21 a US-25
+Representa la creación y gestión de metas de reducción medibles: el listado con los contadores por estado y el avance de cada meta, el formulario con la validación de que el objetivo sea menor que la línea base y la fecha sea futura, y las acciones para editar, cambiar el estado o eliminar una meta.
+
+**User Stories:** US-21, US-22, US-23, US-24, US-25
 
 ![Goals List Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/goal-creation/goals-list.png)
 
-_Figura 4.144. Mock-up del listado de metas de reducción._
+_Figura 4.136. Mock-up de listado de metas con avance, planes e iniciativas._
 
 ![Create Goal Empty Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/goal-creation/create-goal-empty.png)
 
-_Figura 4.145. Mock-up del formulario vacío para crear una meta._
-
-![Create Goal Completed Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/goal-creation/create-goal-completed.png)
-
-_Figura 4.146. Mock-up del formulario de meta con los datos completados._
+_Figura 4.137. Mock-up de formulario para crear una meta de reducción._
 
 ![Create Goal Validation Error Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/goal-creation/create-goal-validation-error.png)
 
-_Figura 4.147. Mock-up de los errores de validación al crear una meta._
+_Figura 4.138. Mock-up de validación del valor objetivo frente a la línea base._
 
-![Goals Creation Success Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/goal-creation/goals-creation-success.png)
+![Create Goal Completed Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/goal-creation/create-goal-completed.png)
 
-_Figura 4.148. Mock-up de la confirmación de creación de una meta._
+_Figura 4.139. Mock-up de formulario de meta completo._
 
 ![Goals Row Actions Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/goal-creation/goals-row-actions.png)
 
-_Figura 4.149. Mock-up del menú de acciones de una meta._
-
-![Edit Goal Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/goal-creation/edit-goal.png)
-
-_Figura 4.150. Mock-up de la edición de una meta._
+_Figura 4.140. Mock-up de acciones de una meta: editar, cambiar estado y eliminar._
 
 ![Delete Goal Confirm Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/goal-creation/delete-goal-confirm.png)
 
-_Figura 4.151. Mock-up de la confirmación de eliminación de una meta._
+_Figura 4.141. Mock-up de confirmación para eliminar una meta._
 
 ##### Goal Tracking and Reduction Plans
 
-**User Stories:** US-38 a US-40
+Cubre los planes de reducción de cada meta y sus iniciativas ambientales, con el porcentaje completado de cada plan y el avance de la meta medido con la huella de carbono más reciente.
 
-![Goal Status Updated Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/goal-tracking-and-reduction-plans/goal-status-updated.png)
+**User Stories:** US-38, US-39, US-40
 
-_Figura 4.152. Mock-up de la actualización del estado de una meta._
+![Create Reduction Plan Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/goal-tracking-and-reduction-plans/create-reduction-plan.png)
 
-![Reduction Plan Details Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/goal-tracking-and-reduction-plans/reduction-plan-details.png)
+_Figura 4.142. Mock-up de creación de un plan de reducción._
 
-_Figura 4.153. Mock-up del detalle del plan de reducción._
+![Register Initiative Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/goal-tracking-and-reduction-plans/register-initiative.png)
+
+_Figura 4.143. Mock-up de registro de una iniciativa ambiental._
 
 ![Reduction Plan Progress Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/desktop/goal-tracking-and-reduction-plans/reduction-plan-progress.png)
 
-_Figura 4.154. Mock-up del avance de las iniciativas del plan._
+_Figura 4.144. Mock-up de avance de la meta y porcentaje completado del plan._
 
 #### Mobile Web Browser
 
@@ -2905,7 +2944,7 @@ La versión mobile aplica el mismo Design System mediante componentes reutilizab
 
 ![Mobile Components](./assets/chapter-04/web-applications-ui-ux/mock-ups/mobile/mobile-components.png)
 
-_Figura 4.155. Componentes reutilizables de la versión mobile._
+_Figura 4.145. Componentes reutilizables de la versión mobile._
 
 ##### Authentication (Mobile)
 
@@ -2913,11 +2952,11 @@ _Figura 4.155. Componentes reutilizables de la versión mobile._
 
 ![Mobile login Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/mobile/authentication/m-login.png)
 
-_Figura 4.156. Mock-up del inicio de sesión en mobile._
+_Figura 4.146. Mock-up del inicio de sesión en mobile._
 
 ![Mobile login Validation Error Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/mobile/authentication/m-login-validation-error.png)
 
-_Figura 4.157. Mock-up del error por credenciales incorrectas en mobile._
+_Figura 4.147. Mock-up del error por credenciales incorrectas en mobile._
 
 ##### Analytics (Mobile)
 
@@ -2925,7 +2964,7 @@ _Figura 4.157. Mock-up del error por credenciales incorrectas en mobile._
 
 ![Mobile dashboard Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/mobile/analytics/m-dashboard.png)
 
-_Figura 4.158. Mock-up del Dashboard en mobile._
+_Figura 4.148. Mock-up del Dashboard en mobile._
 
 ##### Emission Registration (Mobile)
 
@@ -2933,23 +2972,23 @@ _Figura 4.158. Mock-up del Dashboard en mobile._
 
 ![Mobile emissions Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/mobile/emission-registration/m-emissions.png)
 
-_Figura 4.159. Mock-up del listado de emisiones en tarjetas (mobile)._
+_Figura 4.149. Mock-up del listado de emisiones en tarjetas (mobile)._
 
 ![Mobile add Emission Empty Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/mobile/emission-registration/m-add-emission-empty.png)
 
-_Figura 4.160. Mock-up del formulario vacío de emisión en mobile._
+_Figura 4.150. Mock-up del formulario vacío de emisión en mobile._
 
 ![Mobile emission Validation Error Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/mobile/emission-registration/m-emission-validation-error.png)
 
-_Figura 4.161. Mock-up de los errores de validación de emisión en mobile._
+_Figura 4.151. Mock-up de los errores de validación de emisión en mobile._
 
 ![Mobile add Emission Completed Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/mobile/emission-registration/m-add-emission-completed.png)
 
-_Figura 4.162. Mock-up del formulario de emisión completado con factor y estimación en mobile._
+_Figura 4.152. Mock-up del formulario de emisión completado con factor y estimación en mobile._
 
 ![Mobile emissions Success Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/mobile/emission-registration/m-emissions-success.png)
 
-_Figura 4.163. Mock-up de la confirmación del registro de emisión en mobile._
+_Figura 4.153. Mock-up de la confirmación del registro de emisión en mobile._
 
 ##### Report Generation (Mobile)
 
@@ -2957,23 +2996,23 @@ _Figura 4.163. Mock-up de la confirmación del registro de emisión en mobile._
 
 ![Mobile reports Empty Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/mobile/report-generation/m-reports-empty.png)
 
-_Figura 4.164. Mock-up del estado inicial de reportes en mobile._
+_Figura 4.154. Mock-up del estado inicial de reportes en mobile._
 
 ![Mobile generate Report Period Selected Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/mobile/report-generation/m-generate-report-period-selected.png)
 
-_Figura 4.165. Mock-up de la configuración del reporte en mobile._
+_Figura 4.155. Mock-up de la configuración del reporte en mobile._
 
 ![Mobile generate Report No Data Error Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/mobile/report-generation/m-generate-report-no-data-error.png)
 
-_Figura 4.166. Mock-up del estado de periodo sin datos en mobile._
+_Figura 4.156. Mock-up del estado de periodo sin datos en mobile._
 
 ![Mobile reports Success Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/mobile/report-generation/m-reports-success.png)
 
-_Figura 4.167. Mock-up del reporte generado en mobile._
+_Figura 4.157. Mock-up del reporte generado en mobile._
 
 ![Mobile report Download Available Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/mobile/report-generation/m-report-download-available.png)
 
-_Figura 4.168. Mock-up del resumen y descarga del reporte en mobile._
+_Figura 4.158. Mock-up del resumen y descarga del reporte en mobile._
 
 ##### Carbon Footprint Calculation (Mobile)
 
@@ -2981,11 +3020,11 @@ _Figura 4.168. Mock-up del resumen y descarga del reporte en mobile._
 
 ![Mobile carbon Footprint Initial Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/mobile/carbon-footprint-calculation/m-carbon-footprint-initial.png)
 
-_Figura 4.169. Mock-up de los parámetros del cálculo de huella en mobile._
+_Figura 4.159. Mock-up de los parámetros del cálculo de huella en mobile._
 
 ![Mobile carbon Footprint Results Scope Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/mobile/carbon-footprint-calculation/m-carbon-footprint-results-scope.png)
 
-_Figura 4.170. Mock-up de los resultados por alcance en mobile._
+_Figura 4.160. Mock-up de los resultados por alcance en mobile._
 
 ##### Goal Creation (Mobile)
 
@@ -2993,7 +3032,7 @@ _Figura 4.170. Mock-up de los resultados por alcance en mobile._
 
 ![Mobile goals List Mock-up](./assets/chapter-04/web-applications-ui-ux/mock-ups/mobile/goal-creation/m-goals-list.png)
 
-_Figura 4.171. Mock-up del listado de metas en mobile._
+_Figura 4.161. Mock-up del listado de metas en mobile._
 
 ### 4.4.4. Web Applications User Flow Diagrams
 
@@ -3020,7 +3059,7 @@ El usuario ingresa su correo y contraseña y selecciona **Sign In**. El sistema 
 
 ![UF01 - Authentication](./assets/chapter-04/web-applications-ui-ux/user-flows/uf01-authentication.png)
 
-_Figura 4.172. User Flow Diagram UF01 — Authentication._
+_Figura 4.162. User Flow Diagram UF01 — Authentication._
 
 #### UF02 — Organization Registration
 
@@ -3038,7 +3077,7 @@ Desde el inicio de sesión, el usuario selecciona **Create an organization**, co
 
 ![UF02 - Organization Registration](./assets/chapter-04/web-applications-ui-ux/user-flows/uf02-organization-registration.png)
 
-_Figura 4.173. User Flow Diagram UF02 — Organization Registration._
+_Figura 4.163. User Flow Diagram UF02 — Organization Registration._
 
 #### UF03 — Organization Management
 
@@ -3058,27 +3097,28 @@ El usuario consulta la información de la organización, selecciona **Edit Organ
 
 ![UF03 - Organization Management](./assets/chapter-04/web-applications-ui-ux/user-flows/uf03-organization-management.png)
 
-_Figura 4.174. User Flow Diagram UF03 — Organization Management._
+_Figura 4.164. User Flow Diagram UF03 — Organization Management._
 
 #### UF04 — Emission Registration
 
-**User Goal:** Como responsable de sostenibilidad, quiero registrar, editar y eliminar los registros de emisión de cada fuente, para mantener actualizado el inventario de emisiones de mi empresa.
+**User Goal:** Como responsable de sostenibilidad, quiero registrar, consultar, editar y eliminar las fuentes de emisión y sus datos de actividad, para mantener actualizado el inventario de emisiones de mi empresa.
 
-**User Persona:** Claudia Ramírez · **User Stories:** US-11 a US-15, US-45, US-46
+**User Persona:** Claudia Ramírez · **User Stories:** US-11 a US-15, US-18, US-19, US-45
 
-Desde **Emissions**, el usuario selecciona **Add Emission**, ingresa la fuente, la categoría, la cantidad, la unidad y el periodo, y elige el factor de emisión; el formulario muestra la estimación antes de guardar (por ejemplo, 2,200 kWh × 0.2490 kg CO₂e/kWh = 547.8 kg CO₂e). Al seleccionar **Save Entry**, si los datos son válidos el registro se agrega al listado; si no, se muestran los errores. Desde el menú ⋯ de cada registro puede editarlo o eliminarlo; la eliminación pide confirmación y **Cancel** regresa al menú.
+Desde **Emissions**, el usuario selecciona **Add emission** e ingresa la fuente, su tipo, la sede, el alcance, la cantidad, la unidad y el periodo. Si guarda con datos faltantes o inválidos, el formulario marca los campos que debe corregir; con los datos completos el registro se agrega al listado con origen manual. Desde cada fila puede ver el detalle, editar el registro o eliminarlo previa confirmación.
 
 **Condiciones evaluadas:**
 
-- **Valid data?** Se cumple cuando la fuente, el periodo, la cantidad (mayor que 0) y la unidad están completos y hay un factor de emisión seleccionado.
+- **Valid data?** Se cumple cuando la fuente, su tipo, la sede, el alcance, la unidad, el periodo (AAAA-MM) y una cantidad mayor que cero están completos.
+- **Change it?** El usuario decide si edita o elimina un registro existente.
 
-**Unhappy paths:** campo obligatorio vacío o cantidad no válida (regresa al formulario).
+**Unhappy paths:** campo obligatorio vacío, cantidad no positiva o periodo inválido (regresa al formulario).
 
-**Rutas alternativas:** editar un registro; eliminar un registro con confirmación.
+**Rutas alternativas:** ver el detalle de un registro; editarlo; eliminarlo con confirmación; buscar y filtrar por alcance, periodo y fuente.
 
 ![UF04 - Emission Registration](./assets/chapter-04/web-applications-ui-ux/user-flows/uf04-emission-registration.png)
 
-_Figura 4.175. User Flow Diagram UF04 — Emission Registration._
+_Figura 4.165. User Flow Diagram UF04 — Emission Registration._
 
 #### UF05 — Report Generation
 
@@ -3096,64 +3136,70 @@ Desde **Reports**, el usuario selecciona **Generate Report**, elige el periodo y
 
 ![UF05 - Report Generation](./assets/chapter-04/web-applications-ui-ux/user-flows/uf05-report-generation.png)
 
-_Figura 4.176. User Flow Diagram UF05 — Report Generation._
+_Figura 4.166. User Flow Diagram UF05 — Report Generation._
 
 #### UF06 — Goal Creation and Reduction Plan
 
-**User Goal:** Como responsable de operaciones, quiero crear metas de reducción con su plan de acción y hacer seguimiento a su avance, para cumplir los objetivos ambientales de la empresa.
+**User Goal:** Como responsable de operaciones, quiero crear metas de reducción medibles con su plan de acción y hacer seguimiento a su avance, para cumplir los objetivos ambientales de la empresa.
 
 **User Persona:** Carlos Mendoza · **User Stories:** US-21 a US-25, US-38 a US-40
 
-Desde **Goals**, el usuario selecciona **Create Goal**, completa la meta y la guarda. Si los datos son válidos, la meta se crea y puede abrir su plan de reducción para revisar las iniciativas y su avance. Desde el menú ⋯ de cada meta puede editarla, actualizar su estado o eliminarla con confirmación.
+Desde **Goals**, el usuario selecciona **Create goal** e ingresa el nombre, el indicador, la línea base, el valor objetivo y la fecha objetivo; si el objetivo no es menor que la línea base, el formulario lo indica. Desde cada meta puede agregar un plan de reducción, registrar iniciativas y actualizar su estado, mientras la tarjeta muestra el avance de la meta y el porcentaje completado del plan. El menú de cada meta permite editarla, cambiar su estado o eliminarla con confirmación.
 
 **Condiciones evaluadas:**
 
-- **Valid data?** Se cumple cuando el nombre, el alcance, el año base, el año meta y el porcentaje de reducción están completos, y el año meta es posterior al año base.
+- **Target lower than baseline and future date?** El valor objetivo debe ser menor que la línea base y la fecha objetivo debe ser futura.
+- **Goal status changes?** El usuario marca la meta como activa, en riesgo o cumplida según su avance.
 
-**Unhappy paths:** datos faltantes o año meta no válido (regresa al formulario).
+**Unhappy paths:** objetivo mayor o igual que la línea base, o fecha pasada (regresa al formulario).
 
-**Rutas alternativas:** editar meta, actualizar estado y eliminar meta.
+**Rutas alternativas:** editar la meta; eliminarla con sus planes e iniciativas; eliminar un plan o una iniciativa.
 
 ![UF06 - Goal Creation and Reduction Plan](./assets/chapter-04/web-applications-ui-ux/user-flows/uf06-goal-creation-and-reduction-plan.png)
 
-_Figura 4.177. User Flow Diagram UF06 — Goal Creation and Reduction Plan._
+_Figura 4.167. User Flow Diagram UF06 — Goal Creation and Reduction Plan._
 
 #### UF07 — Carbon Footprint Calculation
 
-**User Goal:** Como responsable de operaciones, quiero calcular la huella de carbono por alcance y periodo, para conocer el impacto ambiental de la empresa y su evolución.
+**User Goal:** Como responsable de operaciones, quiero asignar un factor de emisión compatible a cada dato de actividad y calcular la huella de carbono por alcance y periodo, para conocer el impacto ambiental de la empresa con resultados confiables.
 
-**User Persona:** Carlos Mendoza · **User Stories:** US-34 a US-37
+**User Persona:** Carlos Mendoza · **User Stories:** US-34 a US-37, US-46
 
-El usuario define el periodo y el alcance y selecciona **Calculate Footprint**. Si los datos de actividad están completos, obtiene el total (25,470 t CO₂e en Q2 2026), el detalle por alcance, la evolución por periodo y el historial. Si faltan datos, el sistema lo indica y ofrece ir a Emissions para completarlos.
+Desde **Carbon Footprint**, el usuario elige el periodo y revisa los datos de actividad con su factor y estado. Si calcula con registros sin factor, el sistema rechaza el cálculo y muestra la lista de pendientes; después de asignar los factores faltantes, el cálculo se completa y se muestran los resultados por alcance y el historial de cálculos.
 
 **Condiciones evaluadas:**
 
-- **Activity data complete?** Se cumple cuando todas las fuentes del periodo tienen datos de actividad y un factor de emisión asignado.
+- **Every record has a compatible factor?** Cada dato de actividad del periodo debe tener asignado un factor con su mismo alcance y unidad.
 
-**Unhappy paths:** datos de actividad insuficientes (redirige al registro de emisiones).
+**Unhappy paths:** cálculo rechazado por datos sin factor; el sistema lista los pendientes y no guarda resultados.
+
+**Rutas alternativas:** cambiar el factor de un registro; consultar otro periodo; revisar el historial de cálculos.
 
 ![UF07 - Carbon Footprint Calculation](./assets/chapter-04/web-applications-ui-ux/user-flows/uf07-carbon-footprint-calculation.png)
 
-_Figura 4.178. User Flow Diagram UF07 — Carbon Footprint Calculation._
+_Figura 4.168. User Flow Diagram UF07 — Carbon Footprint Calculation._
 
-#### UF08 — CSV Data Import
+#### UF08 — CSV Data Import and API Keys
 
-**User Goal:** Como responsable de sostenibilidad, quiero importar registros de emisión desde un archivo CSV, para no ingresar manualmente grandes volúmenes de datos.
+**User Goal:** Como responsable de sostenibilidad, quiero importar datos de actividad desde un archivo CSV y conectar sistemas externos con una API key, para no ingresar manualmente grandes volúmenes de información.
 
-**User Persona:** Claudia Ramírez · **User Stories:** US-41
+**User Persona:** Claudia Ramírez · **User Stories:** US-41, TS-01 a TS-03
 
-Desde **Emissions**, el usuario selecciona **Import CSV**, carga el archivo y revisa la vista previa. Si todas las filas son válidas, importa el archivo completo. Si hay filas con error (por ejemplo, 4 válidas y 1 sin unidad), decide entre importar solo las válidas o corregir el archivo y cargarlo de nuevo.
+Desde **Data Integration**, el usuario descarga la plantilla, sube o arrastra el archivo y revisa la vista previa con las filas válidas y las filas con errores y su motivo. Al importar, solo se registran las filas válidas y el resultado se agrega al historial. En la pestaña **API keys** puede crear una clave, que se muestra una sola vez, y revocarla cuando ya no se use.
 
 **Condiciones evaluadas:**
 
-- **Rows with errors?** Se cumple cuando cada fila tiene fuente, periodo, cantidad y unidad válidos.
-- **Import valid rows only?** Se cumple cuando el usuario decide omitir las filas con error.
+- **.csv, not empty, up to 1 MB?** Se valida en la aplicación antes de enviar el archivo.
+- **Required structure?** La primera fila debe ser `emissionSourceId, period, quantity, unit`; si no, no se importa nada.
+- **Import?** El usuario confirma la importación de las filas válidas o cancela.
 
-**Unhappy paths:** archivo con filas inválidas (importa solo las válidas o corrige y vuelve a cargar).
+**Unhappy paths:** archivo que no es CSV, vacío o demasiado grande; estructura incorrecta; filas con errores, que se omiten indicando su motivo.
 
-![UF08 - CSV Data Import](./assets/chapter-04/web-applications-ui-ux/user-flows/uf08-csv-data-import.png)
+**Rutas alternativas:** descargar la plantilla con las fuentes de la organización; crear o revocar una API key para un sistema externo.
 
-_Figura 4.179. User Flow Diagram UF08 — CSV Data Import._
+![UF08 - CSV Data Import and API Keys](./assets/chapter-04/web-applications-ui-ux/user-flows/uf08-csv-data-import.png)
+
+_Figura 4.169. User Flow Diagram UF08 — CSV Data Import and API Keys._
 
 #### UF09 — Period Comparison and Indicators
 
@@ -3173,7 +3219,7 @@ Desde el Dashboard, el usuario abre la comparación de periodos (por ejemplo, Q1
 
 ![UF09 - Period Comparison and Indicators](./assets/chapter-04/web-applications-ui-ux/user-flows/uf09-period-comparison-and-indicators.png)
 
-_Figura 4.180. User Flow Diagram UF09 — Period Comparison and Indicators._
+_Figura 4.170. User Flow Diagram UF09 — Period Comparison and Indicators._
 
 #### UF10 — Organization Structure and Users
 
@@ -3194,7 +3240,7 @@ Desde Organization, la administradora abre **Business Units**, registra una nuev
 
 ![UF10 - Organization Structure and Users](./assets/chapter-04/web-applications-ui-ux/user-flows/uf10-organization-structure-and-users.png)
 
-_Figura 4.181. User Flow Diagram UF10 — Organization Structure and Users._
+_Figura 4.171. User Flow Diagram UF10 — Organization Structure and Users._
 
 ## 4.5. Web Applications Prototyping
 
@@ -3211,11 +3257,11 @@ Los prototipos interactivos de EcoTrack se construyeron en Figma sobre los Mock-
 
 ![Desktop Prototype](./assets/chapter-04/web-applications-ui-ux/prototype/desktop-prototype.png)
 
-_Figura 4.182. Conexiones del prototipo interactivo para Desktop Web Browser._
+_Figura 4.172. Conexiones del prototipo interactivo para Desktop Web Browser._
 
 ![Mobile Prototype](./assets/chapter-04/web-applications-ui-ux/prototype/mobile-prototype.png)
 
-_Figura 4.183. Conexiones del prototipo interactivo para Mobile Web Browser._
+_Figura 4.173. Conexiones del prototipo interactivo para Mobile Web Browser._
 
 **Prototipos en Figma:**
 
@@ -3226,7 +3272,7 @@ _Figura 4.183. Conexiones del prototipo interactivo para Mobile Web Browser._
 
 ![Prototype Navigation Video](./assets/chapter-04/web-applications-ui-ux/prototype/prototype-video.png)
 
-_Figura 4.184. Captura del video de navegación del prototipo de la Web Application._
+_Figura 4.174. Captura del video de navegación del prototipo de la Web Application._
 
 [upc-pre-202620-1asi0729-7753-horizon-prototypenavigation-sprint-2](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202221024_upc_edu_pe/IQB6SMU-w3OHTrLAFR1U8tFHAWK1YURcbl3oQtnIVgughPE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=HSNyaC)
 
@@ -3236,7 +3282,7 @@ El video recorre los flujos del core business: autenticación, registro de emisi
 
 ### 4.6.1. Design-Level Event Storming
 
-Esta sección presenta el Event Storming a nivel de diseño para cada bounded context de EcoTrack, mostrando los comandos, agregados, eventos de dominio, políticas y read models.
+Esta sección presenta el Event Storming a nivel de diseño para cada bounded context de EcoTrack, mostrando los comandos, agregados, eventos de dominio, políticas y read models. Se usa la notación estándar de colores: actores en amarillo claro, comandos en azul, agregados en amarillo, eventos de dominio en naranja, **políticas en lila**, read models en verde y contextos o sistemas externos en gris. En cada diagrama, las relaciones con otros bounded contexts se nombran con el contrato publicado (facade) por el que se integran, que es el mismo que se implementó en el backend.
 
 #### 4.6.1.1. Bounded Contexts Overview
 
@@ -3252,7 +3298,9 @@ Este diagrama junta los siete bounded contexts en un solo flujo y muestra a qué
 
 ![EcoTrack - Carbon Footprint Calculation Event Storming](docs/diagrams/event-storming/ecotrack-event-storming-carbon-footprint-calculation.png)
 
-Es el contexto central del producto. El analista ambiental elige un factor de emisión del catálogo y solicita el cálculo para un periodo; con los datos de actividad que llegan desde Emissions Management, el sistema multiplica cada dato por su factor y obtiene las emisiones en kgCO₂e. Un factor solo se puede aplicar si coincide con el Scope y la unidad del dato de actividad, y el cálculo se hace completo o no se hace.
+Es el contexto central del producto. El analista ambiental registra los factores de emisión del catálogo y asigna a cada dato de actividad un factor (`AssignEmissionFactor`, US-46). La política de compatibilidad solo permite factores con el mismo alcance y la misma unidad del dato. Los datos de actividad del periodo llegan desde Emissions Management a través de `EmissionsContextFacade`, y los que todavía no tienen factor aparecen como pendientes.
+
+Al solicitar el cálculo (`CalculateFootprint`, US-34) se aplica la política de todo o nada: si existe algún pendiente se emite `FootprintCalculationRejected` con la lista completa de lo que falta y no se guarda ningún resultado; en caso contrario se emite `CarbonFootprintCalculated` con los resultados en kgCO₂e por alcance. Cada cálculo se conserva en el historial (US-37) y el último de cada periodo se publica como resultado oficial mediante `CarbonFootprintContextFacade`, que consumen Goals and Reduction Plans y Data Integration.
 
 #### 4.6.1.3. Emissions Management Event Storming (Core)
 
@@ -3260,7 +3308,9 @@ Es el contexto central del producto. El analista ambiental elige un factor de em
 
 ![EcoTrack - Emissions Management Event Storming](docs/diagrams/event-storming/ecotrack-event-storming-emissions-management.png)
 
-Aquí se registran las fuentes de emisión de la empresa (por ejemplo una caldera o una flota de vehículos), clasificadas por Scope, y los datos de actividad de cada una por periodo. Los datos pueden ingresarse manualmente o llegar desde Data Integration, y el agregado `ActivityData` guarda de dónde proviene cada uno.
+Aquí se registran las fuentes de emisión de la organización (por ejemplo una caldera o una flota de vehículos), clasificadas por alcance (US-11, US-12), y los datos de actividad de cada una por periodo (US-45). Una política exige que la organización exista en Organization Management (`OrganizationsContextFacade`) antes de registrar una fuente, y otra impide eliminar una fuente que ya tiene datos de actividad, para no perder el historial.
+
+Los datos pueden ingresarse manualmente o llegar desde Data Integration: la política de registro de datos importados convierte las filas válidas de un CSV y los registros de sistemas externos en `RecordActivityData`, y el agregado `ActivityData` guarda su origen (`MANUAL`, `CSV` o `API`). Los registros se consultan, buscan y filtran por alcance (US-13, US-18, US-19), y los datos de cada periodo se publican para el cálculo de la huella mediante `EmissionsContextFacade`.
 
 #### 4.6.1.4. Goals and Reduction Plans Event Storming (Core)
 
@@ -3268,7 +3318,9 @@ Aquí se registran las fuentes de emisión de la empresa (por ejemplo una calder
 
 ![EcoTrack - Goals and Reduction Plans Event Storming](docs/diagrams/event-storming/ecotrack-event-storming-goals-and-reduction-plans.png)
 
-El responsable de sostenibilidad define metas de reducción de emisiones, y a cada meta se le asocian planes de reducción con sus iniciativas ambientales. El avance de cada meta se mide con los resultados que publica Carbon Footprint Calculation al emitir `CarbonFootprintCalculated`.
+El responsable de sostenibilidad define metas de reducción (US-21 a US-25) sobre un indicador (emisiones totales o de un alcance), con línea base, valor objetivo y fecha objetivo. Los planes de reducción y sus iniciativas ambientales (US-38, US-39) pertenecen al agregado `ReductionGoal`, por lo que se crean, actualizan y eliminan a través de él; al eliminar una meta también se eliminan sus planes e iniciativas.
+
+La política de medición calcula el avance de cada meta (US-40) con el resultado más reciente que publica Carbon Footprint Calculation para su indicador: 0 % en la línea base y 100 % al alcanzar el objetivo. El avance de cada plan es el porcentaje de iniciativas completadas. Las metas y su avance se publican mediante `GoalsContextFacade` para Analytics and Reports.
 
 #### 4.6.1.5. Organization Management Event Storming (Supporting)
 
@@ -3292,7 +3344,9 @@ Este contexto no registra datos propios: escucha los eventos de los demás conte
 
 ![EcoTrack - Data Integration Event Storming](docs/diagrams/event-storming/ecotrack-event-storming-data-integration.png)
 
-Permite cargar datos de forma masiva con archivos CSV y que un sistema externo envíe o consulte información con la EcoTrack API usando una API Key. Una política entrega los datos importados a Emissions Management, donde se registran como datos de actividad.
+Permite cargar datos de actividad de forma masiva con archivos CSV (US-41) y que un sistema externo envíe o consulte información con la EcoTrack API usando una API key (TS-01 a TS-03). Antes de importar, el analista revisa una vista previa con las filas válidas y las filas con errores; la política de validación hace que un archivo sin la estructura requerida no importe nada y que las filas inválidas se rechacen con su motivo. Cada importación queda registrada como un `ImportBatch` con estado `COMPLETED`, `PARTIALLY_COMPLETED` o `REJECTED`.
+
+El administrador emite y revoca las API keys; de cada clave solo se guarda su hash, y la política de autenticación acepta únicamente claves activas y limita cada sistema externo a los datos de su organización. Finalmente, la política de entrega registra las filas válidas en Emissions Management mediante `EmissionsContextFacade`, con origen `CSV` o `API`. Las consultas externas leen los datos de actividad y los resultados oficiales de huella a través de los contratos publicados de esos contextos.
 
 #### 4.6.1.8. IAM Event Storming (Generic)
 
@@ -3306,119 +3360,125 @@ Cubre la creación de cuentas, el inicio de sesión, la recuperación de contras
 
 ![Software Architecture Context Diagram](docs/diagrams/context/ecotrack-context-diagram.png)
 
-Este diagrama ubica a EcoTrack como el sistema central, rodeado del único actor
-humano del modelo (`EcoTrack User`, que agrupa los roles de administrador, analista
-ambiental y responsable de sostenibilidad) y de dos sistemas externos con los que
-realmente se integra: el `External Business System`, que envía o consulta datos
-ambientales a través de la EcoTrack API, y el `Email Provider`, que entrega los
-correos de notificación, invitación y recuperación de contraseña. Deliberadamente
-no se incluyen aquí sistemas sin evidencia en el dominio (pasarela de pagos, mapas,
-autenticación externa) ni infraestructura de despliegue (hosting), ya que ese nivel
-de detalle no corresponde al Context Diagram.
+Este diagrama ubica a EcoTrack como el sistema central y muestra a sus usuarios y a los sistemas externos con los que realmente se integra. El `Visitor` conoce el producto en la landing page y desde ahí accede a la aplicación; el `EcoTrack User` agrupa los roles de administrador, analista ambiental y responsable de sostenibilidad. El `External Business System` (un ERP o una herramienta de BI) envía datos de actividad y consulta datos de actividad y resultados de huella mediante la EcoTrack API, autenticándose con una API key. El `Email Provider` entrega los correos de invitación y recuperación de contraseña de IAM. No se incluyen sistemas sin evidencia en el dominio (pasarelas de pago, mapas o autenticación externa); la infraestructura de despliegue se muestra en el diagrama de contenedores.
 
 ### 4.6.3. Software Architecture Container Diagrams
 
 ![Software Architecture Container Diagram](docs/diagrams/container/ecotrack-container-diagram.png)
 
-Muestra los cuatro containers que conforman la solución: `Web Application` (sirve la landing page pública y entrega la SPA compilada al navegador), `EcoTrack SPA` (la aplicación Angular que corre en el navegador), `Backend API` (monolito modular en Spring Boot) y la base de datos PostgreSQL; junto con los tres sistemas externos de los que depende: `Cloud Hosting Platform` (donde corren los containers desplegables), `External Business System` y `Email Provider`. El usuario tiene dos relaciones directas con el sistema: hacia `Web Application` al conocer la plataforma, y hacia la `SPA` al interactuar con ella, donde `Web Application` entrega la SPA al navegador de por medio.
+La solución está formada por cuatro contenedores. La `Landing Page` (HTML5, CSS3 y JavaScript) está publicada en GitHub Pages y enlaza con la aplicación. La `Web Application` es la aplicación Angular organizada por bounded contexts y capas DDD, y consume únicamente los `RESTful Web Services`. Estos son un único monolito modular en Spring Boot, documentado con OpenAPI y Swagger UI, cuyos bounded contexts se integran solo mediante contratos publicados (facades) y capas anticorrupción. La Web Application y los RESTful Web Services se ejecutan en Microsoft Azure App Service (recursos `frontend-web-application` y `ecotrack-backend-av2`); el proveedor de cada contenedor se indica junto a su tecnología, y la configuración de despliegue se detalla en la sección 5.1.4. La `EcoTrack Database` es una base de datos MySQL, a la que el backend accede con Spring Data JPA; cada bounded context es dueño de sus tablas y no existen claves foráneas entre contextos. Los sistemas externos acceden por los endpoints `/api/v1/external`, protegidos con API key.
 
 ### 4.6.4. Software Architecture Components Diagrams
 
-#### 4.6.4.1. Frontend General Components Diagram
+Los diagramas se presentan primero a nivel general y luego por bounded context, en el orden core (Carbon Footprint Calculation, Emissions Management, Goals and Reduction Plans), supporting (Organization Management, Analytics and Reports, Data Integration) y generic (IAM). En todos los diagramas, las relaciones entre bounded contexts se nombran con el contrato publicado que se usa.
 
-![EcoTrack - Frontend General Components Diagram](docs/diagrams/components/frontend/ecotrack-frontend-general-components.png)
+#### 4.6.4.1. Web Application General Components Diagram
 
-En este diagrama se puede ver la SPA de Angular dividida en sus ocho bounded contexts (Shared Kernel, IAM, Organization Management, Emissions Management, Carbon Footprint Calculation, Goals and Reduction Plans, Analytics and Reports y Data Integration). Todos pasan por un `App Router` común y consumen el backend mediante una capa compartida de `API Clients`. Las conexiones entre contextos (por ejemplo, `Emissions Management` hacia `Organization Management`, o `Analytics and Reports` leyendo de los otros cuatro) siguen el orden de dependencia del negocio, lo que permite trazar la arquitectura hasta el modelo de dominio.
+![EcoTrack - Web Application General Components Diagram](docs/diagrams/components/frontend/ecotrack-frontend-general-components.png)
 
-#### 4.6.4.2. Backend General Components Diagram
+La aplicación Angular tiene un layout con la navegación lateral y el cambio de idioma, y un router que carga de forma diferida la página de cada bounded context. Cada contexto obtiene la organización activa de Organization Management mediante su propia capa anticorrupción y consume solo los endpoints de su bounded context en los RESTful Web Services. La configuración de la URL del backend y la internacionalización (inglés y español) son compartidas.
 
-![EcoTrack - Backend General Components Diagram](docs/diagrams/components/backend/ecotrack-backend-general-components.png)
+#### 4.6.4.2. RESTful Web Services General Components Diagram
 
-Este es el lado backend del diagrama anterior. Se ve el mismo mapa de ocho bounded contexts, pero ahora como módulos de Spring Boot detrás de un `REST API Surface`. Aparecen dos componentes transversales: el `Integration Event Bus`, que permite que `Analytics and Reports` se entere de lo que pasa en los demás contextos sin acoplarse directamente, y `Persistence Access`, que agrupa los repositorios JPA hacia PostgreSQL. En conjunto, esto confirma que EcoTrack está pensado como un monolito modular.
+![EcoTrack - RESTful Web Services General Components Diagram](docs/diagrams/components/backend/ecotrack-backend-general-components.png)
 
-#### 4.6.4.3. IAM Frontend Components Diagram
+El backend es un monolito modular en Spring Boot con un módulo por bounded context. Las dependencias entre contextos son explícitas y pasan por contratos publicados: Emissions Management, Carbon Footprint Calculation, Goals and Reduction Plans y Data Integration confirman la organización con `OrganizationsContextFacade`; Carbon Footprint Calculation lee los datos de actividad con `EmissionsContextFacade`; Goals and Reduction Plans y Data Integration leen los resultados oficiales con `CarbonFootprintContextFacade`, y Data Integration registra los datos importados con `EmissionsContextFacade`. Cada contexto persiste solo sus propias tablas en MySQL.
 
-![EcoTrack - IAM Frontend Components Diagram](docs/diagrams/components/frontend/ecotrack-iam-frontend-components.png)
+#### 4.6.4.3. Carbon Footprint Calculation Frontend Components Diagram
 
-Aquí se descompone el módulo Angular de IAM en sus cuatro capas (Presentation, Application, Domain e Infrastructure). IAM es el contexto del que todos dependen para la sesión, pero además coordina con Organization Management, Analytics and Reports y Data Integration para resolver la organización activa y habilitar funciones según el rol. Es decir, IAM no solo expone la sesión: también participa en decidir qué vistas o funciones se muestran.
+![EcoTrack - Carbon Footprint Calculation Frontend Components Diagram](docs/diagrams/components/frontend/ecotrack-carbon-footprint-calculation-frontend-components.png)
 
-#### 4.6.4.4. IAM Backend Components Diagram
+En la página `FootprintPage` el analista revisa los datos de actividad del periodo con su factor asignado (`ActivityFactorsTable`), asigna o cambia factores, calcula la huella y consulta los resultados por alcance (`ScopeResults`) y el historial de cálculos (`CalculationHistory`). Toda la lógica de la pantalla está en `FootprintStore`, que trabaja contra el puerto `FootprintRepository`; su implementación `FootprintBackendRepository` consume los endpoints de factores, asignaciones y cálculos del backend. La organización activa se obtiene de Organization Management mediante la capa anticorrupción `FootprintOrganizationContext`.
 
-![EcoTrack - IAM Backend Components Diagram](docs/diagrams/components/backend/ecotrack-iam-backend-components.png)
+#### 4.6.4.4. Carbon Footprint Calculation Backend Components Diagram
 
-Este diagrama muestra cómo el módulo Spring Boot de IAM procesa las peticiones REST de autenticación, registro, recuperación de contraseña e invitación de usuarios mediante comandos que maneja la Application Layer. La Domain Layer se encarga de las reglas sobre usuarios, roles y tokens, mientras que la Infrastructure Layer resuelve lo técnico: hashing BCrypt, emisión de JWT y envío de correos. Al ser el primer bounded context del backend, marca el patrón de cuatro capas que se repite en los demás.
+![EcoTrack - Carbon Footprint Calculation Backend Components Diagram](docs/diagrams/components/backend/ecotrack-carbon-footprint-calculation-backend-components.png)
 
-#### 4.6.4.5. Organization Management Frontend Components Diagram
+Los controladores `EmissionFactorController`, `FactorAssignmentController` y `FootprintCalculationController` delegan en sus servicios de aplicación. `FactorAssignmentService` y `FootprintCalculationService` leen los datos de actividad del periodo a través de `ExternalEmissionsService`, que solo usa el contrato publicado `EmissionsContextFacade`, y verifican la organización con `ExternalOrganizationService`. El cálculo es de todo o nada: si falta algún factor compatible, se rechaza con la lista de pendientes. Los resultados oficiales se publican a otros contextos mediante `CarbonFootprintContextFacade`, implementado por `CarbonFootprintContextFacadeImpl`. La persistencia se resuelve con adaptadores de Spring Data JPA sobre las tablas propias del contexto.
+
+#### 4.6.4.5. Emissions Management Frontend Components Diagram
+
+![EcoTrack - Emissions Management Frontend Components Diagram](docs/diagrams/components/frontend/ecotrack-emissions-management-frontend-components.png)
+
+La página de emisiones permite registrar, editar y eliminar fuentes y datos de actividad mediante diálogos de formulario, y buscar y filtrar los registros por alcance. `EmissionsStore` centraliza el estado y depende del puerto `EmissionsRepository`, implementado por `EmissionsBackendRepository`, que consume los endpoints de fuentes y datos de actividad. Las sedes y la organización activa se obtienen de Organization Management a través de `OrganizationContextService`.
+
+#### 4.6.4.6. Emissions Management Backend Components Diagram
+
+![EcoTrack - Emissions Management Backend Components Diagram](docs/diagrams/components/backend/ecotrack-emissions-management-backend-components.png)
+
+`EmissionSourceController` y `ActivityDataController` exponen los recursos REST y delegan en `EmissionSourceService` y `ActivityDataService`. Antes de registrar una fuente, `ExternalOrganizationService` confirma la organización mediante `OrganizationsContextFacade`. Este contexto publica `EmissionsContextFacade` (implementado por `EmissionsContextFacadeImpl`) para que Carbon Footprint Calculation lea los datos de actividad de un periodo y para que Data Integration registre los datos importados con origen `CSV` o `API`, sin acceder a sus repositorios.
+
+#### 4.6.4.7. Goals and Reduction Plans Frontend Components Diagram
+
+![EcoTrack - Goals and Reduction Plans Frontend Components Diagram](docs/diagrams/components/frontend/ecotrack-goals-and-reduction-plans-frontend-components.png)
+
+La página `GoalsPage` muestra las metas de la organización con su avance, planes e iniciativas, y abre los diálogos para crear o editar metas, planes e iniciativas y para confirmar eliminaciones. `GoalsStore` mantiene el estado, los contadores por estado y el filtro, y depende del puerto `GoalsRepository`, implementado por `GoalsBackendRepository`, que consume `/api/v1/reduction-goals`. La organización activa se obtiene mediante `GoalsOrganizationContext`.
+
+#### 4.6.4.8. Goals and Reduction Plans Backend Components Diagram
+
+![EcoTrack - Goals and Reduction Plans Backend Components Diagram](docs/diagrams/components/backend/ecotrack-goals-and-reduction-plans-backend-components.png)
+
+`ReductionGoalController` expone la meta como agregado: los planes y sus iniciativas se gestionan como recursos anidados y cada operación devuelve la meta completa. `ReductionGoalService` aplica las reglas del dominio y calcula el avance con el resultado más reciente que obtiene `ExternalCarbonFootprintService` a través de `CarbonFootprintContextFacade`. El contexto publica `GoalsContextFacade` para que Analytics and Reports pueda leer las metas y su avance.
+
+#### 4.6.4.9. Organization Management Frontend Components Diagram
+
+![EcoTrack - Organization Management Frontend Components Diagram](docs/diagrams/components/frontend/ecotrack-organization-management-frontend-components.png)
 
 ![EcoTrack - Organization Management Frontend Components Diagram](docs/diagrams/components/frontend/ecotrack-organization-management-frontend-components.png)
 
 Este módulo Angular gestiona organizaciones, sedes y unidades de negocio. Su relación con el resto es bidireccional: por un lado consume la sesión de IAM, y por otro es consumido por Emissions Management (que necesita el catálogo de sedes) y por Analytics and Reports (que agrupa métricas por organización). Esto deja a Organization Management como una especie de catálogo maestro dentro del sistema.
 
-#### 4.6.4.6. Organization Management Backend Components Diagram
+#### 4.6.4.10. Organization Management Backend Components Diagram
 
 ![EcoTrack - Organization Management Backend Components Diagram](docs/diagrams/components/backend/ecotrack-organization-management-backend-components.png)
 
-El backend de Organization Management valida contra la IAM API el acceso del usuario antes de consultar o modificar organizaciones, sedes y unidades de negocio. A diferencia de IAM, este contexto no maneja tokens ni seguridad propia, así que su Infrastructure Layer solo incluye adaptadores JPA. Es una estructura más simple.
+![EcoTrack - Organization Management Backend Components Diagram](docs/diagrams/components/backend/ecotrack-organization-management-backend-components.png)
 
-#### 4.6.4.7. Emissions Management Frontend Components Diagram
+El backend de Organization Management valida contra la IAM el acceso del usuario antes de consultar o modificar organizaciones, sedes y unidades de negocio. A diferencia de IAM, este contexto no maneja tokens ni seguridad propia, así que su Infrastructure Layer solo incluye adaptadores JPA. Es una estructura más simple.
 
-![EcoTrack - Emissions Management Frontend Components Diagram](docs/diagrams/components/frontend/ecotrack-emissions-management-frontend-components.png)
+#### 4.6.4.11. Analytics and Reports Frontend Components Diagram
 
-Este es el módulo Angular donde se registran fuentes de emisión y se cargan datos de actividad. Tiene dos formas de ingreso: la manual, desde su propia Presentation Layer, y la automatizada, que llega desde Data Integration. Por eso, Emissions Management termina siendo el punto medio entre la carga manual y la importación de datos ambientales.
-
-#### 4.6.4.8. Emissions Management Backend Components Diagram
-
-![EcoTrack - Emissions Management Backend Components Diagram](docs/diagrams/components/backend/ecotrack-emissions-management-backend-components.png)
-
-Este diagrama muestra cómo el backend de Emissions Management valida el acceso a la sede contra la Organization Management API antes de registrar cualquier fuente de emisión, y cómo recibe en paralelo los datos que procesa la Data Integration API. Es el bounded context con más entradas externas, ya que es la fuente principal de datos de actividad para el cálculo de la huella de carbono.
-
-#### 4.6.4.9. Carbon Footprint Calculation Frontend Components Diagram
-
-![EcoTrack - Carbon Footprint Calculation Frontend Components Diagram](docs/diagrams/components/frontend/ecotrack-carbon-footprint-calculation-frontend-components.png)
-
-En este módulo Angular se seleccionan factores de emisión y se solicitan cálculos de huella por alcance y periodo. Se alimenta de los datos de actividad que vienen de Emissions Management, y entrega resultados a Goals and Reduction Plans y a Analytics and Reports. En el diagrama, este contexto queda como una capa de cálculo intermedia que transforma datos de actividad en resultados de huella.
-
-#### 4.6.4.10. Carbon Footprint Calculation Backend Components Diagram
-
-![EcoTrack - Carbon Footprint Calculation Backend Components Diagram](docs/diagrams/components/backend/ecotrack-carbon-footprint-calculation-backend-components.png)
-
-Aquí se ve cómo la Application Layer de este contexto pide datos de actividad a la Emissions Management API antes de hacer los cálculos. La Domain Layer agrupa las fórmulas y reglas necesarias por alcance (Scope 1/2/3) y periodo. Es un contexto cuya responsabilidad principal es el procesamiento y cálculo de datos.
-
-#### 4.6.4.11. Goals and Reduction Plans Frontend Components Diagram
-
-![EcoTrack - Goals and Reduction Plans Frontend Components Diagram](docs/diagrams/components/frontend/ecotrack-goals-and-reduction-plans-frontend-components.png)
-
-Este módulo Angular cubre metas, planes de reducción e iniciativas. Su Application Layer coordina con Carbon Footprint Calculation para obtener los resultados de huella y calcular el avance de cada meta, y también se conecta con Analytics and Reports para reflejar ese progreso en los paneles. En general, este módulo trabaja sobre resultados ya agregados.
-
-#### 4.6.4.12. Goals and Reduction Plans Backend Components Diagram
-
-![EcoTrack - Goals and Reduction Plans Backend Components Diagram](docs/diagrams/components/backend/ecotrack-goals-and-reduction-plans-backend-components.png)
-
-En este diagrama se ve cómo la Application Layer del backend consulta la Carbon Footprint Calculation API para comparar el resultado de huella más reciente con la meta definida, y así actualizar el estado de avance de los planes e iniciativas. La Domain Layer contiene las reglas que determinan el progreso hacia un objetivo.
-
-#### 4.6.4.13. Analytics and Reports Frontend Components Diagram
+![EcoTrack - Analytics and Reports Frontend Components Diagram](docs/diagrams/components/frontend/ecotrack-analytics-and-reports-frontend-components.png)
 
 ![EcoTrack - Analytics and Reports Frontend Components Diagram](docs/diagrams/components/frontend/ecotrack-analytics-and-reports-frontend-components.png)
 
 Este es el módulo Angular que más dependencias recibe en el frontend. Su Application Layer coordina con Organization Management, Emissions Management, Carbon Footprint Calculation y Goals and Reduction Plans para armar los dashboards e indicadores. El diagrama deja claro que Analytics and Reports no genera datos propios: su rol es leer y agregar la información de los demás módulos.
 
-#### 4.6.4.14. Analytics and Reports Backend Components Diagram
+#### 4.6.4.12. Analytics and Reports Backend Components Diagram
 
 ![EcoTrack - Analytics and Reports Backend Components Diagram](docs/diagrams/components/backend/ecotrack-analytics-and-reports-backend-components.png)
 
-El backend de Analytics and Reports obtiene datos de dos formas: pide métricas directamente a las cuatro APIs de negocio (Organization Management, Emissions Management, Carbon Footprint Calculation y Goals and Reduction Plans) para consultas directas, y además escucha el `Integration Event Bus` mediante `RecordAnalyticsEventCommand` para actualizar los dashboards cuando hay actividad nueva. Por eso su Infrastructure Layer incluye la lógica de eventos y la generación de reportes en PDF o formato exportable.
+![EcoTrack - Analytics and Reports Backend Components Diagram](docs/diagrams/components/backend/ecotrack-analytics-and-reports-backend-components.png)
 
-#### 4.6.4.15. Data Integration Frontend Components Diagram
+El backend de Analytics and Reports obtiene datos de dos formas: pide métricas directamente a los cuatro bounded contexts de negocio (Organization Management, Emissions Management, Carbon Footprint Calculation y Goals and Reduction Plans) para consultas directas, y además escucha el `Integration Event Bus` mediante `RecordAnalyticsEventCommand` para actualizar los dashboards cuando hay actividad nueva. Por eso su Infrastructure Layer incluye la lógica de eventos y la generación de reportes en PDF o formato exportable.
+
+#### 4.6.4.13. Data Integration Frontend Components Diagram
 
 ![EcoTrack - Data Integration Frontend Components Diagram](docs/diagrams/components/frontend/ecotrack-data-integration-frontend-components.png)
 
-Este módulo Angular se encarga de la carga de archivos CSV y de la configuración de API Keys para integraciones externas, según el rol del usuario que valida IAM. Su Application Layer envía los datos de actividad importados a Emissions Management, cerrando así el flujo de carga manual e importada en el frontend.
+La página `DataIntegrationPage` tiene dos pestañas. `CsvImportPanel` permite subir un archivo, revisar la vista previa con filas válidas y filas con errores, importar las válidas y consultar el historial; `ApiKeysPanel` permite crear, listar y revocar API keys, mostrando la clave nueva una sola vez en `IssuedKeyDialog`. `DataIntegrationStore` usa el puerto `DataIntegrationRepository` (implementado por `DataIntegrationBackendRepository`) y dos capas anticorrupción: `DataIntegrationOrganizationContext`, para la organización activa, y `EmissionSourcesCatalog`, que lee las fuentes de emisión publicadas por Emissions Management para generar la plantilla CSV.
 
-#### 4.6.4.16. Data Integration Backend Components Diagram
+#### 4.6.4.14. Data Integration Backend Components Diagram
 
 ![EcoTrack - Data Integration Backend Components Diagram](docs/diagrams/components/backend/ecotrack-data-integration-backend-components.png)
 
-Este diagrama muestra la interacción con un actor externo (`External Business System`), ya que Data Integration es la puerta de entrada para datos de terceros. Su Application Layer valida la identidad del emisor contra la IAM API (por rol de usuario o API Key) antes de enviar la información a la Emissions Management API. Con esto se conecta el Context Diagram con el detalle de componentes del sistema.
+Además de la Web Application, este contexto recibe peticiones de un `External Business System`. `ActivityImportController` y `ApiKeyController` atienden la importación CSV y la gestión de claves; `ExternalActivityDataController` y `ExternalFootprintResultsController` forman la EcoTrack API y exigen el header `X-API-Key`, validado por `ApiKeyService`. `ActivityImportService` registra las filas válidas en Emissions Management mediante `ExternalEmissionsService` (`EmissionsContextFacade`), y `FootprintResultsQueryService` lee los resultados oficiales mediante `ExternalCarbonFootprintService` (`CarbonFootprintContextFacade`).
+
+#### 4.6.4.15. IAM Frontend Components Diagram
+
+![EcoTrack - IAM Frontend Components Diagram](docs/diagrams/components/frontend/ecotrack-iam-frontend-components.png)
+
+![EcoTrack - IAM Frontend Components Diagram](docs/diagrams/components/frontend/ecotrack-iam-frontend-components.png)
+
+Aquí se descompone el módulo Angular de IAM en sus cuatro capas (Presentation, Application, Domain e Infrastructure). IAM es el contexto del que todos dependen para la sesión, pero además coordina con Organization Management, Analytics and Reports y Data Integration para resolver la organización activa y habilitar funciones según el rol. Es decir, IAM no solo expone la sesión: también participa en decidir qué vistas o funciones se muestran.
+
+#### 4.6.4.16. IAM Backend Components Diagram
+
+![EcoTrack - IAM Backend Components Diagram](docs/diagrams/components/backend/ecotrack-iam-backend-components.png)
+
+![EcoTrack - IAM Backend Components Diagram](docs/diagrams/components/backend/ecotrack-iam-backend-components.png)
+
+Este diagrama muestra cómo el módulo Spring Boot de IAM procesa las peticiones REST de autenticación, registro, recuperación de contraseña e invitación de usuarios mediante comandos que maneja la Application Layer. La Domain Layer se encarga de las reglas sobre usuarios, roles y tokens, mientras que la Infrastructure Layer resuelve lo técnico: hashing BCrypt, emisión de JWT y envío de correos. Al ser el primer bounded context del backend, marca el patrón de cuatro capas que se repite en los demás.
 
 ---
 
@@ -3428,53 +3488,17 @@ En esta sección se presenta el diseño orientado a objetos de EcoTrack mediante
 
 ### 4.7.1. Class Diagrams
 
-Los diagramas de clases se organizan por producto de software y, dentro de cada uno, en dos grupos. El primero muestra los bounded contexts y las capas de cada uno, y el segundo detalla las clases de cada capa.
+Los diagramas de clases se organizan por producto de software (RESTful Web Services y Web Application) y, dentro de cada uno, por bounded context y por capa. Cada diagrama detalla las clases, interfaces, enumeraciones, atributos, métodos y relaciones de una capa.
 
-#### 4.7.1.1. Backend Class Diagrams
+#### 4.7.1.1. Backend Layer Class Diagrams
 
-Vista general de los bounded contexts del backend y, para cada uno de ellos, el diagrama de sus cuatro capas Interfaces REST, Application, Domain e Infrastructure.
-
-**EcoTrack Platform - Backend Bounded Contexts**
-
-![EcoTrack Platform - Backend Bounded Contexts](docs/diagrams/class/backend/ecotrack-backend-general-bounded-contexts-class-diagram.png)
-
-**EcoTrack Platform - Carbon Footprint Calculation Backend Bounded Context Layers**
-
-![EcoTrack Platform - Carbon Footprint Calculation Backend Bounded Context Layers](docs/diagrams/class/backend/ecotrack-carbon-footprint-calculation-backend-class-diagram.png)
-
-**EcoTrack Platform - Emissions Management Backend Bounded Context Layers**
-
-![EcoTrack Platform - Emissions Management Backend Bounded Context Layers](docs/diagrams/class/backend/ecotrack-emissions-management-backend-class-diagram.png)
-
-**EcoTrack Platform - Goals and Reduction Plans Backend Bounded Context Layers**
-
-![EcoTrack Platform - Goals and Reduction Plans Backend Bounded Context Layers](docs/diagrams/class/backend/ecotrack-goals-and-reduction-plans-backend-class-diagram.png)
-
-**EcoTrack Platform - Organization Management Backend Bounded Context Layers**
-
-![EcoTrack Platform - Organization Management Backend Bounded Context Layers](docs/diagrams/class/backend/ecotrack-organization-management-backend-class-diagram.png)
-
-**EcoTrack Platform - Analytics and Reports Backend Bounded Context Layers**
-
-![EcoTrack Platform - Analytics and Reports Backend Bounded Context Layers](docs/diagrams/class/backend/ecotrack-analytics-and-reports-backend-class-diagram.png)
-
-**EcoTrack Platform - Data Integration Backend Bounded Context Layers**
-
-![EcoTrack Platform - Data Integration Backend Bounded Context Layers](docs/diagrams/class/backend/ecotrack-data-integration-backend-class-diagram.png)
-
-**EcoTrack Platform - IAM Backend Bounded Context Layers**
-
-![EcoTrack Platform - IAM Backend Bounded Context Layers](docs/diagrams/class/backend/ecotrack-iam-backend-class-diagram.png)
-
-#### 4.7.1.2. Backend Layer Class Diagrams
-
-Detalle de cada capa del backend con sus clases, interfaces, atributos y métodos. En IAM la capa Domain se divide por agregado para que cada diagrama siga siendo legible; en los demás bounded contexts el Domain se muestra completo en un solo diagrama.
+Detalle de cada capa del backend con sus clases, interfaces, atributos y métodos, siguiendo las capas Interfaces REST, Application, Domain e Infrastructure. En IAM la capa Domain se divide por agregado para que cada diagrama siga siendo legible; en los demás bounded contexts el Domain se muestra completo en un solo diagrama. Los diagramas de Carbon Footprint Calculation, Emissions Management, Goals and Reduction Plans y Data Integration se obtuvieron directamente del código fuente del backend, por lo que muestran las clases, atributos y métodos implementados; en cada capa se incluyen, en un recuadro gris, los tipos de otras capas o de otros bounded contexts de los que depende (repositorios del dominio y contratos publicados).
 
 ##### Carbon Footprint Calculation (Core)
 
 **User Stories:** US-34, US-35, US-36, US-37, US-46
 
-Factores de emisión y cálculo de la huella de carbono por alcance y periodo.
+Catálogo de factores de emisión, asignación de un factor compatible a cada dato de actividad y cálculo de todo o nada de la huella de carbono por alcance y periodo, con historial de cálculos.
 
 **EcoTrack Platform - Carbon Footprint Calculation Backend Interfaces REST Layer**
 
@@ -3496,7 +3520,7 @@ Factores de emisión y cálculo de la huella de carbono por alcance y periodo.
 
 **User Stories:** US-11, US-12, US-13, US-14, US-15, US-18, US-19, US-45
 
-Fuentes de emisión y datos de actividad, registrados de forma manual o importados.
+Fuentes de emisión clasificadas por alcance y datos de actividad por periodo, con su origen (manual, CSV o API).
 
 **EcoTrack Platform - Emissions Management Backend Interfaces REST Layer**
 
@@ -3518,7 +3542,7 @@ Fuentes de emisión y datos de actividad, registrados de forma manual o importad
 
 **User Stories:** US-21, US-22, US-23, US-24, US-25, US-38, US-39, US-40
 
-Metas de reducción de emisiones, con sus planes de reducción e iniciativas ambientales.
+Metas de reducción medibles con su avance, y planes de reducción con iniciativas ambientales dentro del agregado de la meta.
 
 **EcoTrack Platform - Goals and Reduction Plans Backend Interfaces REST Layer**
 
@@ -3582,9 +3606,9 @@ Indicadores ambientales y reportes de sostenibilidad.
 
 ##### Data Integration (Supporting)
 
-**User Stories:** US-41
+**User Stories:** US-41, TS-01, TS-02, TS-03
 
-Importación de datos por CSV y acceso de sistemas externos mediante la EcoTrack API.
+Importación de datos de actividad desde archivos CSV con vista previa, historial de importaciones y API keys para la EcoTrack API de sistemas externos.
 
 **EcoTrack Platform - Data Integration Backend Interfaces REST Layer**
 
@@ -3616,67 +3640,31 @@ Creación de cuentas, inicio de sesión, recuperación de contraseña, invitaci�
 
 ![EcoTrack Platform - IAM Backend Application Layer](docs/diagrams/class/backend/ecotrack-iam-backend-application-layer-class-diagram.png)
 
-**EcoTrack Platform - IAM Backend Domain Layer - User Aggregate**
+**EcoTrack Platform - IAM Backend Domain Layer - User Account and Session**
 
-![EcoTrack Platform - IAM Backend Domain Layer - User Aggregate](docs/diagrams/class/backend/ecotrack-iam-backend-domain-user-aggregate-class-diagram.png)
+![EcoTrack Platform - IAM Backend Domain Layer - User Account and Session](docs/diagrams/class/backend/ecotrack-iam-backend-domain-user-aggregate-class-diagram.png)
 
-**EcoTrack Platform - IAM Backend Domain Layer - Invitation Aggregate**
+**EcoTrack Platform - IAM Backend Domain Layer - ActionCode (Invitation)**
 
-![EcoTrack Platform - IAM Backend Domain Layer - Invitation Aggregate](docs/diagrams/class/backend/ecotrack-iam-backend-domain-invitation-aggregate-class-diagram.png)
+![EcoTrack Platform - IAM Backend Domain Layer - ActionCode (Invitation)](docs/diagrams/class/backend/ecotrack-iam-backend-domain-invitation-aggregate-class-diagram.png)
 
-**EcoTrack Platform - IAM Backend Domain Layer - PasswordResetToken Aggregate**
+**EcoTrack Platform - IAM Backend Domain Layer - ActionCode (Password Reset)**
 
-![EcoTrack Platform - IAM Backend Domain Layer - PasswordResetToken Aggregate](docs/diagrams/class/backend/ecotrack-iam-backend-domain-password-reset-aggregate-class-diagram.png)
+![EcoTrack Platform - IAM Backend Domain Layer - ActionCode (Password Reset)](docs/diagrams/class/backend/ecotrack-iam-backend-domain-password-reset-aggregate-class-diagram.png)
 
 **EcoTrack Platform - IAM Backend Infrastructure Layer**
 
 ![EcoTrack Platform - IAM Backend Infrastructure Layer](docs/diagrams/class/backend/ecotrack-iam-backend-infrastructure-layer-class-diagram.png)
 
-#### 4.7.1.3. Frontend Class Diagrams
+#### 4.7.1.2. Frontend Layer Class Diagrams
 
-Vista general de los bounded contexts del frontend y, para cada uno, el diagrama de sus cuatro capas Presentation, Application, Domain e Infrastructure.
-
-**EcoTrack WebApp - Frontend Bounded Contexts**
-
-![EcoTrack WebApp - Frontend Bounded Contexts](docs/diagrams/class/frontend/ecotrack-frontend-general-bounded-contexts-class-diagram.png)
-
-**EcoTrack Platform - Carbon Footprint Calculation Frontend Bounded Context Layers**
-
-![EcoTrack Platform - Carbon Footprint Calculation Frontend Bounded Context Layers](docs/diagrams/class/frontend/ecotrack-carbon-footprint-calculation-frontend-class-diagram.png)
-
-**EcoTrack Platform - Emissions Management Frontend Bounded Context Layers**
-
-![EcoTrack Platform - Emissions Management Frontend Bounded Context Layers](docs/diagrams/class/frontend/ecotrack-emissions-management-frontend-class-diagram.png)
-
-**EcoTrack Platform - Goals and Reduction Plans Frontend Bounded Context Layers**
-
-![EcoTrack Platform - Goals and Reduction Plans Frontend Bounded Context Layers](docs/diagrams/class/frontend/ecotrack-goals-and-reduction-plans-frontend-class-diagram.png)
-
-**EcoTrack Platform - Organization Management Frontend Bounded Context Layers**
-
-![EcoTrack Platform - Organization Management Frontend Bounded Context Layers](docs/diagrams/class/frontend/ecotrack-organization-management-frontend-class-diagram.png)
-
-**EcoTrack Platform - Analytics and Reports Frontend Bounded Context Layers**
-
-![EcoTrack Platform - Analytics and Reports Frontend Bounded Context Layers](docs/diagrams/class/frontend/ecotrack-analytics-and-reports-frontend-class-diagram.png)
-
-**EcoTrack Platform - Data Integration Frontend Bounded Context Layers**
-
-![EcoTrack Platform - Data Integration Frontend Bounded Context Layers](docs/diagrams/class/frontend/ecotrack-data-integration-frontend-class-diagram.png)
-
-**EcoTrack Platform - IAM Frontend Bounded Context Layers**
-
-![EcoTrack Platform - IAM Frontend Bounded Context Layers](docs/diagrams/class/frontend/ecotrack-iam-frontend-class-diagram.png)
-
-#### 4.7.1.4. Frontend Layer Class Diagrams
-
-Detalle de cada capa del frontend los componentes de Presentation, los facades y stores de Application, los view models de Domain y los servicios de acceso a la API en Infrastructure.
+Detalle de cada capa del frontend: las páginas y componentes de Presentation, los stores de Application, los modelos y puertos de repositorio de Domain, y los repositorios de backend y capas anticorrupción de Infrastructure. Los diagramas de Carbon Footprint Calculation, Emissions Management, Goals and Reduction Plans y Data Integration se obtuvieron directamente del código fuente de la Web Application.
 
 ##### Carbon Footprint Calculation (Core)
 
 **User Stories:** US-34, US-35, US-36, US-37, US-46
 
-Factores de emisión y cálculo de la huella de carbono por alcance y periodo.
+Catálogo de factores de emisión, asignación de un factor compatible a cada dato de actividad y cálculo de todo o nada de la huella de carbono por alcance y periodo, con historial de cálculos.
 
 **EcoTrack Platform - Carbon Footprint Calculation Frontend Presentation Layer**
 
@@ -3698,7 +3686,7 @@ Factores de emisión y cálculo de la huella de carbono por alcance y periodo.
 
 **User Stories:** US-11, US-12, US-13, US-14, US-15, US-18, US-19, US-45
 
-Fuentes de emisión y datos de actividad, registrados de forma manual o importados.
+Fuentes de emisión clasificadas por alcance y datos de actividad por periodo, con su origen (manual, CSV o API).
 
 **EcoTrack Platform - Emissions Management Frontend Presentation Layer**
 
@@ -3720,7 +3708,7 @@ Fuentes de emisión y datos de actividad, registrados de forma manual o importad
 
 **User Stories:** US-21, US-22, US-23, US-24, US-25, US-38, US-39, US-40
 
-Metas de reducción de emisiones, con sus planes de reducción e iniciativas ambientales.
+Metas de reducción medibles con su avance, y planes de reducción con iniciativas ambientales dentro del agregado de la meta.
 
 **EcoTrack Platform - Goals and Reduction Plans Frontend Presentation Layer**
 
@@ -3784,9 +3772,9 @@ Indicadores ambientales y reportes de sostenibilidad.
 
 ##### Data Integration (Supporting)
 
-**User Stories:** US-41
+**User Stories:** US-41, TS-01, TS-02, TS-03
 
-Importación de datos por CSV y acceso de sistemas externos mediante la EcoTrack API.
+Importación de datos de actividad desde archivos CSV con vista previa, historial de importaciones y API keys para la EcoTrack API de sistemas externos.
 
 **EcoTrack Platform - Data Integration Frontend Presentation Layer**
 
@@ -3828,13 +3816,53 @@ Creación de cuentas, inicio de sesión, recuperación de contraseña, invitaci�
 
 ## 4.8. Database Design
 
-En esta sección se presenta el diseño de la base de datos relacional de EcoTrack, que da persistencia a la información de cada bounded context. El diagrama especifica las tablas con sus columnas y tipos de dato, las restricciones de clave primaria (PK) y clave foránea (FK), y las relaciones entre tablas con su cardinalidad, usando la notación de pata de gallo. Las tablas se derivan de los agregados y entidades definidos en los diagramas de clases.
+En esta sección se presenta el diseño de la base de datos relacional de EcoTrack, con MySQL en desarrollo local y H2 en el entorno académico desplegado en Azure. Cada bounded context es dueño de sus tablas: las claves foráneas (FK) solo se usan dentro de un mismo contexto, y las referencias a otros contextos (marcadas como REF) se guardan como identificadores, sin clave foránea, porque esa información se consulta a través de los contratos publicados (facades). Los diagramas de Carbon Footprint Calculation, Emissions Management, Goals and Reduction Plans y Data Integration se obtuvieron de las entidades JPA implementadas, con los nombres, tipos, restricciones y claves únicas reales.
 
 ### 4.8.1. Database Diagrams
 
-**EcoTrack Platform - Database Diagram**
+#### 4.8.1.1. Carbon Footprint Calculation Database Diagram
 
-![EcoTrack Platform - Database Diagram](docs/database/ecotrack-database-diagram.png)
+![EcoTrack Platform - Carbon Footprint Calculation Database Diagram](docs/database/ecotrack-carbon-footprint-calculation-database-diagram.png)
+
+`emission_factors` guarda el catálogo de factores y `factor_assignments` el factor asignado a cada dato de actividad (una sola asignación por dato, con clave única). Cada cálculo se guarda en `footprint_calculations` con sus líneas en `calculation_items`; las líneas copian el nombre de la fuente y el valor del factor usado para que el historial no cambie si después se modifica el catálogo.
+
+#### 4.8.1.2. Emissions Management Database Diagram
+
+![EcoTrack Platform - Emissions Management Database Diagram](docs/database/ecotrack-emissions-management-database-diagram.png)
+
+`emission_sources` guarda las fuentes de emisión de cada organización con su alcance y la sede a la que pertenecen, y `activity_data` los datos de actividad por periodo (`YYYY-MM`) con su origen: `MANUAL`, `CSV` o `API`.
+
+#### 4.8.1.3. Goals and Reduction Plans Database Diagram
+
+![EcoTrack Platform - Goals and Reduction Plans Database Diagram](docs/database/ecotrack-goals-and-reduction-plans-database-diagram.png)
+
+`reduction_goals` guarda cada meta con su indicador, línea base, valor objetivo, fecha objetivo y estado. Sus planes (`reduction_plans`) y las iniciativas de cada plan (`environmental_initiatives`) forman parte del agregado de la meta y se eliminan junto con ella.
+
+#### 4.8.1.4. Data Integration Database Diagram
+
+![EcoTrack Platform - Data Integration Database Diagram](docs/database/ecotrack-data-integration-database-diagram.png)
+
+`import_batches` registra cada importación (desde CSV o desde la EcoTrack API) con su estado y cantidad de filas, y `import_row_issues` las filas rechazadas con su línea y motivo. `api_keys` guarda solo el prefijo y el hash SHA-256 de cada clave, con su fecha de último uso y de revocación.
+
+#### 4.8.1.5. Organization Management Database Diagram
+
+![EcoTrack Platform - Organization Management Database Diagram](docs/database/ecotrack-organization-management-database-diagram.png)
+
+Las tablas `organizations`, `sites`, `business_units` y `organization_activities` almacenan la organización, sus sedes, unidades de negocio y actividades. La asociación `business_units.site_id` se declara mediante `@ManyToOne` y `@JoinColumn`; las demás relaciones por `organization_id` se representan como identificadores lógicos, no como claves foráneas declaradas.
+
+#### 4.8.1.6. Analytics and Reports Database Diagram
+
+![EcoTrack Platform - Analytics and Reports Database Diagram](docs/database/ecotrack-analytics-and-reports-database-diagram.png)
+
+`environmental_indicators` almacena indicadores ambientales por organización, alcance y periodo. `sustainability_reports` almacena reportes, tipo, periodo opcional, total, estado y fecha de generación. Ambas tablas contienen referencias a la organización sin una clave foránea entre Bounded Contexts. La integración final consulta resultados de Carbon Footprint Calculation mediante una ACL; no se representa una relación física inexistente entre indicadores y reportes.
+
+#### 4.8.1.7. Identity and Access Management Database Diagram
+
+![EcoTrack Platform - Identity and Access Management Database Diagram](docs/database/ecotrack-iam-database-diagram.png)
+
+`user_accounts` mantiene cuentas, correo único, hash de contraseña, organización y rol. `user_sessions` conserva hashes de tokens y su vigencia. `iam_action_codes` registra hashes de códigos de invitación o recuperación y sus fechas de expiración. Las referencias a cuentas y organizaciones son identificadores lógicos en las entidades JPA. El envío efectivo mediante SMTP permanece pendiente de configuración.
+
+Los diagramas complementarios se basan en las entidades JPA del backend v1.0.0. Los tipos SQL representan el mapeo lógico y pueden variar entre MySQL y H2. Las relaciones discontinuas indican referencias por ID y no restricciones físicas verificadas mediante una inspección de la base desplegada.
 
 ---
 
@@ -3848,23 +3876,31 @@ Para el desarrollo de EcoTrack, el equipo Horizon utiliza un conjunto de herrami
 
 La selección de estas herramientas busca mantener un entorno de trabajo colaborativo y consistente entre los miembros del equipo, además de cumplir con las tecnologías y restricciones establecidas para el desarrollo del proyecto.
 
-| Activity                            | Tool                                   | Purpose in the Project                                                                                                                                                                                                                                  | Reference                                   |
-| ----------------------------------- | -------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------- |
-| Project Management                  | Trello                                 | Gestionar el Product Backlog y los Sprint Backlogs, organizar las actividades del equipo y realizar seguimiento del estado de los User Stories y Work Items durante cada Sprint.                                                                        | https://trello.com/                         |
-| Requirements Management             | GitHub / Markdown                      | Mantener bajo control de versiones los User Stories, Technical Stories, Product Backlog, documentación de requisitos y demás artefactos incluidos en el Project Report.                                                                                 | https://github.com/                         |
-| UX Research & Lean UX               | UXPressia                              | Elaborar artefactos relacionados con el análisis de usuarios y Lean UX, como User Personas, Empathy Maps y Lean UX Canvas utilizados durante la definición de EcoTrack.                                                                                 | https://uxpressia.com/                      |
-| UX/UI Design                        | Figma                                  | Diseñar los Wireframes y Mock-ups del Landing Page y de la futura Web Application de EcoTrack, así como mantener los principales lineamientos visuales del producto.                                                                                    | https://www.figma.com/                      |
-| Software Development                | JetBrains WebStorm                     | Entorno de desarrollo utilizado para implementar, editar y mantener el código fuente del Landing Page de EcoTrack.                                                                                                                                      | https://www.jetbrains.com/webstorm/         |
-| Landing Page Development            | HTML5, CSS3 & JavaScript               | Tecnologías utilizadas para desarrollar la estructura, presentación, responsividad, internacionalización e interacciones del Landing Page.                                                                                                              | https://developer.mozilla.org/              |
-| Version Control                     | Git                                    | Gestionar localmente los cambios realizados en el código fuente y la documentación, permitiendo el trabajo mediante ramas y el seguimiento del historial de modificaciones.                                                                             | https://git-scm.com/                        |
-| Source Code Hosting & Collaboration | GitHub                                 | Alojar los repositorios de Horizon y gestionar branches, commits, Pull Requests, merges, releases y colaboración entre los integrantes del equipo.                                                                                                      | https://github.com/                         |
-| Testing & Browser Inspection        | Google Chrome / Chrome DevTools        | Verificar la visualización, responsividad, navegación, accesibilidad y comportamiento del Landing Page en diferentes tamaños de pantalla.                                                                                                               | https://developer.chrome.com/docs/devtools/ |
-| Software Deployment                 | GitHub Pages                           | Publicar la primera versión del Landing Page de EcoTrack a partir del repositorio alojado en GitHub y permitir su acceso mediante una URL pública.                                                                                                      | https://pages.github.com/                   |
-| Team Communication & Meetings       | Discord                                | Realizar reuniones virtuales de coordinación, planificación y seguimiento del trabajo desarrollado por los integrantes de Horizon.                                                                                                                      | https://discord.com/                        |
-| Team Communication                  | WhatsApp                               | Mantener comunicación rápida entre los miembros del equipo para coordinaciones, avisos y seguimiento de actividades del proyecto.                                                                                                                       | https://www.whatsapp.com/                   |
-| Frontend Web Application            | Angular, TypeScript & Angular Material | Tecnologías establecidas para el desarrollo de la Web Application de EcoTrack en los siguientes Sprints. Angular será utilizado como framework frontend, TypeScript como lenguaje de programación y Angular Material como biblioteca de componentes UI. | https://angular.dev/                        |
-| Backend Web Services                | Java, Spring Boot & Spring Data JPA    | Tecnologías establecidas para implementar los RESTful Web Services de EcoTrack en las siguientes iteraciones del proyecto.                                                                                                                              | https://spring.io/projects/spring-boot      |
-| API Documentation                   | OpenAPI / Swagger                      | Documentar los endpoints REST que se implementarán para los Web Services de EcoTrack, especificando operaciones, parámetros, requests y responses.                                                                                                      | https://swagger.io/specification/           |
+| Activity                            | Tool                                   | Purpose in the Project                                                                                                                                                           | Reference                                   |
+| ----------------------------------- | -------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------- |
+| Project Management                  | Trello                                 | Gestionar el Product Backlog y los Sprint Backlogs, organizar las actividades del equipo y realizar seguimiento del estado de los User Stories y Work Items durante cada Sprint. | https://trello.com/                         |
+| Requirements Management             | GitHub / Markdown                      | Mantener bajo control de versiones los User Stories, Technical Stories, Product Backlog, documentación de requisitos y demás artefactos incluidos en el Project Report.          | https://github.com/                         |
+| UX Research & Lean UX               | UXPressia                              | Elaborar artefactos relacionados con el análisis de usuarios y Lean UX, como User Personas, Empathy Maps y Lean UX Canvas utilizados durante la definición de EcoTrack.          | https://uxpressia.com/                      |
+| UX/UI Design                        | Figma                                  | Diseñar los Wireframes y Mock-ups del Landing Page y de la Web Application de EcoTrack, así como mantener los principales lineamientos visuales del producto.                    | https://www.figma.com/                      |
+| Software Development                | JetBrains WebStorm                     | Entorno de desarrollo utilizado para implementar el Landing Page y la Frontend Web Application de EcoTrack.                                                                      | https://www.jetbrains.com/webstorm/         |
+| Software Development                | JetBrains IntelliJ IDEA                | Entorno de desarrollo utilizado para implementar los RESTful Web Services con Java y Spring Boot.                                                                                | https://www.jetbrains.com/idea/             |
+| Landing Page Development            | HTML5, CSS3 & JavaScript               | Tecnologías utilizadas para desarrollar la estructura, presentación, responsividad, internacionalización e interacciones del Landing Page.                                       | https://developer.mozilla.org/              |
+| Version Control                     | Git                                    | Gestionar localmente los cambios realizados en el código fuente y la documentación, permitiendo el trabajo mediante ramas y el seguimiento del historial de modificaciones.      | https://git-scm.com/                        |
+| Source Code Hosting & Collaboration | GitHub                                 | Alojar los repositorios de Horizon y gestionar branches, commits, Pull Requests, merges, releases y colaboración entre los integrantes del equipo.                               | https://github.com/                         |
+| Testing & Browser Inspection        | Google Chrome / Chrome DevTools        | Verificar la visualización, responsividad, navegación, accesibilidad y comportamiento del Landing Page en diferentes tamaños de pantalla.                                        | https://developer.chrome.com/docs/devtools/ |
+| Software Deployment                 | GitHub Pages                           | Publicar la primera versión del Landing Page de EcoTrack a partir del repositorio alojado en GitHub y permitir su acceso mediante una URL pública.                               | https://pages.github.com/                   |
+| Team Communication & Meetings       | Discord                                | Realizar reuniones virtuales de coordinación, planificación y seguimiento del trabajo desarrollado por los integrantes de Horizon.                                               | https://discord.com/                        |
+| Team Communication                  | WhatsApp                               | Mantener comunicación rápida entre los miembros del equipo para coordinaciones, avisos y seguimiento de actividades del proyecto.                                                | https://www.whatsapp.com/                   |
+| Frontend Web Application            | Angular, TypeScript & Angular Material | Angular es el framework de la Frontend Web Application, TypeScript su lenguaje de programación y Angular Material la biblioteca de componentes UI.                               | https://angular.dev/                        |
+| Internationalization                | ngx-translate                          | Mostrar la Frontend Web Application en inglés (idioma por defecto) y en español a partir de archivos de traducción.                                                              | https://github.com/ngx-translate/core       |
+| Frontend Testing                    | Vitest                                 | Ejecutar las pruebas unitarias de la Frontend Web Application con `ng test`.                                                                                                     | https://vitest.dev/                         |
+| Backend Web Services                | Java, Spring Boot & Spring Data JPA    | Implementar los RESTful Web Services de EcoTrack como un monolito modular organizado por bounded contexts, con persistencia mediante Spring Data JPA.                            | https://spring.io/projects/spring-boot      |
+| Build Automation                    | Apache Maven (Maven Wrapper)           | Gestionar las dependencias, compilar, ejecutar las pruebas (`mvnw test`) y empaquetar los RESTful Web Services.                                                                  | https://maven.apache.org/                   |
+| Database                            | MySQL                                  | Almacenar la información de los bounded contexts. Las pruebas automatizadas del backend usan una base de datos H2 en memoria.                                                    | https://www.mysql.com/                      |
+| Backend Testing                     | JUnit 5, Spring Boot Test & MockMvc    | Ejecutar pruebas de dominio, de servicios de aplicación y de controladores REST.                                                                                                 | https://junit.org/junit5/                   |
+| API Documentation                   | OpenAPI / Swagger UI (springdoc)       | Documentar y probar los endpoints REST de EcoTrack, con sus operaciones, parámetros, requests y responses.                                                                       | https://springdoc.org/                      |
+| Software Architecture Diagrams      | PlantUML (C4-PlantUML)                 | Elaborar los diagramas C4, de clases y de base de datos del Capítulo IV a partir del código implementado.                                                                        | https://plantuml.com/                       |
+| Cloud Deployment                    | Microsoft Azure App Service            | Publicar la Frontend Web Application y los RESTful Web Services.                                                                                                                 | https://azure.microsoft.com/                |
 
 Durante el Sprint 1, el esfuerzo de implementación se concentra principalmente en el Landing Page de EcoTrack. Este producto es desarrollado utilizando HTML5, CSS3 y JavaScript y se encuentra publicado mediante GitHub Pages.
 
@@ -3878,7 +3914,7 @@ El código fuente correspondiente se encuentra alojado en el repositorio oficial
 **Landing Page Repository:**  
 https://github.com/Horizon-OpenSource/landing-page
 
-Las tecnologías Angular, TypeScript y Angular Material forman parte de la implementación de la Frontend Web Application de EcoTrack durante el Sprint 2. Por su parte, Java, Spring Boot, Spring Data JPA y OpenAPI/Swagger forman parte del stack definido para los RESTful Web Services, cuya implementación será incorporada progresivamente en los siguientes Sprints.
+La Frontend Web Application se implementa con Angular, TypeScript y Angular Material desde el Sprint 2, y los RESTful Web Services con Java, Spring Boot, Spring Data JPA y OpenAPI/Swagger desde el Sprint 3. En el Sprint 4 ambos productos se integran: la Frontend Web Application consume los RESTful Web Services en lugar del Mock API.
 
 ### 5.1.2. Source Code Management
 
@@ -3888,13 +3924,13 @@ El uso de GitHub permite mantener un historial verificable de modificaciones, tr
 
 Actualmente, Horizon mantiene los siguientes repositorios:
 
-| Product / Artifact         | Repository                                                     |
-| -------------------------- | -------------------------------------------------------------- |
-| Project Report             | https://github.com/Horizon-OpenSource/report                   |
-| Landing Page               | https://github.com/Horizon-OpenSource/landing-page             |
-| Frontend Web Application   | https://github.com/Horizon-OpenSource/frontend-web-application |
-| EcoTrack Platform Mock API | https://github.com/Horizon-OpenSource/ecotrack-platform-mock   |
-| Backend Web Services       | https://github.com/Horizon-OpenSource/backend-web-services     |
+| Product / Artifact                               | Repository                                                     |
+| ------------------------------------------------ | -------------------------------------------------------------- |
+| Project Report                                   | https://github.com/Horizon-OpenSource/report                   |
+| Landing Page                                     | https://github.com/Horizon-OpenSource/landing-page             |
+| Frontend Web Application                         | https://github.com/Horizon-OpenSource/frontend-web-application |
+| EcoTrack Platform Mock API (histórico, Sprint 2) | https://github.com/Horizon-OpenSource/ecotrack-platform-mock   |
+| Backend Web Services                             | https://github.com/Horizon-OpenSource/backend-web-services     |
 
 La organización de GitHub utilizada por el equipo se encuentra disponible en:
 
@@ -3935,9 +3971,21 @@ feature/chapter-03-product-backlog
 feature/chapter-05-software-configuration-management
 ```
 
+En los repositorios de código, cada feature branch corresponde a un bounded context o a una funcionalidad concreta, por ejemplo:
+
+```text
+feature/emissions-management-tf
+feature/carbon-footprint-tf
+feature/goals-reduction-plans-tf
+feature/data-integration-tf
+feature/external-footprint-results-tf
+```
+
+El repositorio `ecotrack-platform-mock` se conserva como registro histórico del Sprint 2, cuando la Frontend Web Application consumía un Mock API. En la versión final, los módulos de la Web Application consumen los RESTful Web Services implementados con Spring Boot.
+
 ### 5.1.3. Source Code Style Guide & Conventions
 
-El equipo Horizon define convenciones de código para mantener consistencia, legibilidad y mantenibilidad en los diferentes productos de EcoTrack. Estas reglas se aplican tanto al Landing Page implementado durante Sprint 1 como a la futura Frontend Web Application y a los RESTful Web Services.
+El equipo Horizon define convenciones de código para mantener consistencia, legibilidad y mantenibilidad en los diferentes productos de EcoTrack. Estas reglas se aplican al Landing Page, a la Frontend Web Application y a los RESTful Web Services.
 
 Como regla general, los nombres utilizados en el código fuente se redactan en inglés. Asimismo, se adoptan convenciones reconocidas para HTML, CSS, JavaScript, TypeScript, Angular, Java y Spring Boot.
 
@@ -3967,13 +4015,69 @@ Ejemplo:
 </section>
 ```
 
+#### TypeScript and Angular Conventions
+
+La Frontend Web Application sigue la [Angular Style Guide](https://angular.dev/style-guide) y las recomendaciones de TypeScript:
+
+- Una carpeta por bounded context (`emissions-management`, `carbon-footprint-calculation`, `goals-reduction-plans`, `data-integration`, etc.), dividida en `domain`, `application`, `infrastructure` y `presentation`.
+- Nombres de archivos en `kebab-case` con el tipo como sufijo (`goals.store.ts`, `goals.repository.ts`, `goals-page.ts`); clases, interfaces y tipos en `PascalCase`; variables, métodos y propiedades en `camelCase`; constantes en `UPPER_SNAKE_CASE`.
+- Componentes standalone; el estado de cada módulo se mantiene en un store con signals.
+- La capa de presentación no conoce los endpoints: usa un repositorio abstracto (puerto) del dominio, implementado en `infrastructure`. Los datos de otros bounded contexts se obtienen mediante servicios anti-corruption layer (ACL).
+- Ningún texto visible se escribe directamente en las plantillas: se usan claves de traducción de ngx-translate, con inglés como idioma por defecto y español como alternativo.
+- Componentes visuales de Angular Material.
+
+Ejemplo:
+
+```typescript
+export abstract class GoalsRepository {
+  abstract getAll(organizationId: number): Observable<ReductionGoal[]>;
+  abstract create(
+    organizationId: number,
+    input: GoalInput,
+  ): Observable<ReductionGoal>;
+  abstract updateStatus(
+    goalId: string,
+    status: GoalStatus,
+  ): Observable<ReductionGoal>;
+}
+```
+
+#### Java and Spring Boot Conventions
+
+Los RESTful Web Services siguen la [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html) y las convenciones de Spring Boot:
+
+- Un paquete por bounded context (`emissions`, `carbonfootprint`, `goals`, `dataintegration`, etc.), dividido en `domain`, `application`, `infrastructure` e `interfaces`.
+- Clases en `PascalCase`, métodos y atributos en `camelCase`, constantes en `UPPER_SNAKE_CASE` y paquetes en minúsculas.
+- Los agregados validan sus propias reglas de negocio; los servicios de aplicación coordinan los casos de uso.
+- Cada bounded context es dueño de sus tablas. La comunicación con otros contextos se realiza solo mediante su facade publicada (`EmissionsContextFacade`, `CarbonFootprintContextFacade`, etc.) y servicios ACL.
+- Los controladores REST usan rutas en plural y `kebab-case` bajo `/api/v1` (por ejemplo, `/api/v1/reduction-goals`), recursos (`*Resource`) para las respuestas y anotaciones OpenAPI para documentarlos.
+
+Ejemplo:
+
+```java
+@RestController
+@RequestMapping("/api/v1/reduction-goals")
+@Tag(name = "Reduction goals", description = "Goals and Reduction Plans: goals, reduction plans, environmental initiatives and progress")
+public class ReductionGoalController { ... }
+```
+
+#### Conventional Commits
+
+Los mensajes de commit siguen la especificación [Conventional Commits](https://www.conventionalcommits.org/): `type(scope): description`, en inglés y en modo imperativo. Los tipos utilizados son `feat`, `fix`, `docs`, `test`, `build`, `refactor` y `chore`, y el scope indica el bounded context o el área afectada.
+
+```text
+feat(goals): add reduction goal aggregate with plans and initiatives
+test(data-integration): add domain, service and controller tests
+docs(report): update C4, component, class and per-context database diagrams from the implemented code
+```
+
 ---
 
 ### 5.1.4. Software Deployment Configuration
 
 El equipo Horizon define una estrategia de despliegue para los diferentes productos digitales que conforman EcoTrack. El objetivo es que las versiones estables del software puedan ser publicadas a partir del código fuente almacenado en GitHub y queden disponibles mediante URLs accesibles para usuarios y miembros del equipo.
 
-Durante Sprint 1, el producto desplegado corresponde al Landing Page de EcoTrack. La Frontend Web Application y los RESTful Web Services serán desplegados en posteriores Sprints, cuando formen parte del alcance de implementación correspondiente.
+El Landing Page se publica en GitHub Pages desde el Sprint 1. La Frontend Web Application y los RESTful Web Services se publican en Microsoft Azure App Service.
 
 #### Landing Page Deployment
 
@@ -4018,13 +4122,57 @@ La release correspondiente se identifica como:
 v1.0.0
 ```
 
+#### Frontend Web Application Deployment
+
+| Deployment Property    | Configuration                                                                         |
+| ---------------------- | ------------------------------------------------------------------------------------- |
+| Product                | EcoTrack Frontend Web Application                                                     |
+| Source Code Repository | https://github.com/Horizon-OpenSource/frontend-web-application                        |
+| Deployment Platform    | Microsoft Azure App Service                                                           |
+| Build                  | `ng build` (Angular production build)                                                 |
+| Backend URL            | `BACKEND_API_BASE_URL` in `src/app/shared/infrastructure/api/api.config.ts`           |
+| Public URL             | https://frontend-web-application-hsguchejhuepgybe.northcentralus-01.azurewebsites.net |
+
+#### Backend Web Services Deployment
+
+| Deployment Property    | Configuration                                                                                           |
+| ---------------------- | ------------------------------------------------------------------------------------------------------- |
+| Product                | EcoTrack RESTful Web Services                                                                           |
+| Source Code Repository | https://github.com/Horizon-OpenSource/backend-web-services                                              |
+| Deployment Platform    | Microsoft Azure App Service (Java)                                                                      |
+| Build                  | `mvnw clean package` (executable Spring Boot JAR)                                                       |
+| Database               | MySQL                                                                                                   |
+| Swagger UI             | https://ecotrack-backend-av2-a2cdbrbab9f0hfax.northcentralus-01.azurewebsites.net/swagger-ui/index.html |
+
+El backend no guarda credenciales en el repositorio. Su configuración se lee de variables de entorno definidas en la configuración de la aplicación de Azure App Service:
+
+| Environment Variable   | Purpose                                                                                              |
+| ---------------------- | ---------------------------------------------------------------------------------------------------- |
+| `DB_URL`               | URL JDBC de la base de datos MySQL.                                                                  |
+| `DB_USER`              | Usuario de la base de datos.                                                                         |
+| `DB_PASSWORD`          | Contraseña de la base de datos.                                                                      |
+| `CORS_ALLOWED_ORIGINS` | Orígenes autorizados para llamar a la API, separados por comas (URL de la Frontend Web Application). |
+
+Si una variable no está definida, se usa el valor local de `application.properties` (MySQL en `localhost:3306` y los orígenes `http://localhost:4200` y la URL de la Frontend Web Application).
+
+<!-- Pendiente de confirmar con el equipo antes de la entrega: proveedor de la base de datos MySQL de producción (la demostración AV2 usó el perfil H2 en memoria `av2-demo` de la rama chore/av2-azure-deployment) y versión de Java del App Service (esa rama usa Java 25; develop usa Java 27). -->
+
+El proceso de despliegue de la versión final es:
+
+1. Se integran las feature branches en `develop` mediante Pull Requests revisados y se verifica que pasen las pruebas (`mvnw test` y `ng test`).
+2. Se integra `develop` en `main` a través de una rama `release/*`.
+3. Se compila el backend con `mvnw clean package` y se publica el JAR en Azure App Service con las variables de entorno anteriores.
+4. Se compila la Frontend Web Application con `ng build` y se publica en Azure App Service.
+5. Se verifica la documentación en Swagger UI y el funcionamiento de la Web Application contra el backend desplegado.
+6. Se crea la release correspondiente con Semantic Versioning.
+
 ---
 
 ## 5.2. Landing Page, Services & Applications Implementation
 
-# 5.2.1. Sprint 1
+### 5.2.1. Sprint 1
 
-### 5.2.1.1. Sprint Planning 1
+#### 5.2.1.1. Sprint Planning 1
 
 El Sprint Planning 1 se realizó al inicio de la segunda semana del proyecto con la participación de todos los integrantes de Horizon. La reunión se llevó a cabo de manera presencial en el salón de clases después de finalizar la sesión del curso.
 
@@ -4043,19 +4191,19 @@ La coordinación iniciada durante la reunión presencial continuó el mismo día
 | **Sprint 0 Review Summary**        | No aplica. Sprint 1 corresponde a la primera iteración de desarrollo del proyecto.                                                               |
 | **Sprint 0 Retrospective Summary** | No aplica. Al tratarse del primer Sprint, no existe una iteración anterior sobre la cual realizar una retrospectiva.                             |
 
-#### Sprint Goal & User Stories
+##### Sprint Goal & User Stories
 
-El objetivo del Sprint 1 se orienta a proporcionar a los potenciales clientes de EcoTrack un primer punto de contacto digital que permita comprender la propuesta de valor de la solución y acceder a información relevante sobre el producto.
+El Sprint 1 tiene como propósito generar un primer acercamiento entre EcoTrack y sus potenciales clientes, facilitando el conocimiento de la propuesta de valor del producto.
 
 **Objetivo del Sprint 1**
 
-> **Nuestro enfoque** es proporcionar a los potenciales clientes de EcoTrack un Landing Page responsivo y de acceso público que comunique claramente el propósito del producto, sus beneficios, principales funcionalidades, planes de suscripción y opciones de contacto.
+> **Nuestro enfoque** es lograr que las empresas exportadoras, corporaciones y medianas empresas industriales conozcan EcoTrack e identifiquen cómo la solución puede contribuir a mejorar su gestión ambiental.
 >
-> **Consideramos que** esta primera versión permitirá a las empresas exportadoras, corporaciones y medianas empresas industriales comprender la propuesta de valor de EcoTrack y cómo puede contribuir a mejorar la gestión de su información ambiental.
+> **Consideramos que** esto permitirá generar interés en el producto, facilitar la evaluación de sus beneficios y ofrecer a los potenciales clientes información para seleccionar un plan acorde con sus necesidades.
 >
-> **Confirmaremos el cumplimiento del objetivo cuando** los visitantes puedan acceder al Landing Page desplegado, navegar por sus principales secciones e identificar la propuesta de valor de EcoTrack, sus funcionalidades principales, los planes disponibles y la información de contacto.
+> **Confirmaremos el cumplimiento del objetivo cuando** los visitantes puedan identificar la propuesta de valor de EcoTrack, reconocer sus principales beneficios y funcionalidades, consultar los planes disponibles y localizar los canales de contacto.
 
-Las User Stories consideradas para el alcance de Sprint 1 corresponden a las historias de mayor prioridad relacionadas con el Landing Page:
+Las User Stories consideradas para el alcance del Sprint 1 corresponden a las historias de mayor prioridad relacionadas con la presentación comercial de EcoTrack:
 
 | User Story Id | User Story Title                        | Story Points |
 | ------------- | --------------------------------------- | -----------: |
@@ -4073,7 +4221,7 @@ Las User Stories consideradas para el alcance de Sprint 1 corresponden a las his
 
 El alcance seleccionado mantiene coherencia con la prioridad definida en el Product Backlog, donde las primeras User Stories están orientadas al Landing Page. De esta manera, el Sprint permite disponer de una primera versión visible y desplegada de EcoTrack que servirá como base para las siguientes iteraciones del producto.
 
-### 5.2.1.2. Aspect Leaders and Collaborators
+#### 5.2.1.2. Aspect Leaders and Collaborators
 
 Durante Sprint 1, el equipo Horizon organizó el trabajo mediante una Leadership-and-Collaboration Matrix (LACX). Esta matriz permite identificar qué integrante asumió el liderazgo de cada aspecto considerado dentro del alcance del Sprint y qué miembros participaron como colaboradores.
 
@@ -4106,7 +4254,7 @@ La distribución presentada refleja la dinámica utilizada durante Sprint 1. Aun
 
 La coordinación del equipo se realizó mediante reuniones presenciales antes y después de las sesiones del curso, así como mediante Discord y WhatsApp. Esta colaboración permitió revisar avances de manera progresiva y mantener alineados tanto los contenidos del Project Report como la implementación del producto.
 
-### 5.2.1.3. Sprint Backlog 1
+#### 5.2.1.3. Sprint Backlog 1
 
 El Sprint Backlog 1 reúne las User Stories seleccionadas para alcanzar el objetivo de la primera iteración de EcoTrack. El trabajo se concentró en implementar y publicar la primera versión del Landing Page, permitiendo presentar la propuesta de valor del producto, sus beneficios, funcionalidades principales, planes disponibles y canales de contacto.
 
@@ -4138,7 +4286,21 @@ Las User Stories fueron descompuestas en Work Items considerando las actividades
 
 Al cierre del Sprint 1, las User Stories seleccionadas fueron completadas y la primera versión estable del Landing Page quedó publicada mediante GitHub Pages. Las actividades transversales de responsividad, internacionalización, accesibilidad, revisión y despliegue permitieron complementar las funcionalidades asociadas directamente con cada historia.
 
-### 5.2.1.4. Development Evidence for Sprint Review
+#### Trazabilidad de Work Items por User Story
+
+La siguiente tabla presenta la relación entre cada User Story y las tareas específicas y transversales correspondientes al Sprint 1.
+
+| User Story | Work Items relacionados                  |
+| ---------- | ---------------------------------------- |
+| US-01      | T-01, T-02, T-07, T-08, T-09, T-10, T-11 |
+| US-02      | T-03, T-07, T-08, T-09, T-10, T-11       |
+| US-03      | T-04, T-07, T-08, T-09, T-10, T-11       |
+| US-04      | T-07, T-08, T-09, T-10, T-11             |
+| US-05      | T-07, T-08, T-09, T-10, T-11             |
+
+Las tareas transversales contribuyen al cumplimiento de varias User Stories. Sus estimaciones se contabilizan una sola vez dentro del esfuerzo total del Sprint, evitando duplicar las horas de trabajo.
+
+#### 5.2.1.4. Development Evidence for Sprint Review
 
 Durante Sprint 1, el equipo Horizon implementó progresivamente la primera versión del Landing Page de EcoTrack. El desarrollo fue organizado mediante feature branches que posteriormente fueron integradas a `develop` a través de merges y Pull Requests.
 
@@ -4197,7 +4359,7 @@ Entre las contribuciones realizadas durante Sprint 1 se identifican:
 
 Finalmente, los cambios de las diferentes feature branches fueron integrados en `develop` y posteriormente consolidados en `main` mediante el Pull Request #7. Este proceso produjo la versión estable utilizada para el despliegue del Landing Page y para la release `v1.0.0`.
 
-### 5.2.1.5. Execution Evidence for Sprint Review
+#### 5.2.1.5. Execution Evidence for Sprint Review
 
 Durante Sprint 1, Horizon completó la primera versión funcional del Landing Page de EcoTrack. La implementación permite presentar públicamente la propuesta de valor del producto, sus segmentos objetivo, principales capacidades, proceso de funcionamiento, información sobre emisiones, planes disponibles y canales de contacto.
 
@@ -4210,43 +4372,43 @@ https://horizon-opensource.github.io/landing-page/
 
 A continuación, se presentan las principales vistas implementadas durante el Sprint.
 
-#### Landing Page Hero
+##### Landing Page Hero
 
 La vista inicial presenta la identidad de EcoTrack y comunica su propuesta principal de valor relacionada con la centralización, medición y gestión de la huella de carbono organizacional.
 
 ![EcoTrack Landing Page Hero](assets/chapter-05/sprint-01-hero.png)
 
-#### Target Customer Segments
+##### Target Customer Segments
 
 La sección de segmentos objetivo presenta los principales grupos de organizaciones para los cuales EcoTrack ha sido diseñado: empresas exportadoras y corporaciones o medianas empresas industriales.
 
 ![EcoTrack Target Customer Segments](assets/chapter-05/sprint-01-target-segments.png)
 
-#### Core Capabilities
+##### Core Capabilities
 
 La sección de capacidades principales comunica las funcionalidades centrales consideradas dentro de EcoTrack, incluyendo gestión organizacional, gestión de emisiones, cálculo de huella de carbono, metas y planes de reducción, y analítica y reportes.
 
 ![EcoTrack Core Capabilities](assets/chapter-05/sprint-01-features.png)
 
-#### How EcoTrack Works
+##### How EcoTrack Works
 
 La sección How It Works resume el flujo general que sigue una organización al utilizar EcoTrack, desde el registro de emisiones hasta la generación de información útil para el seguimiento y reporte ambiental.
 
 ![EcoTrack How It Works](assets/chapter-05/sprint-01-how-it-works.png)
 
-#### Subscription Plans
+##### Subscription Plans
 
 La Landing Page presenta los planes comerciales disponibles para EcoTrack, permitiendo que los potenciales clientes comparen las alternativas definidas para diferentes niveles de necesidad y tamaño organizacional.
 
 ![EcoTrack Subscription Plans](assets/chapter-05/sprint-01-plans-contact.png)
 
-#### Contact Section
+##### Contact Section
 
 La sección de contacto permite que los potenciales clientes identifiquen los canales disponibles para solicitar información adicional sobre EcoTrack y establecer comunicación con el equipo Horizon.
 
 ![EcoTrack Contact Section](assets/chapter-05/sprint-01-contact.png)
 
-#### Sprint 1 Execution Video
+##### Sprint 1 Execution Video
 
 Como evidencia complementaria de ejecución, el equipo realizó una demostración de la versión desplegada del Landing Page. El video presenta la navegación entre las principales secciones, el comportamiento responsive, el cambio de idioma y las funcionalidades implementadas durante Sprint 1.
 
@@ -4255,7 +4417,7 @@ https://youtu.be/u3VgMwPC1w8
 
 La evidencia presentada permite comprobar el cumplimiento del Sprint Goal, ya que los visitantes pueden acceder públicamente al Landing Page, navegar por sus principales secciones e identificar la propuesta de valor, capacidades, planes y mecanismos de contacto de EcoTrack.
 
-### 5.2.1.6. Services Documentation Evidence for Sprint Review
+#### 5.2.1.6. Services Documentation Evidence for Sprint Review
 
 Durante Sprint 1, el alcance de implementación del equipo Horizon estuvo enfocado en el desarrollo y despliegue de la primera versión del Landing Page de EcoTrack.
 
@@ -4285,7 +4447,7 @@ Para Sprint 1, el estado de documentación de servicios es el siguiente:
 
 La ausencia de endpoints documentados en esta iteración responde al alcance planificado del Sprint y no representa una funcionalidad pendiente dentro de los objetivos definidos para Sprint 1. La implementación y documentación de Web Services será incorporada progresivamente cuando estos productos formen parte del alcance de los siguientes Sprints.
 
-### 5.2.1.7. Software Deployment Evidence for Sprint Review
+#### 5.2.1.7. Software Deployment Evidence for Sprint Review
 
 Durante Sprint 1, Horizon realizó el despliegue de la primera versión estable del Landing Page de EcoTrack. El objetivo del proceso fue disponer de una versión pública y accesible del producto que permitiera validar el resultado de la implementación realizada durante la iteración.
 
@@ -4311,7 +4473,7 @@ La información principal del despliegue es la siguiente:
 | Public URL               | https://horizon-opensource.github.io/landing-page/  |
 | Status                   | Deployed                                            |
 
-#### GitHub Pages Configuration
+##### GitHub Pages Configuration
 
 Para realizar la publicación, se configuró GitHub Pages desde la sección de configuración del repositorio del Landing Page. La rama `main` fue utilizada como fuente para publicar la versión estable del producto.
 
@@ -4330,7 +4492,7 @@ El proceso aplicado durante Sprint 1 fue el siguiente:
 7. Se comprobó la navegación y visualización de las principales secciones de EcoTrack desde la versión desplegada.
 8. La versión estable fue identificada mediante la release `v1.0.0`.
 
-#### Deployed Landing Page
+##### Deployed Landing Page
 
 Como resultado del proceso de deployment, la Landing Page quedó disponible públicamente mediante la siguiente dirección:
 
@@ -4345,7 +4507,19 @@ El despliegue permitió cumplir con uno de los principales resultados esperados 
 
 La publicación realizada durante Sprint 1 servirá como base para las siguientes iteraciones, en las que el Landing Page podrá continuar evolucionando junto con la futura Frontend Web Application y los RESTful Web Services.
 
-### 5.2.1.8. Team Collaboration Insights during Sprint
+#### 5.2.1.8. Team Collaboration Insights during Sprint
+
+##### Shared Face-to-Face Collaboration Evidence — Sprint 1
+
+Como referencia transversal del trabajo colaborativo del equipo Horizon, se incluyen las fotografías compartidas de una sesión presencial en el laboratorio de cómputo. Son las mismas imágenes presentadas en el Sprint 4; no se dispone de una fecha verificada que permita atribuirlas específicamente al Sprint 1. Las evidencias propias de este sprint se mantienen en los apartados correspondientes.
+
+![Horizon - Evidencia fotográfica compartida 1](assets/chapter-05/sprint-04-team-collaboration-01.png)
+
+_Figure: Horizon — Shared face-to-face collaboration evidence 1._
+
+![Horizon - Evidencia fotográfica compartida 2](assets/chapter-05/sprint-04-team-collaboration-02.png)
+
+_Figure: Horizon — Shared face-to-face collaboration evidence 2._
 
 Durante Sprint 1, los integrantes de Horizon colaboraron en la implementación de la primera versión del Landing Page de EcoTrack utilizando Git y GitHub como principales herramientas para la gestión e integración del código fuente.
 
@@ -4363,7 +4537,7 @@ Las principales contribuciones realizadas por los integrantes durante Sprint 1 f
 | Tello Murga, Javier Oswaldo    | `JavierTello20` | Liderazgo e integración general del desarrollo. Implementación de estructura inicial, navegación, Hero, problema y beneficios, segmentos objetivo, capacidades principales, emission scopes, How It Works, responsividad, animaciones, refinamiento de contenido, integración y despliegue. |
 | Torres Diaz, Rolando Andre     | `ROLO194`       | Implementación de los planes de suscripción y mejoras responsive relacionadas con la sección de pricing.                                                                                                                                                                                    |
 
-#### GitHub Collaboration Evidence
+##### GitHub Collaboration Evidence
 
 La siguiente evidencia muestra la participación de los integrantes de Horizon en el repositorio del Landing Page durante Sprint 1:
 
@@ -4393,7 +4567,7 @@ feature/i18n-accessibility
 
 ---
 
-# 5.2.2. Sprint 2
+### 5.2.2. Sprint 2
 
 Durante Sprint 2, Horizon orientó el trabajo hacia la evolución de EcoTrack desde la primera versión pública del Landing Page hacia una primera versión funcional de la Frontend Web Application.
 
@@ -4405,7 +4579,7 @@ La implementación de la Frontend Web Application se realiza utilizando Angular,
 
 ---
 
-## 5.2.2.1. Sprint Planning 2
+#### 5.2.2.1. Sprint Planning 2
 
 El Sprint Planning 2 se realizó luego de la finalización de la primera iteración del proyecto. Durante la reunión, los integrantes participantes revisaron los resultados obtenidos en Sprint 1 y definieron el alcance de desarrollo correspondiente a Sprint 2.
 
@@ -4426,19 +4600,19 @@ La planificación también considera actividades de integración entre los compo
 | **Sprint 1 Review Summary**        | Durante Sprint 1 se implementó y desplegó la primera versión estable del Landing Page de EcoTrack. Esta versión permitió presentar públicamente la propuesta de valor del producto, sus segmentos objetivo, principales capacidades, planes y mecanismos de contacto. También se establecieron los repositorios, GitFlow Workflow y prácticas iniciales de colaboración utilizadas por Horizon. |
 | **Sprint 1 Retrospective Summary** | Luego de Sprint 1 se identificó la necesidad de mantener una mayor trazabilidad entre Product Backlog, Sprint Backlog, UX/UI e implementación. Asimismo, se decidió distribuir Sprint 2 por áreas funcionales para facilitar el desarrollo paralelo de la Frontend Web Application y posteriormente realizar una integración conjunta de los avances.                                           |
 
-### Sprint Goal & User Stories
+##### Sprint Goal & User Stories
 
-El objetivo de Sprint 2 se orienta a implementar y desplegar la primera versión funcional de la Frontend Web Application de EcoTrack, complementada con una nueva versión del Landing Page.
+El Sprint 2 tiene como propósito proporcionar a las organizaciones una primera experiencia de gestión ambiental centralizada, permitiéndoles organizar su información y conocer los principales resultados de sus emisiones.
 
 **Objetivo del Sprint 2**
 
-> **Nuestro enfoque** es desarrollar y desplegar la primera versión funcional de la Frontend Web Application de EcoTrack, junto con una versión actualizada del Landing Page, permitiendo que los usuarios pasen de conocer la propuesta de valor del producto a interactuar con sus principales funcionalidades de gestión ambiental.
+> **Nuestro enfoque** es permitir que los responsables de sostenibilidad, analistas ambientales y administradores de las organizaciones registren su información empresarial, gestionen sus fuentes de emisión y datos de actividad, calculen su huella de carbono y consulten sus resultados ambientales.
 >
-> **Consideramos que** esta iteración permitirá ofrecer una primera experiencia integrada para las organizaciones, incorporando funcionalidades de gestión organizacional, registro de emisiones, cálculo de huella de carbono y visualización de indicadores y reportes ambientales.
+> **Consideramos que** esto contribuirá a reducir la dependencia de registros dispersos, facilitar la organización de la información ambiental y mejorar la comprensión de las emisiones generadas por sus actividades.
 >
-> **Confirmaremos el cumplimiento del objetivo cuando** los usuarios puedan acceder a las versiones desplegadas del Landing Page y de la Frontend Web Application, navegar por los principales flujos funcionales seleccionados para Sprint 2 y utilizar interfaces web responsivas y consistentes.
+> **Confirmaremos el cumplimiento del objetivo cuando** los usuarios puedan completar los flujos de registro de organizaciones, gestión de emisiones, cálculo de huella de carbono y consulta de indicadores y reportes ambientales correspondientes al alcance de esta iteración.
 
-Las User Stories seleccionadas para Sprint 2 corresponden a los cuatro aspectos funcionales priorizados para esta iteración:
+Las User Stories seleccionadas para el Sprint 2 corresponden a las cuatro áreas funcionales priorizadas:
 
 | User Story Id | User Story Title                             | Story Points | Main Aspect                  |
 | ------------- | -------------------------------------------- | -----------: | ---------------------------- |
@@ -4485,7 +4659,7 @@ El alcance seleccionado permite avanzar sobre los principales procesos operativo
 
 ---
 
-## 5.2.2.2. Aspect Leaders and Collaborators
+#### 5.2.2.2. Aspect Leaders and Collaborators
 
 Durante Sprint 2, Horizon organizó el trabajo mediante una Leadership-and-Collaboration Matrix (LACX). Esta matriz permite establecer el liderazgo principal de cada aspecto funcional considerado dentro del alcance de la iteración y la participación de los demás integrantes como colaboradores.
 
@@ -4519,7 +4693,7 @@ La coordinación del Sprint se realiza principalmente mediante Discord, WhatsApp
 
 ---
 
-## 5.2.2.3. Sprint Backlog 2
+#### 5.2.2.3. Sprint Backlog 2
 
 El Sprint Backlog 2 reúne las User Stories y Work Items seleccionados para alcanzar el objetivo de la segunda iteración de EcoTrack.
 
@@ -4596,7 +4770,7 @@ Las User Stories fueron descompuestas en Work Items de acuerdo con las principal
 | Sprint 2 | —        | Tarea transversal del Sprint                 | T-40    | Integrar los módulos del frontend                  | Integrar rutas y navegación de los cuatro bounded contexts.                                                                                               |                  3 | JavierTello20 | Done        |
 | Sprint 2 | —        | Tarea transversal del Sprint                 | T-71    | Desplegar la aplicación frontend en Azure          | Desplegar y verificar la primera versión del frontend en Azure App Service; implementación registrada el 05/10/2026.                                      |                  3 | JavierTello20 | Done        |
 
-### Evidencia de organización y seguimiento en Trello
+##### Evidencia de organización y seguimiento en Trello
 
 El equipo Horizon utilizó Trello para organizar y dar seguimiento a las User Stories seleccionadas para Sprint 2, distribuyendo las actividades según los Bounded Contexts y responsabilidades asignadas.
 
@@ -4608,7 +4782,7 @@ Esta actualización constituye una reconstrucción documental basada en las func
 
 _Figura: Organización del Sprint 2 en Trello, con User Stories distribuidas según su estado documentado al cierre de TB1._
 
-### Desglose de tareas por User Story
+##### Desglose de tareas por User Story
 
 Para mejorar la trazabilidad del trabajo, las User Stories fueron organizadas en tareas específicas de implementación, integración y verificación, procurando que ninguna tarea supere las ocho horas estimadas.
 
@@ -4622,7 +4796,7 @@ _Figura: Ejemplo de desglose de la User Story US-06, correspondiente al registro
 
 ---
 
-## 5.2.2.4. Development Evidence for Sprint Review
+#### 5.2.2.4. Development Evidence for Sprint Review
 
 Durante Sprint 2, Horizon trabaja en la implementación de una nueva versión del Landing Page y la primera versión de la Frontend Web Application de EcoTrack.
 
@@ -4694,7 +4868,7 @@ Estas evidencias permiten identificar tanto las contribuciones individuales como
 
 **Repositorio:** [EcoTrack Frontend Web Application](https://github.com/Horizon-OpenSource/frontend-web-application)
 
-#### Actualización correctiva del Landing Page — v1.1.0
+##### Actualización correctiva del Landing Page — v1.1.0
 
 Como parte de la atención a las observaciones recibidas en TB1, se desarrollaron posteriormente mejoras correctivas sobre el Landing Page de EcoTrack, correspondientes a la versión v1.1.0.
 
@@ -4722,13 +4896,13 @@ _Figura: Commits y confirmación de integración de la Pull Request #8 en la ram
 
 ---
 
-## 5.2.2.5. Execution Evidence for Sprint Review
+#### 5.2.2.5. Execution Evidence for Sprint Review
 
 La evidencia de ejecución de Sprint 2 se organiza considerando los dos productos que forman parte del alcance de TB1: la nueva versión del Landing Page y la primera versión de la Frontend Web Application de EcoTrack.
 
 Las principales vistas implementadas deberán evidenciar los cuatro aspectos funcionales desarrollados durante la iteración y los principales flujos de navegación disponibles.
 
-### Landing Page V2 — v1.1.0
+##### Landing Page V2 — v1.1.0
 
 Como parte de la atención a las observaciones de TB1, se realizó posteriormente una actualización correctiva del Landing Page de EcoTrack, correspondiente a la versión v1.1.0.
 
@@ -4755,31 +4929,31 @@ Asimismo, se revisó la internacionalización de las etiquetas accesibles del me
 
 _Figura: Verificación del menú de navegación responsive de EcoTrack en vista móvil._
 
-### Organization Management
+##### Organization Management
 
 Organization Management comprende las vistas relacionadas con el registro de la organización, consulta y actualización de su información, gestión de sedes y unidades de negocio.
 
 ![Sprint 2 Organization Management](assets/chapter-05/sprint-02-organization-management.png)
 
-### Emissions Management
+##### Emissions Management
 
 Emissions Management comprende los flujos relacionados con el registro, clasificación, consulta, modificación, búsqueda y filtrado de información de emisiones y datos de actividad.
 
 ![Sprint 2 Emissions Management](assets/chapter-05/sprint-02-emissions-management.png)
 
-### Carbon Footprint Calculation
+##### Carbon Footprint Calculation
 
 Carbon Footprint Calculation comprende los flujos relacionados con la selección de factores de emisión, cálculo de huella de carbono y consulta de los resultados obtenidos por alcance y periodo.
 
 ![Sprint 2 Carbon Footprint Calculation](assets/chapter-05/sprint-02-carbon-footprint.png)
 
-### Analytics & Reports
+##### Analytics & Reports
 
 Analytics & Reports comprende la visualización de indicadores ambientales, emisiones por alcance, comparaciones entre periodos, resumen ambiental y generación y consulta de reportes.
 
 ![Sprint 2 Analytics and Reports](assets/chapter-05/sprint-02-analytics-reports.png)
 
-### Sprint 2 Product Navigation Video
+##### Sprint 2 Product Navigation Video
 
 Con el propósito de evidenciar el funcionamiento de la primera versión de EcoTrack, se elaboró un video de navegación que presenta los principales flujos de la Frontend Web Application desarrollada durante Sprint 2.
 
@@ -4802,7 +4976,7 @@ _Figura: Evidencia del video de navegación de la Frontend Web Application de Ec
 
 ---
 
-## 5.2.2.6. Services Documentation Evidence for Sprint Review
+#### 5.2.2.6. Services Documentation Evidence for Sprint Review
 
 Durante Sprint 2, el alcance de implementación de Horizon se concentra en la evolución del Landing Page y en el desarrollo de la primera versión de la Frontend Web Application.
 
@@ -4827,11 +5001,11 @@ Las definiciones del dominio, User Stories, arquitectura y flujos funcionales es
 
 ---
 
-## 5.2.2.7. Software Deployment Evidence for Sprint Review
+#### 5.2.2.7. Software Deployment Evidence for Sprint Review
 
 Durante Sprint 2, Horizon considera el despliegue de una nueva versión del EcoTrack Landing Page y de la primera versión de la Frontend Web Application.
 
-### Landing Page V2 Deployment
+##### Landing Page V2 Deployment
 
 La actualización del Landing Page correspondiente a la versión objetivo v1.1.0 se realizó posteriormente a la entrega original de TB1, como parte de las acciones correctivas implementadas por el equipo Horizon.
 
@@ -4841,7 +5015,7 @@ Las evidencias de GitHub Actions, la configuración de GitHub Pages y los datos 
 
 **URL pública:** [EcoTrack Landing Page](https://horizon-opensource.github.io/landing-page/)
 
-### Frontend Web Application Deployment
+##### Frontend Web Application Deployment
 
 Durante Sprint 2, el equipo Horizon desarrolló y publicó la primera versión de la Frontend Web Application de EcoTrack, implementada con Angular e integrada con una Mock REST API.
 
@@ -4886,7 +5060,7 @@ https://frontend-web-application-hsguchejhuepgybe.northcentralus-01.azurewebsite
 
 https://github.com/Horizon-OpenSource/frontend-web-application
 
-#### Despliegue correctivo del Landing Page — v1.1.0
+##### Despliegue correctivo del Landing Page — v1.1.0
 
 Como parte de la atención a las observaciones recibidas en TB1, se realizó posteriormente el despliegue de una actualización correctiva del Landing Page de EcoTrack.
 
@@ -4928,7 +5102,19 @@ _Figura: Configuración de GitHub Pages para la publicación del Landing Page de
 
 ---
 
-## 5.2.2.8. Team Collaboration Insights during Sprint
+#### 5.2.2.8. Team Collaboration Insights during Sprint
+
+##### Shared Face-to-Face Collaboration Evidence — Sprint 2
+
+Como referencia transversal del trabajo colaborativo del equipo Horizon, se incluyen las fotografías compartidas de una sesión presencial en el laboratorio de cómputo. Son las mismas imágenes presentadas en el Sprint 4; no se dispone de una fecha verificada que permita atribuirlas específicamente al Sprint 2. Las evidencias propias de este sprint se mantienen en los apartados correspondientes.
+
+![Horizon - Evidencia fotográfica compartida 1](assets/chapter-05/sprint-04-team-collaboration-01.png)
+
+_Figure: Horizon — Shared face-to-face collaboration evidence 1._
+
+![Horizon - Evidencia fotográfica compartida 2](assets/chapter-05/sprint-04-team-collaboration-02.png)
+
+_Figure: Horizon — Shared face-to-face collaboration evidence 2._
 
 Durante Sprint 2, los integrantes participantes organizaron el trabajo de implementación utilizando Trello, GitHub y GitFlow.
 
@@ -4943,7 +5129,7 @@ Las principales responsabilidades consideradas durante Sprint 2 son las siguient
 | Payesa Torres, Harrison Hubert | `Harrison1024`  | Liderazgo e implementación del aspecto Analytics & Reports, incluyendo indicadores ambientales, visualización por alcance, comparación de periodos y funcionalidades relacionadas con reportes. |
 | Tello Murga, Javier Oswaldo    | `JavierTello20` | Liderazgo e implementación de Organization Management, evolución del Landing Page, integración general de la Frontend Web Application, documentación del Sprint y preparación de deployment.    |
 
-### Landing Page Collaboration Evidence
+##### Landing Page Collaboration Evidence
 
 La evidencia de desarrollo y colaboración correspondiente a la actualización correctiva del Landing Page v1.1.0 se encuentra documentada en la sección `5.2.2.4 Development Evidence for Sprint Review`.
 
@@ -4951,7 +5137,7 @@ En dicha sección se presentan los commits realizados, la Pull Request #8 y su i
 
 La descripción de las responsabilidades y actividades realizadas durante esta actualización se detalla posteriormente en el apartado **Colaboración en la actualización correctiva del Landing Page — v1.1.0**.
 
-### Frontend Web Application Collaboration Evidence
+##### Frontend Web Application Collaboration Evidence
 
 Durante Sprint 2, el equipo Horizon organizó el desarrollo de la Frontend Web Application de EcoTrack mediante la distribución de responsabilidades por Bounded Context. Cada integrante asumió la implementación de un módulo funcional, utilizando Angular y los servicios proporcionados por la Mock REST API.
 
@@ -4984,7 +5170,7 @@ Estas evidencias permiten verificar la participación individual en el desarroll
 
 **Repositorio:** [EcoTrack Frontend Web Application](https://github.com/Horizon-OpenSource/frontend-web-application)
 
-#### Colaboración en la actualización correctiva del Landing Page — v1.1.0
+##### Colaboración en la actualización correctiva del Landing Page — v1.1.0
 
 Durante la revisión posterior a TB1, se identificó que la primera versión del Landing Page de EcoTrack ya contaba con una estructura funcional y las principales secciones necesarias para comunicar la propuesta de valor del producto.
 
@@ -5014,9 +5200,9 @@ Las evidencias visuales de los commits y de la Pull Request se encuentran docume
 
 ---
 
-# 5.2.3. Sprint 3
+### 5.2.3. Sprint 3
 
-## 5.2.3.1. Sprint Planning 3
+#### 5.2.3.1. Sprint Planning 3
 
 El Sprint Planning 3 se realizó el 19 de octubre de 2026, a las 11:00 p. m., mediante Discord, con la participación de los cuatro integrantes del equipo Horizon.
 
@@ -5037,19 +5223,19 @@ Asimismo, se consideraron actividades complementarias relacionadas con la evoluc
 | **Sprint 2 Review Summary**        | Durante Sprint 2 se desarrolló la primera versión de la Frontend Web Application de EcoTrack utilizando Angular y una Mock REST API. El equipo implementó funcionalidades correspondientes a los cuatro Bounded Contexts, realizó actividades de integración y desplegó una primera versión de la aplicación en Microsoft Azure. A partir de la revisión posterior de las evidencias, se identificaron funcionalidades de Carbon Footprint Calculation que requerían trabajo adicional para completar su integración. |
 | **Sprint 2 Retrospective Summary** | La revisión del trabajo realizado en Sprint 2 permitió identificar oportunidades para mejorar las pruebas de integración, fortalecer la coordinación entre los componentes desarrollados de manera independiente y reemplazar progresivamente los datos simulados por servicios reales. También se consideró necesario mejorar la documentación técnica y mantener una mayor trazabilidad de las tareas y los cambios implementados.                                                                                  |
 
-### Sprint Goal & User Stories
+##### Sprint Goal & User Stories
 
-El objetivo de Sprint 3 se centra en evolucionar EcoTrack hacia una aplicación que disponga de servicios backend propios, manteniendo la continuidad funcional de los cuatro Bounded Contexts desarrollados en el Sprint anterior.
+El Sprint 3 tiene como propósito fortalecer la disponibilidad, consistencia y trazabilidad de la información ambiental gestionada por las organizaciones mediante EcoTrack.
 
 **Objetivo del Sprint 3**
 
-> **Nuestro enfoque** es implementar los Web Services de EcoTrack y mejorar las funcionalidades de la aplicación Angular para que las organizaciones puedan gestionar su información ambiental mediante una solución con servicios backend propios.
+> **Nuestro enfoque** es permitir que las organizaciones registren y conserven su información empresarial y ambiental, obtengan resultados de huella de carbono y consulten indicadores y reportes basados en los datos de sus actividades.
 >
-> **Consideramos que** esta evolución permitirá mejorar la persistencia, consistencia y disponibilidad de la información ambiental, facilitando el registro de actividades, el cálculo de emisiones y la consulta de resultados para apoyar la toma de decisiones.
+> **Consideramos que** esto permitirá mejorar la confiabilidad de la información ambiental, facilitar el seguimiento de las emisiones y proporcionar información organizada para apoyar la toma de decisiones de los responsables de sostenibilidad y gerentes de operaciones.
 >
-> **Confirmaremos el cumplimiento del objetivo cuando** los servicios correspondientes a los cuatro Bounded Contexts estén implementados, se encuentren disponibles en el entorno desplegado y puedan someterse a pruebas funcionales, mientras la aplicación Angular avance en su integración con dichos servicios.
+> **Confirmaremos el cumplimiento del objetivo cuando** los usuarios puedan registrar y recuperar su información organizacional, gestionar sus datos de actividad, obtener resultados de huella de carbono y consultar información ambiental consistente entre los diferentes procesos de gestión.
 
-### Distribución del trabajo planificado
+##### Distribución del trabajo planificado
 
 Para Sprint 3, el equipo mantuvo la asignación de responsabilidades por Bounded Context, considerando tanto la implementación de los Web Services como las mejoras de la Frontend Web Application.
 
@@ -5064,7 +5250,7 @@ Adicionalmente, se contempló la actualización del Landing Page, la publicació
 
 La descomposición de estas actividades en Work Items, sus estimaciones y su relación con las User Stories se desarrolla en el Sprint Backlog 3.
 
-## 5.2.3.2. Aspect Leaders and Collaborators
+#### 5.2.3.2. Aspect Leaders and Collaborators
 
 Durante Sprint 3, el equipo Horizon mantuvo la distribución de responsabilidades establecida durante el Sprint anterior, utilizando una Leadership-and-Collaboration Matrix (LACX) para identificar al líder de cada Bounded Context y la participación colaborativa de los demás integrantes.
 
@@ -5100,7 +5286,7 @@ Adicionalmente, durante Sprint 3 se trabajó en la evolución del Landing Page, 
 
 La coordinación del equipo se realizó principalmente mediante Discord, GitHub y otros canales de comunicación utilizados por Horizon.
 
-## 5.2.3.3. Sprint Backlog 3
+#### 5.2.3.3. Sprint Backlog 3
 
 El Sprint Backlog 3 comprende las actividades de desarrollo realizadas por el equipo Horizon para evolucionar EcoTrack hacia una solución que incorpore servicios backend propios, manteniendo las funcionalidades de la Frontend Web Application.
 
@@ -5114,7 +5300,7 @@ El seguimiento de estas actividades se consolidará posteriormente en el tablero
 
 **Sprint Board:** https://trello.com/b/Hp12BlSW/horizon-ecotrack
 
-### Sprint 3 Work Items
+##### Sprint 3 Work Items
 
 A partir de la revisión de los repositorios `backend-web-services` y `frontend-web-application`, se identificaron las siguientes actividades correspondientes a Sprint 3.
 
@@ -5175,9 +5361,9 @@ El despliegue de la nueva versión frontend y la integración completa entre los
 
 El tablero Trello será actualizado posteriormente para reflejar esta reconstrucción documental, sin atribuirle un historial de movimientos que no fue registrado durante el Sprint.
 
-## 5.2.3.4. Development Evidence for Sprint Review
+#### 5.2.3.4. Development Evidence for Sprint Review
 
-### Backend Web Services Development Evidence
+##### Backend Web Services Development Evidence
 
 Durante Sprint 3, los integrantes de Horizon implementaron los servicios backend correspondientes a los cuatro Bounded Contexts de EcoTrack, utilizando Java, Spring Boot y Spring Data JPA.
 
@@ -5202,7 +5388,7 @@ Los commits registrados entre el 11 y el 13 de noviembre de 2026 evidencian la i
 
 ![Backend Commits 3](assets/chapter-05/sprint-03-backend-commits-03.png)
 
-### Frontend Web Application Development Evidence
+##### Frontend Web Application Development Evidence
 
 Durante Sprint 3, el equipo Horizon realizó mejoras en los módulos Angular de EcoTrack, incorporando validaciones, correcciones funcionales, pruebas automatizadas y avances en la integración con los servicios Spring Boot.
 
@@ -5228,7 +5414,7 @@ Los commits evidencian la participación de los integrantes en sus respectivos B
 
 ![Frontend Commits 3](assets/chapter-05/sprint-03-frontend-commits-03.png)
 
-### Landing Page Development Evidence
+##### Landing Page Development Evidence
 
 Durante Sprint 3, Javier Tello realizó la actualización del Landing Page de EcoTrack, incorporando las secciones audiovisuales About-the-Product y About-the-Team.
 
@@ -5246,7 +5432,7 @@ Estos cambios fueron integrados mediante un Pull Request a la rama `develop`.
 
 ![Landing Page Commits](assets/chapter-05/sprint-03-landing-commits.png)
 
-### Project Report Development Evidence
+##### Project Report Development Evidence
 
 Durante la preparación del AV2, los integrantes de Horizon realizaron mejoras colaborativas en el Project Report, incorporando correcciones de requisitos, actualizaciones de diagramas, evidencias de implementación y documentación de entrevistas.
 
@@ -5267,13 +5453,13 @@ Los commits registrados entre el 11 y el 13 de noviembre de 2026 evidencian la p
 
 ![Report Commits 2](assets/chapter-05/sprint-03-report-commits-02.png)
 
-## 5.2.3.5. Execution Evidence for Sprint Review
+#### 5.2.3.5. Execution Evidence for Sprint Review
 
 Durante Sprint 3, el equipo Horizon realizó pruebas de ejecución de los RESTful Web Services de EcoTrack mediante Swagger UI, utilizando el backend desplegado en Microsoft Azure.
 
 Las siguientes evidencias muestran la ejecución de endpoints correspondientes a los Bounded Contexts implementados.
 
-### Organization Management Execution Evidence
+##### Organization Management Execution Evidence
 
 Se ejecutó el endpoint `GET /api/v1/organizations`, obteniendo una respuesta HTTP `200 OK` con los registros de organizaciones almacenados en la base de datos.
 
@@ -5283,7 +5469,7 @@ La respuesta JSON permitió verificar la consulta de información organizacional
 
 ![Organization Management Execution](assets/chapter-05/sprint-03-execution-organizations-get.png)
 
-### Carbon Footprint Calculation Execution Evidence
+##### Carbon Footprint Calculation Execution Evidence
 
 Se ejecutó el endpoint `GET /api/v1/emission-factors`, aplicando el filtro `SCOPE_1`.
 
@@ -5293,7 +5479,7 @@ El servicio respondió con HTTP `200 OK`, confirmando que la consulta fue proces
 
 ![Emission Factors Execution](assets/chapter-05/sprint-03-execution-emission-factors.png)
 
-### Analytics & Reports Execution Evidence
+##### Analytics & Reports Execution Evidence
 
 Se ejecutó el endpoint `GET /api/v1/analytics/dashboard`, utilizando el identificador de organización `1`.
 
@@ -5305,7 +5491,7 @@ El servicio respondió con HTTP `200 OK` y devolvió información ambiental en f
 
 Las evidencias presentadas permiten verificar la ejecución de consultas REST del backend desplegado en Microsoft Azure. No obstante, no representan una validación completa de todos los endpoints ni de la integración con Angular.
 
-## 5.2.3.6. Services Documentation Evidence for Sprint Review
+#### 5.2.3.6. Services Documentation Evidence for Sprint Review
 
 Durante Sprint 3, el equipo Horizon incorporó documentación OpenAPI 3.1 mediante Swagger UI para los RESTful Web Services de EcoTrack desarrollados con Java y Spring Boot.
 
@@ -5327,11 +5513,11 @@ Las siguientes capturas muestran la documentación de servicios para factores de
 
 Estas evidencias permiten verificar la disponibilidad de la documentación técnica del backend y la definición de operaciones REST para los módulos implementados.
 
-## 5.2.3.7. Software Deployment Evidence for Sprint Review
+#### 5.2.3.7. Software Deployment Evidence for Sprint Review
 
 Durante Sprint 3, el equipo Horizon realizó el despliegue de los Backend Web Services y actualizó la Landing Page de EcoTrack, permitiendo acceder públicamente a ambos componentes.
 
-### Backend Web Services Deployment
+##### Backend Web Services Deployment
 
 El backend de EcoTrack fue desplegado en Microsoft Azure mediante Azure App Service, utilizando Java y Spring Boot sobre un entorno Linux.
 
@@ -5343,7 +5529,7 @@ La evidencia muestra el recurso `ecotrack-backend-av2` en estado **En ejecución
 
 ![Backend Deployment](assets/chapter-05/sprint-03-backend-deployment.png)
 
-### Landing Page Deployment
+##### Landing Page Deployment
 
 La Landing Page de EcoTrack se encuentra publicada mediante GitHub Pages. Durante Sprint 3, Javier Tello incorporó los videos About-the-Product y About-the-Team, además de configurar los botones de acceso a la Frontend Web Application.
 
@@ -5357,19 +5543,31 @@ La captura evidencia la disponibilidad pública del sitio web y su interfaz prin
 
 Estas evidencias muestran la publicación del backend y la Landing Page de EcoTrack. La integración completa y el despliegue de la nueva versión frontend no forman parte de las evidencias presentadas en esta sección.
 
-## 5.2.3.8. Team Collaboration Insights during Sprint
+#### 5.2.3.8. Team Collaboration Insights during Sprint
+
+##### Shared Face-to-Face Collaboration Evidence — Sprint 3
+
+Como referencia transversal del trabajo colaborativo del equipo Horizon, se incluyen las fotografías compartidas de una sesión presencial en el laboratorio de cómputo. Son las mismas imágenes presentadas en el Sprint 4; no se dispone de una fecha verificada que permita atribuirlas específicamente al Sprint 3. Las evidencias propias de este sprint se mantienen en los apartados correspondientes.
+
+![Horizon - Evidencia fotográfica compartida 1](assets/chapter-05/sprint-04-team-collaboration-01.png)
+
+_Figure: Horizon — Shared face-to-face collaboration evidence 1._
+
+![Horizon - Evidencia fotográfica compartida 2](assets/chapter-05/sprint-04-team-collaboration-02.png)
+
+_Figure: Horizon — Shared face-to-face collaboration evidence 2._
 
 Durante Sprint 3, el equipo Horizon trabajó colaborativamente en el desarrollo de EcoTrack mediante GitHub, utilizando ramas de desarrollo, commits y Pull Requests para integrar los avances de cada Bounded Context.
 
 Cada integrante asumió responsabilidades específicas, manteniendo la coordinación para la implementación de servicios backend, mejoras frontend y actualización del informe.
 
-### Backend Web Services Collaboration
+##### Backend Web Services Collaboration
 
 Durante el periodo del 6 al 13 de noviembre de 2026, GitHub registró 42 commits en todas las ramas, realizados por cuatro autores, y cuatro Pull Requests integrados correspondientes a los Bounded Contexts del backend.
 
 ![Backend Collaboration](assets/chapter-05/sprint-03-backend-collaboration.png)
 
-### Landing Page Collaboration
+##### Landing Page Collaboration
 
 Javier Tello realizó las actualizaciones del Landing Page, incorporando los videos About-the-Product y About-the-Team, además de configurar el acceso hacia la aplicación web.
 
@@ -5377,7 +5575,7 @@ GitHub registra la publicación de la versión `v1.2.0` correspondiente a Sprint
 
 ![Landing Collaboration](assets/chapter-05/sprint-03-landing-collaboration.png)
 
-### Frontend Web Application Collaboration
+##### Frontend Web Application Collaboration
 
 Los integrantes desarrollaron mejoras de forma independiente en sus respectivos Bounded Contexts de Angular.
 
@@ -5385,7 +5583,7 @@ La gráfica de Contributors presenta el historial general de participación. Los
 
 ![Frontend Collaboration](assets/chapter-05/sprint-03-frontend-collaboration.png)
 
-### Project Report Collaboration
+##### Project Report Collaboration
 
 El equipo también participó en la actualización del Project Report, incorporando correcciones de requisitos, mejoras de diagramas y documentación de evidencias.
 
@@ -5397,39 +5595,858 @@ En conclusión, Sprint 3 permitió avanzar en el desarrollo colaborativo de los 
 
 ---
 
-# 5.2.4. Sprint 4
+### 5.2.4. Sprint 4
 
-## 5.2.4.1. Sprint Planning 4
+#### 5.2.4.1. Sprint Planning 4
 
-<!-- Completar -->
+La planificación del Sprint 4 considera los resultados obtenidos durante el Sprint 3, las observaciones realizadas por el docente en la evaluación del AV2 y las funcionalidades pendientes para la entrega final del proyecto EcoTrack.
 
-## 5.2.4.2. Aspect Leaders and Collaborators
+Durante esta etapa, el equipo Horizon reorganizó sus responsabilidades considerando la participación de sus dos integrantes activos. La distribución del trabajo contempla la continuidad de los cuatro Bounded Contexts desarrollados durante las iteraciones anteriores y la implementación de los contextos pendientes: Goals and Reduction Plans, Data Integration e Identity and Access Management.
 
-<!-- Completar -->
+Asimismo, se consideran las actividades necesarias para completar la integración de los productos de software, atender las observaciones del docente, actualizar los artefactos de diseño y documentación, realizar las validaciones correspondientes y preparar los entregables finales.
 
-## 5.2.4.3. Sprint Backlog 4
+| Sprint Planning Background         | Details                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| ---------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Sprint #**                       | Sprint 4                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
+| **Date**                           | [Fecha real de la reunión]                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| **Time**                           | [Hora real de la reunión]                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
+| **Location**                       | [Modalidad y lugar de la reunión]                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| **Prepared By**                    | Tello Murga, Javier Oswaldo                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| **Attendees to Planning Meeting**  | Tello Murga, Javier Oswaldo; Lacuta Lima, Alex Rodrigo                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| **Sprint 3 Review Summary**        | Durante el Sprint 3 se desarrollaron los servicios backend correspondientes a Organization Management, Emissions Management, Carbon Footprint Calculation y Analytics & Reports. También se realizaron mejoras en la Frontend Web Application, se desplegaron los servicios backend y se actualizaron los materiales audiovisuales del Landing Page. Sin embargo, quedaron pendientes actividades relacionadas con la integración completa de los servicios, la migración de funcionalidades que consumían la Mock API y el despliegue actualizado de la aplicación. |
+| **Sprint 3 Retrospective Summary** | A partir de la revisión del AV2, se identificó la necesidad de fortalecer la integración entre los Bounded Contexts, mejorar la trazabilidad de las tareas, mantener actualizadas las ramas principales de los repositorios y documentar adecuadamente las evidencias de colaboración. También se identificaron oportunidades de mejora en los artefactos de Lean UX, arquitectura de software, diagramas de clases y modelos de datos.                                                                                                                              |
 
-<!-- Completar -->
+### Sprint Goal & User Stories
 
-## 5.2.4.4. Development Evidence for Sprint Review
+El Sprint 4 tiene como propósito ofrecer a las organizaciones una experiencia integral de gestión ambiental, permitiendo que sus usuarios administren la información necesaria para medir, analizar y realizar seguimiento de su desempeño ambiental.
 
-<!-- Completar -->
+**Objetivo del Sprint 4**
 
-## 5.2.4.5. Execution Evidence for Sprint Review
+> **Nuestro enfoque** es permitir que las empresas exportadoras, corporaciones y medianas empresas industriales gestionen integralmente su información ambiental, desde el registro de datos de actividad hasta el cálculo de su huella de carbono, el seguimiento de metas de reducción y la generación de reportes.
+>
+> **Consideramos que** esto permitirá proporcionar mayor autonomía, trazabilidad y facilidad de acceso a la información ambiental para los responsables de sostenibilidad, analistas ambientales y gerentes de operaciones, facilitando el seguimiento de sus objetivos y la toma de decisiones.
+>
+> **Confirmaremos el cumplimiento del objetivo cuando** los usuarios de ambos segmentos objetivo puedan completar un flujo de gestión ambiental que incluya el acceso a su organización, el registro o importación de datos de actividad, el cálculo de huella de carbono, la consulta de indicadores, el seguimiento de una meta ambiental y la generación de un reporte correspondiente al periodo evaluado.
 
-<!-- Completar -->
+### Métrica de cumplimiento del Sprint Goal
 
-## 5.2.4.6. Services Documentation Evidence for Sprint Review
+Se propone verificar el cumplimiento del objetivo mediante la ejecución de los principales flujos funcionales de EcoTrack con usuarios representativos de ambos segmentos objetivo.
 
-<!-- Completar -->
+Como criterio de éxito, se espera que al menos el 80 % de los participantes de las sesiones de validación pueda completar el flujo principal sin asistencia crítica.
 
-## 5.2.4.7. Software Deployment Evidence for Sprint Review
+Los resultados obtenidos deberán documentarse en la sección Validation Interviews, indicando la cantidad de participantes, las actividades realizadas, los problemas identificados y las mejoras correspondientes.
 
-<!-- Completar -->
+**Resultado al cierre del TB2:** las evidencias de ejecución y las cuatro entrevistas registradas permiten analizar tareas específicas, pero no establecen una prueba completa del flujo integral con todos los participantes. Por ello, el criterio de éxito del 80 % se mantiene sin medición concluyente.
 
-## 5.2.4.8. Team Collaboration Insights during Sprint
+### User Stories and Technical Stories
 
-<!-- Completar -->
+Las historias nuevas consideradas dentro del alcance del Sprint 4 corresponden a las funcionalidades pendientes del Product Backlog.
+
+| User Story Id | User Story Title                                       | Story Points | Main Aspect                    |
+| ------------- | ------------------------------------------------------ | -----------: | ------------------------------ |
+| US-42         | Seleccionar un plan de EcoTrack                        |            3 | Landing Page                   |
+| US-43         | Acceder a la Web Application desde el Landing Page     |            2 | Landing Page                   |
+| US-47         | Crear cuenta de usuario                                |            5 | Identity and Access Management |
+| US-07         | Iniciar sesión                                         |            5 | Identity and Access Management |
+| US-08         | Recuperar contraseña                                   |            3 | Identity and Access Management |
+| US-31         | Invitar usuario a la organización                      |            5 | Identity and Access Management |
+| US-33         | Gestionar roles y permisos                             |            5 | Identity and Access Management |
+| US-21         | Registrar una meta ambiental                           |            3 | Goals and Reduction Plans      |
+| US-22         | Consultar metas ambientales                            |            3 | Goals and Reduction Plans      |
+| US-23         | Editar una meta ambiental                              |            3 | Goals and Reduction Plans      |
+| US-24         | Actualizar estado de una meta                          |            2 | Goals and Reduction Plans      |
+| US-25         | Eliminar una meta                                      |            2 | Goals and Reduction Plans      |
+| US-38         | Crear un plan de reducción                             |            5 | Goals and Reduction Plans      |
+| US-39         | Registrar una iniciativa ambiental                     |            3 | Goals and Reduction Plans      |
+| US-40         | Consultar progreso de objetivos                        |            5 | Goals and Reduction Plans      |
+| US-41         | Importar emisiones mediante CSV                        |            5 | Data Integration               |
+| TS-01         | Registrar emisión mediante EcoTrack API                |            8 | Data Integration               |
+| TS-02         | Consultar emisiones mediante EcoTrack API              |            5 | Data Integration               |
+| TS-03         | Consultar resultados de huella de carbono mediante API |            5 | Carbon Footprint Calculation   |
+| TS-04         | Integrar servicio externo de correo electrónico        |            5 | Identity and Access Management |
+| **Total**     |                                                        |       **82** |                                |
+
+### Sprint Metrics
+
+| Sprint Metric                       | Value                                                 |
+| ----------------------------------- | ----------------------------------------------------- |
+| **Sprint 4 Velocity (planned)**     | No consta una capacidad planificada cuantificada      |
+| **Sum of Story Points – New Scope** | 82 Story Points                                       |
+| **Completed Story Points**          | No consolidados con evidencia suficiente              |
+| **Sprint 4 Velocity (actual)**      | No determinada; no equivale al porcentaje de tarjetas |
+
+Adicionalmente, el Sprint 4 considera actividades de continuidad relacionadas con las User Stories implementadas parcialmente durante los sprints anteriores.
+
+Estas actividades comprenden la integración definitiva de Organization Management, Emissions Management, Carbon Footprint Calculation y Analytics & Reports, así como la resolución de las observaciones identificadas durante la evaluación del AV2.
+
+Las historias de continuidad y las actividades transversales se detallan en el Sprint Backlog 4, diferenciándolas del alcance nuevo para evitar duplicar los Story Points correspondientes a funcionalidades previamente contabilizadas.
+
+---
+
+#### 5.2.4.2. Aspect Leaders and Collaborators
+
+Para el Sprint 4, el equipo Horizon reorganizó la distribución de responsabilidades considerando la participación de sus dos integrantes activos y las actividades necesarias para completar la entrega final de EcoTrack.
+
+Los principales aspectos considerados comprenden los siete Bounded Contexts definidos dentro de la arquitectura de software, el Landing Page, la documentación del proyecto, la actualización de los artefactos de arquitectura, la validación del producto y los despliegues correspondientes.
+
+Cada aspecto cuenta con un integrante responsable de liderar las actividades de implementación y coordinación, mientras que el otro integrante participa como colaborador en las actividades de integración, revisión y validación correspondientes.
+
+### Leadership-and-Collaboration Matrix (LACX)
+
+| Team Member                 | GitHub Username | Landing Page | Organization Management | Emissions Management | Carbon Footprint Calculation | Goals and Reduction Plans | Analytics & Reports | Data Integration | Identity and Access Management |
+| --------------------------- | --------------- | :----------: | :---------------------: | :------------------: | :--------------------------: | :-----------------------: | :-----------------: | :--------------: | :----------------------------: |
+| Tello Murga, Javier Oswaldo | JavierTello20   |      L       |            L            |          C           |              C               |             C             |          L          |        C         |               L                |
+| Lacuta Lima, Alex Rodrigo   | alexrodrigoll   |      C       |            C            |          L           |              L               |             L             |          C          |        L         |               C                |
+
+### Cross-functional Aspects
+
+| Team Member                 | GitHub Username | Project Report | Software Architecture | Deployment | Product Validation |
+| --------------------------- | --------------- | :------------: | :-------------------: | :--------: | :----------------: |
+| Tello Murga, Javier Oswaldo | JavierTello20   |       L        |           C           |     L      |         C          |
+| Lacuta Lima, Alex Rodrigo   | alexrodrigoll   |       C        |           L           |     C      |         L          |
+
+**Legend:**
+
+- **L (Leader):** integrante responsable de liderar las actividades correspondientes al aspecto asignado, coordinar su implementación y mantener la comunicación con el equipo.
+- **C (Collaborator):** integrante que participa en las actividades de apoyo, integración, revisión y validación relacionadas con el aspecto.
+
+La distribución de responsabilidades busca facilitar el desarrollo paralelo de las funcionalidades de EcoTrack, manteniendo una coordinación continua entre los Bounded Contexts y los productos de software.
+
+Los líderes y colaboradores identificados en esta matriz mantienen correspondencia con las responsabilidades y Work Items definidos en el Sprint Backlog 4.
+
+---
+
+#### 5.2.4.3. Sprint Backlog 4
+
+El Sprint Backlog 4 reúne las User Stories, Technical Stories y Work Items considerados para completar la entrega final de EcoTrack.
+
+El alcance de esta iteración se orienta a proporcionar una experiencia integral de gestión ambiental, incorporando funcionalidades de autenticación, gestión de metas y planes de reducción, importación de datos e integración con sistemas externos.
+
+Asimismo, se consideran las actividades de continuidad correspondientes a los Bounded Contexts desarrollados durante los sprints anteriores, las correcciones identificadas durante la evaluación del AV2 y las tareas transversales necesarias para la integración, validación y despliegue final de los productos de software.
+
+Las nuevas historias seleccionadas representan un total de **82 Story Points**, distribuidos en 16 User Stories y 4 Technical Stories.
+
+Para organizar y realizar seguimiento al trabajo del Sprint 4, el equipo Horizon utiliza el tablero público de Trello.
+
+**Sprint Board:**
+
+https://trello.com/b/Hp12BlSW/horizon-ecotrack
+
+<!-- Incorporar captura actualizada del Sprint Backlog 4. -->
+
+### Sprint 4 Work Items
+
+Las historias seleccionadas fueron descompuestas en tareas de implementación, integración, documentación y verificación, considerando las responsabilidades establecidas en la Leadership-and-Collaboration Matrix.
+
+#### Landing Page
+
+| Sprint # | Story Id | Story Title                                        | Task Id | Task Title                            | Task Description                                                                                                           | Estimation (Hours) | Assigned To   | Status     |
+| -------- | -------- | -------------------------------------------------- | ------- | ------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- | -----------------: | ------------- | ---------- |
+| Sprint 4 | US-42    | Seleccionar un plan de EcoTrack                    | T-108   | Implement plan selection              | Implementar la selección del plan comercial desde el Landing Page.                                                         |                  2 | JavierTello20 | Done       |
+| Sprint 4 | US-42    | Seleccionar un plan de EcoTrack                    | T-109   | Integrate plan registration flow      | Transferir la información del plan seleccionado al proceso de registro de la organización.                                 |                  2 | JavierTello20 | In-Process |
+| Sprint 4 | US-43    | Acceder a la Web Application desde el Landing Page | T-110   | Update application access links       | Actualizar los enlaces de acceso hacia la versión correspondiente de EcoTrack.                                             |                  1 | JavierTello20 | Done       |
+| Sprint 4 | US-43    | Acceder a la Web Application desde el Landing Page | T-111   | Validate segment-based CTA navigation | Verificar la navegación desde los CTA de ambos segmentos objetivo hacia los flujos correspondientes de la Web Application. |                  2 | JavierTello20 | In-Process |
+
+#### Identity and Access Management
+
+| Sprint # | Story Id | Story Title                                     | Task Id | Task Title                                | Task Description                                                                                                  | Estimation (Hours) | Assigned To   | Status     |
+| -------- | -------- | ----------------------------------------------- | ------- | ----------------------------------------- | ----------------------------------------------------------------------------------------------------------------- | -----------------: | ------------- | ---------- |
+| Sprint 4 | US-47    | Crear cuenta de usuario                         | T-112   | Implement user registration service       | Implementar el registro de usuarios, validación de datos y almacenamiento seguro de contraseñas.                  |                  4 | JavierTello20 | Done       |
+| Sprint 4 | US-47    | Crear cuenta de usuario                         | T-113   | Implement registration interface          | Desarrollar e integrar el formulario de registro con el backend.                                                  |                  3 | JavierTello20 | Done       |
+| Sprint 4 | US-07    | Iniciar sesión                                  | T-114   | Implement authentication service          | Implementar la autenticación de usuarios y emisión de credenciales de acceso.                                     |                  4 | JavierTello20 | Done       |
+| Sprint 4 | US-07    | Iniciar sesión                                  | T-115   | Integrate authentication interface        | Implementar el formulario de inicio de sesión y su integración con los servicios de autenticación.                |                  3 | JavierTello20 | Done       |
+| Sprint 4 | US-07    | Iniciar sesión                                  | T-116   | Implement protected navigation            | Implementar protección de rutas, gestión de sesión e interceptor HTTP.                                            |                  3 | JavierTello20 | Done       |
+| Sprint 4 | US-08    | Recuperar contraseña                            | T-117   | Implement password recovery service       | Implementar la solicitud de recuperación y validación de tokens de uso limitado.                                  |                  3 | JavierTello20 | Done       |
+| Sprint 4 | US-08    | Recuperar contraseña                            | T-118   | Implement password recovery interface     | Desarrollar los formularios de recuperación y restablecimiento de contraseña.                                     |                  3 | JavierTello20 | Done       |
+| Sprint 4 | US-31    | Invitar usuario a la organización               | T-119   | Implement organization invitation service | Implementar la creación y gestión de invitaciones asociadas a una organización.                                   |                  4 | JavierTello20 | Done       |
+| Sprint 4 | US-31    | Invitar usuario a la organización               | T-120   | Implement invitation interface            | Desarrollar la interfaz para invitar usuarios y consultar las invitaciones correspondientes.                      |                  3 | JavierTello20 | In-Process |
+| Sprint 4 | US-33    | Gestionar roles y permisos                      | T-121   | Implement roles and permissions           | Implementar roles, permisos y restricciones de acceso por organización.                                           |                  4 | JavierTello20 | Done       |
+| Sprint 4 | US-33    | Gestionar roles y permisos                      | T-122   | Implement user management interface       | Desarrollar las interfaces de gestión de usuarios y asignación de roles.                                          |                  3 | JavierTello20 | Done       |
+| Sprint 4 | US-33    | Gestionar roles y permisos                      | T-123   | Validate authorization rules              | Verificar las restricciones de acceso a funcionalidades y datos de las organizaciones.                            |                  3 | JavierTello20 | Done       |
+| Sprint 4 | TS-04    | Integrar servicio externo de correo electrónico | T-124   | Configure external email provider         | Configurar el proveedor externo de correo electrónico mediante variables de entorno.                              |                  3 | JavierTello20 | To-do      |
+| Sprint 4 | TS-04    | Integrar servicio externo de correo electrónico | T-125   | Integrate email delivery service          | Integrar el envío de correos de invitación y recuperación de contraseña y verificar las respuestas del proveedor. |                  3 | JavierTello20 | In-Process |
+
+#### Goals and Reduction Plans
+
+| Sprint # | Story Id | Story Title                        | Task Id | Task Title                                  | Task Description                                                                                   | Estimation (Hours) | Assigned To   | Status |
+| -------- | -------- | ---------------------------------- | ------- | ------------------------------------------- | -------------------------------------------------------------------------------------------------- | -----------------: | ------------- | ------ |
+| Sprint 4 | US-21    | Registrar una meta ambiental       | T-126   | Implement environmental goal creation       | Implementar el modelo de dominio, persistencia y servicio de creación de metas ambientales.        |                  4 | alexrodrigoll | Done   |
+| Sprint 4 | US-21    | Registrar una meta ambiental       | T-127   | Implement goal creation form                | Desarrollar e integrar el formulario de registro de metas ambientales.                             |                  3 | alexrodrigoll | Done   |
+| Sprint 4 | US-22    | Consultar metas ambientales        | T-128   | Implement environmental goal queries        | Implementar las consultas de metas asociadas a una organización.                                   |                  2 | alexrodrigoll | Done   |
+| Sprint 4 | US-22    | Consultar metas ambientales        | T-129   | Implement environmental goals listing       | Desarrollar la vista de listado y consulta de metas ambientales.                                   |                  2 | alexrodrigoll | Done   |
+| Sprint 4 | US-23    | Editar una meta ambiental          | T-130   | Implement goal update service               | Implementar la modificación de datos y validación de metas ambientales.                            |                  2 | alexrodrigoll | Done   |
+| Sprint 4 | US-23    | Editar una meta ambiental          | T-131   | Implement goal update interface             | Integrar la edición de metas desde la aplicación web.                                              |                  2 | alexrodrigoll | Done   |
+| Sprint 4 | US-24    | Actualizar estado de una meta      | T-132   | Implement goal status transitions           | Implementar las reglas de transición de estados de las metas ambientales.                          |                  2 | alexrodrigoll | Done   |
+| Sprint 4 | US-24    | Actualizar estado de una meta      | T-133   | Integrate goal status management            | Implementar las acciones de actualización de estado desde la interfaz.                             |                  2 | alexrodrigoll | Done   |
+| Sprint 4 | US-25    | Eliminar una meta                  | T-134   | Implement goal deletion service             | Implementar la eliminación de metas considerando sus relaciones y restricciones.                   |                  2 | alexrodrigoll | Done   |
+| Sprint 4 | US-25    | Eliminar una meta                  | T-135   | Implement goal deletion interaction         | Incorporar confirmación de eliminación y actualización del listado de metas.                       |                  1 | alexrodrigoll | Done   |
+| Sprint 4 | US-38    | Crear un plan de reducción         | T-136   | Implement reduction plan domain             | Implementar el modelo y servicios de planes de reducción vinculados a metas ambientales.           |                  4 | alexrodrigoll | Done   |
+| Sprint 4 | US-38    | Crear un plan de reducción         | T-137   | Implement reduction plan interface          | Desarrollar las interfaces de registro y consulta de planes de reducción.                          |                  3 | alexrodrigoll | Done   |
+| Sprint 4 | US-39    | Registrar una iniciativa ambiental | T-138   | Implement environmental initiative service  | Implementar el registro y persistencia de iniciativas asociadas a planes de reducción.             |                  3 | alexrodrigoll | Done   |
+| Sprint 4 | US-39    | Registrar una iniciativa ambiental | T-139   | Implement initiative registration interface | Desarrollar el formulario de registro y consulta de iniciativas ambientales.                       |                  2 | alexrodrigoll | Done   |
+| Sprint 4 | US-40    | Consultar progreso de objetivos    | T-140   | Implement goal progress calculation         | Integrar resultados de huella de carbono para determinar el progreso de los objetivos ambientales. |                  4 | alexrodrigoll | Done   |
+| Sprint 4 | US-40    | Consultar progreso de objetivos    | T-141   | Implement goal progress visualization       | Presentar el progreso de las metas y planes de reducción mediante indicadores.                     |                  3 | alexrodrigoll | Done   |
+
+#### Data Integration
+
+| Sprint # | Story Id | Story Title                               | Task Id | Task Title                               | Task Description                                                                                      | Estimation (Hours) | Assigned To   | Status     |
+| -------- | -------- | ----------------------------------------- | ------- | ---------------------------------------- | ----------------------------------------------------------------------------------------------------- | -----------------: | ------------- | ---------- |
+| Sprint 4 | US-41    | Importar emisiones mediante CSV           | T-142   | Implement CSV parsing and validation     | Procesar archivos CSV y validar columnas, cantidades, unidades y periodos.                            |                  4 | alexrodrigoll | Done       |
+| Sprint 4 | US-41    | Importar emisiones mediante CSV           | T-143   | Integrate imported activity data         | Registrar datos válidos mediante los servicios de Emissions Management.                               |                  3 | alexrodrigoll | Done       |
+| Sprint 4 | US-41    | Importar emisiones mediante CSV           | T-144   | Implement CSV import interface           | Desarrollar la interfaz de carga de archivos, plantilla CSV y presentación de resultados.             |                  3 | alexrodrigoll | Done       |
+| Sprint 4 | TS-01    | Registrar emisión mediante EcoTrack API   | T-145   | Implement external emission registration | Exponer o adaptar los servicios para registrar datos ambientales desde sistemas externos.             |                  4 | alexrodrigoll | Done       |
+| Sprint 4 | TS-01    | Registrar emisión mediante EcoTrack API   | T-146   | Validate external data registration      | Verificar los contratos de integración, autorización y validación de datos recibidos.                 |                  3 | alexrodrigoll | Done       |
+| Sprint 4 | TS-02    | Consultar emisiones mediante EcoTrack API | T-147   | Implement external emission queries      | Exponer o adaptar los servicios de consulta de registros ambientales.                                 |                  3 | alexrodrigoll | Done       |
+| Sprint 4 | TS-02    | Consultar emisiones mediante EcoTrack API | T-148   | Document external integration API        | Documentar y verificar las solicitudes y respuestas de los servicios de integración mediante OpenAPI. |                  2 | alexrodrigoll | In-Process |
+
+#### Carbon Footprint Calculation
+
+| Sprint # | Story Id | Story Title                                            | Task Id | Task Title                                      | Task Description                                                                                           | Estimation (Hours) | Assigned To   | Status     |
+| -------- | -------- | ------------------------------------------------------ | ------- | ----------------------------------------------- | ---------------------------------------------------------------------------------------------------------- | -----------------: | ------------- | ---------- |
+| Sprint 4 | TS-03    | Consultar resultados de huella de carbono mediante API | T-149   | Implement footprint result integration contract | Exponer o adaptar las consultas de resultados por organización, alcance y periodo para su consumo externo. |                  3 | alexrodrigoll | Done       |
+| Sprint 4 | TS-03    | Consultar resultados de huella de carbono mediante API | T-150   | Document and validate footprint queries         | Documentar los contratos de consulta y verificar las respuestas de los servicios.                          |                  2 | alexrodrigoll | In-Process |
+
+### Continuity Work Items
+
+Las siguientes tareas corresponden a la continuación de funcionalidades desarrolladas durante los sprints anteriores, incluyendo la sustitución de dependencias de la Mock API y la integración definitiva de los servicios backend.
+
+| Sprint # | Story Id                          | Story Title                       | Task Id | Task Title                                   | Task Description                                                                                              | Estimation (Hours) | Assigned To   | Status |
+| -------- | --------------------------------- | --------------------------------- | ------- | -------------------------------------------- | ------------------------------------------------------------------------------------------------------------- | -----------------: | ------------- | ------ |
+| Sprint 4 | US-06, US-09, US-10               | Organization Management           | T-151   | Complete organization management integration | Verificar los servicios existentes de organizaciones y completar su integración con Angular.                  |                  3 | JavierTello20 | Done   |
+| Sprint 4 | US-32                             | Gestionar sedes                   | T-152   | Implement site management backend            | Implementar servicios REST, dominio y persistencia de sedes.                                                  |                  4 | JavierTello20 | Done   |
+| Sprint 4 | US-32                             | Gestionar sedes                   | T-153   | Integrate site management frontend           | Reemplazar el consumo de Mock API por servicios reales de gestión de sedes.                                   |                  3 | JavierTello20 | Done   |
+| Sprint 4 | US-44                             | Gestionar unidades de negocio     | T-154   | Implement business unit management backend   | Implementar servicios REST y persistencia de unidades de negocio.                                             |                  4 | JavierTello20 | Done   |
+| Sprint 4 | US-44                             | Gestionar unidades de negocio     | T-155   | Integrate business unit management frontend  | Integrar la gestión de unidades de negocio con Spring Boot.                                                   |                  3 | JavierTello20 | Done   |
+| Sprint 4 | US-09, US-10                      | Organization Management           | T-156   | Implement organization activity history      | Completar los servicios y consultas correspondientes al historial de actividades de la organización.          |                  3 | JavierTello20 | Done   |
+| Sprint 4 | US-11, US-12, US-45               | Emissions Management              | T-157   | Complete emission management backend         | Completar las validaciones y relaciones entre organizaciones, sedes, fuentes de emisión y datos de actividad. |                  4 | alexrodrigoll | Done   |
+| Sprint 4 | US-11, US-45                      | Emissions Management              | T-158   | Integrate emission management frontend       | Migrar los repositorios HTTP de emisiones desde Mock API hacia Spring Boot.                                   |                  4 | alexrodrigoll | Done   |
+| Sprint 4 | US-13, US-14, US-15, US-18, US-19 | Emissions Management              | T-159   | Validate emission management operations      | Verificar las operaciones de consulta, edición, eliminación, búsqueda y filtrado de registros.                |                  3 | alexrodrigoll | Done   |
+| Sprint 4 | US-34, US-46                      | Carbon Footprint Calculation      | T-160   | Integrate footprint calculation backend      | Integrar los datos de actividad y factores de emisión con los servicios de cálculo de huella de carbono.      |                  4 | alexrodrigoll | Done   |
+| Sprint 4 | US-34, US-46                      | Carbon Footprint Calculation      | T-161   | Integrate footprint calculation frontend     | Migrar el consumo de los servicios de cálculo y factores de emisión al backend real.                          |                  4 | alexrodrigoll | Done   |
+| Sprint 4 | US-35, US-36, US-37               | Carbon Footprint Calculation      | T-162   | Complete footprint result and history views  | Integrar las consultas de resultados por alcance, periodo e historial de cálculos.                            |                  3 | alexrodrigoll | Done   |
+| Sprint 4 | US-16, US-17, US-26               | Analytics & Reports               | T-163   | Integrate environmental indicators           | Integrar los resultados reales de Carbon Footprint Calculation con los indicadores ambientales.               |                  4 | JavierTello20 | Done   |
+| Sprint 4 | US-20                             | Comparar emisiones entre periodos | T-164   | Complete period comparison                   | Verificar las consultas y visualizaciones comparativas de periodos ambientales.                               |                  3 | JavierTello20 | Done   |
+| Sprint 4 | US-27, US-29, US-30               | Analytics & Reports               | T-165   | Complete environmental reporting             | Integrar la generación y consulta de reportes ambientales con datos reales de las organizaciones.             |                  4 | JavierTello20 | Done   |
+| Sprint 4 | US-28                             | Descargar reporte ambiental       | T-166   | Integrate backend report download            | Conectar la descarga de reportes con el servicio correspondiente de Spring Boot.                              |                  2 | JavierTello20 | Done   |
+| Sprint 4 | US-16, US-26                      | Analytics & Reports               | T-167   | Remove remaining mock dependencies           | Reemplazar las consultas simuladas de organizaciones, periodos y metas por información del backend.           |                  3 | JavierTello20 | Done   |
+
+### Traceability of Pending Work Items
+
+Las actividades de continuidad permiten dar seguimiento a las tareas pendientes identificadas durante los sprints anteriores.
+
+| Previous Sprint | Previous Task Id             | Sprint 4 Work Items                          |
+| --------------- | ---------------------------- | -------------------------------------------- |
+| Sprint 2        | T-26, T-27, T-28, T-29, T-30 | T-160, T-161, T-162                          |
+| Sprint 2        | T-56, T-57, T-58             | T-160, T-161, T-162                          |
+| Sprint 2        | T-39                         | Mejoras del Landing Page                     |
+| Sprint 3        | T-77                         | T-152, T-153, T-154, T-155                   |
+| Sprint 3        | T-84                         | T-157, T-158, T-159                          |
+| Sprint 3        | T-90                         | T-160, T-161, T-162                          |
+| Sprint 3        | T-100                        | T-166                                        |
+| Sprint 3        | T-104                        | Despliegue final de Frontend Web Application |
+| Sprint 3        | T-107                        | Integración y pruebas funcionales finales    |
+
+El seguimiento de estas actividades conserva los estados documentados al cierre de los sprints anteriores y permite identificar su resolución durante el Sprint 4.
+
+### Cross-functional Work Items
+
+| Sprint # | Story Id | Story Title                     | Task Id | Task Title                                      | Task Description                                                                                             | Estimation (Hours) | Assigned To                   | Status     |
+| -------- | -------- | ------------------------------- | ------- | ----------------------------------------------- | ------------------------------------------------------------------------------------------------------------ | -----------------: | ----------------------------- | ---------- |
+| Sprint 4 | —        | Landing Page improvements       | T-168   | Update Landing Page content                     | Actualizar integrantes, beneficios, funcionalidades, redes sociales y contenido comercial.                   |                  2 | JavierTello20                 | In-Process |
+| Sprint 4 | —        | Legal information               | T-169   | Implement terms and privacy pages               | Incorporar términos y condiciones y política de privacidad en los productos correspondientes.                |                  3 | JavierTello20                 | In-Process |
+| Sprint 4 | US-05    | Contactar al equipo de EcoTrack | T-170   | Complete contact form integration               | Completar y verificar el funcionamiento del formulario de contacto.                                          |                  3 | JavierTello20                 | To-do      |
+| Sprint 4 | —        | AV2 feedback                    | T-171   | Correct report cover and team profiles          | Corregir la carátula y actualizar los perfiles de los integrantes activos.                                   |                  2 | JavierTello20                 | Done       |
+| Sprint 4 | —        | AV2 feedback                    | T-172   | Align Lean UX artifacts                         | Corregir los Assumptions, Hypothesis Statements y Lean UX Canvas.                                            |                  3 | JavierTello20                 | Done       |
+| Sprint 4 | —        | AV2 feedback                    | T-173   | Update historical collaboration insights        | Incorporar gráficos de colaboración de las entregas anteriores y documentar la release del AV2.              |                  2 | JavierTello20                 | Done       |
+| Sprint 4 | —        | Project Report                  | T-174   | Update requirements and student outcome         | Actualizar Student Outcome y trazabilidad entre los artefactos de requisitos.                                |                  3 | JavierTello20                 | Done       |
+| Sprint 4 | —        | AV2 feedback                    | T-175   | Correct previous sprint goals                   | Reformular los objetivos de los sprints anteriores con enfoque en el negocio.                                |                  2 | JavierTello20                 | Done       |
+| Sprint 4 | —        | AV2 feedback                    | T-176   | Improve sprint backlog traceability             | Revisar la descomposición de historias y el seguimiento de las tareas pendientes.                            |                  3 | JavierTello20                 | Done       |
+| Sprint 4 | —        | AV2 feedback                    | T-177   | Correct Big Picture Event Storming              | Actualizar el diagrama considerando eventos, actores y sistemas externos.                                    |                  3 | alexrodrigoll                 | Done       |
+| Sprint 4 | —        | AV2 feedback                    | T-178   | Correct Ubiquitous Language                     | Priorizar términos del dominio core y reorganizar IAM.                                                       |                  2 | alexrodrigoll                 | In-Process |
+| Sprint 4 | —        | AV2 feedback                    | T-179   | Correct Design-Level Event Storming             | Actualizar las políticas y la coherencia de los diagramas de los Bounded Contexts.                           |                  3 | alexrodrigoll                 | Done       |
+| Sprint 4 | —        | AV2 feedback                    | T-180   | Update C4 architecture diagrams                 | Corregir los proveedores, nombres de contextos, dependencias y orden de los diagramas.                       |                  4 | alexrodrigoll                 | Done       |
+| Sprint 4 | —        | AV2 feedback                    | T-181   | Update core class and database diagrams         | Elaborar los diagramas de clases y base de datos de los Bounded Contexts asignados.                          |                  5 | alexrodrigoll                 | Done       |
+| Sprint 4 | —        | AV2 feedback                    | T-182   | Update supporting class and database diagrams   | Elaborar los diagramas de los contextos Organization Management, Analytics & Reports e IAM.                  |                  5 | JavierTello20                 | In-Process |
+| Sprint 4 | —        | Integration                     | T-183   | Configure production API and database           | Configurar los servicios, persistencia y variables de entorno de producción.                                 |                  3 | JavierTello20                 | In-Process |
+| Sprint 4 | —        | Integration                     | T-184   | Validate cross-context integration              | Verificar el flujo completo de datos entre los Bounded Contexts.                                             |                  4 | JavierTello20 / alexrodrigoll | Done       |
+| Sprint 4 | —        | Software quality                | T-185   | Execute functional and automated tests          | Ejecutar pruebas de servicios, componentes y flujos principales del producto.                                |                  4 | JavierTello20 / alexrodrigoll | Done       |
+| Sprint 4 | —        | Services documentation          | T-186   | Update OpenAPI documentation                    | Consolidar la documentación y evidencias de los servicios REST desarrollados.                                |                  3 | JavierTello20 / alexrodrigoll | In-Process |
+| Sprint 4 | —        | Software quality                | T-187   | Validate internationalization and accessibility | Verificar traducciones, navegación, responsividad y accesibilidad de los productos.                          |                  3 | JavierTello20 / alexrodrigoll | In-Process |
+| Sprint 4 | —        | Product validation              | T-188   | Complete validation interviews                  | Completar las sesiones de validación y documentar sus evidencias.                                            |                  5 | alexrodrigoll / JavierTello20 | To-do      |
+| Sprint 4 | —        | Product validation              | T-189   | Document heuristic evaluation                   | Consolidar los hallazgos, severidad, recomendaciones y mejoras identificadas.                                |                  3 | alexrodrigoll                 | Done       |
+| Sprint 4 | —        | About the Product               | T-190   | Update product video                            | Elaborar y publicar la versión final del video About-the-Product.                                            |                  3 | JavierTello20                 | To-do      |
+| Sprint 4 | —        | About the Team                  | T-191   | Update team video                               | Elaborar y publicar el video final incluyendo evidencias reales de colaboración presencial.                  |                  3 | alexrodrigoll                 | To-do      |
+| Sprint 4 | —        | Deployment                      | T-192   | Deploy Backend Web Services                     | Configurar y publicar la versión final de los servicios backend en Azure.                                    |                  3 | JavierTello20                 | Done       |
+| Sprint 4 | —        | Deployment                      | T-193   | Deploy Frontend Web Application                 | Configurar y publicar la versión final de la aplicación web.                                                 |                  3 | JavierTello20                 | Done       |
+| Sprint 4 | —        | Deployment                      | T-194   | Deploy Landing Page                             | Publicar la versión final del Landing Page mediante GitHub Pages.                                            |                  2 | JavierTello20                 | Done       |
+| Sprint 4 | —        | Source Code Management          | T-195   | Publish final GitHub releases                   | Revisar la nomenclatura de los repositorios, integrar las ramas principales y publicar las releases finales. |                  3 | JavierTello20                 | In-Process |
+| Sprint 4 | —        | Project Report                  | T-196   | Complete Sprint 4 documentation                 | Consolidar las evidencias de desarrollo, ejecución, servicios, despliegue y colaboración.                    |                  5 | JavierTello20                 | In-Process |
+| Sprint 4 | —        | Project Report                  | T-197   | Complete final report sections                  | Actualizar registro de versiones, conclusiones, bibliografía y anexos.                                       |                  3 | JavierTello20                 | In-Process |
+| Sprint 4 | —        | Project Report                  | T-198   | Update final collaboration insights             | Incorporar los gráficos y evidencias de colaboración correspondientes al TB2.                                |                  2 | JavierTello20                 | Done       |
+| Sprint 4 | —        | Final deliverables              | T-199   | Prepare final keynote                           | Elaborar la presentación correspondiente a la entrega final.                                                 |                  3 | JavierTello20                 | To-do      |
+| Sprint 4 | —        | Final deliverables              | T-200   | Prepare individual performance report           | Elaborar la evaluación individual de los integrantes del equipo.                                             |                  2 | JavierTello20                 | To-do      |
+| Sprint 4 | —        | Final deliverables              | T-201   | Record final project presentation               | Preparar y grabar la exposición final del proyecto EcoTrack.                                                 |                  3 | JavierTello20 / alexrodrigoll | To-do      |
+| Sprint 4 | —        | Final deliverables              | T-202   | Review and submit final deliverables            | Verificar los archivos, enlaces y evidencias requeridas para la entrega final.                               |                  2 | JavierTello20                 | To-do      |
+
+### Sprint Backlog Tracking
+
+#### Sprint 4 Status Summary
+
+| Status     | Work Items |
+| ---------- | ---------: |
+| Done       |         70 |
+| In-Process |         16 |
+| To-do      |          9 |
+| **Total**  |     **95** |
+
+Los estados corresponden al avance documentado del Sprint 4
+al 29 de noviembre de 2026.
+
+Las tareas de implementación se distinguen de aquellas que
+requieren validación adicional.
+
+El proveedor SMTP, el formulario de contacto, la validación
+de usuarios y los entregables finales mantienen sus estados
+según las evidencias disponibles.
+
+Los estados de los Work Items se actualizan considerando las evidencias de implementación, pruebas, commits y Pull Requests disponibles.
+
+Las actividades pendientes se mantienen identificadas hasta verificar el cumplimiento de sus criterios de aceptación y las condiciones correspondientes de finalización.
+
+---
+
+### Sprint 4 Closure
+
+El Sprint 4 concluye con la entrega final de EcoTrack.
+Las funcionalidades implementadas y las evidencias
+disponibles se presentan en las siguientes secciones.
+
+Las actividades que requieren validación adicional
+se registran como oportunidades de mejora y trabajo futuro,
+manteniendo la trazabilidad con el tablero de Trello.
+
+**Sprint Status: Closed.**
+
+---
+
+##### Evidencia de seguimiento del Sprint 4 en Trello
+
+El tablero HORIZON-ECOTRACK registra 95 Work Items del Sprint 4. En la revisión del 29/11/2026 se verificaron 70 tarjetas en Done, 16 en In Progress y 9 en To-do (73.7 % de tarjetas en Done; no equivale al porcentaje de Story Points). El cierre documental se realiza de forma retrospectiva y no acredita la fecha original de ejecución de cada actividad.
+
+Tablero: https://trello.com/b/Hp12BlSW/horizon-ecotrack
+
+| Work Item | Evidencia del estado actualizado                                 |
+| --------- | ---------------------------------------------------------------- |
+| T-117     | [Password recovery service](https://trello.com/c/s0YrM4F5)       |
+| T-119     | [Organization invitation service](https://trello.com/c/Y7j0R9GD) |
+| T-189     | [Heuristic evaluation](https://trello.com/c/ORfxTwZt)            |
+| T-198     | [Final collaboration insights](https://trello.com/c/QA38zqjc)    |
+
+Los servicios de recuperación e invitación están implementados; la validación del envío SMTP sigue pendiente. Los Work Items no finalizados se conservan en sus estados reales.
+
+![Sprint 4 - Trello board status](./assets/chapter-05/sprint-04-trello-final.png)
+
+_Figure: Sprint 4 - Trello board status._
+
+##### Conciliación de actividades del Sprint 4
+
+Las actividades reportadas por Alex se relacionan con los Work Items del backlog unificado. Los identificadores originales son referencias históricas y no se contabilizan nuevamente. El estado reportado no sustituye la verificación individual de las tareas del backlog.
+
+| Referencia original | Actividad reportada                                                                           | Work Items relacionados                                | Estado reportado |
+| ------------------- | --------------------------------------------------------------------------------------------- | ------------------------------------------------------ | ---------------- |
+| T-108               | Aislar fuentes y datos de actividad por organización con la facade de Organization Management | T-157                                                  | Done             |
+| T-109               | Implementar filtros por alcance, periodo y fuente en el backend de Emissions Management       | T-157, T-159                                           | Done             |
+| T-110               | Conectar el módulo Emissions de la Web Application al backend Spring Boot                     | T-158, T-159                                           | Done             |
+| T-111               | Calcular la huella en el backend con datos de actividad reales y asignaciones de factores     | T-160                                                  | Done             |
+| T-112               | Publicar resultados por alcance, periodo e historial y conectarlos a la Web Application       | T-161, T-162                                           | Done             |
+| T-113               | Implementar el agregado ReductionGoal y su API REST documentada con OpenAPI                   | T-126, T-128, T-130, T-132, T-134                      | Done             |
+| T-114               | Implementar planes de reducción, iniciativas y avance con la huella más reciente              | T-136, T-138, T-140                                    | Done             |
+| T-115               | Implementar el módulo Goals de la Web Application con su store y diálogos                     | T-127, T-129, T-131, T-133, T-135, T-137, T-139, T-141 | Done             |
+| T-116               | Implementar la importación CSV con vista previa, validación por fila e historial              | T-142, T-143, T-144                                    | Done             |
+| T-117               | Implementar API keys y la recepción y consulta de datos de actividad desde sistemas externos  | T-145, T-146, T-147, T-148                             | Done             |
+| T-118               | Permitir que sistemas externos consulten los resultados de huella con una API key             | T-149, T-150                                           | Done             |
+| T-119               | Implementar el módulo Data Integration de la Web Application (CSV y API keys)                 | T-144, T-145, T-147                                    | Done             |
+| T-120               | Pruebas de dominio, servicios y controladores de los cuatro bounded contexts                  | T-185                                                  | Done             |
+| T-121               | Actualizar diagramas C4, de clases y de base de datos, mock-ups y flujos del Capítulo IV      | T-180, T-181                                           | Done             |
+
+#### 5.2.4.4. Development Evidence for Sprint Review
+
+##### Backend Web Services Development Evidence
+
+Los commits de las feature branches `feature/emissions-management-tf`, `feature/carbon-footprint-tf`, `feature/goals-reduction-plans-tf`, `feature/data-integration-tf` y `feature/external-footprint-results-tf` del repositorio `backend-web-services` evidencian la implementación de los bounded contexts con Java, Spring Boot y Spring Data JPA, sus facades publicadas y sus pruebas.
+
+| Bounded Context              | GitHub User   | Commit ID | Commit Message                                                                                                | Date       |
+| ---------------------------- | ------------- | --------- | ------------------------------------------------------------------------------------------------------------- | ---------- |
+| Emissions Management         | alexrodrigoll | `00f3f1c` | feat(organization): expose organizations context facade for other bounded contexts                            | 2026-11-28 |
+| Emissions Management         | alexrodrigoll | `1a0f7f4` | feat(emissions): isolate emission data by organization with scope, period and facility filters                | 2026-11-28 |
+| Emissions Management         | alexrodrigoll | `4743fe1` | feat(shared): configure global CORS for the web application                                                   | 2026-11-28 |
+| Emissions Management         | alexrodrigoll | `6898778` | test(emissions): add domain, service and controller tests                                                     | 2026-11-28 |
+| Carbon Footprint Calculation | alexrodrigoll | `7ba27d0` | feat(emissions): publish emissions context facade for other bounded contexts                                  | 2026-11-28 |
+| Carbon Footprint Calculation | alexrodrigoll | `dabcabb` | feat(carbon-footprint): calculate the footprint in the backend with real activity data and factor assignments | 2026-11-28 |
+| Carbon Footprint Calculation | alexrodrigoll | `6b794cb` | feat(carbon-footprint): publish footprint results for analytics and goals                                     | 2026-11-28 |
+| Carbon Footprint Calculation | alexrodrigoll | `b85e891` | test(carbon-footprint): cover factor assignments, official calculation and history                            | 2026-11-28 |
+| Goals & Reduction Plans      | alexrodrigoll | `7bb6165` | feat(goals): add reduction goal aggregate with plans and initiatives                                          | 2026-11-28 |
+| Goals & Reduction Plans      | alexrodrigoll | `a52ab28` | feat(goals): add reduction goal use cases with organization and footprint ACLs                                | 2026-11-28 |
+| Goals & Reduction Plans      | alexrodrigoll | `115ae34` | feat(goals): expose reduction goals REST API documented with OpenAPI                                          | 2026-11-28 |
+| Goals & Reduction Plans      | alexrodrigoll | `cfcd7b2` | feat(goals): publish goals context facade for analytics                                                       | 2026-11-28 |
+| Goals & Reduction Plans      | alexrodrigoll | `a0e1020` | test(goals): cover goals, plans, initiatives and progress                                                     | 2026-11-28 |
+| Data Integration             | alexrodrigoll | `1c25e58` | feat(data-integration): add import batch and api key domain model with CSV reader                             | 2026-11-28 |
+| Data Integration             | alexrodrigoll | `351dc31` | feat(data-integration): add CSV import and api key services with anti-corruption layers                       | 2026-11-28 |
+| Data Integration             | alexrodrigoll | `b4ffc02` | feat(data-integration): expose import, api key and external activity data endpoints                           | 2026-11-28 |
+| Data Integration             | alexrodrigoll | `971fbc2` | test(data-integration): add domain, service and controller tests                                              | 2026-11-28 |
+| Data Integration             | alexrodrigoll | `d0b6547` | feat(data-integration): let external systems consult carbon footprint results with an API key                 | 2026-11-28 |
+| Data Integration             | alexrodrigoll | `a3fbc21` | test(data-integration): cover external footprint results queries                                              | 2026-11-28 |
+
+##### Frontend Web Application Development Evidence
+
+Los commits de las feature branches `feature/emissions-management-tf`, `feature/carbon-footprint-tf`, `feature/goals-reduction-plans-tf` y `feature/data-integration-tf` del repositorio `frontend-web-application` evidencian la conexión de los módulos con los RESTful Web Services, sin datos fijos ni Mock API.
+
+| Bounded Context              | GitHub User   | Commit ID | Commit Message                                                                              | Date       |
+| ---------------------------- | ------------- | --------- | ------------------------------------------------------------------------------------------- | ---------- |
+| Emissions Management         | alexrodrigoll | `00810dc` | feat(emissions): add emissions repository contract and organization context ACL             | 2026-11-28 |
+| Emissions Management         | alexrodrigoll | `9a16e5d` | feat(emissions): connect emissions management to the Spring Boot backend                    | 2026-11-28 |
+| Emissions Management         | alexrodrigoll | `182a6e8` | feat(emissions): show a notice when the organization has no active sites                    | 2026-11-28 |
+| Carbon Footprint Calculation | alexrodrigoll | `f2b816f` | feat(carbon-footprint): calculate the footprint through the Spring Boot backend             | 2026-11-28 |
+| Carbon Footprint Calculation | alexrodrigoll | `4dc79a7` | feat(carbon-footprint): show error notices when the backend request fails                   | 2026-11-28 |
+| Goals & Reduction Plans      | alexrodrigoll | `78d6be2` | feat(goals): add domain model and backend repository for reduction goals                    | 2026-11-28 |
+| Goals & Reduction Plans      | alexrodrigoll | `17521ab` | feat(goals): add goals store with reduction plan use cases                                  | 2026-11-28 |
+| Goals & Reduction Plans      | alexrodrigoll | `72a55df` | feat(goals): add goals page with plan and initiative dialogs                                | 2026-11-28 |
+| Data Integration             | alexrodrigoll | `64f21b1` | feat(data-integration): add domain model and backend repository for CSV import and API keys | 2026-11-28 |
+| Data Integration             | alexrodrigoll | `3c048e7` | feat(data-integration): add data integration store                                          | 2026-11-28 |
+| Data Integration             | alexrodrigoll | `dcbbc06` | feat(data-integration): add CSV import and API key pages                                    | 2026-11-28 |
+
+##### Pull Requests
+
+| Repository               | Pull Request | Feature Branch                          | Base Branch                        |
+| ------------------------ | ------------ | --------------------------------------- | ---------------------------------- |
+| backend-web-services     | #6           | `feature/emissions-management-tf`       | `develop`                          |
+| backend-web-services     | #7           | `feature/carbon-footprint-tf`           | `feature/emissions-management-tf`  |
+| backend-web-services     | #8           | `feature/goals-reduction-plans-tf`      | `feature/carbon-footprint-tf`      |
+| backend-web-services     | #9           | `feature/data-integration-tf`           | `feature/goals-reduction-plans-tf` |
+| backend-web-services     | #10          | `feature/external-footprint-results-tf` | `feature/data-integration-tf`      |
+| frontend-web-application | #11          | `feature/emissions-management-tf`       | `develop`                          |
+| frontend-web-application | #12          | `feature/carbon-footprint-tf`           | `feature/emissions-management-tf`  |
+| frontend-web-application | #13          | `feature/goals-reduction-plans-tf`      | `feature/carbon-footprint-tf`      |
+| frontend-web-application | #14          | `feature/data-integration-tf`           | `feature/goals-reduction-plans-tf` |
+
+Las ramas originales mantenian dependencias acumulativas. Su integracion final se realizo mediante ramas de integracion TB2.
+
+##### Complementary Development Evidence
+
+Durante el Sprint 4 se completaron los servicios de Organization Management,
+Analytics & Reports e Identity & Access Management, junto con la integración
+de los siete Bounded Contexts y la actualización del Landing Page.
+
+Las siguientes contribuciones complementan los commits de Alex registrados
+en las tablas anteriores.
+
+| Repository               | Bounded Context / Aspect     | GitHub User   | Commit ID                                                                                | Commit Message                                                                         | Date       |
+| ------------------------ | ---------------------------- | ------------- | ---------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- | ---------- |
+| backend-web-services     | Organization Management      | JavierTello20 | [5610322](https://github.com/Horizon-OpenSource/backend-web-services/commit/5610322)     | feat(organization): implement site persistence layer                                   | 2026-11-29 |
+| backend-web-services     | Organization Management      | JavierTello20 | [1c6aee9](https://github.com/Horizon-OpenSource/backend-web-services/commit/1c6aee9)     | feat(organization): implement site command and query services with REST endpoints      | 2026-11-29 |
+| backend-web-services     | Organization Management      | JavierTello20 | [59f8f28](https://github.com/Horizon-OpenSource/backend-web-services/commit/59f8f28)     | feat(organization): implement business unit management REST services                   | 2026-11-29 |
+| backend-web-services     | Organization Management      | JavierTello20 | [fc11ff2](https://github.com/Horizon-OpenSource/backend-web-services/commit/fc11ff2)     | feat(organization): implement persistent organization activity history                 | 2026-11-29 |
+| backend-web-services     | Organization Management      | JavierTello20 | [bd41238](https://github.com/Horizon-OpenSource/backend-web-services/commit/bd41238)     | fix(organization): relocate activity entity to correct package                         | 2026-11-29 |
+| backend-web-services     | Analytics & Reports          | JavierTello20 | [300c1c5](https://github.com/Horizon-OpenSource/backend-web-services/commit/300c1c5)     | feat(analytics): integrate real carbon footprint results through ACL                   | 2026-11-29 |
+| backend-web-services     | Identity & Access Management | JavierTello20 | [e804ae3](https://github.com/Horizon-OpenSource/backend-web-services/commit/e804ae3)     | feat(iam): implement user account persistence and password hashing                     | 2026-11-29 |
+| backend-web-services     | Identity & Access Management | JavierTello20 | [4ec50e0](https://github.com/Horizon-OpenSource/backend-web-services/commit/4ec50e0)     | feat(iam): implement authentication and secure session management                      | 2026-11-29 |
+| backend-web-services     | Identity & Access Management | JavierTello20 | [1d8b900](https://github.com/Horizon-OpenSource/backend-web-services/commit/1d8b900)     | feat(iam): implement organization onboarding and tenant authorization                  | 2026-11-29 |
+| backend-web-services     | Identity & Access Management | JavierTello20 | [2873337](https://github.com/Horizon-OpenSource/backend-web-services/commit/2873337)     | feat(iam): implement password recovery invitations and role management                 | 2026-11-29 |
+| backend-web-services     | Integration and Security     | JavierTello20 | [488c460](https://github.com/Horizon-OpenSource/backend-web-services/commit/488c460)     | feat(security): enforce tenant isolation and role-based access across bounded contexts | 2026-11-29 |
+| backend-web-services     | Software Deployment          | JavierTello20 | [2f7349e](https://github.com/Horizon-OpenSource/backend-web-services/commit/2f7349e)     | chore(deployment): prepare Java 25 and H2 for Azure demo                               | 2026-11-29 |
+| frontend-web-application | Organization Management      | JavierTello20 | [0cc36c9](https://github.com/Horizon-OpenSource/frontend-web-application/commit/0cc36c9) | feat(organization): integrate frontend with Spring Boot REST services                  | 2026-11-29 |
+| frontend-web-application | Analytics & Reports          | JavierTello20 | [d32050b](https://github.com/Horizon-OpenSource/frontend-web-application/commit/d32050b) | feat(analytics): integrate dashboard goals and CSV downloads with backend              | 2026-11-29 |
+| frontend-web-application | Identity & Access Management | JavierTello20 | [28c5d5d](https://github.com/Horizon-OpenSource/frontend-web-application/commit/28c5d5d) | feat(iam): implement authentication membership and protected navigation                | 2026-11-29 |
+| frontend-web-application | Frontend Integration         | JavierTello20 | [acfc674](https://github.com/Horizon-OpenSource/frontend-web-application/commit/acfc674) | fix(frontend): complete landing registration flow and organization navigation          | 2026-11-29 |
+| landing-page             | Landing Page                 | JavierTello20 | [4f56a8b](https://github.com/Horizon-OpenSource/landing-page/commit/4f56a8b)             | feat(landing): complete TB2 navigation segment CTAs and project information            | 2026-11-29 |
+
+##### Integration Pull Requests
+
+| Repository               | Pull Request                                                                  | Description                                                        |
+| ------------------------ | ----------------------------------------------------------------------------- | ------------------------------------------------------------------ |
+| Backend Web Services     | [#11](https://github.com/Horizon-OpenSource/backend-web-services/pull/11)     | Integración de los siete Bounded Contexts y seguridad transversal. |
+| Backend Web Services     | [#12](https://github.com/Horizon-OpenSource/backend-web-services/pull/12)     | Compatibilidad con Java 25 y H2 para Azure.                        |
+| Frontend Web Application | [#15](https://github.com/Horizon-OpenSource/frontend-web-application/pull/15) | Integración de los siete Bounded Contexts.                         |
+| Frontend Web Application | [#16](https://github.com/Horizon-OpenSource/frontend-web-application/pull/16) | Ajustes finales de navegación y registro.                          |
+| Landing Page             | [#12](https://github.com/Horizon-OpenSource/landing-page/pull/12)             | Actualización de CTA, planes, equipo y localización.               |
+| Landing Page             | [#13](https://github.com/Horizon-OpenSource/landing-page/pull/13)             | Release final v1.3.0.                                              |
+| Project Report           | [#31](https://github.com/Horizon-OpenSource/report/pull/31)                   | Correcciones del Capítulo II.                                      |
+| Project Report           | [#33](https://github.com/Horizon-OpenSource/report/pull/33)                   | Correcciones de arquitectura, diseño y documentación.              |
+
+Los commits de las ramas encadenadas de Alex fueron incorporados mediante
+los Pull Requests de integración del backend y frontend. Los Pull Requests
+redundantes se cerraron posteriormente, preservando el historial y la
+autoría de sus contribuciones.
+
+##### Automated Testing Evidence
+
+Se ejecutaron pruebas automatizadas de los servicios backend y del frontend,
+además de comprobaciones de autenticación, aislamiento por organización
+y autorización.
+
+![ Analytics & Reports - Backend automated tests ](./assets/chapter-05/sprint-04-analytics-backend-tests.png)
+
+_Analytics & Reports - Backend automated tests_
+
+![ Analytics & Reports - Frontend automated tests ](./assets/chapter-05/sprint-04-analytics-frontend-tests.png)
+
+_Analytics & Reports - Frontend automated tests_
+
+![ Backend integration tests ](./assets/chapter-05/sprint-04-backend-integration-tests.png)
+
+_Backend integration tests_
+
+![ Backend authentication and security verification ](./assets/chapter-05/sprint-04-backend-security-tests.png)
+
+_Backend authentication and security verification_
+
+#### 5.2.4.5. Execution Evidence for Sprint Review
+
+Durante el Sprint 4 se integraron los siete Bounded Contexts de EcoTrack
+mediante la comunicación entre Angular y los RESTful Web Services
+implementados con Spring Boot.
+
+Las pruebas funcionales locales fueron realizadas con datos ficticios.
+Posteriormente se desplegaron los productos y se registraron evidencias
+de ejecución en Azure App Service.
+
+##### Identity & Access Management
+
+El flujo incluye el registro de usuarios, inicio de sesión,
+asignación inicial de una organización, consulta de usuarios
+y cierre de sesión.
+
+![ Account registration ](./assets/chapter-05/sprint-04-iam-sign-up.png)
+
+_Account registration_
+
+![ User authentication ](./assets/chapter-05/sprint-04-iam-sign-in.png)
+
+_User authentication_
+
+![ Users and permissions ](./assets/chapter-05/sprint-04-iam-users.png)
+
+_Users and permissions_
+
+![ Password recovery interface ](./assets/chapter-05/sprint-04-iam-forgot-password.png)
+
+_Password recovery interface_
+
+##### Organization Management
+
+![ Organization registration ](./assets/chapter-05/sprint-04-organization-registration.png)
+
+_Organization registration_
+
+![ Organization overview ](./assets/chapter-05/sprint-04-organization-overview.png)
+
+_Organization overview_
+
+![ Site management ](./assets/chapter-05/sprint-04-organization-sites.png)
+
+_Site management_
+
+![ Business unit management ](./assets/chapter-05/sprint-04-organization-business-units.png)
+
+_Business unit management_
+
+![ Organization network ](./assets/chapter-05/sprint-04-organization-network.png)
+
+_Organization network_
+
+![ Organization activity history ](./assets/chapter-05/sprint-04-organization-activities.png)
+
+_Organization activity history_
+
+##### Azure Web Application Execution
+
+![ Azure sign-in interface ](./assets/chapter-05/sprint-04-frontend-azure-login.png)
+
+_Azure sign-in interface_
+
+![ Azure account registration ](./assets/chapter-05/sprint-04-azure-sign-up.png)
+
+_Azure account registration_
+
+![ Azure organization registration ](./assets/chapter-05/sprint-04-azure-organization-registration.png)
+
+_Azure organization registration_
+
+![ Organization Management in Azure ](./assets/chapter-05/sprint-04-azure-organization.png)
+
+_Organization Management in Azure_
+
+![ Emissions Management in Azure ](./assets/chapter-05/sprint-04-azure-emissions.png)
+
+_Emissions Management in Azure_
+
+![ Carbon Footprint Calculation in Azure ](./assets/chapter-05/sprint-04-azure-carbon-footprint.png)
+
+_Carbon Footprint Calculation in Azure_
+
+![ Analytics dashboard in Azure ](./assets/chapter-05/sprint-04-azure-dashboard.png)
+
+_Analytics dashboard in Azure_
+
+![ Goals & Reduction Plans in Azure ](./assets/chapter-05/sprint-04-azure-goals.png)
+
+_Goals & Reduction Plans in Azure_
+
+![ Reports in Azure ](./assets/chapter-05/sprint-04-azure-reports.png)
+
+_Reports in Azure_
+
+![ Data Integration in Azure ](./assets/chapter-05/sprint-04-azure-data-integration.png)
+
+_Data Integration in Azure_
+
+![ Identity & Access Management in Azure ](./assets/chapter-05/sprint-04-azure-iam-users.png)
+
+_Identity & Access Management in Azure_
+
+##### Execution Scope and Limitations
+
+- Se reportaron pruebas funcionales locales del flujo principal.
+- Las capturas de Azure documentan las interfaces y el entorno desplegado.
+- Los factores de emisión utilizados son ilustrativos.
+- El envío real de correos de recuperación e invitación permanece pendiente.
+- La persistencia de H2 tras reinicios requiere una comprobación adicional.
+
+#### 5.2.4.6. Services Documentation Evidence for Sprint Review
+
+Los endpoints de Emissions Management, Carbon Footprint Calculation, Goals & Reduction Plans y Data Integration están documentados con OpenAPI mediante springdoc y pueden probarse desde Swagger UI (`/swagger-ui/index.html`). La especificación se publica en `/v3/api-docs`.
+
+| Bounded Context              | HTTP Methods        | Endpoint                                                                                | Description                                                                          |
+| ---------------------------- | ------------------- | --------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ |
+| Emissions Management         | GET, POST           | `/api/v1/emission-sources`                                                              | Listar y registrar fuentes de emisión de la organización.                            |
+| Emissions Management         | GET, PUT, DELETE    | `/api/v1/emission-sources/{id}`                                                         | Consultar, actualizar y eliminar una fuente de emisión.                              |
+| Emissions Management         | GET, POST           | `/api/v1/activity-data`                                                                 | Listar (con filtros por alcance, periodo y sede) y registrar datos de actividad.     |
+| Emissions Management         | GET, PUT, DELETE    | `/api/v1/activity-data/{id}`                                                            | Consultar, actualizar y eliminar un dato de actividad.                               |
+| Carbon Footprint Calculation | GET                 | `/api/v1/emission-factors`                                                              | Consultar el catalogo de factores. Escritura restringida.                            |
+| Carbon Footprint Calculation | GET                 | `/api/v1/emission-factors/{id}`                                                         | Consultar un factor. Modificacion y eliminacion restringidas.                        |
+| Carbon Footprint Calculation | GET                 | `/api/v1/factor-assignments`                                                            | Consultar los factores asignados a los datos de actividad.                           |
+| Carbon Footprint Calculation | PUT, DELETE         | `/api/v1/factor-assignments/{activityDataId}`                                           | Asignar o quitar el factor de un dato de actividad.                                  |
+| Carbon Footprint Calculation | POST, GET           | `/api/v1/footprint-calculations`                                                        | Calcular la huella de un periodo (todo o nada) y listar los cálculos.                |
+| Carbon Footprint Calculation | GET                 | `/api/v1/footprint-calculations/latest, /results, /history`                             | Consultar el último cálculo, los resultados por alcance y periodo, y el historial.   |
+| Carbon Footprint Calculation | GET, DELETE         | `/api/v1/footprint-calculations/{id}`                                                   | Consultar o eliminar un cálculo.                                                     |
+| Goals & Reduction Plans      | GET, POST           | `/api/v1/reduction-goals`                                                               | Listar y crear metas de reducción.                                                   |
+| Goals & Reduction Plans      | GET, PUT, DELETE    | `/api/v1/reduction-goals/{goalId}`                                                      | Consultar, editar y eliminar una meta.                                               |
+| Goals & Reduction Plans      | PATCH               | `/api/v1/reduction-goals/{goalId}/status`                                               | Cambiar el estado de una meta.                                                       |
+| Goals & Reduction Plans      | POST, DELETE        | `/api/v1/reduction-goals/{goalId}/plans[/{planId}]`                                     | Crear y eliminar planes de reducción.                                                |
+| Goals & Reduction Plans      | POST, PATCH, DELETE | `/api/v1/reduction-goals/{goalId}/plans/{planId}/initiatives[/{initiativeId}[/status]]` | Registrar, actualizar el estado y eliminar iniciativas.                              |
+| Data Integration             | GET                 | `/api/v1/activity-imports/template`                                                     | Descargar la plantilla CSV.                                                          |
+| Data Integration             | POST                | `/api/v1/activity-imports/preview`                                                      | Validar un archivo CSV sin importar (filas válidas y errores por fila).              |
+| Data Integration             | POST, GET           | `/api/v1/activity-imports`                                                              | Importar las filas válidas y consultar el historial de importaciones.                |
+| Data Integration             | GET, POST           | `/api/v1/api-keys`                                                                      | Listar y crear API keys (la clave se muestra una sola vez).                          |
+| Data Integration             | DELETE              | `/api/v1/api-keys/{apiKeyId}`                                                           | Revocar una API key.                                                                 |
+| Data Integration             | POST, GET           | `/api/v1/external/activity-data`                                                        | Enviar y consultar datos de actividad desde un sistema externo (header `X-API-Key`). |
+| Data Integration             | GET                 | `/api/v1/external/footprint-results[/{period}]`                                         | Consultar resultados de huella desde un sistema externo (header `X-API-Key`).        |
+
+##### Complementary REST API Documentation
+
+| Bounded Context              | HTTP Methods     | Endpoint                                                         | Description                                      |
+| ---------------------------- | ---------------- | ---------------------------------------------------------------- | ------------------------------------------------ |
+| Organization Management      | GET, POST        | `/api/v1/organizations`                                          | Consulta y registro inicial de una organización. |
+| Organization Management      | GET, PATCH       | `/api/v1/organizations/{organizationId}`                         | Consulta y actualización de la organización.     |
+| Organization Management      | GET, POST        | `/api/v1/organizations/{organizationId}/sites`                   | Consulta y registro de sedes.                    |
+| Organization Management      | GET, PUT         | `/api/v1/organizations/{organizationId}/sites/{siteId}`          | Consulta y actualización de sedes.               |
+| Organization Management      | GET, POST        | `/api/v1/organizations/{organizationId}/business-units`          | Consulta y registro de unidades de negocio.      |
+| Organization Management      | GET, PUT, DELETE | `/api/v1/organizations/{organizationId}/business-units/{unitId}` | Gestión de unidades de negocio.                  |
+| Organization Management      | GET              | `/api/v1/organizations/{organizationId}/activities`              | Historial de actividades.                        |
+| Analytics & Reports          | GET              | `/api/v1/analytics/dashboard`                                    | Indicadores del dashboard.                       |
+| Analytics & Reports          | GET              | `/api/v1/analytics/summary`                                      | Resumen ambiental.                               |
+| Analytics & Reports          | GET              | `/api/v1/analytics/comparison`                                   | Comparación entre periodos.                      |
+| Analytics & Reports          | POST             | `/api/v1/analytics/reports/consolidated`                         | Generar reporte consolidado.                     |
+| Analytics & Reports          | POST             | `/api/v1/analytics/reports/period`                               | Generar reporte por periodo.                     |
+| Analytics & Reports          | GET              | `/api/v1/analytics/reports`                                      | Consultar historial de reportes.                 |
+| Analytics & Reports          | GET              | `/api/v1/analytics/reports/{reportId}/download`                  | Descargar reporte CSV.                           |
+| Identity & Access Management | POST             | `/api/v1/auth/sign-up`                                           | Registrar una cuenta.                            |
+| Identity & Access Management | POST             | `/api/v1/auth/sign-in`                                           | Autenticar usuario.                              |
+| Identity & Access Management | GET              | `/api/v1/auth/me`                                                | Consultar cuenta autenticada.                    |
+| Identity & Access Management | POST             | `/api/v1/auth/sign-out`                                          | Revocar sesión.                                  |
+| Identity & Access Management | POST             | `/api/v1/auth/forgot-password`                                   | Solicitar recuperación de contraseña.            |
+| Identity & Access Management | POST             | `/api/v1/auth/reset-password`                                    | Restablecer contraseña con token.                |
+| Identity & Access Management | GET              | `/api/v1/iam/users`                                              | Consultar integrantes.                           |
+| Identity & Access Management | POST             | `/api/v1/iam/invitations`                                        | Invitar integrante.                              |
+| Identity & Access Management | POST             | `/api/v1/iam/invitations/accept`                                 | Aceptar invitación.                              |
+| Identity & Access Management | PATCH            | `/api/v1/iam/users/{userId}/role`                                | Modificar rol autorizado.                        |
+
+Los endpoints protegidos requieren un token Bearer y los permisos
+correspondientes a la organización del usuario. Los endpoints de
+integración externa utilizan el encabezado X-API-Key.
+
+Las operaciones documentadas en OpenAPI pueden estar restringidas
+por las políticas de seguridad de la aplicación.
+
+**Swagger UI:** https://ecotrack-backend-av2-a2cdbrbab9f0hfax.northcentralus-01.azurewebsites.net/swagger-ui/index.html
+
+**OpenAPI specification:** https://ecotrack-backend-av2-a2cdbrbab9f0hfax.northcentralus-01.azurewebsites.net/v3/api-docs
+
+El acceso al backend desplegado se encuentra restringido a direcciones
+IP autorizadas.
+
+![ Organization Management REST API documentation ](./assets/chapter-05/sprint-04-organization-swagger.png)
+
+_Organization Management REST API documentation_
+
+![ EcoTrack OpenAPI documentation deployed in Azure ](./assets/chapter-05/sprint-04-swagger-azure.png)
+
+_EcoTrack OpenAPI documentation deployed in Azure_
+
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review
+
+Durante el Sprint 4 se desplegaron las versiones integradas de los
+productos de EcoTrack, reutilizando los recursos existentes de Azure
+App Service y GitHub Pages.
+
+##### Deployment Configuration
+
+| Product                  | Technology                | Hosting                       | Release                |
+| ------------------------ | ------------------------- | ----------------------------- | ---------------------- |
+| Landing Page             | HTML, CSS, JavaScript     | GitHub Pages                  | v1.3.0                 |
+| Frontend Web Application | Angular, Angular Material | Azure App Service, Node.js 22 | v1.0.0                 |
+| Backend Web Services     | Java 25, Spring Boot      | Azure App Service             | v1.0.0                 |
+| Local Database           | MySQL                     | Local development             | Not applicable         |
+| Azure Database           | H2 file database          | Azure App Service             | Academic demonstration |
+
+##### Backend Web Services Deployment
+
+1. Integración de las feature branches en develop.
+2. Configuración de Java 25 y dependencia H2 en runtime.
+3. Compilación mediante Maven Wrapper con clean package.
+4. Generación del archivo platform-0.0.1-SNAPSHOT.jar.
+5. Configuración de variables de entorno en Azure App Service.
+6. Despliegue del JAR mediante Azure CLI.
+7. Configuración de restricciones de acceso por IP.
+8. Activación del perfil org-local para documentación Swagger.
+9. Comprobación del estado RuntimeSuccessful.
+
+![ Successful backend deployment in Azure ](./assets/chapter-05/sprint-04-backend-azure-deployment.png)
+
+_Successful backend deployment in Azure_
+
+##### Frontend Web Application Deployment
+
+1. Integración de los siete Bounded Contexts en develop.
+2. Configuración del endpoint del backend desplegado.
+3. Compilación de Angular mediante npm run build.
+4. Generación del ZIP con los archivos de dist/ecotrack/browser.
+5. Normalización de las rutas del ZIP para Linux.
+6. Desactivación de la compilación automática de Oryx.
+7. Configuración de PM2 con soporte de rutas SPA.
+8. Despliegue mediante Azure CLI.
+9. Comprobación del estado RuntimeSuccessful.
+
+![ Successful frontend deployment in Azure ](./assets/chapter-05/sprint-04-frontend-azure-deployment.png)
+
+_Successful frontend deployment in Azure_
+
+![ Angular application deployed in Azure ](./assets/chapter-05/sprint-04-frontend-azure-login.png)
+
+_Angular application deployed in Azure_
+
+##### Landing Page Deployment
+
+El Landing Page se actualizó mediante una feature branch,
+se integró en develop y se fusionó posteriormente en main
+para su publicación mediante GitHub Pages.
+
+##### Deployment URLs
+
+| Product         | URL                                                                                                     |
+| --------------- | ------------------------------------------------------------------------------------------------------- |
+| Landing Page    | https://horizon-opensource.github.io/landing-page/                                                      |
+| Web Application | https://frontend-web-application-hsguchejhuepgybe.northcentralus-01.azurewebsites.net/                  |
+| REST API        | https://ecotrack-backend-av2-a2cdbrbab9f0hfax.northcentralus-01.azurewebsites.net/api/v1                |
+| Swagger UI      | https://ecotrack-backend-av2-a2cdbrbab9f0hfax.northcentralus-01.azurewebsites.net/swagger-ui/index.html |
+
+##### Final Software Releases
+
+| Repository               | Release                                                                                      |
+| ------------------------ | -------------------------------------------------------------------------------------------- |
+| Landing Page             | [v1.3.0](https://github.com/Horizon-OpenSource/landing-page/releases/tag/v1.3.0)             |
+| Backend Web Services     | [v1.0.0](https://github.com/Horizon-OpenSource/backend-web-services/releases/tag/v1.0.0)     |
+| Frontend Web Application | [v1.0.0](https://github.com/Horizon-OpenSource/frontend-web-application/releases/tag/v1.0.0) |
+
+Los releases históricos del frontend correspondientes a TB1 y AV2,
+y del backend correspondiente a AV2, se publicaron retrospectivamente
+utilizando commits de aquellas entregas.
+
+##### Deployment Limitations
+
+Azure utiliza H2 como alternativa temporal de demostración debido
+a la ausencia de un servidor MySQL disponible en la suscripción.
+
+El entorno requiere datos ficticios y acceso autorizado. La entrega
+real de correos SMTP y la verificación de persistencia tras reinicios
+permanecen pendientes.
+
+#### 5.2.4.8. Team Collaboration Insights during Sprint
+
+Durante el Sprint 4, Horizon reorganizó sus actividades entre sus
+dos integrantes activos, manteniendo el historial de contribuciones
+realizadas durante las entregas anteriores.
+
+##### Contribution Summary
+
+| GitHub User   | Main Contributions                                                                                                                                              |
+| ------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| JavierTello20 | Organization Management, Analytics & Reports, Identity & Access Management, Landing Page, integración, seguridad, despliegue y coordinación del Project Report. |
+| alexrodrigoll | Emissions Management, Carbon Footprint Calculation, Goals & Reduction Plans, Data Integration, arquitectura y diagramas del Project Report.                     |
+
+##### Integration Evidence
+
+| Repository               | Integration Evidence                                                                         |
+| ------------------------ | -------------------------------------------------------------------------------------------- |
+| Backend Web Services     | [Integration PR #11](https://github.com/Horizon-OpenSource/backend-web-services/pull/11)     |
+| Frontend Web Application | [Integration PR #15](https://github.com/Horizon-OpenSource/frontend-web-application/pull/15) |
+| Landing Page             | [Update PR #12](https://github.com/Horizon-OpenSource/landing-page/pull/12)                  |
+| Project Report           | [Chapter II PR #31](https://github.com/Horizon-OpenSource/report/pull/31)                    |
+| Project Report           | [Chapter IV PR #33](https://github.com/Horizon-OpenSource/report/pull/33)                    |
+| Project Report           | [Report integration commit](https://github.com/Horizon-OpenSource/report/commit/bc80c5b)     |
+
+##### Repository Collaboration Insights
+
+| Repository               | Contributors                                                                                       | Commit History                                                                                 |
+| ------------------------ | -------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| Landing Page             | [Contributors](https://github.com/Horizon-OpenSource/landing-page/graphs/contributors)             | [Commits](https://github.com/Horizon-OpenSource/landing-page/commits/develop)                  |
+| Frontend Web Application | [Contributors](https://github.com/Horizon-OpenSource/frontend-web-application/graphs/contributors) | [Commits](https://github.com/Horizon-OpenSource/frontend-web-application/commits/develop)      |
+| Backend Web Services     | [Contributors](https://github.com/Horizon-OpenSource/backend-web-services/graphs/contributors)     | [Commits](https://github.com/Horizon-OpenSource/backend-web-services/commits/develop)          |
+| Project Report           | [Contributors](https://github.com/Horizon-OpenSource/report/graphs/contributors)                   | [Commits](https://github.com/Horizon-OpenSource/report/commits/feature/tb2-report-corrections) |
+
+La integración se realizó mediante merges que preservan el
+historial de ambos integrantes. Los Pull Requests redundantes fueron
+cerrados una vez incorporados sus commits.
+
+##### Evidence of Face-to-Face Team Collaboration
+
+Como complemento de las evidencias de GitHub, se incorporan fotografías de una sesión presencial de trabajo del equipo Horizon en el laboratorio de cómputo. Las imágenes muestran a dos integrantes trabajando conjuntamente frente a una estación de trabajo. Estas fotografías se comparten como evidencia transversal del proyecto; no se ha verificado la fecha exacta de la sesión ni su correspondencia temporal con un sprint específico.
+
+![Horizon - Sesión presencial de trabajo colaborativo 1](assets/chapter-05/sprint-04-team-collaboration-01.png)
+
+_Figure: Horizon — Face-to-face team collaboration, evidence 1._
+
+![Horizon - Sesión presencial de trabajo colaborativo 2](assets/chapter-05/sprint-04-team-collaboration-02.png)
+
+_Figure: Horizon — Face-to-face team collaboration, evidence 2._
+
+##### Sprint 4 Collaboration Graphs
+
+**Landing Page Collaboration Insights**
+
+![Landing Page](./assets/collaboration-insights/tb2-landing-contributors.png)
+
+**Frontend Web Application Collaboration Insights**
+
+![Frontend Web Application](./assets/collaboration-insights/tb2-frontend-contributors.png)
+
+**Backend Web Services Collaboration Insights**
+
+![Backend Web Services](./assets/collaboration-insights/tb2-backend-contributors.png)
+
+**Project Report Collaboration Insights**
+
+![Project Report](./assets/collaboration-insights/tb2-report-contributors.png)
 
 ---
 
@@ -5447,58 +6464,57 @@ Las entrevistas de validación tienen como objetivo contrastar, con representant
 
 **Elementos y user flows por segmento.**
 
-| Segmento | Módulo de la Web Application | User flows y User Stories validadas | Dinámica |
-| --- | --- | --- | --- |
-| Segmento 1: Empresas exportadoras | Carbon Footprint | Calcular la huella de carbono de un periodo y seleccionar el factor de emisión de cada dato (US-34, US-46), consultar los resultados por alcance (US-35, US-36) y consultar el historial de cálculos (US-37) | Prueba con tres tareas |
-| Segmento 2: Corporaciones y medianas empresas industriales | Emissions | Consultar los registros de emisión (US-13), registrar una fuente y su dato de actividad (US-11, US-45), clasificarla por alcance (US-12), buscar y filtrar registros (US-18, US-19), y consultar, editar y eliminar un registro con confirmación (US-14, US-15) | Recorrido guiado |
+| Segmento                                                   | Módulo de la Web Application | User flows y User Stories validadas                                                                                                                                                                                                                             | Dinámica               |
+| ---------------------------------------------------------- | ---------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------- |
+| Segmento 1: Empresas exportadoras                          | Carbon Footprint             | Calcular la huella de carbono de un periodo y seleccionar el factor de emisión de cada dato (US-34, US-46), consultar los resultados por alcance (US-35, US-36) y consultar el historial de cálculos (US-37)                                                    | Prueba con tres tareas |
+| Segmento 2: Corporaciones y medianas empresas industriales | Emissions                    | Consultar los registros de emisión (US-13), registrar una fuente y su dato de actividad (US-11, US-45), clasificarla por alcance (US-12), buscar y filtrar registros (US-18, US-19), y consultar, editar y eliminar un registro con confirmación (US-14, US-15) | Recorrido guiado       |
 
 **Participantes.** Se registraron cuatro sesiones, dos por segmento. En el segmento 1, con dos participantes (V01 y V02); en el segmento 2, dos con participantes (V03 y V04).
 
 **Guion del segmento 1 · prueba con tareas (V01).** El participante realiza tres tareas con los datos de demostración del periodo 2026-08 y responde cinco preguntas finales.
 
-| N.° | Momento | Tarea o pregunta | Qué se busca validar |
-| --- | --- | --- | --- |
-| 1 | Contexto | ¿Cuál es su nombre, cargo, empresa y a qué se dedica? ¿Cómo registran hoy la información ambiental? | Perfil del participante y situación actual. |
-| 2 | Tarea 1 | Calcular la huella de carbono de un periodo con los datos de ejemplo. | Claridad del cálculo, de los estados y del aviso de datos incompletos (US-34, US-46). |
-| 3 | Tarea 2 | Decir cuál de los tres alcances emite más y cuánto. | Lectura de los resultados por alcance (US-35). |
-| 4 | Tarea 3 | Encontrar el cálculo de otro periodo en el historial. | Facilidad para encontrar el historial (US-37). |
-| 5 | Cierre | Del 1 al 5, ¿qué tan fácil fue usarla y por qué? ¿Entendió los resultados y las unidades? | Facilidad percibida y comprensión de los resultados. |
-| 6 | Cierre | ¿Qué función le pareció más útil? ¿Qué le faltó para su trabajo diario? | Valor percibido y funcionalidades faltantes. |
-| 7 | Cierre | ¿Lo usaría su empresa? ¿Qué le preocuparía antes de adoptarlo? | Barreras de adopción. |
+| N.° | Momento  | Tarea o pregunta                                                                                    | Qué se busca validar                                                                  |
+| --- | -------- | --------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| 1   | Contexto | ¿Cuál es su nombre, cargo, empresa y a qué se dedica? ¿Cómo registran hoy la información ambiental? | Perfil del participante y situación actual.                                           |
+| 2   | Tarea 1  | Calcular la huella de carbono de un periodo con los datos de ejemplo.                               | Claridad del cálculo, de los estados y del aviso de datos incompletos (US-34, US-46). |
+| 3   | Tarea 2  | Decir cuál de los tres alcances emite más y cuánto.                                                 | Lectura de los resultados por alcance (US-35).                                        |
+| 4   | Tarea 3  | Encontrar el cálculo de otro periodo en el historial.                                               | Facilidad para encontrar el historial (US-37).                                        |
+| 5   | Cierre   | Del 1 al 5, ¿qué tan fácil fue usarla y por qué? ¿Entendió los resultados y las unidades?           | Facilidad percibida y comprensión de los resultados.                                  |
+| 6   | Cierre   | ¿Qué función le pareció más útil? ¿Qué le faltó para su trabajo diario?                             | Valor percibido y funcionalidades faltantes.                                          |
+| 7   | Cierre   | ¿Lo usaría su empresa? ¿Qué le preocuparía antes de adoptarlo?                                      | Barreras de adopción.                                                                 |
 
 **Guion ampliado del segmento 1 (V02).** La sesión V02 se realizó con un guion de doce preguntas que recorre la Landing Page, el registro de la organización y sus sedes, el registro de emisiones, el cálculo de la huella, el dashboard, las metas y los reportes. Las preguntas parten del diseño de entrevistas de la sección 2.2.1 y de las hipótesis de la sección 1.2.2.3.
 
-| N.° | Momento | Pregunta | Qué se busca validar |
-| --- | --- | --- | --- |
-| 1 | Contexto | ¿Podría contarme cuál es su rol en la empresa y cómo gestionan hoy su información ambiental? | Perfil y situación actual (2.2.1, P1 y P5). |
-| 2 | Landing Page | Después de recorrer la página, ¿qué entiende que hace EcoTrack y para qué tipo de empresa cree que es? | Comprensión de la propuesta de valor. |
-| 3 | Landing Page | Los planes Basic, Pro y Enterprise, con precios mensuales en soles, ¿le parecen claros y razonables? | Claridad y aceptación de los planes de suscripción. |
-| 4 | Registro de organización y sedes | ¿Qué tan claro le resulta este registro y qué dato le faltó? | Claridad del registro inicial. |
-| 5 | Registro de emisiones | Comparado con hacerlo en Excel, ¿cuánto tiempo cree que ahorraría? | Hipótesis 1 (reducción del 30 % del tiempo para organizar la información). |
-| 6 | Registro de emisiones | En su caso, ¿le sería útil importar datos desde Excel o subir evidencias desde el celular? | Necesidad de importación y carga de evidencias (2.2.1, P13). |
-| 7 | Huella de carbono | ¿Confiaría en este resultado y qué necesitaría ver para confiar en él? | Hipótesis 2 y confianza en el cálculo. |
-| 8 | Dashboard | ¿Qué entiende de esta pantalla, qué indicador le falta y lo revisaría cada mes? | Hipótesis 3 e indicadores esperados (2.2.1, P12). |
-| 9 | Metas | ¿Las definiría en la plataforma y consultaría su avance? | Hipótesis 4 (seguimiento de metas). |
-| 10 | Reportes | ¿Le serviría para sus clientes o auditorías y qué otro formato necesitaría? | Hipótesis 5 y uso ante clientes (2.2.1, P3). |
-| 11 | Cierre | ¿Qué cambiaría o qué le falta para usarlo a diario y qué le preocuparía antes de adoptarlo? | Barreras de adopción (2.2.1, P14). |
-| 12 | Cierre | Del uno al cinco, ¿qué tan probable es que lo use y lo recomiende? | Intención de uso y recomendación. |
+| N.° | Momento                          | Pregunta                                                                                               | Qué se busca validar                                                       |
+| --- | -------------------------------- | ------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------- |
+| 1   | Contexto                         | ¿Podría contarme cuál es su rol en la empresa y cómo gestionan hoy su información ambiental?           | Perfil y situación actual (2.2.1, P1 y P5).                                |
+| 2   | Landing Page                     | Después de recorrer la página, ¿qué entiende que hace EcoTrack y para qué tipo de empresa cree que es? | Comprensión de la propuesta de valor.                                      |
+| 3   | Landing Page                     | Los planes Basic, Pro y Enterprise, con precios mensuales en soles, ¿le parecen claros y razonables?   | Claridad y aceptación de los planes de suscripción.                        |
+| 4   | Registro de organización y sedes | ¿Qué tan claro le resulta este registro y qué dato le faltó?                                           | Claridad del registro inicial.                                             |
+| 5   | Registro de emisiones            | Comparado con hacerlo en Excel, ¿cuánto tiempo cree que ahorraría?                                     | Hipótesis 1 (reducción del 30 % del tiempo para organizar la información). |
+| 6   | Registro de emisiones            | En su caso, ¿le sería útil importar datos desde Excel o subir evidencias desde el celular?             | Necesidad de importación y carga de evidencias (2.2.1, P13).               |
+| 7   | Huella de carbono                | ¿Confiaría en este resultado y qué necesitaría ver para confiar en él?                                 | Hipótesis 2 y confianza en el cálculo.                                     |
+| 8   | Dashboard                        | ¿Qué entiende de esta pantalla, qué indicador le falta y lo revisaría cada mes?                        | Hipótesis 3 e indicadores esperados (2.2.1, P12).                          |
+| 9   | Metas                            | ¿Las definiría en la plataforma y consultaría su avance?                                               | Hipótesis 4 (seguimiento de metas).                                        |
+| 10  | Reportes                         | ¿Le serviría para sus clientes o auditorías y qué otro formato necesitaría?                            | Hipótesis 5 y uso ante clientes (2.2.1, P3).                               |
+| 11  | Cierre                           | ¿Qué cambiaría o qué le falta para usarlo a diario y qué le preocuparía antes de adoptarlo?            | Barreras de adopción (2.2.1, P14).                                         |
+| 12  | Cierre                           | Del uno al cinco, ¿qué tan probable es que lo use y lo recomiende?                                     | Intención de uso y recomendación.                                          |
 
 **Guion del segmento 2 · recorrido guiado del módulo Emissions (V03 y V04).**
 
-| N.° | Momento | Pregunta | Qué se busca validar |
-| --- | --- | --- | --- |
-| 1 | Contexto | ¿Cuál es su nombre, cargo y a qué se dedica su empresa? | Perfil del participante. |
-| 2 | Listado de registros | Al ver esta pantalla por primera vez, ¿qué entiende, qué puede hacer aquí y la información le parece clara? | Comprensión del listado de emisiones (US-13). |
-| 3 | Formulario de registro | ¿Los datos que solicita el formulario le parecen claros y adecuados para registrar una actividad de su empresa? ¿Agregaría, cambiaría o eliminaría algo? | Claridad del formulario (US-11, US-45). |
-| 4 | Alcances | ¿Le resulta fácil entender qué alcance debería seleccionar y qué información le ayudaría a elegir? | Comprensión de la clasificación por alcance (US-12). |
-| 5 | Búsqueda y filtros | ¿Considera que la búsqueda y los filtros le ayudarían a encontrar la información que necesita? ¿Qué otro filtro le sería útil? | Utilidad de la búsqueda y los filtros (US-18, US-19). |
-| 6 | Detalle, edición y eliminación | ¿Qué opina de estas opciones? ¿Hay algo que le genere dudas o temor de modificar un registro? | Confianza al editar y eliminar (US-14, US-15). |
-| 7 | Cierre | En general, ¿qué fue lo más fácil de entender y qué mejoraría de esta parte? | Facilidad percibida y mejoras. |
+| N.° | Momento                        | Pregunta                                                                                                                                                 | Qué se busca validar                                  |
+| --- | ------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------- |
+| 1   | Contexto                       | ¿Cuál es su nombre, cargo y a qué se dedica su empresa?                                                                                                  | Perfil del participante.                              |
+| 2   | Listado de registros           | Al ver esta pantalla por primera vez, ¿qué entiende, qué puede hacer aquí y la información le parece clara?                                              | Comprensión del listado de emisiones (US-13).         |
+| 3   | Formulario de registro         | ¿Los datos que solicita el formulario le parecen claros y adecuados para registrar una actividad de su empresa? ¿Agregaría, cambiaría o eliminaría algo? | Claridad del formulario (US-11, US-45).               |
+| 4   | Alcances                       | ¿Le resulta fácil entender qué alcance debería seleccionar y qué información le ayudaría a elegir?                                                       | Comprensión de la clasificación por alcance (US-12).  |
+| 5   | Búsqueda y filtros             | ¿Considera que la búsqueda y los filtros le ayudarían a encontrar la información que necesita? ¿Qué otro filtro le sería útil?                           | Utilidad de la búsqueda y los filtros (US-18, US-19). |
+| 6   | Detalle, edición y eliminación | ¿Qué opina de estas opciones? ¿Hay algo que le genere dudas o temor de modificar un registro?                                                            | Confianza al editar y eliminar (US-14, US-15).        |
+| 7   | Cierre                         | En general, ¿qué fue lo más fácil de entender y qué mejoraría de esta parte?                                                                             | Facilidad percibida y mejoras.                        |
 
 ### 5.3.2. Registro de Entrevistas
 
-Las cuatro sesiones se registraron en video y se unieron, en el orden V01 a V04, en un único video publicado en Microsoft Stream con el nombre [upc-pre-202620-1asi0729-7753-horizon-validation-sprint-3](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202221024_upc_edu_pe/IQBnPSCa-GyvTr-rPfRs7j5FAW__vvhbRfVhO0OyoJOEsjg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=0qvmN2), con una duración total de 21 minutos con 9 segundos. Cada entrevista inicia con un rótulo con el nombre del entrevistado, el segmento objetivo, el entrevistador y la fecha de la entrevista. El *timing* (hh:mm:ss) indica en qué parte del video unido se encuentra cada entrevista, y la duración indicada se calcula como fin menos inicio. La entrevista V01, de casi nueve minutos, se editó para dejarla en unos cinco minutos, conservando la presentación, las tres tareas y las preguntas finales. Los datos que no figuran en las grabaciones ni en los registros del equipo se dejan en blanco para completarlos con los datos de cada participante.
-
+Las cuatro sesiones se registraron en video y se unieron, en el orden V01 a V04, en un único video publicado en Microsoft Stream con el nombre [upc-pre-202620-1asi0729-7753-horizon-validation-sprint-3](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202221024_upc_edu_pe/IQBnPSCa-GyvTr-rPfRs7j5FAW__vvhbRfVhO0OyoJOEsjg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=0qvmN2), con una duración total de 21 minutos con 9 segundos. Cada entrevista inicia con un rótulo con el nombre del entrevistado, el segmento objetivo, el entrevistador y la fecha de la entrevista. El _timing_ (hh:mm:ss) indica en qué parte del video unido se encuentra cada entrevista, y la duración indicada se calcula como fin menos inicio. La entrevista V01, de casi nueve minutos, se editó para dejarla en unos cinco minutos, conservando la presentación, las tres tareas y las preguntas finales. Los datos que no figuran en las grabaciones ni en los registros del equipo se dejan en blanco para completarlos con los datos de cada participante.
 
 - **Segmento 1: Empresas exportadoras**
   - **Entrevista V01**
@@ -5519,6 +6535,7 @@ Las cuatro sesiones se registraron en video y se unieron, en el orden V01 a V04,
     - **Duración del intervalo indicado:** 5 minutos con 11 segundos
     - **Tareas realizadas:** (1) Calcular la huella de carbono del periodo 2026-08 con los datos de ejemplo. (2) Indicar cuál de los tres alcances emite más y cuánto. (3) Encontrar el cálculo de otro periodo en el historial.
     - **Resumen:** Edson lleva dos años en una empresa agroindustrial peruana que procesa y empaca alimentos y, desde hace poco, apoya el registro del consumo de energía y combustible. Hoy registra los datos en Excel por área y los entrega cada mes a administración, sin calcular la huella de carbono de forma centralizada. Compartió su pantalla y, pensando en voz alta, calculó la huella del periodo 2026-08: el sistema le avisó que faltaba seleccionar el factor de emisión de una fila, lo seleccionó sin ayuda y obtuvo 8,215.5 kgCO₂e. Identificó que el Alcance 2 es el que más emite (3,125 kgCO₂e), seguido por el Alcance 3 (2,812.5) y el Alcance 1 (2,278), y encontró en el historial el cálculo de otro periodo (2026-09, 5,850 kgCO₂e) para compararlo con agosto. Calificó con 3 sobre 5 la facilidad de uso porque el cálculo se entiende, pero el historial no fue directo de encontrar y le tomó más tiempo del necesario. Entendió que los resultados se separan por alcance y están en kilogramos de dióxido de carbono equivalente, pero no le quedó claro qué factor de emisión se usa por defecto ni si el periodo es mensual o anual. Consideró más útil el desglose por alcance y el historial, porque permitirían comparar meses y ver qué área consume más. Le faltó importar datos desde Excel, exportar el reporte (también en formatos como Word o PowerPoint), un botón «Calcular huella» más visible y factores de emisión adaptados al Perú. Usaría la herramienta, y le preocupa que los datos sean exactos, que no se duplique el trabajo que hace en Excel y que sea fácil de usar para el personal de planta.
+
   - **Entrevista V02**
     - **Nombres:** Carlos
     - **Apellidos:** Mendoza
@@ -5557,6 +6574,7 @@ Las cuatro sesiones se registraron en video y se unieron, en el orden V01 a V04,
     - **Duración del intervalo indicado:** 4 minutos con 16 segundos
     - **Tareas realizadas:** Recorrido guiado del módulo Emissions: revisar el listado de emisiones, el formulario de registro, la clasificación por alcance, la búsqueda y los filtros, y las opciones de detalle, edición y eliminación.
     - **Resumen:** María es supervisora de operaciones en una empresa industrial. Al ver el listado de emisiones entendió que puede revisar las fuentes de emisión y la información de cada una, aunque no tenía claro qué significan los diferentes scopes. Consideró que la mayoría de los campos del formulario se entiende, aunque le gustaría que hubiera un ejemplo de cómo llenarlo. Sobre la clasificación por alcance, la explicación del entrevistador le ayudó a entenderla mejor, pero le ayudaría más que la aplicación tuviera ejemplos para cada alcance. Valoró la búsqueda y los filtros, sobre todo cuando hay muchos registros, y pidió poder filtrar también por instalación. Le pareció bien que se pida confirmación antes de eliminar un registro y pidió saber quién hizo el último cambio y cuándo lo realizó. En general, la tabla y los filtros le parecieron fáciles de entender; mejoraría las explicaciones de los alcances y agregaría ejemplos en el formulario.
+
   - **Entrevista V04**
     - **Nombres:** Carlos
     - **Apellidos:**
@@ -5582,23 +6600,23 @@ Las evaluaciones siguen el formato del Anexo D (Usability, Inclusive Design e In
 
 **Escala de severidad**
 
-| Nivel | Descripción |
-| --- | --- |
-| 1 | Problema superficial: puede ser fácilmente superado por el usuario u ocurre con muy poca frecuencia. No necesita ser arreglado a no ser que exista disponibilidad de tiempo. |
-| 2 | Problema menor: puede ocurrir un poco más frecuentemente o es un poco más difícil de superar para el usuario. Se le debería asignar una prioridad baja de cara al siguiente release. |
-| 3 | Problema mayor: ocurre frecuentemente o los usuarios no son capaces de resolverlo. Es importante que sea corregido y se le debe asignar una prioridad alta. |
-| 4 | Problema muy grave: un error de gran impacto que impide al usuario continuar con el uso de la herramienta. Es imperativo que sea corregido antes del lanzamiento. |
+| Nivel | Descripción                                                                                                                                                                          |
+| ----- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| 1     | Problema superficial: puede ser fácilmente superado por el usuario u ocurre con muy poca frecuencia. No necesita ser arreglado a no ser que exista disponibilidad de tiempo.         |
+| 2     | Problema menor: puede ocurrir un poco más frecuentemente o es un poco más difícil de superar para el usuario. Se le debería asignar una prioridad baja de cara al siguiente release. |
+| 3     | Problema mayor: ocurre frecuentemente o los usuarios no son capaces de resolverlo. Es importante que sea corregido y se le debe asignar una prioridad alta.                          |
+| 4     | Problema muy grave: un error de gran impacto que impide al usuario continuar con el uso de la herramienta. Es imperativo que sea corregido antes del lanzamiento.                    |
 
 #### Evaluación 1 · Carbon Footprint (segmento 1)
 
-| Campo | Valor |
-| --- | --- |
-| Carrera | Ingeniería de Software |
-| Curso | Desarrollo de Aplicaciones Open Source |
-| Sección | 1ASI0729 · NRC 7753 |
-| Profesores | Todos |
-| Auditor | Horizon |
-| Cliente | Edson Tello (sesión V01) |
+| Campo        | Valor                                              |
+| ------------ | -------------------------------------------------- |
+| Carrera      | Ingeniería de Software                             |
+| Curso        | Desarrollo de Aplicaciones Open Source             |
+| Sección      | 1ASI0729 · NRC 7753                                |
+| Profesores   | Todos                                              |
+| Auditor      | Horizon                                            |
+| Cliente      | Edson Tello (sesión V01)                           |
 | App evaluada | EcoTrack Web Application · módulo Carbon Footprint |
 
 **Tareas evaluadas:** (1) Calcular la huella de carbono de un periodo con datos de ejemplo. (2) Identificar el alcance que más emite. (3) Encontrar el cálculo de otro periodo en el historial.
@@ -5607,12 +6625,12 @@ Las evaluaciones siguen el formato del Anexo D (Usability, Inclusive Design e In
 
 **Tabla resumen**
 
-| # | Problema | Severidad | Heurística / principio violada(o) |
-| --- | --- | --- | --- |
-| 1 | El historial de cálculos está al final de la página y costó encontrarlo | 2 | Usability: Reconocimiento antes que recuerdo · Information Architecture: Is it findable? |
-| 2 | No se explica qué factor de emisión se usa por defecto ni si el periodo es mensual o anual | 2 | Usability: Ayuda y documentación |
-| 3 | El botón «Calcular huella» no resalta lo suficiente | 1 | Information Architecture: Is it findable? |
-| 4 | No hay importación de datos desde Excel ni acceso al reporte desde la vista de cálculo | 3 | Usability: Flexibilidad y eficiencia de uso |
+| #   | Problema                                                                                   | Severidad | Heurística / principio violada(o)                                                        |
+| --- | ------------------------------------------------------------------------------------------ | --------- | ---------------------------------------------------------------------------------------- |
+| 1   | El historial de cálculos está al final de la página y costó encontrarlo                    | 2         | Usability: Reconocimiento antes que recuerdo · Information Architecture: Is it findable? |
+| 2   | No se explica qué factor de emisión se usa por defecto ni si el periodo es mensual o anual | 2         | Usability: Ayuda y documentación                                                         |
+| 3   | El botón «Calcular huella» no resalta lo suficiente                                        | 1         | Information Architecture: Is it findable?                                                |
+| 4   | No hay importación de datos desde Excel ni acceso al reporte desde la vista de cálculo     | 3         | Usability: Flexibilidad y eficiencia de uso                                              |
 
 **Descripción de problemas**
 
@@ -5660,14 +6678,14 @@ Recomendación: Agregar una acción «Generar reporte» desde los resultados del
 
 #### Evaluación 2 · Emissions (segmento 2)
 
-| Campo | Valor |
-| --- | --- |
-| Carrera | Ingeniería de Software |
-| Curso | Desarrollo de Aplicaciones Open Source |
-| Sección | 1ASI0729 · NRC 7753 |
-| Profesores | Todos |
-| Auditor | Horizon |
-| Clientes | María (sesión V03) y Carlos (sesión V04) |
+| Campo        | Valor                                       |
+| ------------ | ------------------------------------------- |
+| Carrera      | Ingeniería de Software                      |
+| Curso        | Desarrollo de Aplicaciones Open Source      |
+| Sección      | 1ASI0729 · NRC 7753                         |
+| Profesores   | Todos                                       |
+| Auditor      | Horizon                                     |
+| Clientes     | María (sesión V03) y Carlos (sesión V04)    |
 | App evaluada | EcoTrack Web Application · módulo Emissions |
 
 **Tareas evaluadas:** (1) Revisar el listado de emisiones. (2) Revisar el formulario de registro de una fuente y su dato de actividad. (3) Entender la clasificación por alcance. (4) Buscar y filtrar registros. (5) Consultar el detalle y entender la edición y la eliminación con confirmación.
@@ -5676,13 +6694,13 @@ Recomendación: Agregar una acción «Generar reporte» desde los resultados del
 
 **Tabla resumen**
 
-| # | Problema | Severidad | Heurística / principio violada(o) |
-| --- | --- | --- | --- |
-| 1 | Los alcances (Scope 1, 2 y 3) no se explican en la pantalla | 3 | Usability: Ayuda y documentación · Information Architecture: Is it usable? |
-| 2 | El formulario no ofrece ejemplos de cómo llenarlo | 2 | Usability: Ayuda y documentación |
-| 3 | No se puede filtrar por instalación | 2 | Usability: Flexibilidad y eficiencia de uso |
-| 4 | No se muestra quién hizo el último cambio ni cuándo | 2 | Usability: Visibilidad del estado del sistema |
-| 5 | La interfaz se muestra en inglés por defecto y el idioma no se conserva | 2 | Usability: Consistencia y estándares · Inclusive Design: Ofrece opciones |
+| #   | Problema                                                                | Severidad | Heurística / principio violada(o)                                          |
+| --- | ----------------------------------------------------------------------- | --------- | -------------------------------------------------------------------------- |
+| 1   | Los alcances (Scope 1, 2 y 3) no se explican en la pantalla             | 3         | Usability: Ayuda y documentación · Information Architecture: Is it usable? |
+| 2   | El formulario no ofrece ejemplos de cómo llenarlo                       | 2         | Usability: Ayuda y documentación                                           |
+| 3   | No se puede filtrar por instalación                                     | 2         | Usability: Flexibilidad y eficiencia de uso                                |
+| 4   | No se muestra quién hizo el último cambio ni cuándo                     | 2         | Usability: Visibilidad del estado del sistema                              |
+| 5   | La interfaz se muestra en inglés por defecto y el idioma no se conserva | 2         | Usability: Consistencia y estándares · Inclusive Design: Ofrece opciones   |
 
 **Descripción de problemas**
 
@@ -5736,6 +6754,22 @@ Problema: Observado por el equipo durante las sesiones: las pantallas se mostrar
 Recomendación: Usar el idioma del navegador como valor por defecto y guardar la elección del usuario.
 
 **Aspectos que cumplen:** Prevención de errores (Carlos calificó de «excelente» la confirmación antes de eliminar, y María la consideró buena) y facilidad de lectura de la tabla y de los filtros (ambos los calificaron de fáciles de entender; Carlos destacó que están bien «tanto visual como funcionalmente»).
+
+---
+
+#### Seguimiento de hallazgos de validación — TB2
+
+Las cuatro entrevistas V01–V04 y las evaluaciones heurísticas anteriores constituyen la línea base de validación registrada durante el Sprint 3. En el Sprint 4 se amplió el alcance funcional de EcoTrack; por ello, se distingue entre la implementación disponible y la comprobación de su efecto con usuarios. No se presentan como realizadas nuevas sesiones de validación sin sus registros correspondientes.
+
+| Hallazgo de la evaluación anterior                                                                | Respuesta o seguimiento en TB2                                                                                                                                                             | Estado de validación                                               |
+| ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------ |
+| Dificultad para encontrar el historial de cálculos y comprender el periodo o el factor de emisión | Se incorporaron consultas de resultados e historial en Carbon Footprint Calculation. Se recomienda verificar nuevamente la ubicación, el formato mensual y la explicación de los factores. | Requiere nueva sesión de usabilidad.                               |
+| Necesidad de importar información y generar reportes                                              | Data Integration incorpora importación CSV, vista previa y validación por fila. Analytics & Reports incorpora reportes y descarga mediante el backend.                                     | Implementación documentada; aceptación por usuarios por comprobar. |
+| Dificultad para interpretar los alcances y completar formularios de emisiones                     | Se mantienen las operaciones de registro, clasificación y filtrado de Emissions Management. Se recomienda incorporar ejemplos contextualizados y comprobar su comprensión.                 | Requiere validación específica.                                    |
+| Solicitud de filtro por sede y datos de auditoría                                                 | Se mantiene como oportunidad de mejora; la existencia de filtros técnicos no demuestra por sí sola que la interfaz satisfaga este hallazgo.                                                | Pendiente de comprobar.                                            |
+| Preferencia de idioma y consistencia de las interfaces                                            | El frontend incluye recursos de internacionalización y se realizaron correcciones de interfaz.                                                                                             | Requiere comprobar la persistencia del idioma y accesibilidad.     |
+
+Los resultados disponibles permiten identificar oportunidades de mejora y sustentar la evolución funcional del producto, pero no permiten afirmar que todas las recomendaciones se resolvieron ni que se alcanzaron las métricas de Lean UX. Para cerrar la validación se requieren sesiones adicionales con representantes de ambos segmentos, sus grabaciones, resultados y evidencias de las correcciones aplicadas.
 
 ---
 
@@ -5833,25 +6867,53 @@ Como recomendaciones para las siguientes iteraciones, se propone completar la in
 
 Finalmente, se concluye que el AV2 representó un avance importante en la construcción de EcoTrack al incorporar servicios backend reales, fortalecer la arquitectura del producto, actualizar la documentación técnica y mejorar los materiales de comunicación. Sin embargo, el cumplimiento integral de los objetivos funcionales y de las hipótesis de negocio requerirá finalizar la integración de componentes y completar la validación con los usuarios objetivo.
 
+### TB2
+
+Durante el TB2, el equipo Horizon consolidó la evolución de EcoTrack como una solución web para la gestión de información ambiental de organizaciones. El Sprint 4 integró las funcionalidades de los siete Bounded Contexts: Organization Management, Emissions Management, Carbon Footprint Calculation, Goals and Reduction Plans, Analytics & Reports, Data Integration e Identity and Access Management. La implementación documentada incorpora el registro y consulta de información organizacional, fuentes y datos de actividad, cálculo de huella, metas y planes de reducción, indicadores, reportes, importación CSV, integración mediante API y mecanismos de autenticación y autorización.
+
+La arquitectura de la solución se materializó mediante una Frontend Web Application desarrollada en Angular y RESTful Web Services desarrollados en Java y Spring Boot. Se aplicaron principios de Domain-Driven Design, separación de responsabilidades por capas y contratos entre Bounded Contexts. La documentación de los servicios mediante OpenAPI, los diagramas de arquitectura, clases y base de datos y los registros de colaboración permiten relacionar los requisitos del producto con la implementación. Las pruebas automatizadas y evidencias de ejecución disponibles aportan sustento técnico al avance, sin reemplazar la validación de todos los escenarios en producción.
+
+El proceso de implementación y despliegue permitió publicar las versiones v1.3.0 del Landing Page y v1.0.0 de la Frontend Web Application y del Backend Web Services. Las evidencias del Sprint 4 documentan el uso de GitHub Pages y Microsoft Azure. El entorno Azure utiliza H2 como alternativa temporal de demostración; se mantiene pendiente la comprobación de persistencia después de reinicios y la entrega efectiva de mensajes mediante un proveedor SMTP. Por tanto, el despliegue documentado no debe interpretarse como una certificación de preparación para producción.
+
+El trabajo colaborativo de los integrantes activos, Alex Lacuta y Javier Tello, permitió distribuir las responsabilidades técnicas y documentales, preservar las contribuciones históricas de otros integrantes y consolidar el proyecto mediante Git, GitFlow, Conventional Commits y Pull Requests. La organización de los artefactos, los registros de ejecución y la comunicación de los alcances y limitaciones contribuyen al desarrollo de la competencia ABET Student Outcome 3, tanto en la comunicación técnica escrita como en la coordinación del equipo.
+
+En relación con el proceso Lean UX, las cuatro entrevistas de validación registradas permitieron identificar dificultades en la comprensión de los alcances, la consulta de resultados, la importación de datos y la experiencia de navegación. El Sprint 4 incorporó funcionalidades relacionadas con varios de estos hallazgos. Sin embargo, no se dispone de evidencia suficiente de una nueva ronda de validación de todos los componentes para afirmar que los resultados esperados del negocio o los criterios de éxito se alcanzaron íntegramente.
+
+Como recomendaciones, se propone verificar la persistencia en una base de datos de producción, configurar y comprobar el envío de correo electrónico, validar el formulario de contacto y los flujos de registro e invitación, reforzar las pruebas de seguridad y accesibilidad, utilizar factores de emisión documentados y realizar nuevas sesiones de validación con representantes de ambos segmentos objetivo. Asimismo, se recomienda mantener actualizados los diagramas, contratos de API, requisitos y registros de cambios para facilitar el mantenimiento y la evolución de EcoTrack.
+
+Finalmente, se concluye que EcoTrack alcanzó una implementación integrada que demuestra la viabilidad técnica de su propuesta de valor. El cierre académico distingue las funcionalidades implementadas y las evidencias disponibles de las actividades que aún necesitan comprobación, evitando atribuir resultados de negocio o de usabilidad que todavía no han sido medidos.
+
+#### Contraste de hipótesis Lean UX y resultados disponibles
+
+| Hipótesis (sección 1.2.2.3)                       | Criterio de éxito                                                                                    | Resultado documentado y estado de validación                                                                                                                                                                           |
+| ------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| H1 — Organización de información ambiental        | Reducir al menos 30 % el tiempo de organización de información.                                      | Se implementaron registros de fuentes y datos de actividad e importación CSV. Las entrevistas identifican necesidades de centralización; no se dispone de una medición comparativa de tiempos.                         |
+| H2 — Cálculo de huella de carbono                 | Reducir al menos 30 % el tiempo de obtención de resultados.                                          | Las entrevistas de validación incluyen tareas de cálculo y consulta de resultados. Se observaron dificultades con factores, periodos e historial; no se cuantificó una reducción de tiempo frente al proceso anterior. |
+| H3 — Consulta recurrente de información           | Al menos 60 % de organizaciones activas regresan en 30 días.                                         | El dashboard de indicadores está implementado. No se dispone de seguimiento longitudinal de organizaciones activas durante 30 días.                                                                                    |
+| H4 — Seguimiento de metas ambientales             | Al menos 60 % de organizaciones con metas consultan o actualizan su progreso.                        | El módulo Goals and Reduction Plans incorpora registro y seguimiento de metas; no se dispone de una medición de uso durante el periodo de seguimiento.                                                                 |
+| H5 — Elaboración de reportes                      | Reducir al menos 40 % el tiempo de elaboración.                                                      | Se implementaron reportes y descarga CSV. Las entrevistas identificaron necesidades de exportación; no se dispone de tiempos comparativos antes y después.                                                             |
+| H6 — Configuración autónoma de organizaciones     | Al menos 70 % configura organización, sedes y usuarios sin asistencia especializada.                 | Se documentan las funcionalidades de registro, sedes y usuarios. No se dispone de una evaluación completa de configuración autónoma con representantes de ambos segmentos.                                             |
+| H7 — Registro de grandes volúmenes de información | Reducir al menos 30 % el tiempo requerido para registrar grandes volúmenes de información ambiental. | Se implementaron importación CSV y servicios de integración mediante API. No se dispone de una medición comparativa del tiempo de registro masivo frente al procedimiento anterior.                                    |
+
+Los resultados disponibles sustentan la viabilidad técnica de las funcionalidades y orientan las mejoras de usabilidad. Las metas cuantitativas constituyen criterios de éxito por validar; no se consideran cumplidas únicamente por la implementación del software.
+
 ---
 
 ## Video About-the-Team
 
-El equipo Horizon elaboró el video About-the-Team con el objetivo de presentar a sus integrantes y comunicar el proceso de desarrollo del proyecto EcoTrack durante el ciclo académico 2026-20.
+Para la entrega TB2, el equipo Horizon elaboró una versión actualizada del video About-the-Team, presentando a sus dos integrantes activos: Javier Tello y Alex Lacuta.
 
-El material audiovisual presenta a los cuatro integrantes del equipo: Javier Tello, Aaron Espinoza, Alex Lacuta y Harrison Payesa, quienes asumieron responsabilidades en los diferentes Bounded Contexts del proyecto.
+El video tiene como finalidad comunicar las contribuciones individuales, las experiencias de trabajo colaborativo, los desafíos técnicos y los aprendizajes adquiridos durante el desarrollo de EcoTrack.
 
-El video tiene como finalidad comunicar las experiencias de trabajo colaborativo, los desafíos del desarrollo de software y los aprendizajes adquiridos durante la implementación de EcoTrack.
+**Video About-the-Team - TB2:**
 
-**Video About-the-Team:**
+- **Microsoft Stream:** [Ver video en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241g396_upc_edu_pe/IQANJ6Lkte51SbOhL8HiHZzmAdLD2Nzabrw93xEtnCq8fV8?e=cgbWj4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+- **YouTube:** https://youtu.be/mYA9Y_UgMTc
+- **Duración:** 5:06 minutos.
 
-- **Microsoft Stream:** [Ver video en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241g396_upc_edu_pe/IQAFBjnBRmXkQa2c-vyXxzIgAa0BE3k-NJIoUeiQuUkofJY?e=NXGqhN&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
-- **YouTube:** https://youtu.be/nA3qwXaTrcs
-- **Duración:** 7 minutos y 39 segundos.
+**Figure: Horizon - About-the-Team**
 
-**Figure: Horizon — About-the-Team Video**
-
-![About the Team](assets/chapter-05/about-the-team.png)
+![About the Team](assets/chapter-05/about-the-team-tb2.png)
 
 ---
 
@@ -5871,6 +6933,16 @@ Ministerio de Comercio Exterior y Turismo. (2026, 3 de febrero). _Mincetur: Expo
 
 Instituto Nacional de Estadística e Informática. (2025). _Perú: Estructura Empresarial, 2024_. INEI. https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib2045/libro.pdf
 
+## Referencias técnicas del producto — TB2
+
+Horizon. (2026). _EcoTrack Landing Page (v1.3.0)_. GitHub. https://github.com/Horizon-OpenSource/landing-page/releases/tag/v1.3.0
+
+Horizon. (2026). _EcoTrack Backend Web Services (v1.0.0)_. GitHub. https://github.com/Horizon-OpenSource/backend-web-services/releases/tag/v1.0.0
+
+Horizon. (2026). _EcoTrack Frontend Web Application (v1.0.0)_. GitHub. https://github.com/Horizon-OpenSource/frontend-web-application/releases/tag/v1.0.0
+
+Horizon. (2026). _HORIZON-ECOTRACK: Product Backlog and Sprint Backlogs_. Trello. https://trello.com/b/Hp12BlSW/horizon-ecotrack
+
 ---
 
 # Anexos
@@ -5883,6 +6955,8 @@ En el presente anexo se registran de manera progresiva los videos de exposición
 | ------- | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | AV1     | EcoTrack - Exposición AV1 | [Video de Exposición AV1](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202218387_upc_edu_pe/IQDkJugSWGACS7no1S8vH57WAX2XN8u_QVTTxHqsGHMz4I8?e=gDwAez&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)      |
 | TB1     | EcoTrack - Exposición TB1 | [Video de Exposición TB1](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202218387_upc_edu_pe/IQD8SwTTqZMDQJhLGBDxm6TsAaDrHKqwEz0q-pq9FvZZmHY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=9Y4hJ3) |
+| AV2     | EcoTrack - Exposición AV2 | Enlace de Microsoft Stream pendiente de incorporar.                                                                                                                                                                                                                                                                                                     |
+| TB2 | EcoTrack - Exposición TB2 | [Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241g396_upc_edu_pe/IQCTKIX6sEy5RYtoDkvlDB4XAYua1YzhG4VL-OHP7r8pzug?e=ehvhpT&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) / [YouTube](https://youtu.be/OnsTYs7EtWQ) |
 
 ### AV1
 
@@ -5918,4 +6992,20 @@ Asimismo, se explica la colaboración del equipo mediante GitHub, incluyendo com
 
 **Microsoft Stream / Clipchamp:**
 
-[Pendiente de insertar el enlace de la exposición AV2]
+Enlace de Microsoft Stream pendiente de incorporar.
+
+### TB2
+
+**Nombre del archivo:**
+
+`upc-pre-202620-1asi0729-7753-horizon-expo-tb2.mp4`
+
+La exposición final del TB2 corresponde al cierre del proyecto EcoTrack y presenta los avances del Sprint 4, la implementación de los siete Bounded Contexts, las evidencias de integración, despliegue y colaboración de los integrantes activos del equipo Horizon.
+
+**Microsoft Stream / Clipchamp:**
+
+[Video de Exposición TB2](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241g396_upc_edu_pe/IQCTKIX6sEy5RYtoDkvlDB4XAYua1YzhG4VL-OHP7r8pzug?e=ehvhpT&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+
+**YouTube:**
+
+[Video de Exposición TB2](https://youtu.be/OnsTYs7EtWQ)

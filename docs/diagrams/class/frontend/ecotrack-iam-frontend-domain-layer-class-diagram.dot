@@ -1,0 +1,10 @@
+digraph G {
+graph [bgcolor="white", rankdir=TB, pad=0.3, nodesep=0.45, ranksep=0.65, dpi=145, labelloc=t, fontsize=20, fontname="Arial", label="EcoTrack Platform - IAM Frontend Domain Layer"]
+node [shape=plain, fontname="Arial"];
+edge [fontname="Arial", fontsize=10, color="#536B7C", fontcolor="#36536A"];
+"Account" [label=<<TABLE BORDER="1" COLOR="#0B6FB3" CELLBORDER="1" CELLSPACING="0" CELLPADDING="7"><TR><TD BGCOLOR="#EAF3FC" ALIGN="CENTER"><FONT POINT-SIZE="11">«interface»</FONT><BR/><B>Account</B></TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">+ id: number<BR ALIGN="LEFT"/>+ fullName: string<BR ALIGN="LEFT"/>+ email: string<BR ALIGN="LEFT"/>+ organizationId: number | null<BR ALIGN="LEFT"/>+ role: Role | null</TD></TR></TABLE>>];
+"Role" [label=<<TABLE BORDER="1" COLOR="#0B6FB3" CELLBORDER="1" CELLSPACING="0" CELLPADDING="7"><TR><TD BGCOLOR="#EAF3FC" ALIGN="CENTER"><FONT POINT-SIZE="11">«type»</FONT><BR/><B>Role</B></TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">ADMIN<BR ALIGN="LEFT"/>ENVIRONMENTAL_ANALYST<BR ALIGN="LEFT"/>SUSTAINABILITY_LEAD<BR ALIGN="LEFT"/>OPERATIONS_MANAGER</TD></TR></TABLE>>];
+"SignInResult" [label=<<TABLE BORDER="1" COLOR="#0B6FB3" CELLBORDER="1" CELLSPACING="0" CELLPADDING="7"><TR><TD BGCOLOR="#EAF3FC" ALIGN="CENTER"><FONT POINT-SIZE="11">«interface»</FONT><BR/><B>SignInResult</B></TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">+ accessToken: string<BR ALIGN="LEFT"/>+ tokenType: string<BR ALIGN="LEFT"/>+ expiresAt: string<BR ALIGN="LEFT"/>+ user: Account</TD></TR></TABLE>>];
+"Account" -> "Role" [label="role",style=solid,arrowhead=vee];
+"SignInResult" -> "Account" [label="user",style=solid,arrowhead=vee];
+}
