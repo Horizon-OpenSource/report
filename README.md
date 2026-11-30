@@ -6956,7 +6956,7 @@ En el presente anexo se registran de manera progresiva los videos de exposición
 | AV1     | EcoTrack - Exposición AV1 | [Video de Exposición AV1](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202218387_upc_edu_pe/IQDkJugSWGACS7no1S8vH57WAX2XN8u_QVTTxHqsGHMz4I8?e=gDwAez&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)      |
 | TB1     | EcoTrack - Exposición TB1 | [Video de Exposición TB1](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202218387_upc_edu_pe/IQD8SwTTqZMDQJhLGBDxm6TsAaDrHKqwEz0q-pq9FvZZmHY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=9Y4hJ3) |
 | AV2     | EcoTrack - Exposición AV2 | Enlace de Microsoft Stream pendiente de incorporar.                                                                                                                                                                                                                                                                                                     |
-| TB2     | EcoTrack - Exposición TB2 | Enlace de Microsoft Stream pendiente de incorporar.                                                                                                                                                                                                                                                                                                     |
+| TB2 | EcoTrack - Exposición TB2 | [Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241g396_upc_edu_pe/IQCTKIX6sEy5RYtoDkvlDB4XAYua1YzhG4VL-OHP7r8pzug?e=ehvhpT&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) / [YouTube](https://youtu.be/OnsTYs7EtWQ) |
 
 ### AV1
 
@@ -7000,8 +7000,12 @@ Enlace de Microsoft Stream pendiente de incorporar.
 
 `upc-pre-202620-1asi0729-7753-horizon-expo-tb2.mp4`
 
-La exposición final del TB2 debe presentar las correcciones de los artefactos del proyecto, la implementación de los siete Bounded Contexts, las evidencias de integración y despliegue, los resultados de validación disponibles, las limitaciones y la colaboración del equipo activo.
+La exposición final del TB2 corresponde al cierre del proyecto EcoTrack y presenta los avances del Sprint 4, la implementación de los siete Bounded Contexts, las evidencias de integración, despliegue y colaboración de los integrantes activos del equipo Horizon.
 
 **Microsoft Stream / Clipchamp:**
 
-Enlace de Microsoft Stream pendiente de incorporar.
+[Video de Exposición TB2](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241g396_upc_edu_pe/IQCTKIX6sEy5RYtoDkvlDB4XAYua1YzhG4VL-OHP7r8pzug?e=ehvhpT&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+
+**YouTube:**
+
+[Video de Exposición TB2](https://youtu.be/OnsTYs7EtWQ)
