@@ -1,0 +1,37 @@
+@startuml
+title EcoTrack Platform - Analytics & Reports Database Diagram
+hide circle
+skinparam linetype ortho
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam nodesep 40
+skinparam ranksep 40
+skinparam object {
+  BackgroundColor #FFFFFF
+  BorderColor #555555
+  HeaderBackgroundColor #C9C9C9
+  FontColor #17324D
+}
+skinparam ArrowColor #444444
+map environmental_indicators {
+  PK id => bigint
+  REF organization_id => bigint NN
+  type => varchar(50) NN
+  period => varchar(20) NN
+  indicator_value => decimal(14,2) NN
+}
+map sustainability_reports {
+  PK id => bigint
+  REF organization_id => bigint NN
+  type => varchar(20) NN
+  period => varchar(20)
+  total_tonnes => decimal(14,2) NN
+  status => varchar(20) NN
+  generated_at => timestamp NN
+}
+legend bottom
+  PK: primary key | FK: explicit foreign key | UQ: unique | NN: not null
+  REF organization_id references Organization Management; no foreign key. No direct relation between these two tables.
+  SQL types are logical JPA mappings; physical types vary by database engine.
+endlegend
+@enduml

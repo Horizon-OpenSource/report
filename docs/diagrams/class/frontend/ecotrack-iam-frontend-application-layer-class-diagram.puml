@@ -3,57 +3,43 @@ title EcoTrack Platform - IAM Frontend Application Layer
 skinparam backgroundColor #FFFFFF
 skinparam shadowing false
 skinparam classAttributeIconSize 0
-skinparam classFontStyle bold
-skinparam class {
-  BackgroundColor #EAF3FC
-  BorderColor #0B6FB3
-  ArrowColor #4A4A4A
-  FontColor #17324D
-}
+skinparam classBackgroundColor #EAF3FC
+skinparam classBorderColor #0B6FB3
+skinparam classFontColor #17324D
 hide circle
-
-package "Application" {
-  class AuthFacade {
-    +currentUser: UserViewModel
-    +signIn(email: String, password: String): void
-    +signOut(): void
-    +createAccount(request: CreateUserAccountRequest): void
-    +requestPasswordReset(email: String): void
-    +resetPassword(token: String, newPassword: String): void
+hide empty members
+package "Application Layer" {
+  class AuthService {
+    -http: HttpClient
+    -baseUrl: string
+    +getToken(): string | null
+    +signUp(fullName: string, email: string, password: string): Promise<Account>
+    +signIn(email: string, password: string): Promise<Account>
+    +refresh(): Promise<Account | null>
+    +signOut(): Promise<void>
+    +forgotPassword(email: string): Promise<void>
+    +resetPassword(token: string, newPassword: string): Promise<void>
+    +acceptInvitation(token: string): Promise<Account>
+    +rememberInvitation(token: string): void
+    +getInvitation(): string | null
+    +clearInvitation(): void
   }
-
-  class UserStore {
-    +users: UserViewModel[]
-    +loading: boolean
-    +loadUsersByOrganization(organizationId: number): void
-    +assignRole(userId: number, role: RoleType): void
+  class MembershipService {
+    -http: HttpClient
+    -baseUrl: string
+    +getUsers(): Promise<Account[]>
+    +invite(email: string, role: Role): Promise<void>
+    +changeRole(userId: number, role: Role): Promise<Account>
   }
-
-  class InvitationStore {
-    +invitations: InvitationViewModel[]
-    +inviteUser(request: InviteUserRequest): void
-    +acceptInvitation(request: AcceptInvitationRequest): void
-  }
-
-  AuthFacade ..> UserStore : coordinates with
-  AuthFacade ..> InvitationStore : coordinates with
 }
-
-package "Presentation" as Frontend_iam_Presentation <<layer>> {
+package "Referenced Types" {
+  class Account <<reference>>
+  class HttpClient <<reference>>
+  class Role <<reference>>
 }
-package "Domain" as Frontend_iam_Domain <<layer>> {
-}
-package "Infrastructure" as Frontend_iam_Infrastructure <<layer>> {
-}
-
-Frontend_iam_Presentation ..> AuthFacade : dispatches
-Frontend_iam_Presentation ..> UserStore : dispatches
-Frontend_iam_Presentation ..> InvitationStore : dispatches
-AuthFacade ..> Frontend_iam_Domain : updates
-UserStore ..> Frontend_iam_Domain : updates
-InvitationStore ..> Frontend_iam_Domain : updates
-AuthFacade ..> Frontend_iam_Infrastructure : requests
-UserStore ..> Frontend_iam_Infrastructure : requests
-InvitationStore ..> Frontend_iam_Infrastructure : requests
-
+AuthService ..> HttpClient
+AuthService ..> Account
+MembershipService ..> HttpClient
+MembershipService ..> Account
+MembershipService ..> Role
 @enduml

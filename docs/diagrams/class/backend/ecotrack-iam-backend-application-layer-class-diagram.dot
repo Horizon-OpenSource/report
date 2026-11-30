@@ -1,0 +1,51 @@
+digraph G {
+graph [bgcolor="white", rankdir=TB, pad=0.24, nodesep=0.35, ranksep=0.65, dpi=160, fontname="Arial", fontsize=23, labelloc=t, label="EcoTrack Platform - IAM Backend Application Layer"];
+node [shape=plain, fontname="Arial"];
+edge [color="#657B8A", style=dashed, constraint=false, arrowhead=open, arrowsize=0.7];
+subgraph cluster_application { label="Application Layer"; color="#9DB3C4"; fontname="Arial"; fontsize=16;
+UserAccountService [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6" COLOR="#0B6FB3"><TR><TD BGCOLOR="#EAF3FC" ALIGN="CENTER"><FONT COLOR="#17324D"><B>UserAccountService</B></FONT></TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">- repository: UserAccountRepository<BR ALIGN="LEFT"/>- passwordEncoder: PasswordEncoder</TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">+ register(fullName: String, email: String, password: String): UserAccount</TD></TR></TABLE>>];
+MembershipService [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6" COLOR="#0B6FB3"><TR><TD BGCOLOR="#EAF3FC" ALIGN="CENTER"><FONT COLOR="#17324D"><B>MembershipService</B></FONT></TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">- accounts: UserAccountRepository<BR ALIGN="LEFT"/>- codes: ActionCodeRepository<BR ALIGN="LEFT"/>- emailGateway: EmailGateway</TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">+ invite(administratorId: Long, email: String, role: Role): void<BR ALIGN="LEFT"/>+ acceptInvitation(userId: Long, token: String): AccountView<BR ALIGN="LEFT"/>+ listUsers(administratorId: Long): List&lt;AccountView&gt;<BR ALIGN="LEFT"/>+ changeRole(administratorId: Long, targetUserId: Long, newRole: Role): AccountView</TD></TR></TABLE>>];
+PasswordRecoveryService [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6" COLOR="#0B6FB3"><TR><TD BGCOLOR="#EAF3FC" ALIGN="CENTER"><FONT COLOR="#17324D"><B>PasswordRecoveryService</B></FONT></TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">- accounts: UserAccountRepository<BR ALIGN="LEFT"/>- codes: ActionCodeRepository<BR ALIGN="LEFT"/>- sessions: UserSessionRepository<BR ALIGN="LEFT"/>- encoder: PasswordEncoder<BR ALIGN="LEFT"/>- emailGateway: EmailGateway</TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">+ requestRecovery(email: String): void<BR ALIGN="LEFT"/>+ resetPassword(token: String, newPassword: String): void</TD></TR></TABLE>>];
+SessionService [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6" COLOR="#0B6FB3"><TR><TD BGCOLOR="#EAF3FC" ALIGN="CENTER"><FONT COLOR="#17324D"><B>SessionService</B></FONT></TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">- accounts: UserAccountRepository<BR ALIGN="LEFT"/>- sessions: UserSessionRepository<BR ALIGN="LEFT"/>- encoder: PasswordEncoder<BR ALIGN="LEFT"/>- dummyHash: String</TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">+ signIn(email: String, password: String): SignInResult<BR ALIGN="LEFT"/>+ authenticate(token: String): Optional&lt;AccountView&gt;<BR ALIGN="LEFT"/>+ signOut(token: String): void</TD></TR></TABLE>>];
+OrganizationOnboardingService [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6" COLOR="#0B6FB3"><TR><TD BGCOLOR="#EAF3FC" ALIGN="CENTER"><FONT COLOR="#17324D"><B>OrganizationOnboardingService</B></FONT></TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">- accounts: UserAccountRepository<BR ALIGN="LEFT"/>- organizations: OrganizationCommandService</TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">+ registerOrganization(userId: Long, command: CreateOrganizationCommand): Organization</TD></TR></TABLE>>];
+AccountView [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6" COLOR="#0B6FB3"><TR><TD BGCOLOR="#EAF3FC"><FONT POINT-SIZE="10">«record»</FONT></TD></TR><TR><TD BGCOLOR="#EAF3FC" ALIGN="CENTER"><FONT COLOR="#17324D"><B>AccountView</B></FONT></TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">+ id: Long<BR ALIGN="LEFT"/>+ fullName: String<BR ALIGN="LEFT"/>+ email: String<BR ALIGN="LEFT"/>+ organizationId: Long<BR ALIGN="LEFT"/>+ role: Role</TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">+ {static} from(account: UserAccount): AccountView</TD></TR></TABLE>>];
+SignInResult [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6" COLOR="#0B6FB3"><TR><TD BGCOLOR="#EAF3FC"><FONT POINT-SIZE="10">«record»</FONT></TD></TR><TR><TD BGCOLOR="#EAF3FC" ALIGN="CENTER"><FONT COLOR="#17324D"><B>SignInResult</B></FONT></TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">+ accessToken: String<BR ALIGN="LEFT"/>+ tokenType: String<BR ALIGN="LEFT"/>+ expiresAt: Instant<BR ALIGN="LEFT"/>+ user: AccountView</TD></TR></TABLE>>];
+{rank=same; UserAccountService; MembershipService;}
+{rank=same; PasswordRecoveryService; SessionService;}
+{rank=same; OrganizationOnboardingService; AccountView;{rank=same; ActionCodeRepository; EmailGateway; PasswordEncoder;}
+{rank=same; OrganizationCommandService; UserAccountRepository; UserSessionRepository;}
+ActionCodeRepository -> OrganizationCommandService [style=invis, constraint=true, weight=80];
+EmailGateway -> UserAccountRepository [style=invis, constraint=true, weight=80];
+PasswordEncoder -> UserSessionRepository [style=invis, constraint=true, weight=80];
+}
+SignInResult -> ActionCodeRepository [style=invis, constraint=true, weight=80];
+UserAccountService -> PasswordRecoveryService -> OrganizationOnboardingService -> SignInResult [style=invis, constraint=true, weight=80];
+MembershipService -> SessionService -> AccountView [style=invis, constraint=true, weight=80];
+}
+subgraph cluster_refs { label="Referenced Types"; color="#9DB3C4"; fontname="Arial"; fontsize=16;
+ActionCodeRepository [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6" COLOR="#0B6FB3"><TR><TD BGCOLOR="#EAF3FC"><FONT POINT-SIZE="10">«reference»</FONT></TD></TR><TR><TD BGCOLOR="#EAF3FC" ALIGN="CENTER"><FONT COLOR="#17324D"><B>ActionCodeRepository</B></FONT></TD></TR></TABLE>>];
+EmailGateway [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6" COLOR="#0B6FB3"><TR><TD BGCOLOR="#EAF3FC"><FONT POINT-SIZE="10">«reference»</FONT></TD></TR><TR><TD BGCOLOR="#EAF3FC" ALIGN="CENTER"><FONT COLOR="#17324D"><B>EmailGateway</B></FONT></TD></TR></TABLE>>];
+OrganizationCommandService [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6" COLOR="#0B6FB3"><TR><TD BGCOLOR="#EAF3FC"><FONT POINT-SIZE="10">«reference»</FONT></TD></TR><TR><TD BGCOLOR="#EAF3FC" ALIGN="CENTER"><FONT COLOR="#17324D"><B>OrganizationCommandService</B></FONT></TD></TR></TABLE>>];
+PasswordEncoder [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6" COLOR="#0B6FB3"><TR><TD BGCOLOR="#EAF3FC"><FONT POINT-SIZE="10">«reference»</FONT></TD></TR><TR><TD BGCOLOR="#EAF3FC" ALIGN="CENTER"><FONT COLOR="#17324D"><B>PasswordEncoder</B></FONT></TD></TR></TABLE>>];
+UserAccountRepository [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6" COLOR="#0B6FB3"><TR><TD BGCOLOR="#EAF3FC"><FONT POINT-SIZE="10">«reference»</FONT></TD></TR><TR><TD BGCOLOR="#EAF3FC" ALIGN="CENTER"><FONT COLOR="#17324D"><B>UserAccountRepository</B></FONT></TD></TR></TABLE>>];
+UserSessionRepository [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6" COLOR="#0B6FB3"><TR><TD BGCOLOR="#EAF3FC"><FONT POINT-SIZE="10">«reference»</FONT></TD></TR><TR><TD BGCOLOR="#EAF3FC" ALIGN="CENTER"><FONT COLOR="#17324D"><B>UserSessionRepository</B></FONT></TD></TR></TABLE>>];
+}
+UserAccountService -> UserAccountRepository;
+UserAccountService -> PasswordEncoder;
+MembershipService -> UserAccountRepository;
+MembershipService -> ActionCodeRepository;
+MembershipService -> EmailGateway;
+PasswordRecoveryService -> UserAccountRepository;
+PasswordRecoveryService -> ActionCodeRepository;
+PasswordRecoveryService -> UserSessionRepository;
+PasswordRecoveryService -> PasswordEncoder;
+PasswordRecoveryService -> EmailGateway;
+SessionService -> UserAccountRepository;
+SessionService -> UserSessionRepository;
+SessionService -> PasswordEncoder;
+SessionService -> SignInResult;
+SessionService -> AccountView;
+OrganizationOnboardingService -> UserAccountRepository;
+OrganizationOnboardingService -> OrganizationCommandService;
+SignInResult -> AccountView;
+}

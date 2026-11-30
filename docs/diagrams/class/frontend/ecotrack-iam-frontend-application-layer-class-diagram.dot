@@ -1,0 +1,19 @@
+digraph G {
+graph [bgcolor="white", rankdir=TB, pad=0.24, nodesep=0.35, ranksep=0.65, dpi=160, fontname="Arial", fontsize=23, labelloc=t, label="EcoTrack Platform - IAM Frontend Application Layer"];
+node [shape=plain, fontname="Arial"];
+edge [color="#657B8A", style=dashed, arrowhead=open, arrowsize=0.7];
+subgraph cluster_application { label="Application Layer"; color="#9DB3C4"; fontname="Arial"; fontsize=16;
+AuthService [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6" COLOR="#0B6FB3"><TR><TD BGCOLOR="#EAF3FC" ALIGN="CENTER"><FONT COLOR="#17324D"><B>AuthService</B></FONT></TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">- http: HttpClient<BR ALIGN="LEFT"/>- baseUrl: string</TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">+ getToken(): string | null<BR ALIGN="LEFT"/>+ signUp(fullName: string, email: string, password: string): Promise&lt;Account&gt;<BR ALIGN="LEFT"/>+ signIn(email: string, password: string): Promise&lt;Account&gt;<BR ALIGN="LEFT"/>+ refresh(): Promise&lt;Account | null&gt;<BR ALIGN="LEFT"/>+ signOut(): Promise&lt;void&gt;<BR ALIGN="LEFT"/>+ forgotPassword(email: string): Promise&lt;void&gt;<BR ALIGN="LEFT"/>+ resetPassword(token: string, newPassword: string): Promise&lt;void&gt;<BR ALIGN="LEFT"/>+ acceptInvitation(token: string): Promise&lt;Account&gt;<BR ALIGN="LEFT"/>+ rememberInvitation(token: string): void<BR ALIGN="LEFT"/>+ getInvitation(): string | null<BR ALIGN="LEFT"/>+ clearInvitation(): void</TD></TR></TABLE>>];
+MembershipService [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6" COLOR="#0B6FB3"><TR><TD BGCOLOR="#EAF3FC" ALIGN="CENTER"><FONT COLOR="#17324D"><B>MembershipService</B></FONT></TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">- http: HttpClient<BR ALIGN="LEFT"/>- baseUrl: string</TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">+ getUsers(): Promise&lt;Account[]&gt;<BR ALIGN="LEFT"/>+ invite(email: string, role: Role): Promise&lt;void&gt;<BR ALIGN="LEFT"/>+ changeRole(userId: number, role: Role): Promise&lt;Account&gt;</TD></TR></TABLE>>];
+}
+subgraph cluster_refs { label="Referenced Types"; color="#9DB3C4"; fontname="Arial"; fontsize=16;
+Account [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6" COLOR="#0B6FB3"><TR><TD BGCOLOR="#EAF3FC"><FONT POINT-SIZE="10">«reference»</FONT></TD></TR><TR><TD BGCOLOR="#EAF3FC" ALIGN="CENTER"><FONT COLOR="#17324D"><B>Account</B></FONT></TD></TR></TABLE>>];
+HttpClient [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6" COLOR="#0B6FB3"><TR><TD BGCOLOR="#EAF3FC"><FONT POINT-SIZE="10">«reference»</FONT></TD></TR><TR><TD BGCOLOR="#EAF3FC" ALIGN="CENTER"><FONT COLOR="#17324D"><B>HttpClient</B></FONT></TD></TR></TABLE>>];
+Role [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6" COLOR="#0B6FB3"><TR><TD BGCOLOR="#EAF3FC"><FONT POINT-SIZE="10">«reference»</FONT></TD></TR><TR><TD BGCOLOR="#EAF3FC" ALIGN="CENTER"><FONT COLOR="#17324D"><B>Role</B></FONT></TD></TR></TABLE>>];
+}
+AuthService -> HttpClient;
+AuthService -> Account;
+MembershipService -> HttpClient;
+MembershipService -> Account;
+MembershipService -> Role;
+}

@@ -1,0 +1,10 @@
+digraph G {
+graph [bgcolor="white", rankdir=TB, pad=0.3, nodesep=0.45, ranksep=0.65, dpi=145, labelloc=t, fontsize=20, fontname="Arial", label="EcoTrack Platform - IAM Backend Domain Layer — User Account and Session"]
+node [shape=plain, fontname="Arial"];
+edge [fontname="Arial", fontsize=10, color="#536B7C", fontcolor="#36536A"];
+"UserAccount" [label=<<TABLE BORDER="1" COLOR="#0B6FB3" CELLBORDER="1" CELLSPACING="0" CELLPADDING="7"><TR><TD BGCOLOR="#EAF3FC" ALIGN="CENTER"><FONT POINT-SIZE="11">«class»</FONT><BR/><B>UserAccount</B></TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">- id: Long<BR ALIGN="LEFT"/>- fullName: String<BR ALIGN="LEFT"/>- email: String<BR ALIGN="LEFT"/>- passwordHash: String<BR ALIGN="LEFT"/>- organizationId: Long<BR ALIGN="LEFT"/>- role: Role<BR ALIGN="LEFT"/>- active: boolean<BR ALIGN="LEFT"/>- createdAt: Instant</TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">+ assignOrganization(organizationId: Long, role: Role): void<BR ALIGN="LEFT"/>+ changePassword(passwordHash: String): void<BR ALIGN="LEFT"/>+ changeRole(role: Role): void<BR ALIGN="LEFT"/>+ deactivate(): void</TD></TR></TABLE>>];
+"Role" [label=<<TABLE BORDER="1" COLOR="#0B6FB3" CELLBORDER="1" CELLSPACING="0" CELLPADDING="7"><TR><TD BGCOLOR="#EAF3FC" ALIGN="CENTER"><FONT POINT-SIZE="11">«enum»</FONT><BR/><B>Role</B></TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">ADMIN<BR ALIGN="LEFT"/>ENVIRONMENTAL_ANALYST<BR ALIGN="LEFT"/>SUSTAINABILITY_LEAD<BR ALIGN="LEFT"/>OPERATIONS_MANAGER</TD></TR></TABLE>>];
+"UserSession" [label=<<TABLE BORDER="1" COLOR="#0B6FB3" CELLBORDER="1" CELLSPACING="0" CELLPADDING="7"><TR><TD BGCOLOR="#EAF3FC" ALIGN="CENTER"><FONT POINT-SIZE="11">«class»</FONT><BR/><B>UserSession</B></TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">- tokenHash: String<BR ALIGN="LEFT"/>- userId: Long<BR ALIGN="LEFT"/>- createdAt: Instant<BR ALIGN="LEFT"/>- expiresAt: Instant</TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">+ isExpired(): boolean</TD></TR></TABLE>>];
+"UserAccount" -> "Role" [label="role",style=solid,arrowhead=vee];
+"UserSession" -> "UserAccount" [label="userId (logical reference)",style=dashed,arrowhead=vee];
+}

@@ -1,141 +1,39 @@
 @startuml
-title EcoTrack Platform - IAM Backend Domain Layer - User Aggregate
+title EcoTrack Platform - IAM Backend Domain Layer — User Account and Session
 skinparam backgroundColor #FFFFFF
 skinparam shadowing false
 skinparam classAttributeIconSize 0
-skinparam classFontStyle bold
-skinparam class {
-  BackgroundColor #EAF3FC
-  BorderColor #0B6FB3
-  ArrowColor #4A4A4A
-  FontColor #17324D
-}
-skinparam enum {
-  BackgroundColor #FDF3E3
-  BorderColor #C9832B
-  FontColor #5A3E12
-}
+skinparam classBackgroundColor #EAF3FC
+skinparam classBorderColor #0B6FB3
 hide circle
-
-package "Domain / User Aggregate" {
-
-  package "Aggregates" {
-    class User <<Aggregate Root>> {
-      -id: UserId
-      -organizationId: OrganizationId
-      -fullName: String
-      -email: Email
-      -passwordHash: PasswordHash
-      -role: RoleType
-      -status: UserStatus
-      -registeredAt: LocalDateTime
-      +signIn(rawPassword: String, hasher: PasswordHasher): boolean
-      +assignRole(role: RoleType): void
-      +disable(): void
-    }
-  }
-
-  package "Value Objects" {
-    class OrganizationId <<Value Object>> {
-      -value: UUID
-    }
-    class UserId <<Value Object>> {
-      -value: UUID
-    }
-    class Email <<record>> {
-      +value: String
-      +Email(value: String)
-    }
-    class PasswordHash <<record>> {
-      +value: String
-    }
-    enum RoleType {
-      ADMINISTRATOR
-      ENVIRONMENTAL_ANALYST
-      SUSTAINABILITY_MANAGER
-    }
-    enum UserStatus {
-      ACTIVE
-      DISABLED
-    }
-  }
-
-  package "Commands" {
-    class CreateUserAccountCommand {
-      +fullName: String
-      +email: Email
-      +password: String
-    }
-    class AssignRoleCommand {
-      +userId: UserId
-      +role: RoleType
-    }
-  }
-
-  package "Queries" {
-    class GetUserByIdQuery {
-      +userId: UserId
-    }
-    class GetUsersByOrganizationQuery {
-      +organizationId: OrganizationId
-    }
-  }
-
-  package "Events" {
-    class UserAccountCreatedEvent {
-      +userId: UserId
-      +occurredOn: LocalDateTime
-    }
-    class RoleAssignedEvent {
-      +userId: UserId
-      +role: RoleType
-      +occurredOn: LocalDateTime
-    }
-  }
-
-  package "Services" {
-    interface PasswordHasher {
-      +hash(rawPassword: String): PasswordHash
-      +matches(rawPassword: String, hash: PasswordHash): boolean
-    }
-    interface AuthenticationService {
-      +authenticate(email: Email, password: String): String
-    }
-  }
-
-  package "Repositories" {
-    interface UserRepository {
-      +findById(id: UserId): User
-      +findByEmail(email: Email): User
-      +findByOrganizationId(organizationId: OrganizationId): List<User>
-      +save(user: User): User
-    }
-  }
-
-  User "1" *-- "1" Email : identified by
-  User "1" *-- "1" PasswordHash : secured by
-  User "1" *-- "1" RoleType : classified by
-  User "1" *-- "1" UserStatus : currently in
-  User ..> PasswordHasher : verifies with
-  UserRepository ..> User : persists
-  User "1" *-- "1" UserId : identified by
+hide empty members
+class UserAccount {
+  -id: Long
+  -fullName: String
+  -email: String
+  -passwordHash: String
+  -organizationId: Long
+  -role: Role
+  -active: boolean
+  -createdAt: Instant
+  +assignOrganization(organizationId: Long, role: Role): void
+  +changePassword(passwordHash: String): void
+  +changeRole(role: Role): void
+  +deactivate(): void
 }
-
-package "Interfaces REST" as Backend_iam_Interfaces_REST <<layer>> {
+enum Role {
+  ADMIN
+  ENVIRONMENTAL_ANALYST
+  SUSTAINABILITY_LEAD
+  OPERATIONS_MANAGER
 }
-package "Application" as Backend_iam_Application <<layer>> {
+class UserSession {
+  -tokenHash: String
+  -userId: Long
+  -createdAt: Instant
+  -expiresAt: Instant
+  +isExpired(): boolean
 }
-package "Infrastructure" as Backend_iam_Infrastructure <<layer>> {
-}
-package "Domain / Invitation Aggregate" as Backend_iam_Invitation <<layer>> {
-}
-
-Backend_iam_Interfaces_REST ..> User : resources from
-Backend_iam_Application ..> CreateUserAccountCommand : handles
-Backend_iam_Application ..> AssignRoleCommand : handles
-Backend_iam_Infrastructure ..> UserRepository : implements
-Backend_iam_Infrastructure ..> PasswordHasher : implements
-Backend_iam_Infrastructure ..> AuthenticationService : implements
-Backend_iam_Invitation ..> User : creates on acceptance
-
+UserAccount --> Role : role
+UserSession ..> UserAccount : userId (logical reference)
 @enduml
