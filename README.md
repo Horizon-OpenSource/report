@@ -40,7 +40,7 @@ Noviembre 2026
 
 </div>
 
----
+<div style="page-break-after: always;"></div>
 
 # Registro de Versiones del Informe
 
@@ -64,6 +64,7 @@ Noviembre 2026
 | 0.16    | 29/11/2026 | Lacuta Lima, Alex Rodrigo      | Se corrigieron en el Capítulo II las tildes, las preguntas de entrevistas y las traducciones, y se rehízo el Big Picture Event Storming. Se actualizó el Capítulo IV a partir del código implementado: Design-Level Event Storming, diagramas C4, de componentes, de clases y de base de datos por bounded context, Information Architecture y diseños UX/UI de Emissions Management, Carbon Footprint Calculation, Goals & Reduction Plans y Data Integration. Se actualizó el Capítulo V (5.1 y evidencias del Sprint 4). |
 | 0.17    | 29/11/2026 | Tello Murga, Javier Oswaldo    | Se actualizó la sección de colaboración TB2, el seguimiento de hallazgos de validación, las conclusiones y recomendaciones, las referencias técnicas y el anexo de exposiciones; se conservaron las limitaciones y pendientes verificables.                                                                                                                                                                                                                                                                                 |
 | 0.18    | 29/11/2026 | Tello Murga, Javier Oswaldo    | Se consolidaron las evidencias de colaboración presencial y Trello, se actualizaron los sustentos del Student Outcome 3 y se contrastaron las hipótesis Lean UX con las evidencias disponibles para el cierre del TB2.                                                                                                                                                                                                                                                                                                      |
+| 0.19 | 01/12/2026 | Tello Murga, Javier Oswaldo | Se documentó la correccion del TB2 de selección y cambio de plan, con evidencias locales y limitaciones pendientes. |
 
 ---
 
@@ -6450,6 +6451,83 @@ _Figure: Horizon — Face-to-face team collaboration, evidence 2._
 
 ---
 
+#### 5.2.4.9. TB2 Corrections — Selección y cambio de plan
+
+**Fecha de ejecución:** 01/12/2026. **Entorno:** local.
+
+Se incorporó la selección del plan durante el registro y su consulta y modificación posterior desde Organization. La selección se asocia a la organización en el backend. El administrador puede modificar el plan sin crear una nueva organización; el cambio actualiza el atributo del plan y mantiene el identificador de la organización. Esta mejora se relaciona con US-04, US-06 y US-42.
+
+| Plan | Precio mensual referencial |
+| --- | ---: |
+| Básico | S/ 199 |
+| Pro | S/ 499 |
+| Empresarial | Desde S/ 1,200 |
+
+Los precios son referenciales: no se realizan cobros ni se aplican restricciones comerciales de funcionalidades, usuarios o sedes. El endpoint de modificación es `PATCH /api/v1/organizations/{organizationId}/plan`, con un cuerpo como `{"plan":"enterprise"}`. El flujo se implementó en las ramas `feature/organization-plan-selection` de ambos repositorios.
+
+- Backend: [7d85754](https://github.com/Horizon-OpenSource/backend-web-services/commit/7d85754697221e205691328acfa233b2cf6091da).
+- Frontend: [a52b326](https://github.com/Horizon-OpenSource/frontend-web-application/commit/a52b32685cf0739e822e0195cd0b7cfad681edf6).
+
+##### Execution and Validation Evidence
+
+| Escenario | Resultado observado | Estado |
+| --- | --- | --- |
+| Seleccionar Pro en el formulario de registro | El selector presenta Pro y su precio mensual | Verificado localmente |
+| Consultar organización registrada | Prueba S.A.C. muestra Pro como plan actual | Verificado localmente |
+| Registrar una sede antes de cambiar el plan | Se registra la sede prueba1 | Verificado localmente |
+| Cambiar de Pro a Empresarial | Se muestra la confirmación y el nuevo plan | Verificado localmente |
+| Cerrar sesión y volver a ingresar | La misma organización muestra Empresarial | Verificado localmente según la secuencia de capturas |
+| Consultar la sede después del cambio | Comprobar que prueba1 permanece en el listado | Pendiente de captura posterior al cambio |
+| Seleccionar el plan desde el Landing Page publicado | Comprobar la continuidad de la selección hasta Organization | Pendiente de prueba desplegada |
+| Reiniciar el backend y volver a consultar el plan | Comprobar persistencia después de reinicio | Pendiente |
+| Validar el nuevo endpoint y el flujo en Azure | Comprobar comunicación, autorización y persistencia | Pendiente |
+
+Las capturas corresponden a la ejecución local. Se ocultaron datos identificativos de las pantallas para su publicación en el repositorio.
+
+![Registro de cuenta con plan Pro](assets/chapter-05/tb2-plan-corrections/01-crear-cuenta.png)
+
+_Registro de cuenta con plan Pro_
+
+![Formulario de inicio de sesión](assets/chapter-05/tb2-plan-corrections/02-iniciar-cuenta.png)
+
+_Formulario de inicio de sesión_
+
+![Plan Pro asociado a Prueba S.A.C.](assets/chapter-05/tb2-plan-corrections/03-plan-pro.png)
+
+_Plan Pro asociado a Prueba S.A.C._
+
+![Registro de sede prueba1 antes del cambio](assets/chapter-05/tb2-plan-corrections/04-sede-creada.png)
+
+_Registro de sede prueba1 antes del cambio_
+
+![Cambio de plan y confirmación de actualización](assets/chapter-05/tb2-plan-corrections/05-cambio-empresarial.png)
+
+_Cambio de plan y confirmación de actualización_
+
+![Formulario de nuevo inicio de sesión](assets/chapter-05/tb2-plan-corrections/06-nuevo-inicio.png)
+
+_Formulario de nuevo inicio de sesión_
+
+![Plan Empresarial conservado en la misma organización](assets/chapter-05/tb2-plan-corrections/07-plan-conservado.png)
+
+_Plan Empresarial conservado en la misma organización_
+
+##### Software Quality Evidence
+
+La ejecución local del backend reportó 114 pruebas, sin fallos, errores ni omisiones (`BUILD SUCCESS`). La compilación del frontend concluyó correctamente, con una advertencia de presupuesto del bundle inicial (1.04 MB frente a 1 MB). La compilación no constituye por sí sola una prueba funcional ni acredita el despliegue en Azure.
+
+![Backend automated tests](assets/chapter-05/tb2-plan-corrections/08-backend-tests.png)
+
+_Backend: resultado de Maven._
+
+![Frontend build](assets/chapter-05/tb2-plan-corrections/09-frontend-build.png)
+
+_Frontend: resultado de compilación Angular._
+
+**Limitaciones:** aún no se ha verificado el flujo actualizado en Azure ni la conservación de todos los registros tras cambiar de plan. El incidente de comunicación CORS identificado durante la sustentación se aborda por separado.
+
+---
+
 ## 5.3. Validation Interviews
 
 Las entrevistas de validación contrastan, con personas de los segmentos objetivo de EcoTrack, la propuesta de valor y las funcionalidades implementadas en la Web Application, y permiten detectar problemas de usabilidad antes del siguiente Sprint. En este Sprint se registraron cuatro sesiones en video: tres con participantes reales (una del segmento de empresas exportadoras y dos del segmento de corporaciones y medianas empresas industriales) y una sesión reconstruida con apoyo de inteligencia artificial. La grabación original de la entrevista del segmento exportador a cargo de Harrison Payesa se dañó (el audio quedó corrupto) y no fue posible repetirla con la misma persona; el docente fue informado de esta situación. La sesión reconstruida se identifica como tal en el video y en este informe, y no se utiliza como evidencia en las evaluaciones heurísticas de la sección 5.3.3.
@@ -6951,12 +7029,12 @@ Horizon. (2026). _HORIZON-ECOTRACK: Product Backlog and Sprint Backlogs_. Trello
 
 En el presente anexo se registran de manera progresiva los videos de exposición correspondientes a las diferentes entregas del proyecto EcoTrack. Cada video presenta los principales artefactos desarrollados, las mejoras realizadas y los productos de software implementados por el equipo Horizon.
 
-| Entrega | Título del video          | Enlace                                                                                                                                                                                                                                                                                                                                                  |
-| ------- | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| AV1     | EcoTrack - Exposición AV1 | [Video de Exposición AV1](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202218387_upc_edu_pe/IQDkJugSWGACS7no1S8vH57WAX2XN8u_QVTTxHqsGHMz4I8?e=gDwAez&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)      |
-| TB1     | EcoTrack - Exposición TB1 | [Video de Exposición TB1](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202218387_upc_edu_pe/IQD8SwTTqZMDQJhLGBDxm6TsAaDrHKqwEz0q-pq9FvZZmHY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=9Y4hJ3) |
-| AV2     | EcoTrack - Exposición AV2 | Enlace de Microsoft Stream pendiente de incorporar.                                                                                                                                                                                                                                                                                                     |
-| TB2 | EcoTrack - Exposición TB2 | [Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241g396_upc_edu_pe/IQCTKIX6sEy5RYtoDkvlDB4XAYua1YzhG4VL-OHP7r8pzug?e=ehvhpT&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) / [YouTube](https://youtu.be/OnsTYs7EtWQ) |
+| Entrega | Título del video          | Enlace                                                                                                                                                                                                                                                                                                                                                                                |
+| ------- | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| AV1     | EcoTrack - Exposición AV1 | [Video de Exposición AV1](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202218387_upc_edu_pe/IQDkJugSWGACS7no1S8vH57WAX2XN8u_QVTTxHqsGHMz4I8?e=gDwAez&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)                                    |
+| TB1     | EcoTrack - Exposición TB1 | [Video de Exposición TB1](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202218387_upc_edu_pe/IQD8SwTTqZMDQJhLGBDxm6TsAaDrHKqwEz0q-pq9FvZZmHY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=9Y4hJ3)                               |
+| AV2     | EcoTrack - Exposición AV2 | Enlace de Microsoft Stream pendiente de incorporar.                                                                                                                                                                                                                                                                                                                                   |
+| TB2     | EcoTrack - Exposición TB2 | [Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241g396_upc_edu_pe/IQCTKIX6sEy5RYtoDkvlDB4XAYua1YzhG4VL-OHP7r8pzug?e=ehvhpT&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) / [YouTube](https://youtu.be/OnsTYs7EtWQ) |
 
 ### AV1
 
